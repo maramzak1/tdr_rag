@@ -1,0 +1,89 @@
+{
+  "source_file": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23.json",
+  "chunk_count": 8,
+  "total_chars": 5209,
+  "overlap_chars": 1889,
+  "avg_overlap_pct": 36.26415818775197,
+  "chunks": [
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0000",
+      "text": "REPUBLIQUE TUNISIENNE\nMinistère des Technologies de la Communication\nProgramme De Transformation Digitale Pour Des Services Publics Orientés Citoyens « GovTech »\nDéveloppement et mise en place d’un nouveau Système d’Information de l’Identifiant Social au profit du\nCentre de Recherches et d’Etudes Sociales (CRES). Le Gouvernement de la République Tunisienne a reçu un prêt de la Banque Mondiale pour financer le programme de\nTransformation digitale pour des services publics orientés citoyens « GovTech » dont les ministères bénéficiaires sont : le\nMinistère de la Fonction Publique, le Ministère des Affaires Sociales, le Ministère de l’Eduction et le Ministère de la Santé\nPublique.",
+      "overlap_text": "",
+      "length": 685,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0001",
+      "text": "Les informations relatives au programme « GovTech » peuvent être consultées sur le site du MTC à l’adresse suivante\n: https://www.mtc.gov.tn/ Le MTC a l’intention d’utiliser une partie du montant de ce prêt pour effectuer les paiements au titre\nd’un Consultant (firme) en vue du développement et la mise en place d’un nouveau Système d’Information de l’Identifiant\nSocial au profit du Centre de Recherches et d’Etudes Sociales (CRES). La durée d’exécution des prestations est de 12 mois.",
+      "overlap_text": "Le Gouvernement de la République Tunisienne a reçu un prêt de la Banque Mondiale pour financer le programme de\nTransformation digitale pour des services publics orientés citoyens « GovTech » dont les ministères bénéficiaires sont : le\nMinistère de la Fonction Publique, le Ministère des Affaires Sociales, le Ministère de l’Eduction et le Ministère de la Santé\nPublique.",
+      "length": 487,
+      "overlap_length": 370,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0002",
+      "text": "Les services comprennent :\nL’élaboration du Plan d’Assurance Qualité,\nLe diagnostic de l’existant et l’analyse des besoins,\nL’élaboration des spécifications fonctionnelles et techniques,\nLa conception générale et détaillée,\nLa réalisation de la solution,\nLa mise en œuvre de la solution,\nLa formation et le transfert de compétences,\nL’assistance technique après le déploiement. Les Termes de Référence (TDR) détaillés peuvent être téléchargé gratuitement par tout Soumissionnaire intéressé directement\nsur le site du Ministère des Technologies de la Communication : https://www.mtc.gov.tn/\nLe Ministère des technologies de la communication invite les firmes de consultants éligibles (« consultants ») à manifester leur\nintérêt.",
+      "overlap_text": "La durée d’exécution des prestations est de 12 mois.",
+      "length": 727,
+      "overlap_length": 52,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0003",
+      "text": "Les consultants intéressés doivent fournir les informations indiquant qu’ils ont les qualifications et l'expérience requises\npour exécuter les Services (brochures, références concernant l’exécution de contrats analogues, expérience dans des conditions\nsemblables, disponibilité des connaissances nécessaires parmi le personnel, etc.). Les critères d’analyse des dossiers sont donnés dans le tableau suivant :\n\nCritères\nPoids\nBarème de notation\nSolidité de l'entreprise\n1. Domaine d'activité : Le soumissionnaire doit être un cabinet de\nconsultants expérimenté opérant dans le domaine de la pratique de\nl’ingénierie informatique, le développement des systèmes\nd’information et le conseil en technologie.",
+      "overlap_text": "Les Termes de Référence (TDR) détaillés peuvent être téléchargé gratuitement par tout Soumissionnaire intéressé directement\nsur le site du Ministère des Technologies de la Communication : https://www.mtc.gov.tn/\nLe Ministère des technologies de la communication invite les firmes de consultants éligibles (« consultants ») à manifester leur\nintérêt.",
+      "length": 702,
+      "overlap_length": 349,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0004",
+      "text": "Domaine d'activité consulting, ingénierie informatique,\ndéveloppement SI, conseil en IT ou équivalent (10 pts)\n\n2. Moyens humains (effectif et qualification)\nNombre de collaborateurs (05 pts) :\nInférieur à 15 : (2 pts)\nPlus que 15 : (5 pts)\n(En cas de groupement, prendre le cumul)\nCadres (ingénieur bac + 5 ou équivalent) (15 pts) :\nInférieur à 05 : (05 pts)\nEntre 05 et 10 : (10 pts)\nPlus que 10 : (15 pts)\nRéférences\n\n1. Références Missions Similaires (de même nature et/ou degrés\nde complexité, gestion de base de données)\n2<= Nbr<= 4 : (15 pts)\nNbr >=5 : (30 pts)\n(En cas de groupement, prendre le cumul)\n\n2.",
+      "overlap_text": "Les critères d’analyse des dossiers sont donnés dans le tableau suivant :\n\nCritères\nPoids\nBarème de notation\nSolidité de l'entreprise\n1. Domaine d'activité : Le soumissionnaire doit être un cabinet de\nconsultants expérimenté opérant dans le domaine de la pratique de\nl’ingénierie informatique, le développement des systèmes\nd’information et le conseil en technologie.",
+      "length": 613,
+      "overlap_length": 367,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0005",
+      "text": "Missions de conception et de développement des systèmes\ninformatiques avec un grand compte (gouvernemental et/ou\nprivé)\n2<= Nbr<= 4: (10 pts)\nNbr >=5: (20 pts)\n(En cas de groupement, prendre le cumul)\n\n3. Missions de conception et de développement des systèmes\ninformatiques avec une architecture SOA\n2<= Nbr<= 4: (10 pts)\nNbr >=5: (20 pts)\n(En cas de groupement, prendre le cumul)\nTotal\n100 points\nNe seront prises en compte que les références pour des missions complètement achevées durant les 06 dernières années (à partir\nde l’année 2017) ; uniquement les soumissionnaires qui auront obtenu la note minimale de 50 points seront retenu au niveau de\nla liste restreinte.",
+      "overlap_text": "Références Missions Similaires (de même nature et/ou degrés\nde complexité, gestion de base de données)\n2<= Nbr<= 4 : (15 pts)\nNbr >=5 : (30 pts)\n(En cas de groupement, prendre le cumul)\n\n2.",
+      "length": 672,
+      "overlap_length": 189,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0006",
+      "text": "L'attention des consultants intéressés est attirée sur la section III, paragraphes, 3.14, 3.16 et 3.17 du « Règlement de passation des\nmarchés pour les emprunteurs sollicitant le financement de projets d’investissement (FPI) » de la Banque mondiale, version juillet\n2016 mis à jour en Novembre 2017 et Aout 2018 (« Règlement de passation des marchés »), énonçant la politique de la Banque\nmondiale en matière de conflits d'intérêts. Les consultants peuvent s'associer avec d'autres consultants pour renforcer leurs qualifications, mais doivent indiquer clairement si\nl'association prend la forme d'une coentreprise et / ou d'une sous-consultance.",
+      "overlap_text": "Nbr >=5: (20 pts)\n(En cas de groupement, prendre le cumul)\nTotal\n100 points\nNe seront prises en compte que les références pour des missions complètement achevées durant les 06 dernières années (à partir\nde l’année 2017) ; uniquement les soumissionnaires qui auront obtenu la note minimale de 50 points seront retenu au niveau de\nla liste restreinte.",
+      "length": 646,
+      "overlap_length": 349,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23_chunk_0007",
+      "text": "Dans le cas d'une coentreprise, tous les partenaires de\nla coentreprise seront conjointement et solidairement responsables de la totalité du contrat, s'ils sont sélectionnés. Un consultant sera sélectionné conformément à la méthode Sélection Fondée sur la Qualité et Le Cout (SFQC) énoncée dans le\nRèglement de passation des marchés de la Banque. Étage/bureau : N°102\nVille : Tunis\nCode postal : 1002\ndirectement au bureau d’ordre central du ministère des Technologies de la communication ou par voie postal à l’adresse ci-dessous :\nUnité de gestion du Projet GOVTECH\nMinistère des Technologies de la communication,\nEt ce, au plus tard le 07 février 2024 à 11h00 (heure Tunis).",
+      "overlap_text": "Les consultants peuvent s'associer avec d'autres consultants pour renforcer leurs qualifications, mais doivent indiquer clairement si\nl'association prend la forme d'une coentreprise et / ou d'une sous-consultance.",
+      "length": 677,
+      "overlap_length": 213,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 7
+    }
+  ]
+}

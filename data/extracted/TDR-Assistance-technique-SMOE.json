@@ -1,0 +1,233 @@
+{
+  "filename": "TDR-Assistance-technique-SMOE.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TDR-Assistance-technique-SMOE.pdf",
+  "num_pages": 19,
+  "language": "fr",
+  "ocr_used": true,
+  "is_tdr": true,
+  "tdr_classification": {
+    "is_tdr": true,
+    "confidence": 0.965,
+    "score": 11.5,
+    "reason": "Signaux TdR très forts",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Assistance technique et accompagnement dans la mise en place d’un système de \nmanagement pour les organismes d’éducation/formation (SMOE) conforme à la norme \nISO 21001 :2018 \n\nAVIS DE SOLLICITATION DE MANIFESTATION D’INTÉRÊT \nLe Ministère de l’Enseignement Supérieur et de la Recherche Scientifique (MESRS) a reçu de la \nBanque Internationale pour la Reconstruction et le Développement (BIRD) un prêt N°8590-TN pour \nfinancer le Projet d’Appui à la Qualité de l’enseignement supérieur (PAQ). Le MESRS a accordé à \nl’Institut Supérieur des Sciences Infirmières de Tunis (ISSIT) une allocation dans le cadre du PAQDGSE pour le renforcement des capacités de gestion pédagogique, administrative et financière des \nétablissements universitaires. \nL’ISSIT agissant en tant qu’Établissement gestionnaire du projet, sollicite par le présent avis des \ncandidatures en vue de la fourniture des services de consultant relatif à la formation : \n\nLes bureaux d’études intéressés par cette mission, sont invités à manifester leur intérêt en faisant acte \nde candidature via le dépôt d’un dossier, les informations pertinentes prouvant qu’ils sont qualifiés pour \nassurer cette mission et en particulier : \n\nLettre de candidature au nom de Monsieur Ahmed Zaïem, Directeur de l’Institut Supérieur \ndes \nSciences Infirmières Tunis. \nCurriculums Vitae selon le modèle en annexe mentionnant les diplômes, certifications, \nqualifications et expériences requises du bureau et de ses consultants proposés pour la mission, \nselon le modèle ci-joint en annexe 1, avec les pièces justificatives ; \nRéférences récentes et pertinentes en missions similaires ; \nLes termes de références TDR signés et cachetés, \n\nLes soumissionnaires intéressés peuvent retirer le document « les termes de références » sur la \nplateforme des achats publiques en ligne TUNEPS, auprès de l’Institut Supérieur des Sciences \nInfirmières de Tunis (ISSIT) à l’adresse suivante : Institut Supérieur des Sciences Infirmières de \nTunis, colline La Rabta, Jabbari 1007, Tunis ; ou le télécharger sur la page web de l’Université de \nTunis El Manar à l’adresse : http://www.utm.rnu.tn/ \nou sur la page Facebook officielle de l’ISSIT: @ISSIT.Page.Officielle \n\nPour obtenir des informations supplémentaires au sujet des Termes de Références, les consultants \nintéressés peuvent également s’adresser par courrier électronique à l’adresse suivante : \nPaq-harmonie@issit.utm.tn \nLes dossiers de manifestation d’intérêt doivent être poster sur la plateforme TUNEPS, parvenir par \nvoie postale (normale, recommandée ou rapide) ou par dépôt direct au bureau d’ordre de l’ISSIT à \nl’adresse Institut Supérieur des Sciences Infirmières de Tunis, colline La Rabta, Jabbari 1007. \n\nLes soumissions sous pli fermé portant la mention « A NE PAS OUVRIR, Manifestation d'intérêt : \nAssistance technique et accompagnement dans la mise en place d’un système de management pour les \norganismes d’éducation/formation (SMOE) conforme à la norme ISO 21001 :2018 » doivent parvenir \nau bureau d’ordre de l’ISSIT au plus tard le 17 février 2023 à 12h00.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "\nTERMES DE RÉFÉRENCE \nAction PAQ DGSE \nPAQ HARMONIE ISSIT \nRéférence : Domaine 1, Champs 1.1 et 1.2 du projet PAQ HARMONIE ISSIT \nAssistance technique et accompagnement dans la mise en \nplace d’un système de management pour les organismes \nd’éducation/formation (SMOE) conforme à la norme ISO \n21001 :2018 à l’Institut Supérieur des Sciences Infirmières \nde Tunis (ISSIT) \n\nJanvier 2023",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "\nTable des matières \nCONTEXTE DE L’ACTION \n…………………………… 3 \nPRESENTATION DE L’ISSIT \n…………………………… 3 \nOBJECTIF DE LA MISSION \n…………………………… 3 \nETENDUE DES SERVICES \n…………………………… 5 \nDURÉE ET LIEU D’EXÉCUTION DE LA \nMISSION \n…………………………… 9 \nMODALIES DE PAIEMENT \n…………………………… 9 \nQUALIFICATIONS ET COMPÉTENCES \n…………………………… 10 \nMODES \nSELECTION \nNÉGOCIATION \n…………………………… 10 \nPIECES CONSTITUTIVES \n…………………………… 12 \n10. LES BÉNÉFICIAIRES DE LA MISSION \n…………………………… 13 \n11. LIVRABLES \n…………………………… 13 \n12. CONFLIT D’INTÉRÊT \n…………………………… 13 \n13. CONFIDENTIALITÉ \n…………………………… 13 \n14. NEGOCIATION DU CONTRAT \n…………………………… 13 \n15. ANNEXES \n…………………………… 14",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "\n1. CONTEXTE DE L’ACTION : \nLe Ministère de l’enseignement supérieur et de la recherche scientifique (MESRS) a lancé le \nprogramme « Projet de modernisation de l’enseignement supérieur en soutien à \nl’employabilité (PROMESSE) », financé par la Banque Internationale pour la Reconstruction \net le Développement (BIRD) (Accord de prêt n° 8590-TN), qui vise l’amélioration de \nl’employabilité des diplômés de l’enseignement supérieur et le renforcement de la gestion de \nl’enseignement supérieur. À la suite de ce programme, le MESRS a conduit le projet de \nDéveloppement de la Gestion Stratégique des Établissements d’Enseignement Supérieur \n(PAQ-DGSE) dont l’objectif principal est le renforcement des capacités de gestion \npédagogique, administrative et financière des établissements universitaires. Le présent TDR \ns’insère dans le cadre du projet PAQ HARMONIE ISSIT, de l’Institut Supérieur des Sciences \nInfirmières de Tunis (ISSIT). \nDans le cadre de son projet PAQ HARMONIE ISSIT, l’Institut Supérieur des Sciences \nInfirmières de Tunis (ISSIT), va confier à un Bureau d’Etudes la mission d’assistance \ntechnique pour la mise en place d’un SMOE (ISO 21001 Version 2018) au sein de l'institut en \nvue de la certification. \nL’ISSIT invite les Bureaux d’Etudes à manifester leur intérêt pour fournir les services décrits \ndans les présents termes de références de cette mission téléchargeables sur la plateforme \nTUNEPS, la page web de l’Université de Tunis El Manar à l’adresse : http://www.utm.rnu.tn/ \nou sur la page Facebook officielle de l’ISSIT: @ISSIT.Page.Officielle \n\n2. PRESENTATION DE L’ISSIT : \nL'Institut Supérieur des Sciences Infirmières de Tunis a été créé par décret n° 2006 – 2120 du \n31 juillet 2006. L'établissement est placé sous la tutelle des ministères de l’enseignement \nsupérieur et de la santé publique sous-réserve des dispositions de l’article 7 de la loi n° 89-70 \ndu 28 juillet 1989.L’ISSIT dispose de 42 enseignants permanents dont 5 sont des enseignants \nuniversitaires appartenant au corps B, 35 enseignants paramédicaux et un EPS. Vu la \nspécificité de la formation l’ISSIT fait appel à un nombre important de vacataires, notamment \ndes enseignants hospitalo-universitaires et de docteurs scientifiques. L’ISSIT comporte un \nstaff administratif, technique et ouvrier constitué de 23 personnes. L’ISSIT dispose de 9 salles \nd’enseignements, 2 amphis, 2 salles de TP, une médiathèque, et une bibliothèque. \n\n3. OBJECTIF DE LA MISSION : \na. L’objectif global de la mission :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "\nAméliorer la compétitivité de l’ISSIT, et renforcer la qualité de gestion de la formation à \ntravers la mise en place d’un Système de Management des Organismes d’Education (SMOE) \npermettant la satisfaction des attentes et des exigences de tous les acteurs de l’ISSIT \n(étudiants, enseignants, personnels administratifs, partenaires, tutelles, etc.). \n\nb. Les objectifs spécifiques de la mission : \nLa mission doit prendre en considération les spécificités de l’établissement et de la formation \nproposée qui est une formation par alternance (enseignements théoriques & stages pratiques \ndans des structures sanitaires). \nOB SP1 : Développer les compétences des membres du comité qualité de l’ISSIT et du \ncomité exécutif du projet PAQ HARMONIE, à la mise en œuvre, l'entretien, la maintenance, \nl’évaluation et l'amélioration continue d’un SMOE. \nOB SP2 : Cerner les risques et les opportunités pour une éventuelle mise en place de la \ngestion des risques. \nOB SP3 : Implémenter un système de management des organismes d'éducation/formation \n(SMOE) pour le pilotage des cursus à l’ISSIT, en prenant en considération l’environnement et \nles spécificités de la formation. \nOB SP4 : Garantir l’évaluation interne du SMOE. \n4. ETENDUE DES SERVICES : \nLa mission consiste à assister et accompagner l’Institut Supérieur des Sciences Infirmières de \nTunis (ISSIT) à mettre en place un système de management pour les organismes \nd'éducation/formation (SMOE). \nLa mission se déroule selon les phases suivantes : \n\nPhase 1 : Diagnostic et plan d'action, \nPhase 2 : Développement des compétences, \nPhase 3 : Conception et formalisation du système, \nPhase 4 : Mise en œuvre, audit interne et améliorations, \nLe passage de réalisation d’une phase à une autre n’est pas automatique. Il ne peut s’effectuer \nqu’après l’approbation de l’ISSIT et ceci à la suite de la validation des livrables demandées.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "\na. Phase 1 : Diagnostic et plan d'action : \ni. Visite initiale et prise de contact : \nUne (1/2) journée de prise de contact entre le soumissionnaire, et un comité de pilotage de \ncette action du projet PAQ HARMONIE (formé de représentants des membres du comité \nqualité de l’ISSIT et du comité exécutif du projet PAQ HARMONIE) sera organisée, durant \nlaquelle le Chef de file du bureau de consulting et de formation doit : \n Présenter l'équipe intervenante dans le cadre de la mission de mise en place du \nsystème de management pour les organismes d'éducation/formation (SMOE) de l’ISSIT ; \n Présenter la méthodologie à suivre pour l'accompagnement et l'assistance de toute la \nmission ; \n Présenter le programme de formation à dispenser dans le cadre de cette mission ; \n Le soumissionnaire doit fournir à l'ISSIT pour approbation après une semaine au \nmaximum : \nLe plan d'audit initial (diagnostic) de l'ISSIT ; \nLa composition de l'équipe intervenante, la méthodologie de l'audit initial et la liste \ndes documents à préparer par l'ISSIT. \n\nii. \nAudit initial : \nLe soumissionnaire est appelé à réaliser un audit initial qui englobe toutes les activités de \nl’ISSIT par rapport aux exigences de la norme ISO 21001 Version 2018 et des exigences \nlégales et réglementaires. \n Conduire une visite de diagnostic afin de prendre connaissances des infrastructures et \ndes dispositions appliquées ; \n Examiner, analyser et évaluer l'organisation existante par rapport aux exigences de la \nnorme internationale ISO 21001 Version 2018 ; \n Consigner les écarts, émettre des recommandations et établir un plan d'actions relatif \naux différentes phases du projet. \nL'audit initial de l'ISSIT doit être effectué par le Chef de file ou d'un expert du domaine \naudité. \niii. Livrables :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "\nÉlaborer un rapport de diagnostic et un plan d'actions global du projet \"Mission d'assistance, \naccompagnement et renforcement des capacités du personnel de l'ISSIT à l'implémentation \nd'un système de Management de la Qualité conformément aux exigences de la Norme ISO \n21001 Version 2018\" en tenant compte des éléments de sortie de l'audit initial. \nCette phase est planifiée sur une durée de (02) HJ et sera validée par le comité de pilotage. \n\nb. Phase 2 : Développement des compétences : \nCette phase se présente comme suit : \n La sensibilisation du personnel de l'ISSIT, sur les enjeux de la qualité, les exigences de \nla norme ISO 21001 Version 2018 et sur les démarches d'amélioration continue. \n Former les bénéficiaires de la formation sur les techniques de management de la \nqualité conformément au programme de la formation détaillé dans le tableau ci-dessous. \n\nThème \nDurée \nNombre de \npersonnes \n\nLes exigences de la norme ISO 21001 : 2018 \n01 jour \n15 à 30 \nNon \nCertifiantes \nLe management des risques selon la Norme \nISO 31000 : 2018 \n01 jour \n15 à 30 \nFormation sur le principe d’audit interne liée \nà la norme ISO 21001 : 2018 \n01 jour \n15 à 30 \nLe pilotage des processus du Système \nmanagement des organismes d'éducation ISO \n21001 : 2018 \n02 jour \nÉlaboration \ndes \ntableaux \nbord \nindicateurs de qualité \n02 jours \nFormation certifiante Lead Auditor \nISO21001 : 2018 \n4 jours \nCertifiante \n\nLes formations doivent traiter outre les aspects fondamentaux, des aspects pratiques concrets \nliés à l’établissement. \ni. Livrables : \nA l’issue des formations, le soumissionnaire doit remettre à l'ISSIT : \n Le Programme détaillé des actions de formation ; \n Les supports de formation (numérique et papier) ; \n Les questionnaires d’évaluation complétés par les participants ;",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "\n Les fiches de présence des participants ; \n Les attestations de formation et/ou de qualification professionnelle pour les \nparticipants ; \nii. Durée : \nLa durée de la phase 2 est égale au nombre des jours de formation équivalentes au tableau cidessus soit (11) H.J. \n\nc. Phase 3 : Conception et formalisation du système : \nConformément au plan d’action présenté dans le rapport de l'audit initial et validé par le \ncomité de pilotage du projet, le soumissionnaire doit fournir une liste d'experts qui sera \napprouvée avant la planification de cette phase qui comprend les étapes suivantes : \nEtape 1 : Lancement du projet de mise en place du SMOE ; \nEtape 2 : Identification du contexte de l'ISSIT et définition du domaine d’application du \nSMOE, la révision de sa politique qualité « Elaboration d’une politique Qualité » ; \nEtape 3 : Planification des objectifs du système de management pour les organismes \nd'éducation/formation (SMOE) ; \nEtape 4 : Formalisation du SMOE (Élaboration des documents écrits nécessaires à la gestion \ndu système : fiches processus, procédures, instructions de travail, formulaire…) ; \nEtape 5 : Suivi de la mise en œuvre du SMOE. \ni. Livrables : \nL'analyse du contexte interne et externe ainsi que les besoins et attentes des parties \nintéressées ; \nLa planification des objectifs et l'établissement de la politique qualité ; \nUn plan d'action face aux risques et opportunités ; \nLa cartographie des processus du système management qualité et leurs interactions ; \nLes informations documentées nécessaires pour le bon fonctionnement des processus \nstratégiques et opérationnelles de l'ISSIT ; \nLes dispositions relatives à la mise en œuvre efficace du système de management pour \nles organismes d'éducation/formation notamment : l'évaluation des compétences, l'évaluation \ndes prestataires externes, le suivi des non-conformités et la maitrise des actions correctives, \netc.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "\nTout autre information documentée exigée par la norme IS0 21001 Version 2018 et au \nfonctionnement efficace du SMOE. \nii. Durée : \nLe délai global alloué à cette phase est de (15) H.J étalés sur six (6) mois, tout en prenant en \nconsidération les exigences suivantes : \n1. Une réunion mensuelle obligatoire de contrôle et de validation, d’une durée de (0.5) \nH.J, en présence du chef de file et, éventuellement, de(s) expert(s) de l’équipe intervenante et \nce à partir du deuxième mois du démarrage de cette phase ; \n2. Le soumissionnaire, en coordination avec le comité de pilotage, doit fournir à l'ISSIT \nun Procès-Verbal qui sera validé par le comité de pilotage de cette action du projet PAQ \nHARMONIE. \nCette étape sera clôturée par la remise à l'ISSIT d’une copie complète et finale des documents \ndu SMOE. \nd. Phase 4 : Mise en œuvre, audit interne et améliorations : \n\n Mise en œuvre, audits internes : \nCette phase consiste, à réaliser deux Audits qualité internes. Les audits internes doivent \ntoucher l’ensemble du périmètre d’une éventuelle certification du SMOE de l’ISSIT. La durée \nallouée à la mission de chaque audit est de (01) HJ et doit être clôturée par la fourniture d’un \nrapport d’audit renfermant les écarts et les dysfonctionnements constatés ainsi que les \nrecommandations d’amélioration et les actions correctives à mettre en œuvre. La planification \ndes dates des audits internes doit être faite en coordination avec les représentants de l'ISSIT. \ni. Livrables : \nLe soumissionnaire doit fournir à l'ISSIT pour approbation, deux semaines au minimum avant \nl’audit qualité interne, un document renfermant : \nLe plan d’audit :contenant la composition de l’équipe d'audit, le planning \nd’intervention, la méthodologie de l’audit, le domaine à auditer, la liste des documents de \ntravail nécessaires pour effectuer la mission d’audit. etc. ; \n\n Amélioration :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "\nÀ la suite de la réalisation de chaque audit interne, les consultants doivent procéder avec les \npilotes processus au traitement des non-conformités d'audit, La durée allouée à cette phase est \nd’un(2x 0.5 = 01) HJ / audit et doit être sanctionnée par : \ni. Livrables : \n Plan d’action des traitements et suivi des Non-Conformités issues des Audits internes ; \n Le suivi des retours d'informations des apprenants, du personnel et des bénéficiaires. \nLa mise en œuvre des actions correctives sera effectuée par les groupes de travail avec \nl’assistance et l’accompagnement de l’expert. \nDurant cette phase, le chef de file doit assister et accompagner le personnel de l’ISSIT à \ndévelopper les éléments d'entrées de la revue de direction ainsi réalisée et l'animation de la \npremière Revue de direction du SMOE. Il assure aussi le suivi des éléments de sorties de la \nrevue de direction et ce pendant (02) HJ. \n\n5. DURÉE ET LIEU D’EXÉCUTION DE LA MISSION : \nLe délai global d'exécution des prestations, qui est fixé à environs trente-cinq (35) hommes \njours, s’étalera sur une période de cinq (06) mois à partir du mois d’avril 2023 ou \npendant toute autre période fixée ultérieurement par l’ISSIT après concertation avec le bureau \nretenu. La date définitive de démarrage de la mission sera définitivement fixée par l’ISSIT \nlors de la négociation du contrat. \nLa charge de travail hebdomadaire des consultants fera l’objet de négociation et sera précisée \ndans le contrat. \nLe titulaire du marché proposera un planning d’exécution du projet qui décrit le déroulement \ndes phases, les délais et les intervenants associés. \nL’ISSIT validera le planning du projet qu’elle jugera cohérent. \nLe lieu de travail pour le consultant durant sa mission sont les locaux de l’ISSIT. \n6. MODALITES DE PAIEMENT : \nLe paiement sera effectué comme suit : \n30 % du montant global sera payé suite à l’exécution et la validation des phases 1 et 2.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "\n70 % du montant global sera payé suite à l’exécution et la validation de la phase 3 et 4. \n7. QUALIFICATIONS ET COMPÉTENCES : \nPeuvent participer à cette consultation les consultants (organismes de formation et \nd’expertise/bureau, etc.) qui ont les qualifications suivantes : \n Avoir au minimum deux experts (désigner un chef de fil), qui doivent répondre aux \ncritères suivants : \n- Être titulaire au moins d’un diplôme de niveau Bac+4 ; \n- Avoir une expérience professionnelle dans le domaine universitaire publique ; \n- Le chef de fil doit être certifié “ Lead Implémenter ISO 21001”, “ Lead Auditor \nISO 21001”; \n- Avoir au moins deux expériences réussies d’accompagnement et certification des \nSMQ réussie selon la Norme ISO 9001 Version 2015 dans des misions similaires ; \n- Avoir une expérience pertinente d’accompagnement de la mise en place d'un \nSMOE (ou d'un SMQ) avec certification réussie dans le secteur de l’enseignement supérieur \net de la recherche scientifique ; \n- Avoir la qualification de formateur des responsables d'audit ISO 21001. \n8. MODES DE SELECTION ET NÉGOCIATION : \na. Modalité de consultation : \nLes soumissionnaires intéressés à réaliser la mission décrite dans les termes de références, \ndoivent se présenter comme étant une entité à statut juridique reconnu dans le domaine de la \nformation continue ou professionnelle et de l'assistance et de l’accompagnement des \norganismes. \nLes soumissionnaires doivent présenter les experts qui auront la charge d’assurer les \ndifférentes activités telles que formulées dans le TDR. Ils doivent également nommer un chef \nde file qui sera le vis-à-vis de l’organisme avec les responsables du projet PAQ-HARMONIE \nde l’ISSIT. \n\nb. Critères de sélection :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "\nLa sélection du soumissionnaire (organismes de formation, d'accompagnement et de \nconsulting/bureaux ) est effectuée conformément aux procédures définies dans les directives « \nSélection et Emploi de Consultants par les Emprunteurs de la Banque Mondiale » éditées en \njanvier 2011 et mises à jour en juillet 2014. \nLe soumissionnaire pourra présenter une candidature individuelle ou sous forme de \nregroupement. \nUne Commission de Sélection (CS) du projet établira un classement des candidats selon les \ncritères suivants : \nCritère d’évaluation \nBarème de \nnotation \nDétails de notation \nNote \nChef de fil certifié Lead \nimplementer \nISO \n21001, Lead Auditor \nISO 21001 \nCritère éliminatoire \nOUI/NON \nDiplôme universitaire \n10 points \n10 points pour (niveau Bac +4) \n\n….. /10 \nExpérience \nformation \nISO 21001 \n40 points \n40 points : Nb de formations effectuées >=6 \n20 points : 4<=Nb de formation < 6 \n10 points : 2<=Nb formations < 4 \n5 points : Nb formations =1 \n….. /40 \nExpérience \naccompagnement à la \nmise en place SMOE \n30 points \n30 points : Nb de mission d’accompagnement \njusqu’à certification >= 1 \n20 points : Nb de mission d’accompagnement \n>= 3 \n15 points : Nb de missions =2 \n5 points : Nb de missions =1 \n0 points : Nb de missions = 0 \n….. /30 \nExpérience \naudit \ntierce \npartie \nSMQ/SMOE \n10 points \n10 points : Nb de mission d’accompagnement \n>= 5 \n5 points : 3<=Nb de missions < 5 \n2 points : 1<=Nb de missions < 3 \n0 points : Nb de missions = 0 \n….. /10 \nExpérience \ninternationale/ nationale 10 points \n10 points : Expérience nationale> 10 ans et /ou \nexpérience internationale > 10 ans \n5 points : 5 < Expérience nationale < 10 ans \net/ou 5<expérience internationale < \n10 ans \n1 points : Expérience nationale < 5 ans et/ou \nexpérience internationale < 5 ans \n….. /10 \nNOTE FINALE EN POINTS SUR 100 \n….. /100",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "\nUn PV d’évaluation des soumissionnaires ayant manifesté leur intérêt à assurer cette mission \nest rédigé au terme de la sélection par le Comité de Sélection (CS) qui établira une liste \nrestreinte des consultants ayant eu un score minimum de 70/100. Le soumissionnaire ayant \nobtenu une note inférieure à 70 points, verra son offre rejetée de droit. \nLe soumissionnaire (organismes de formation et d’expertise/bureau, etc.) classé premier sera \ninvité à soumettre une proposition technique et financière détaillée puis à négocier le marché. \nEn cas d'accord par suite des négociations, le soumissionnaire sera désigné attributaire de la \nmission et appelé à signer le contrat. En cas de désaccord, le comité technique passera au \nsoumissionnaire classé 2ème dans la liste restreinte. \nLes négociations avec le soumissionnaire porteront essentiellement sur : \n Les conditions financières et techniques de mise en œuvre de la mission, notamment le \ncalendrier détaillé de déroulement de la mission ; \n L’approche méthodologique et les modalités de la formation et de la certification ; \n Le contenu des livrables. \nL’ISSIT s’attend à ce que l’organisme sélectionné réalise la mission complète répondant aux \ncritères développés dans les présents termes de références et conformément aux meilleures \npratiques professionnelles dans le domaine. \n\n9. PIECES CONSTITUTIVES : \nLettre de candidature au nom du chef du projet PAQ-HARMONIE ISSIT \nCurriculums Vitae selon le modèle en annexe mentionnant les diplômes, certifications, \nqualifications et expériences requises du bureau et de ses consultants proposés pour la \nmission, selon le modèle ci-joint en annexe 1, avec les pièces justificatives ; \nRéférences récentes et pertinentes en missions similaires ; \n\nLes dossiers de manifestation d’intérêt doivent parvenir sur TUNEPS ou par voie postale \n(normale, recommandée ou rapide) ou par dépôt direct au bureau d’ordre de l’ISSIT à \nl’adresse : \nInstitut Supérieur des Sciences Infirmières de Tunis, colline La Rabta, Jabbari 1007. \n\nL’enveloppe extérieure devra porter la mention suivante : \nA NE PAS OUVRIR,",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "\n« Manifestation d’Intérêt pour la mission : Assistance technique pour la mise en place \nd’un SMOE (ISO 21001 Version 2018) » \n\nLes offres doivent parvenir au plus tard le 17 février 2023 à 12h00. \n\n10. LES BÉNÉFICIAIRES DE LA MISSION : \nEnseignants et administratifs de l’ISSIT + Responsables du centre 4C ISSIT : environ 15 \npersonnes au total. \n11. LIVRABLES : \nLes livrables, rédigés en langue française, doivent être fournis selon la forme jugée \nsatisfaisante par le comité de suivi du projet PAQ-HARMONIE-ISSIT. Une fois validés, tous \nles rapports seront remis à l’ISSIT en version papier, en trois (3) exemplaires, avec un envoi \nen parallèle par courrier électronique (sous format Word et PDF). L’envoi du rapport final de \nla mission à l’ISSIT devra être effectué, dans les 15 jours qui suivent la fin de la mission. \nLe planning de réalisation de la mission ainsi que les délais de soumission des livrables seront \ndéfinis dans le contrat du soumissionnaire. \n12. CONFLIT D’INTÉRÊT : \nLes soumissionnaires en conflit d’intérêt, c'est-à-dire qui auraient un intérêt quelconque direct \nou indirect au projet ou qui sont en relation personnelle ou professionnelle avec l’ISSIT \ndoivent déclarer leurs conflits d’intérêt au moment de la transmission de la lettre de \ncandidature pour la mission. Tout fonctionnaire doit présenter l’autorisation nécessaire pour \nassurer la mission. Les consultants intéressés sont priés de bien prendre connaissance des \ndispositions du paragraphe 1.9 des directives de la Banque Mondiale de janvier 2011 révisé en \njuillet 2014. \n13. CONFIDENTIALITÉ : \nLe soumissionnaire retenu pour la présente mission est tenu à respecter une stricte \nconfidentialité vis-à-vis des tiers, pour toute information relative à la mission ou collectée à \nson occasion. Tout manquement à cette clause entraine l'interruption immédiate de la mission. \nCette confidentialité reste de règle et sans limitation après la fin de la mission. \n14. NEGOCIATION DU CONTRAT :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "\nLes négociations porteront essentiellement sur : \nLes conditions techniques de mise en œuvre de la mission, notamment le calendrier \ndétaillé de déroulement de la mission. \nL’offre financière. \n15. ANNEXES : \nAnnexe 1 : Modèle de Curriculums Vitae. \nAnnexe 2 : Observation et suggestions du soumissionnaire sur les termes de référence. \n\n Vu et approuvé \nLu et accepté par le soumissionnaire \n Le chef du projet PAQ-HARMONIE ISSIT \n…………., le ………………………. \n\nTunis le 16 janvier 2023",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "Annexes",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "\nCV pour la candidature pour la mission de \n…………………………… \n\n1. Nom et prénom de l’expert : \n\n2. Date de naissance : \n\nNationalité : \n3. Niveau d’études : \n\nInstitution (Dates : début – fin) \nDiplôme(s) obtenu(s) \n\n4. Compétences clés : \n\n5. Affiliation à des associations/groupements professionnels : \n\n6. Autres formations \n\n7. Pays où l’expert a travaillé : \n\n8. Langues : (bon, moyen, médiocre) \n\n9. Expérience professionnelle : \n\n10. Compétences spécifiques de l’expert exigées dans le cadre de leur mission \n\n …………………………….. \nLangue \nParlé \nÉcrit \n\nDepuis - \nJusqu’à \nEmployeur \nPoste",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "\n …………………………….. \n …………………………….. \n …………………………….. \n …………………………….. \n\nCompétences \nSpécifiques : \n11. Expériences pertinentes de l’expert qui illustrent le mieux sa compétence : \n\n \nSupprimer \nles numéros \ndes \ncompétences \nspécifiques \nnon \nconcernées \npar cette \nexpérience \nNom du projet: \nAnnée : \nLieu : \nClient : \nNom et prénom de la personne de contact chez \nle client : \nCoordonnées de la personne de contact chez le \nclient (tél. et email) : \nPoste : \nActivités : \n……………………….. \n………………………. \n………………………. \n………………………. \n………………………. \n\n………………………. \n………………………. \n………………………. \n\nNB. Ajouter autant de lignes que d’expériences pertinentes. \n12. Compétences et aptitudes sociales \nVivre et travailler avec d'autres personnes, dans des environnements multiculturels, à des postes où la \ncommunication est importante et les situations où le travail d'équipe est essentiel (activités culturelles et sportives \npar exemple), etc. \n\n13. Aptitudes et compétences organisationnelles \nCoordination et gestion de personnes, de projets et des budgets; au travail, en bénévolat (activités culturelles et \nsportives par exemple) et à la maison, etc. \n\n14. Compétences et expériences personnelles \nAcquises au cours de la vie et de la carrière mais non nécessairement validées par des certificats et diplômes \nofficiels \n\n15. Information complémentaire \n [Inclure ici toute information jugée pertinente pour la présente mission: contacts de personnes références, publications, etc.] \n\n16. ANNEXES. \n[Lister toutes les annexes jugées pertinentes pour la mission : exemple : missions d’études et coopération internationale] \n\nJ'ATTESTE, EN TOUTE BONNE CONSCIENCE, QUE LES RENSEIGNEMENTS SUSMENTIONNES REFLETENT \nEXACTEMENT MA SITUATION, MES QUALIFICATIONS ET MON EXPERIENCE. \nJE M'ENGAGE A ASSUMER LES CONSEQUENCES DE TOUTE DECLARATION VOLONTAIREMENT ERRONEE.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "\n... .... DATE: JOUR / MOIS / ANNEE \n[Signature du consultant] \nAnnexe 2 : Observations et suggestions du Consultant sur les Termes de référence et sur \nle personnel de contre partie et services devant être fournis par le Client \n\nA – Sur les Termes de référence \n\n[Présenter et justifier toute modification et/ou amélioration aux Termes de référence que vous \nproposez pour améliorer les résultats de la mission (par exemple, supprimer des activités que vous \nestimez superflues, en ajouter d’autres ou encore proposer un échelonnement différent des activités. \nSoyez concis et précis]",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 2,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 2
+  },
+  "title": "s récentes et pertinentes en missions similaires ;"
+}

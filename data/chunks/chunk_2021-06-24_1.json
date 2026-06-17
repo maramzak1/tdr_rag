@@ -1,0 +1,59 @@
+{
+  "source_file": "2021-06-24_1.json",
+  "chunk_count": 5,
+  "total_chars": 3081,
+  "overlap_chars": 837,
+  "avg_overlap_pct": 27.166504381694256,
+  "chunks": [
+    {
+      "id": "2021-06-24_1_chunk_0000",
+      "text": "[Préambule]\nConsulting/Bauaufsicht, Bau von Bewässerungssystemen\nMauretanien\nSahel Irrigation Initiative Support Project; Assurer le contrôle des\ntravaux pour des nouveaux aménagements de 200 ha dans les ZIP du\nGorgol et du Guidimagha\nGorgol und Guidimagha auf 200 ha. Avis à manifestation d’intérêt\nRecrutement d’un consultant (Firme) pour le contrôle des travaux d’aménagement de 200 ha de\nPIV au Gorgol et Gui­ dimagha.",
+      "overlap_text": "",
+      "length": 422,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "2021-06-24_1_chunk_0001",
+      "text": "Le Gouvernement de la République Islamique de Mauritanie a obtenu un don de l’Association\nInternationale pour le Développement (IDA) pour financer le Projet d’Appui Régional à\nl’Initiative pour l’Irrigation au Sahel (PARIIS) et a l’intention d’utiliser une partie de ce don\npour effectuer des paiements au titre du Marché de consultant relatif au contrôle des travaux\nd’aménagement de 200 ha de PIV au Gorgol et Guidimagha. L’Unité de Coordination du Projet d’Appui Régional à l’Initiative pour l’Irrigation au Sahel\n(PARIIS) invite les Consultants (Firmes) éligibles à manifester leur intérêt pour fournir les\nservices décrits ci-dessus.",
+      "overlap_text": "Avis à manifestation d’intérêt\nRecrutement d’un consultant (Firme) pour le contrôle des travaux d’aménagement de 200 ha de\nPIV au Gorgol et Gui­ dimagha.",
+      "length": 638,
+      "overlap_length": 153,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "2021-06-24_1_chunk_0002",
+      "text": "Les consultants intéressés devront fournir les informations démontrant qu'ils ont les\nqualifications et expériences pertinentes pour fournir les services demandés (la nature des\nactivités du candidat, les qualifications du candidat dans le domaine des prestations et\nnotamment références (DUEMENT ATTESTEES) concernant l’exécution de marchés\nanalogues, l’organisation technique et managériale du cabinet, les qualifications générales et le\nnombre de personnels professionnels permanent et occasionnel (à ce stade les CV ne sont pas\nrequis)). Les candidats peuvent s’associer pour renforcer leurs compétences respectives. Pour plus de détail consulter les TDR au site www.priis.mr.",
+      "overlap_text": "L’Unité de Coordination du Projet d’Appui Régional à l’Initiative pour l’Irrigation au Sahel\n(PARIIS) invite les Consultants (Firmes) éligibles à manifester leur intérêt pour fournir les\nservices décrits ci-dessus.",
+      "length": 680,
+      "overlap_length": 214,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "2021-06-24_1_chunk_0003",
+      "text": "Le consultant doit être spécialisé dans le domaine de la construction, en général et des\naménagements hydro agricoles et hydrauliques, en particulier. La mission fera l’objet d’un\ncontrat au temps passé. Le délai estimatif de la mission est de 6 mois y compris les réceptions. Le consultant devra fournir dans son dossier toutes les pièces justificatives des références\ntechniques qu'il aura citées. Le consultant sera sélectionné en accord avec les procédures définies dans les directives «\nSélection et Emploi des Consultants par les Emprunteurs de la Banque Mondiale, publiées\nen janvier 2011 et actualisé en 2014 » suivant la méthode « Sélection Fondée sur la Qualité\nTechnique et le Coût- SFQC décrite dans lesdites directives.",
+      "overlap_text": "Les candidats peuvent s’associer pour renforcer leurs compétences respectives. Pour plus de détail consulter les TDR au site www.priis.mr.",
+      "length": 732,
+      "overlap_length": 138,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "2021-06-24_1_chunk_0004",
+      "text": "L’attention des candidats est attirée sur les dispositions relatives aux conflits d’intérêt\ndécrits au point 1.9 des directives ci-dessus\nLes manifestations d’intérêt en 03 trois exemplaires sous enveloppe fermées doivent être\nà 12 heures. Commission de passation des marchés publics du MRD\nDerrière d’ancien palais de congrès\nLe dossier doit être présenté en français et doit porter la mention « Manifestation d’intérêt\npour recrutement d’un consultant (Firme) pour le contrôle des travaux d’aménagement de\n200 ha de PIV au Gorgol et Guidimagha ». Le Coordonnateur National du PARIIS\nAhmed Salem EL MARRAKCHI",
+      "overlap_text": "Le consultant sera sélectionné en accord avec les procédures définies dans les directives «\nSélection et Emploi des Consultants par les Emprunteurs de la Banque Mondiale, publiées\nen janvier 2011 et actualisé en 2014 » suivant la méthode « Sélection Fondée sur la Qualité\nTechnique et le Coût- SFQC décrite dans lesdites directives.",
+      "length": 609,
+      "overlap_length": 332,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    }
+  ]
+}

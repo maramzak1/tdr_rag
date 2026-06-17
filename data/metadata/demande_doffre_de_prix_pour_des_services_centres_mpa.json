@@ -1,0 +1,31 @@
+{
+  "document_id": "demande_doffre_de_prix_pour_des_services_centres_mpa",
+  "intitule": "DEMANDE D’OFFRE DE PRIX POUR DES SERVICES",
+  "domaine": "éducation",
+  "bailleur": null,
+  "pays": [
+    "Burundi"
+  ],
+  "region": [
+    "Grands Lacs"
+  ],
+  "profils": [
+    "chef de mission",
+    "expert senior",
+    "ingénieur"
+  ],
+  "competences": [
+    "français",
+    "anglais",
+    "microsoft office"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "90 jours",
+  "budget": null,
+  "date_limite": "31 Janvier 2020",
+  "langue_document": "fr",
+  "filename": "demande_doffre_de_prix_pour_des_services_centres_mpa.pdf",
+  "num_pages": 29,
+  "_method": "rules_v6"
+}

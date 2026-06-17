@@ -1,0 +1,579 @@
+{
+  "total": 100,
+  "tdr_count": 56,
+  "non_tdr_count": 43,
+  "error_count": 1,
+  "tdr_files": [
+    {
+      "name": "20180528_TdR-Assistance-tech_Alternative-CareVF.PDF",
+      "confidence": 0.97,
+      "score": 15.5,
+      "language": "fr",
+      "title": "Appel à consultation"
+    },
+    {
+      "name": "2019-TdR-Evaluation-Programme-VSF_DGD.pdf",
+      "confidence": 0.97,
+      "score": 19.0,
+      "language": "fr",
+      "title": "POUR L’EVALUATION A MI PARCOURS"
+    },
+    {
+      "name": "2021-06-24_1.pdf",
+      "confidence": 0.6,
+      "score": 3.0,
+      "language": "fr",
+      "title": "Sahel Irrigation Initiative Support Project; Assurer le contrôle des"
+    },
+    {
+      "name": "2021-12-29_4.pdf",
+      "confidence": 0.955,
+      "score": 10.5,
+      "language": "fr",
+      "title": "Tunisia COVID-19 Response project; Consultant en Gestion Financiere"
+    },
+    {
+      "name": "2021_04_12_2.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "Construction du corridor routier sud (RN1-RN5-RN19) sur un linéaire"
+    },
+    {
+      "name": "AKC-Act-1.2-Appel-a-consultants.pdf",
+      "confidence": 0.6,
+      "score": 3.5,
+      "language": "fr",
+      "title": "« AKC-ACT1.2 – Nom et prénom », et ce avant le 10"
+    },
+    {
+      "name": "AMI_SIADE_BIRD_VF_21-01-22.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "(TDR) détaillés peuvent être téléchargés gratuitement par tout"
+    },
+    {
+      "name": "Annexe G - Annexe VII.1 - Modèle de rapport de constatations factuelles et de spécifications techniques.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "(Ces instructions s’appliquent également à l’annexe 1)"
+    },
+    {
+      "name": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "plusieurs initiatives ont été entreprises pour améliorer et accélérer la place et le rôle des acteurs nationaux"
+    },
+    {
+      "name": "ATDEPA_FMN_TdR_consultant_juridique.pdf",
+      "confidence": 0.9299999999999999,
+      "score": 8.0,
+      "language": "fr",
+      "title": "pour la sélection d'un prestataire de service/"
+    },
+    {
+      "name": "Avis-de-manifestation-d_interet-ID-SOCIAL-MOE-CRES_27-12-23.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "(TDR) détaillés peuvent être téléchargé gratuitement par tout Soumissionnaire intéressé directement"
+    },
+    {
+      "name": "Avis_consultation_selection_auditeur.pdf",
+      "confidence": 0.75,
+      "score": 6.5,
+      "language": "fr",
+      "title": "pour la sélection d'un auditeur externe:"
+    },
+    {
+      "name": "COVIDstreamlinedprocurementConsultingservicesFRENCH.pdf",
+      "confidence": 0.95,
+      "score": 10.0,
+      "language": "fr",
+      "title": "commerciale, y compris, sans que cette liste soit limitative, la revente, l’exigence de paiement pour"
+    },
+    {
+      "name": "dao-controle-tech-scme-512392-kfw_0.pdf",
+      "confidence": 0.97,
+      "score": 16.5,
+      "language": "fr",
+      "title": ".................................................................................................................."
+    },
+    {
+      "name": "demande_doffre_de_prix_pour_des_services_centres_mpa.pdf",
+      "confidence": 0.97,
+      "score": 13.5,
+      "language": "fr",
+      "title": "Nom du Projet : « Amélioration de la sécurité humaine pour les communautés touchées par"
+    },
+    {
+      "name": "gage-c012020-tdr.pdf",
+      "confidence": 0.97,
+      "score": 13.0,
+      "language": "fr",
+      "title": "2. Objectifis de In mission.............c.co.cscsccsseesssssesscessssesssscsevasesonssasessasescsuscssnsesesssesencessesssssssseecsse"
+    },
+    {
+      "name": "LC-SoW-appui-technique-aux-GIE.pdf",
+      "confidence": 0.75,
+      "score": 5.5,
+      "language": "fr",
+      "title": "Sélection d’une boite de consulting pour un appui technique à trois"
+    },
+    {
+      "name": "P16877904f720a0d10adc20bd5d847c0e86.pdf",
+      "confidence": 0.75,
+      "score": 7.5,
+      "language": "fr",
+      "title": "nationale telle que spécifiée au paragraphe 5.51 du Règlement de"
+    },
+    {
+      "name": "Prototype-Tdr.pdf",
+      "confidence": 0.6,
+      "score": 4.5,
+      "language": "fr",
+      "title": "pour la sélection d’un Expert « Pour la Réalisation"
+    },
+    {
+      "name": "Préparer_éval_GRET.pdf",
+      "confidence": 0.75,
+      "score": 6.0,
+      "language": "fr",
+      "title": "d’une évaluation"
+    },
+    {
+      "name": "recrutement-consultant-mali_act.pdf",
+      "confidence": 0.97,
+      "score": 18.5,
+      "language": "fr",
+      "title": "530 décès sur 14514 cas confirmés soit une"
+    },
+    {
+      "name": "TDR Accompagnement ESCT DEC 2025.pdf",
+      "confidence": 0.96,
+      "score": 11.0,
+      "language": "fr",
+      "title": "Marché pour le recrutement d’un bureau d’étude pour"
+    },
+    {
+      "name": "TdR Evaluation finale programme quinquenal DGD.pdf",
+      "confidence": 0.97,
+      "score": 19.0,
+      "language": "fr",
+      "title": "POUR L’EVALUATION FINALE"
+    },
+    {
+      "name": "TDR-17-2022-1.pdf",
+      "confidence": 0.9349999999999999,
+      "score": 8.5,
+      "language": "fr",
+      "title": "Pour la Sélection d’un Bureau d’étude pour la formation des enseignants de I’Université de Sfax sur la scénarisation"
+    },
+    {
+      "name": "TDR-18-2022.pdf",
+      "confidence": 0.9299999999999999,
+      "score": 8.0,
+      "language": "fr",
+      "title": "Pour la Sélection d’un consultant pour assister l'Université"
+    },
+    {
+      "name": "tdr-3.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "(TdRs) pour la sélection d’un panel"
+    },
+    {
+      "name": "TDR-agence-communication EBSOMED.pdf",
+      "confidence": 0.75,
+      "score": 6.0,
+      "language": "fr",
+      "title": "Consultation relative au choix d’une Agence de Communication"
+    },
+    {
+      "name": "TDR-Assistance-technique-SMOE.pdf",
+      "confidence": 0.965,
+      "score": 11.5,
+      "language": "fr",
+      "title": "s récentes et pertinentes en missions similaires ;"
+    },
+    {
+      "name": "TdR-BELLAII-A003-Diseno_Consorcios-EN_2204.pdf",
+      "confidence": 0.75,
+      "score": 5.0,
+      "language": "en",
+      "title": "for the Provision of Consultancy"
+    },
+    {
+      "name": "TdR-chargé-financié-DGPA-.pdf",
+      "confidence": 0.945,
+      "score": 9.5,
+      "language": "fr",
+      "title": "SELECTION D’UN RESPONSABLE FINANCIER"
+    },
+    {
+      "name": "TDR-Consultant-danimation-dune-residence.pdf",
+      "confidence": 0.965,
+      "score": 11.5,
+      "language": "fr",
+      "title": "Prestation d’animation de résidence artistique"
+    },
+    {
+      "name": "TDR-Consultant-peche-artisanale-durable.pdf",
+      "confidence": 0.97,
+      "score": 13.0,
+      "language": "fr",
+      "title": "– Gestion et filière pêche durable, sensible au genre et résiliente au CC - 2024"
+    },
+    {
+      "name": "TDR-Consultants-référentiel-final-3.pdf",
+      "confidence": 0.75,
+      "score": 7.5,
+      "language": "fr",
+      "title": "pour une consultance – Avocats Sans Frontières – Tunisie"
+    },
+    {
+      "name": "TDR-consultants.ICD-FNUAP.pdf",
+      "confidence": 0.75,
+      "score": 5.5,
+      "language": "fr",
+      "title": "Service de Consulting"
+    },
+    {
+      "name": "TDR-consultation-2.1.docx-1.pdf",
+      "confidence": 0.75,
+      "score": 6.5,
+      "language": "fr",
+      "title": "pour le recrutement d’un.e consultant.e pour l’élaboration d’un manuel de lignes"
+    },
+    {
+      "name": "TdR-Enquetepanel-2024-Publication.pdf",
+      "confidence": 0.9299999999999999,
+      "score": 8.0,
+      "language": "fr",
+      "title": "Recrutement d’un bureau de consulting pour mener une enquête panel auprès des ménages"
+    },
+    {
+      "name": "TDR-ERP.pdf",
+      "confidence": 0.97,
+      "score": 17.0,
+      "language": "fr",
+      "title": "le 21/12/2021 RSS ey"
+    },
+    {
+      "name": "TDR-evaluation-finale_UE2023.pdf",
+      "confidence": 0.95,
+      "score": 10.0,
+      "language": "fr",
+      "title": "pour le recrutement d’une société de consulting ou d’un.e"
+    },
+    {
+      "name": "TdR-Final-Evaluation-2-EUAV-Projects-compilation_v0.pdf",
+      "confidence": 0.75,
+      "score": 5.0,
+      "language": "en",
+      "title": "EXTERNAL FINAL EVALUATION"
+    },
+    {
+      "name": "TdR-interprete-LAB-PtH2-_-juin-2025.docx.pdf",
+      "confidence": 0.75,
+      "score": 5.5,
+      "language": "fr",
+      "title": "de la consultation :"
+    },
+    {
+      "name": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025.pdf",
+      "confidence": 0.96,
+      "score": 11.0,
+      "language": "fr",
+      "title": "Recrutement d’un bureau d’études"
+    },
+    {
+      "name": "TDR-Lots-1-2.pdf",
+      "confidence": 0.97,
+      "score": 18.5,
+      "language": "fr",
+      "title": "Municipalité de Tunis"
+    },
+    {
+      "name": "TDR-Mission-Consulting-Elaboration-dune-cartographie-de-la-population-migrante-sur-laxe-Rabat-–-Casablanca-.pdf",
+      "confidence": 0.6,
+      "score": 4.0,
+      "language": "fr",
+      "title": "genre, situation familiale, origine, âge, projet de voyage… population, genre, situation familiale, origine,"
+    },
+    {
+      "name": "tdr-mission-d-appui-a-la-gestion-des-subventions-cs-fg.pdf",
+      "confidence": 0.6,
+      "score": 4.0,
+      "language": "fr",
+      "title": "(TdR-20-MR1181)"
+    },
+    {
+      "name": "TDR-Mission-de-consultance.pdf",
+      "confidence": 0.6,
+      "score": 3.5,
+      "language": "fr",
+      "title": "De plus, la République Démocratique du Congo est en pleine réforme de l’organisation de son système de santé avec la création de 5 établissements publ"
+    },
+    {
+      "name": "TDR-Plan-de-reinstallation-MDUR-19-aout-2016-Rev-clean.pdf",
+      "confidence": 0.97,
+      "score": 13.0,
+      "language": "en",
+      "title": "................................................................................................................ II"
+    },
+    {
+      "name": "TDR-Recrutement-dun-expert-pour-assurer-des-formations-en-culture-entrepreneuriale-.pdf",
+      "confidence": 0.75,
+      "score": 7.5,
+      "language": "fr",
+      "title": "V.I.V.R.E au 9 (Projet pour la"
+    },
+    {
+      "name": "TDR-Sauvgarde.pdf",
+      "confidence": 0.97,
+      "score": 12.0,
+      "language": "fr",
+      "title": "3 améliorer les moyens de subsistance des populations de ces zones. La pérennité du projet se mesurera a la diffusion'de lecons sur l'amélioration de "
+    },
+    {
+      "name": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG.pdf",
+      "confidence": 0.6,
+      "score": 4.5,
+      "language": "en",
+      "title": "CONSULTANCY TO SUPPORT ACTO MEMBER COUNTRIES IN THE"
+    },
+    {
+      "name": "TDR_Consultance_actualisation_SNPE_Mauritanie_VF.pdf",
+      "confidence": 0.97,
+      "score": 15.5,
+      "language": "fr",
+      "title": "(TdR) pour un appui à l’actualisation de la stratégie"
+    },
+    {
+      "name": "tdr_pour_le_developpement_du_plan_daction_national_de_la_bioenergie_du_mali_.pdf",
+      "confidence": 0.9349999999999999,
+      "score": 8.5,
+      "language": "fr",
+      "title": ".............................................................................................. 11"
+    },
+    {
+      "name": "TDRs Formation en entrepreneuriat  -FMSo.pdf",
+      "confidence": 0.97,
+      "score": 15.5,
+      "language": "fr",
+      "title": "par mail à l’adresse électronique : montaha_21@yahoo.com"
+    },
+    {
+      "name": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA.pdf",
+      "confidence": 0.75,
+      "score": 5.5,
+      "language": "fr",
+      "title": "pour la sélection d’une boite de consulting en vue de la"
+    },
+    {
+      "name": "Termes-de-REF-consultation-N°3-2026-selection-Auditeur-Externe_-projet-WISEMED.pdf",
+      "confidence": 0.94,
+      "score": 9.0,
+      "language": "fr",
+      "title": "qui décrivent les conditions générales et professionnelles d'admission ainsi que les modalités"
+    },
+    {
+      "name": "Termes-de-Reference-pour-l-Elaboration-du-Cadre-Politique-de-Reinstallation.pdf",
+      "confidence": 0.97,
+      "score": 13.0,
+      "language": "fr",
+      "title": "Recrutement de Consultant Individuel pour l’élaboration _CPR _ TdRs _ Version v1-07/2019"
+    },
+    {
+      "name": "Termes-de-references-selection-de-cabinet-comptable.pdf",
+      "confidence": 0.75,
+      "score": 7.0,
+      "language": "fr",
+      "title": "POUR LA SÉLECTION DE CABINET.S"
+    }
+  ],
+  "non_tdr_files": [
+    {
+      "name": "02-bastien.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "121830REPLACEMENT0WDR01993.pdf",
+      "reason": "Score insuffisant (-6.0)"
+    },
+    {
+      "name": "12months_progress_report_Mohamadou_Siribie.pdf",
+      "reason": "Rejeté nom fichier: progress[\\s_-]?report"
+    },
+    {
+      "name": "20220113_Network of FAIR-Enabling TDRS_slides.pdf",
+      "reason": "Rejeté nom fichier: slides?|presentation|seminar|webinar"
+    },
+    {
+      "name": "61100_PROGDESCR_Bijlage_3_-_TDR_Results_&_Outcomes_in_BE_Partner_Countries.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "756770BR0SecM100Box374342B00PUBLIC0.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "9124759-User-Manual-TDR-AC-S-EU-20230621-FR.pdf",
+      "reason": "Rejeté nom fichier: user[\\s_-]?manual"
+    },
+    {
+      "name": "AMI_AMOA_BIRD_VF_onmp_Mars.pdf",
+      "reason": "Score insuffisant (2.0)"
+    },
+    {
+      "name": "catalogue.pdf",
+      "reason": "Rejeté nom fichier: catalogue|brochure"
+    },
+    {
+      "name": "certificat-marches-publics.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "COM N° 00018.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "COM N° 01 DC.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "EN-C05.050.5-BDR45-V-Rectangular-vertical-bends-45%C2%B0.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "EN-C05.050.5-BDR45-V-Rectangular-vertical-bends-45°.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "European XFEL UK Seminar 211125.pdf",
+      "reason": "Rejeté nom fichier: slides?|presentation|seminar|webinar"
+    },
+    {
+      "name": "fileCatalogue.pdf",
+      "reason": "Rejeté nom fichier: catalogue|brochure"
+    },
+    {
+      "name": "HPC_TDR_Packet_2013_07_11.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "InfDoc_JCB42_Item4_ExpectedResults2018-2019report.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "InfDoc_JCB42_Item7_ExpectedResults2020-2021.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "JCB46-Item-6---Draft-Strategy-2024-2029_with-DRAFT.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "Kleemola_Short-presentation-by-the-panelists.pdf",
+      "reason": "Rejeté nom fichier: slides?|presentation|seminar|webinar"
+    },
+    {
+      "name": "LIST OF AWARD FOR THE MONTH OF DECEMBER 2023 AND JANAURY 2024.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "m10269_29_3.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "M_11340_9742079_124_3.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "OTRIS_Tech Doc 1 (Parts A and B) to XFEL Conv 90813.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "P1692671ce61920be1afd112c6ce826dc7d.pdf",
+      "reason": "Score insuffisant (2.0)"
+    },
+    {
+      "name": "P17717912483c50fb1a87c148359784ec02.pdf",
+      "reason": "Score insuffisant (2.0)"
+    },
+    {
+      "name": "paris_tdr_chagas_leishmania.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "pdf00002567fr.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "PGES-NADHOUR-EL-MANARA.pdf",
+      "reason": "Score insuffisant (1.5)"
+    },
+    {
+      "name": "Procurement-Regulations-for-Investment-Project-Financing-Borrowers-September-2023-FRENCH.pdf",
+      "reason": "Score insuffisant (1.5)"
+    },
+    {
+      "name": "R7172_EU_China_Hydro_0590.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "REPUB_85436-OA.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "SCHREIBER---Plan-de-montage---TDR-6x6m---3-Fermes.pdf",
+      "reason": "Rejeté nom fichier: plan[\\s_-]?de[\\s_-]?montage"
+    },
+    {
+      "name": "TDR-Appel-consultation-EAD-Peindre-DSSR.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "TDR-Capital-ESG-Policy-Principles-December-2024.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "TDR-d.o.o.-2024-EN.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "tdr-glance.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "tdr-gsk-RTSS-flyer-FINAL.pdf",
+      "reason": "Rejeté nom fichier: flyer|poster"
+    },
+    {
+      "name": "tdr-research-leadership-fellowship-programme.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "tdr.and.triaxal.geophone.installation.memo.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "TDR.Call-for-interests_consultants-ACCESSIBILITY-EN.pdf",
+      "reason": "Aucun signal TdR fort (mots génériques seulement)"
+    },
+    {
+      "name": "TN-2013-004-01_TDR_Design_Changes.pdf",
+      "reason": "Rejeté nom fichier: design[\\s_-]?changes?"
+    }
+  ],
+  "errors": [
+    "TR-2012-006_TDR_WP73.pdf"
+  ],
+  "ocr_used_count": 29,
+  "total_corrections": 10331
+}

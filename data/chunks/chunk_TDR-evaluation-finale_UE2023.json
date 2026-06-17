@@ -1,0 +1,179 @@
+{
+  "source_file": "TDR-evaluation-finale_UE2023.json",
+  "chunk_count": 17,
+  "total_chars": 11213,
+  "overlap_chars": 3613,
+  "avg_overlap_pct": 32.221528582894855,
+  "chunks": [
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0000",
+      "text": "Termes de Référence pour le recrutement d’une société de consulting ou d’un.e\nconsultant.e individuel.e pour l’évaluation finale du projet :\n« S comme Savoir, Soutenir, S’engager pour garantir une meilleure protection et\npromotion des droits des enfants »\nOrganisme : Ai.Bi. Maroc - Amis des Enfants est une association qui travaille au Maroc depuis 1994 avec des\nprojets de coopération pour le développement au profit des enfants privés de soutien familial et\nqui sont accueillis dans des Établissements de Protection Sociale. Beaucoup d’entre eux ont dépassé\nl’âge de la majorité, d’autres sont en situation de handicap et il est très difficile de trouver une\nfamille qui puisse prendre soin d’eux.",
+      "overlap_text": "",
+      "length": 700,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0001",
+      "text": "L’association met en œuvre des projets visant la protection et promotion des droits des enfants,\ndéclinés en différentes actions, destinées à plusieurs groupes cibles, à savoir : les enfants sans\nprotection familiale ou en situation difficile (afin de les accompagner dans leur parcours de vie à\nl’intérieur des EPS mais aussi de réinsertion familiale, et d’intermédiation sociale et professionnelle)\n; les familles en situation de vulnérabilité et les mères cheffes de famille monoparentale (afin de\nprévenir l’abandon de leurs enfants) ; les enfants en contact avec la loi (pour les accompagner vers\nune réintégration familiale et socioprofessionnelle). Par ailleurs, Ai.Bi.",
+      "overlap_text": "Beaucoup d’entre eux ont dépassé\nl’âge de la majorité, d’autres sont en situation de handicap et il est très difficile de trouver une\nfamille qui puisse prendre soin d’eux.",
+      "length": 676,
+      "overlap_length": 172,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0002",
+      "text": "Maroc poursuit des actions de plaidoyer en tant que membre de différents\ncollectifs et réseaux associatifs de promotion et protection des droits des enfants, dont la\nPlateforme CDE – Convention Droits de l’Enfant – Maroc (dont elle détient officiellement le\nSecrétariat et ce dès son lancement officiel en Octobre 2017). Ce réseau réuni des associations qui\nopèrent au Maroc au profit des enfants vulnérables et ont l’objectif commun de plaider pour\nl’amélioration des politiques de protection de l’enfance, notamment la Politique Publique Intégrée\nde Protection de l’Enfance au Maroc – PPIPEM, dans le respect des principes énoncés dans la\nConvention Internationale des Droits de l’Enfant (CDE).",
+      "overlap_text": "Par ailleurs, Ai.Bi.",
+      "length": 696,
+      "overlap_length": 20,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 2
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0003",
+      "text": "Contexte\nL’Etat marocain a réalisé des progrès importants dans le domaine de la protection de l'enfance\ndepuis la signature et la ratification de la Convention Internationale relative aux Droits de l'Enfant\net ses Protocoles facultatifs. Dans ce sens, le Royaume a mené des réformes audacieuses et a entamé\nle processus d’harmonisation de sa législation nationale avec les lois internationales. Pour être au\nniveau de ses obligations devant la communauté internationale, le Maroc n'a pas tardé à élaborer\ndes stratégies et une politique publique conjointement avec les OSC (la PPIPEM – Politique\nPublique Intégrée de Protection de l’Enfance au Maroc) ainsi qu’à assurer la participation\nsignificative des enfants.",
+      "overlap_text": "Ce réseau réuni des associations qui\nopèrent au Maroc au profit des enfants vulnérables et ont l’objectif commun de plaider pour\nl’amélioration des politiques de protection de l’enfance, notamment la Politique Publique Intégrée\nde Protection de l’Enfance au Maroc – PPIPEM, dans le respect des principes énoncés dans la\nConvention Internationale des Droits de l’Enfant (CDE).",
+      "length": 713,
+      "overlap_length": 375,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0004",
+      "text": "Toutefois, il reste encore un travail énorme et des efforts à accomplir non seulement par rapport à\nla réforme des lois mais aussi en ce qui concerne les différents facteurs de vulnérabilité qui\ndemeurent des obstacles pour que tous les enfants puissent jouir pleinement de leurs droits, dans\nun environnement protecteur. Quant au phénomène de l’abandon d’enfants, il reste encore très\nrépandu au jour d’aujourd’hui. Selon les données les plus récentes collectées par UNICEF, on\nestime encore environ 100.000 enfants et jeunes abandonnés au Maroc, vivant dans des institutions\nqui ne garantissent pas une prise en charge adéquate et intégrée selon les standards internationaux.",
+      "overlap_text": "Pour être au\nniveau de ses obligations devant la communauté internationale, le Maroc n'a pas tardé à élaborer\ndes stratégies et une politique publique conjointement avec les OSC (la PPIPEM – Politique\nPublique Intégrée de Protection de l’Enfance au Maroc) ainsi qu’à assurer la participation\nsignificative des enfants.",
+      "length": 677,
+      "overlap_length": 318,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0005",
+      "text": "Si, d’une part, il est nécessaire de déployer des efforts pour assurer des meilleures conditions de vie\naux enfants en situation d’abandon et pour les rendre autonomes afin d’intégrer à nouveau le milieu\nsocial, d’autre part, il est autrement important d’agir afin de limiter la production de ce phénomène\ntout en soutenant les familles en détresse, y compris celles monoparentales.",
+      "overlap_text": "Quant au phénomène de l’abandon d’enfants, il reste encore très\nrépandu au jour d’aujourd’hui. Selon les données les plus récentes collectées par UNICEF, on\nestime encore environ 100.000 enfants et jeunes abandonnés au Maroc, vivant dans des institutions\nqui ne garantissent pas une prise en charge adéquate et intégrée selon les standards internationaux.",
+      "length": 382,
+      "overlap_length": 355,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0006",
+      "text": "Dans ce contexte bien spécifique, il s’avère nécessaire d’agir afin de renforcer les capacités des\nfamilles, y compris les mères célibataires, afin de prévenir l’abandon et promouvoir la parentalité\npositive; des travailleurs sociaux, afin d’améliorer la qualité de la prise en charge dans les EPS; des\nenfants et jeunes institutionnalisés, afin de les rendre plus fort et autonomes et les préparer à la vie\nen dehors des EPS; des médias, afin qu’ils puissent contribuer à l’information et conscientisation\ndu grand public autour de la protection de l’enfance et la prévention de l’abandon. Pour les raisons citées dans les paragraphes précédents, l’association Amis des Enfants – Ai.Bi.",
+      "overlap_text": "Si, d’une part, il est nécessaire de déployer des efforts pour assurer des meilleures conditions de vie\naux enfants en situation d’abandon et pour les rendre autonomes afin d’intégrer à nouveau le milieu\nsocial, d’autre part, il est autrement important d’agir afin de limiter la production de ce phénomène\ntout en soutenant les familles en détresse, y compris celles monoparentales.",
+      "length": 687,
+      "overlap_length": 382,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0007",
+      "text": "Maroc et ses partenaires - Fondation Rita Zniber, Dar Tika et Widad pour la femme et l’enfant -\nmettent en œuvre le projet « S comme Savoir, Soutenir, S’engager pour garantir une meilleure\nprotection et promotion des droits des enfants ». Projet : S comme Savoir, Soutenir, S’engager pour garantir une meilleure protection\net promotion des droits des enfants\nLe projet « S comme Savoir, Soutenir, S’engager pour garantir une meilleure protection et\npromotion des droits des enfants », cofinancé par l’Union Européen, a pour objectif de relever les\ndéfis auxquels sont confrontées les associations responsables de la gestion des structures d'accueil\net de protection des enfants abandonnés et à risque d'abandon, ainsi que des mères célibataires au\nMaroc.",
+      "overlap_text": "Pour les raisons citées dans les paragraphes précédents, l’association Amis des Enfants – Ai.Bi.",
+      "length": 754,
+      "overlap_length": 96,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0008",
+      "text": "Ces structures font face à des difficultés pour assurer un développement sain des\nbénéficiaires et les accompagner dans la transition vers une vie indépendante. Le projet vise à améliorer la situation des enfants vulnérables au Maroc tout mettant en place des\nprogrammes de formation destinés aux familles, aux travailleurs sociaux et aux médias et axés sur\ndes thèmes comme la parentalité positive, la prise en charge des enfants vulnérables,\nl’intermédiation sociale ainsi que l'éthique des médias. Ensuite, le projet ambitionne de créer des\nservices d'accompagnement psychosocial et juridique dédiés aux enfants et familles en situation de\nvulnérabilité.",
+      "overlap_text": "Le projet « S comme Savoir, Soutenir, S’engager pour garantir une meilleure protection et\npromotion des droits des enfants », cofinancé par l’Union Européen, a pour objectif de relever les\ndéfis auxquels sont confrontées les associations responsables de la gestion des structures d'accueil\net de protection des enfants abandonnés et à risque d'abandon, ainsi que des mères célibataires au\nMaroc.",
+      "length": 657,
+      "overlap_length": 395,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0009",
+      "text": "Enfin, une campagne de sensibilisation sera menée directement par les enfants et des\nrapports de plaidoyer sur la situation de l'enfance au Maroc seront élaborés pour soumettre des\nrecommandations au Comité des Droits de l'Enfant. Objectifs de la consultation\nL’objectif de la présente consultation est d’assurer la réalisation d’une évaluation finale, afin\nd’examiner le degré d’atteinte des objectifs par rapport aux résultats attendus, d’analyser les\neffets/impacts directs et indirects ainsi que la pérennité et les perspectives des actions, de tirer les\nenseignements et les leçons apprises, et de proposer des recommandations qui pourront être utiles\nlors de la mise en place de futurs projets sur la thématique.",
+      "overlap_text": "Ensuite, le projet ambitionne de créer des\nservices d'accompagnement psychosocial et juridique dédiés aux enfants et familles en situation de\nvulnérabilité.",
+      "length": 718,
+      "overlap_length": 156,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0010",
+      "text": "L’évaluation visera à fournir aux parties\nprenantes des éléments d’appréciations de la performance du projet vis-à-vis des critères de «\npertinence, cohérence, efficacité, efficience, impact et durabilité ». Mission de la consultation\nCette évaluation finale prendra en compte toutes les actions programmées dans les documents du\nprojet. Elle vise à réaliser un bilan des activités conduites au regard des objectifs et résultats attendus\ntout en mettant l’accent sur les processus et méthodologies mis en place. Il s’agira aussi de dégager\nles éléments d’apprentissage à considérer pour des initiatives similaires futures. Les\nrecommandations devront prendre en compte les pistes d’actions futures à explorer au profit des\nacteurs et des zones du projet.",
+      "overlap_text": "",
+      "length": 754,
+      "overlap_length": 0,
+      "sentence_count": 5,
+      "has_overlap": false,
+      "order": 10
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0011",
+      "text": "Plus spécifiquement, l’évaluation finale poursuivra les objectifs suivants :\ndans le cadre logique du projet ;\n Evaluer la pertinence, la cohérence, l’efficacité, l’efficience, l’impact et la durabilité du\nprojet, tout en considérant la méthodologie d’intervention et la mobilisation des ressources\nhumaines et financières ;\n Analyser les changements survenus grâce au projet et identifier les effets induits et les\nimpacts résultant des différents axes du projet sur les bénéficiaires et sur les partenaires de\nmise en œuvre.",
+      "overlap_text": "Il s’agira aussi de dégager\nles éléments d’apprentissage à considérer pour des initiatives similaires futures. Les\nrecommandations devront prendre en compte les pistes d’actions futures à explorer au profit des\nacteurs et des zones du projet.",
+      "length": 528,
+      "overlap_length": 242,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0012",
+      "text": " Formuler des recommandations stratégiques permettant de dégager des éléments\nd’apprentissage, des suggestions d’améliorations pour la durabilité des actions et des\npropositions pour une suite de projet ou une action similaire optimisée, en alimentant la\ndynamique enclenchée avec les diverses parties prenantes du projet. La consultation devra conduire l’analyse évaluative en deux temps.  Etablir un récit détaillé, analytique et critique du projet évalué\n Apprécier qualitativement et quantitativement la mise en œuvre des activités au regard des\nobjectifs globaux, des objectifs spécifiques et des résultats attendus du projet et évaluer\nl’adéquation des moyennes mises en œuvre.",
+      "overlap_text": "",
+      "length": 686,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 12
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0013",
+      "text": "La dimension du handicap et du genre devra être prise en considération dans toutes les\ncomposantes de l'évaluation. Livrables\n Une note méthodologique, pour la réalisation de l’évaluation, précisant la démarche à\nsuivre, les outils et le chronogramme ;\n Rapport provisoire ;\n Rapport final. Durée de la consultation\nLa consultation s'étalera sur 30 jours, à partir de la signature du contrat et jusqu’à maximum 2 mois\naprès la fin du projet prévue pour le 30 avril 2025. Lieu de l’intervention\nRégions de Tanger-Tétouan-Al Hoceima, Rabat-Salé-Kenitra, Fès-Meknès et Marrakech –Safi.",
+      "overlap_text": "La consultation devra conduire l’analyse évaluative en deux temps.  Etablir un récit détaillé, analytique et critique du projet évalué\n Apprécier qualitativement et quantitativement la mise en œuvre des activités au regard des\nobjectifs globaux, des objectifs spécifiques et des résultats attendus du projet et évaluer\nl’adéquation des moyennes mises en œuvre.",
+      "length": 585,
+      "overlap_length": 362,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0014",
+      "text": "Profil de la société de consulting ou du/de la consultant.e individuel.e\nLe/la candidat.e doit justifier de :\n Compétences et expériences significatives en évaluation de projets internationaux au Maroc\nou à défaut en zone méditerranée.  Expertise dans la thématique de la protection de l’enfance et de l’égalité de genre.  Bonne connaissance de la société civile au Maroc.  Expérience des questions de renforcement des capacités des acteurs locaux.  La maitrise de l’Arabe et du Français (écrit et oral) est obligatoire. Si le/la consultant.e\nne parle pas l'arabe, il/elle devra prévoir la présence d'un.e traducteur.trice lorsque cela sera\nnécessaire.",
+      "overlap_text": "Durée de la consultation\nLa consultation s'étalera sur 30 jours, à partir de la signature du contrat et jusqu’à maximum 2 mois\naprès la fin du projet prévue pour le 30 avril 2025. Lieu de l’intervention\nRégions de Tanger-Tétouan-Al Hoceima, Rabat-Salé-Kenitra, Fès-Meknès et Marrakech –Safi.",
+      "length": 657,
+      "overlap_length": 291,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0015",
+      "text": "Eléments constitutifs du dossier de candidature\nUne note méthodologique détaillée, contenant un Plan de Travail et un calendrier ;\nLe CV de l’intéressé.e ; Une offre financière détaillée sur la prestation, prix unitaire\n(honoraires, indemnités journalières, transports…), prix total de la prestation (TTC\net si applicable, incluant la TVA), en tenant compte de ces éléments et en intégrant\nla répartition proposée du nombre de jours travaillés aux différentes phases de\nl’évaluation, en lien avec la méthodologie proposée ;\nUn dossier administratif du/de la consultant.e ou de la société de consulting\ncomprenant l’attestation d’inscription au registre d'auto entrepreneur pour les\npersonnes physique, ou les identifiants juridiques et fiscaux pour les sociétés de\n\n10.",
+      "overlap_text": " La maitrise de l’Arabe et du Français (écrit et oral) est obligatoire. Si le/la consultant.e\nne parle pas l'arabe, il/elle devra prévoir la présence d'un.e traducteur.trice lorsque cela sera\nnécessaire.",
+      "length": 769,
+      "overlap_length": 204,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TDR-evaluation-finale_UE2023_chunk_0016",
+      "text": "Candidature\nLes\ndossiers\ncandidature\ndoivent\nêtre\nenvoyés\ne-mail\n\n11. Date limite de candidature\nLes candidatures doivent être soumises avant le 12 mars 2025, à 23h59 (heure du Maroc). En tant qu’association ayant pour vocation de défendre les droits des enfants, Ai.Bi. Maroc applique une politique\nde tolérance zéro à l’égard de l’Exploitation et Abus Sexuels, la discrimination, la maltraitance, etc. Toutes ces\nformes de maltraitance sont incompatibles avec les normes, valeurs, principes et standards universellement reconnus et\nsur lesquelles repose notre association.",
+      "overlap_text": "Un dossier administratif du/de la consultant.e ou de la société de consulting\ncomprenant l’attestation d’inscription au registre d'auto entrepreneur pour les\npersonnes physique, ou les identifiants juridiques et fiscaux pour les sociétés de\n\n10.",
+      "length": 574,
+      "overlap_length": 245,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 16
+    }
+  ]
+}

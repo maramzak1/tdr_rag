@@ -1,0 +1,31 @@
+{
+  "document_id": "TDR-Mission-de-consultance",
+  "intitule": "Évaluation de la plateforme technique pour la surveillance des maladies et la gestion des urgences.",
+  "domaine": "numérique",
+  "bailleur": null,
+  "pays": [
+    "RD Congo",
+    "Congo"
+  ],
+  "region": [
+    "Afrique Centrale"
+  ],
+  "profils": [],
+  "competences": [
+    "analyse de données",
+    "planification stratégique",
+    "français",
+    "anglais",
+    "microsoft office",
+    "sig / cartographie"
+  ],
+  "objectif": "Évaluer et qualifier la plateforme technique actuelle (OpenHexa et Tableau) en tant que plateforme",
+  "livrables": [],
+  "duree": "3 semaines",
+  "budget": null,
+  "date_limite": "7 décembre 2021",
+  "langue_document": "fr",
+  "filename": "TDR-Mission-de-consultance.pdf",
+  "num_pages": 4,
+  "_method": "rules_v6"
+}

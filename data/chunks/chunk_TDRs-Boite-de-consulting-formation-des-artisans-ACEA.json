@@ -1,0 +1,199 @@
+{
+  "source_file": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA.json",
+  "chunk_count": 19,
+  "total_chars": 13037,
+  "overlap_chars": 4542,
+  "avg_overlap_pct": 34.839303520748636,
+  "chunks": [
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0000",
+      "text": "Termes de Référence pour la sélection d’une boite de consulting en vue de la\ncréation et conduite d’un cursus de formation à l’export pour les artisans du\nprojet ACEA\nPériode de prestetaion: 15 October 2022 – 30 Mars 2023\n\nDurée prévue pour la prestation: 65 jours\nLieu de la prestation: Tunisie\nContexte :\nACEA Tunisie (Action Collaborative pour les Exportations Artisanales) est un projet de 6 ans\nfinancé par le Département d'État américain et mis en œuvre par FHI 360. Son objectif est d'aider\nles artisans, en particulier ceux qui sont socialement ou géographiquement marginalisés, à\ncommercialiser leurs produits, et donc de promouvoir une plus grande équité sociale et\néconomique. Le projet met un accent particulier sur l'aide aux artisans pour l'exportation.",
+      "overlap_text": "",
+      "length": 767,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0001",
+      "text": "Ce projet contribue à autonomiser les artisans et les communautés locales en les guidant et en les\nconseillant selon une approche de cluster. Les membres du cluster (bénéficiaires) travaillent en\ngroupe pour apprendre et partager diverses compétences, avec l'appui des structures\nd'accompagnement et des experts techniques concernés. A ce jour, ACEA a lancé des activités de\ndéveloppement de clusters dans quatre filières en Tunisie : huiles essentielles et produits naturels\nassociés (gouvernorats de l'Ouest), ustensiles de cuisine et vaisselle en bois d'olivier (à Sfax et Sidi\nBou Zid), tapis (Gafsa et Gabès) et poterie (Siliana et Kef).",
+      "overlap_text": "Son objectif est d'aider\nles artisans, en particulier ceux qui sont socialement ou géographiquement marginalisés, à\ncommercialiser leurs produits, et donc de promouvoir une plus grande équité sociale et\néconomique. Le projet met un accent particulier sur l'aide aux artisans pour l'exportation.",
+      "length": 642,
+      "overlap_length": 294,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0002",
+      "text": "Dans l'objectif de renforcer les capacités des bénéficiaires dans le domaine de l’export, ACEA\nrecrute une boite de consulting qui aura pour mission de designer et conduire un cursus de formation\nportant sur plusieurs thématiques liées à l’export de produits artisanaux, notamment vers les Etats\nUnis.",
+      "overlap_text": "A ce jour, ACEA a lancé des activités de\ndéveloppement de clusters dans quatre filières en Tunisie : huiles essentielles et produits naturels\nassociés (gouvernorats de l'Ouest), ustensiles de cuisine et vaisselle en bois d'olivier (à Sfax et Sidi\nBou Zid), tapis (Gafsa et Gabès) et poterie (Siliana et Kef).",
+      "length": 301,
+      "overlap_length": 308,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0003",
+      "text": "Objet et activités requises :\nLes présents TdR portent sur le recrutement d’une boite de consulting dont la mission portera sur porte sur :\nLe design d'un cursus de formation :\nEn collaboration avec les coordinateurs de projets des différents clusters, le prestataire de service compilera\nles besoins exprimés par les artisans en matière de formation et mettra en place un cursus de formation pour\nchacun des trois clusters concernés par l’export, soit: le Cluster Wiki Pam, le cluster Bois d’olivier et le\nCluster tapis traditionnels Mergoum. Le planning de formation devra prendre en considération les\nspécificités de chaque cluster et être réparti en une timeline qui prend en considération les milestones\nmajeurs du projet, notamment la participation à des foires nationales ou internationales.",
+      "overlap_text": "Dans l'objectif de renforcer les capacités des bénéficiaires dans le domaine de l’export, ACEA\nrecrute une boite de consulting qui aura pour mission de designer et conduire un cursus de formation\nportant sur plusieurs thématiques liées à l’export de produits artisanaux, notamment vers les Etats\nUnis.",
+      "length": 798,
+      "overlap_length": 301,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0004",
+      "text": "Les thématiques de formations qui seront approchées sont listées dans le tableau ci-dessous. Cependant, il\nest possible que cette liste soit modifiée (réduite ou étendue) selon l’évolution des projets et l’avis d’expert\napporté par le prestataire de service ou par les partenaires du projet. Sélection de formateurs/experts appropriés :\nLe prestataire de service doit avoir accès à des experts qualifiés dans le domaine de l’export des produits\nartisanaux en général et dans les thématiques précises de formation listées dans le tableau ci-dessous.",
+      "overlap_text": "Le planning de formation devra prendre en considération les\nspécificités de chaque cluster et être réparti en une timeline qui prend en considération les milestones\nmajeurs du projet, notamment la participation à des foires nationales ou internationales.",
+      "length": 548,
+      "overlap_length": 254,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0005",
+      "text": "Une fois la liste finale des thématiques de formation élaborée auprès des coordinateurs des trois clusters, le\nprestataire de service s’engage à assurer une sélection appropriée d’experts que ce soit parmi ceux proposés\nlors de la candidature ou d’autres qui seront validés avec l’équipe programme de ACEA. Conduite des formations\nLa boite de consulting devra conduire les différentes formations selon le planning établi, avec l’appui\nlogistique de l’équipe programme de ACEA. Elle devra ensuite s’assurer de délivrer à temps tous les\nlivrables cités dans le tableau ci-dessous dans les délais convenus, notamment les rapports de formation qui\nen plus du déroulement des formation devront contenir des recommandations propres au groupe formé.",
+      "overlap_text": "Sélection de formateurs/experts appropriés :\nLe prestataire de service doit avoir accès à des experts qualifiés dans le domaine de l’export des produits\nartisanaux en général et dans les thématiques précises de formation listées dans le tableau ci-dessous.",
+      "length": 742,
+      "overlap_length": 256,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0006",
+      "text": "Tâches, Livrables & délais :\nPhase de prospection\nPhase\n\nDescription des tâches\nDurée\nen H/J Livrables\nEchéance\nPhase de\nprospection et\ndiagnostic\nTenir des séances de travail avec les\ncoordinateurs des trois clusters Wiki Pam,\nBois d’olivier et Tapis pour la sélection des\nthématiques et méthodologie adéquate pour\nchacun des clusters\nVisites d’artisans dans chaque cluster pour\nmieux définir les besoins spécifiques\nMise en place du planning des formations\npour chaque cluster\nPlan de\nformation\npour\nchaque\ncluster\nOctober 30,\nThématiques de formation\nLes thématiques citées dans le tableau ci-dessous sont une liste primaire qui sera par la suite ajustée selon\nles résultats de la phase de prospection.",
+      "overlap_text": "Elle devra ensuite s’assurer de délivrer à temps tous les\nlivrables cités dans le tableau ci-dessous dans les délais convenus, notamment les rapports de formation qui\nen plus du déroulement des formation devront contenir des recommandations propres au groupe formé.",
+      "length": 705,
+      "overlap_length": 265,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0007",
+      "text": "Thématique\n\nDescription\nDurée\nen H/J\nLivrable\nEchéance\nDéconstruction\ndu processus\nd'exportation\nAperçu des étapes d'exportation des principaux\ndéfis et besoins à l'exportation (expl :\nrecrutements, services nécessaires, etc.)\nRapports\nformatio\nTBD\nStratégie\nd'exportation\nConnaissance du marché\nSegmentation du marché et identification du\nmarché cible\nProspection des acheteurs et définition de\nleurs attentes/besoins\nLes marchés de niche\nAnalyse des tendances (focus sur les Etats\nUnis)\nStratégie de produit\nRapports\nformatio\nTBD\nService Clients\nPartenariats - Bonne communication avec\nles clients\nAccords d'exclusivité\nObservation des délais\nRègles d’étiquetage\nDocuments confidentiels\nGestion financière\nÉchantillons, avances et rétro facturations\nAgents d'acheteurs\nCycles du marché\nRapports\nfor",
+      "overlap_text": "Visites d’artisans dans chaque cluster pour\nmieux définir les besoins spécifiques\nMise en place du planning des formations\npour chaque cluster\nPlan de\nformation\npour\nchaque\ncluster\nOctober 30,\nThématiques de formation\nLes thématiques citées dans le tableau ci-dessous sont une liste primaire qui sera par la suite ajustée selon\nles résultats de la phase de prospection.",
+      "length": 800,
+      "overlap_length": 369,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0008",
+      "text": "matio\nTBD\nContrat\nd'exportation\nDocuments contractuels\nPrincipaux articles du contrat de vente à\nl'exportation\nCadre juridique;\nTechniques de négociation et meilleures\npratiques ;\nPrincipaux défis (spécifiques aux ÉtatsUnis)\nRapports\nformatio\nTBD\nCalcul des prix\npour l’export\nComment calculer le coût d'un produit\ndestiné à l’export; Meilleures pratiques pour\nréduire les coûts d'exportation; (Approche\nspécifique aux États-Unis)\nProduction de produits définis au forfait :\nStratégie de fixation des coûts et des prix ;\nRéduction des coûts de production ;\nOptimisation de l'utilisation des matières\npremières ; Qualité et systèmes de contrôle.",
+      "overlap_text": "Les marchés de niche\nAnalyse des tendances (focus sur les Etats\nUnis)\nStratégie de produit\nRapports\nformatio\nTBD\nService Clients\nPartenariats - Bonne communication avec\nles clients\nAccords d'exclusivité\nObservation des délais\nRègles d’étiquetage\nDocuments confidentiels\nGestion financière\nÉchantillons, avances et rétro facturations\nAgents d'acheteurs\nCycles du marché\nRapports\nfor",
+      "length": 644,
+      "overlap_length": 381,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0009",
+      "text": "Rapports\nformatio\nTBD\nProcédures\nd'entrée aux\nPrincipales parties prenantes : agences\ngouvernementales et courtiers en douane\nPrincipaux documents de dédouanement\nRapports\nTBD\ndouanes\naméricaines\n\nEtablissement de l'évaluation en douane :\naperçu de l'évaluation en douane, hiérarchie\nd'évaluation, méthodes d'évaluation\nClassifications douanières et taux de droits\nAperçu du processus décisionnel\nformatio\nProcédures\ndouanières de\nla Tunisie\nProcédures douanières tunisiennes à\nl'exportation\nPrincipaux intervenants et prestataires de\nservices nécessaires\nChronologie douanière et étapes clés\nOù trouver de l'aide pour le processus\nd'exportation ?",
+      "overlap_text": "Calcul des prix\npour l’export\nComment calculer le coût d'un produit\ndestiné à l’export; Meilleures pratiques pour\nréduire les coûts d'exportation; (Approche\nspécifique aux États-Unis)\nProduction de produits définis au forfait :\nStratégie de fixation des coûts et des prix ;\nRéduction des coûts de production ;\nOptimisation de l'utilisation des matières\npremières ; Qualité et systèmes de contrôle.",
+      "length": 647,
+      "overlap_length": 397,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0010",
+      "text": "Rapports\nformatio\nTBD\nAtelier pitch\n(argumentaire)d\ne vente\nFormation sur l’élaboration d’un bref pitch\nde vente pour les foires et les rencontres\nexpéditives avec les clients\nSéance de travail avec des artisans pour\ndévelopper un argumentaire de vente de 5\nminutes pour leurs produits\nRapports\nformatio\nTBD\nÉtiquetage,\nemballage et\nTransport des\nproduits pour\nl’export\nNormes internationales pour l'étiquetage et\nl'emballage des produits (avec un accent sur\nles normes américaines)\nPrincipales étapes et procédures de\ntransport (expédition) et de stockage des\nproduits pour l’export (accent sur les Etats\nUnis)\nRapports\nformatio\nTBD\nEvaluation de\nl’expérience\nEtablir une évaluation finale du déroulement\ndes formations et du taux de réussite du cursus\nen prenant en compte le feedback des\nparticipa",
+      "overlap_text": "Classifications douanières et taux de droits\nAperçu du processus décisionnel\nformatio\nProcédures\ndouanières de\nla Tunisie\nProcédures douanières tunisiennes à\nl'exportation\nPrincipaux intervenants et prestataires de\nservices nécessaires\nChronologie douanière et étapes clés\nOù trouver de l'aide pour le processus\nd'exportation ?",
+      "length": 800,
+      "overlap_length": 327,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0011",
+      "text": "Produire une liste de recommandations pour\nles artisans de chaque cluster avec des\ninstructions spécifiques à leur secteur et leurs\nbesoins exprimés ou ressentis. Rapport\nd’évaluat\nion\nTBD\nTotal\n\nPhase d’évaluation\nPhase\n\nDescription des tâches\nDurée\nen H/J\n\nLivrables\nEchéance\nEvaluation de\nl’expérience\nEtablir une évaluation finale du\ndéroulement des formations et du taux de\nréussite du cursus en prenant en compte\nle feedback des participants. Produire une liste de recommandations\npour les artisans de chaque cluster avec\ndes instructions spécifiques à leur\nRapport\nd’évaluation\nMars 30,\nsecteur et leurs besoins exprimés ou\nressentis. Durée totale de la prestation\nLa prestation est évaluée à hauteur de 65 homme/jour. Instructions spéciales:\nLes formations doivent prendre en considération les spécificités du public cible (artisans/bénéficiaires).",
+      "overlap_text": "",
+      "length": 856,
+      "overlap_length": 0,
+      "sentence_count": 5,
+      "has_overlap": false,
+      "order": 11
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0012",
+      "text": "Le\nprestatire de service doit donc tenir compte des instructions suivantes:\nLes formations devront être tenues en dialecte Tunisien\nTous les documents et supports de formation devront être en arabe\nLes concepts et informations techniques doivent êtres vulgarisés et rendus accessibles à tout public\nLa méthodologie de formation doit être centrée sur des exercices pratiques et interactifs plutôt que\nsur des présentations conférencières afin d’éviter le désengagement des participants\nLe ou les formateurs doivent être à l’écoute des réactions en temps réel des participants et être\ncapables de réctifier le contenu/méthode de la formation en cours de route si celà est nécessaire\nDocumentation disponible:\nGuide Guide Pratique d'Export de l'Artisanat Tunisien vers les États Unis\nEtude de segmentati on du marché du bois d'olivier\nTarifs et catalogues des trois secteurs\nFiches projets ACEA\nLe personnel de l'ACEA, les bénéficiaires et les membres du cluster sont disponibles pour des\nentretiens ou des demandes d'informations.",
+      "overlap_text": "Instructions spéciales:\nLes formations doivent prendre en considération les spécificités du public cible (artisans/bénéficiaires).",
+      "length": 1028,
+      "overlap_length": 130,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0013",
+      "text": "Compétences et qualifications requises :\nExpérience d’au moins 5 ans en matière de design et mise en œuvre de cursus de formations\nprofessionnelles. Les formateurs/experts proposés par la boite doivent avoir une expérience spécifique d’au moins 5\nans dans le domaine de l’export. L’expérience spécifique dans l’export des produits artisanaux ainsi\nque l’export aux USA est un plus. Expérience dans l’accompagnement d’artisans ou petites entreprises à la mise en place de stratégie\nde vente à l’export, idéalement aux Etats Unis. Maitrise parfaite de l'arabe et du français, la maitrise de l’anglais est un plus.",
+      "overlap_text": "",
+      "length": 611,
+      "overlap_length": 0,
+      "sentence_count": 5,
+      "has_overlap": false,
+      "order": 13
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0014",
+      "text": "Une Offre technique contenant:\no La patente de la boite de consulting indiquant une spécialisation dans la formation\no Le portfolio de la boite, incluant des références pour la vérification d’expérience similaires;\no Les CVs actualisés de:\nChef de projet/ Responsable de la boite. Le ou les experts choisi(s) par la boite pour couvrir les thématiques de formation\no Méthodologie de formation\no Un planning primaire de la mission (timeline par homme/jour)\no Un formulaire bio data rempli comme indiqué en annexe pour chaque expert impliqué. Une offre financière précisant le taux Journalier demandé (taux de l’Homme/jour).",
+      "overlap_text": "Expérience dans l’accompagnement d’artisans ou petites entreprises à la mise en place de stratégie\nde vente à l’export, idéalement aux Etats Unis. Maitrise parfaite de l'arabe et du français, la maitrise de l’anglais est un plus.",
+      "length": 621,
+      "overlap_length": 229,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0015",
+      "text": "La date buttoir de soumission : 19 octobre 2022\nLes Prestataires de Services sont responsables d'examiner les termes et conditions fournis ci-dessous et sur\nla page Sollicitations de Consultants du site Web de FHI 360. Le prestataire de service doit fournir des\ninformations complètes, exactes et complètes, comme l'exigent cette demande de soumissions et ses pièces\njointes.",
+      "overlap_text": "Le ou les experts choisi(s) par la boite pour couvrir les thématiques de formation\no Méthodologie de formation\no Un planning primaire de la mission (timeline par homme/jour)\no Un formulaire bio data rempli comme indiqué en annexe pour chaque expert impliqué. Une offre financière précisant le taux Journalier demandé (taux de l’Homme/jour).",
+      "length": 375,
+      "overlap_length": 340,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0016",
+      "text": "Critères d'évaluation de la candidature:\nCriterion\nWeight\nPerformances passées et expériences connexes dans la formation\nportant sur l'export de produits Tunisiens\n30%\nSpécifique dans la formation portant sur l'exportation de produits\nartisanaux ou l’exportation aux Etats Unis\n10%\nPerformances passées et expérience connexe en collaboration avec\ndes ONG et des artisans\n10%\nCVs des formateurs/experts sélectionnés\n20%\nRaisonnabilité du prix et cohérence avec l’offre technique\n30%\nTotal\n100%\nVIII. Niveau d'effort et rémunération\nLa consultation consistera en un maximum de 65 jours ouvrables/de facturation (1 jour = 8 heures) entre le\n20 Octobre et le 31 Janvier 2023.",
+      "overlap_text": "La date buttoir de soumission : 19 octobre 2022\nLes Prestataires de Services sont responsables d'examiner les termes et conditions fournis ci-dessous et sur\nla page Sollicitations de Consultants du site Web de FHI 360. Le prestataire de service doit fournir des\ninformations complètes, exactes et complètes, comme l'exigent cette demande de soumissions et ses pièces\njointes.",
+      "length": 671,
+      "overlap_length": 375,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0017",
+      "text": "Le consultant sera payé au taux journalier convenu pour chaque jour travaillé, jusqu'à 52 jours maximum,\navec remboursement des dépenses connexes budgétées. Le consultant soumettra un dossier de LOE basé\nsur le calendrier des livrables pour le traitement et le paiement. Emplacement\nCe travail sera réalisé à Tunis avec des déplacements aux régions pour la tenue des formations. FHI 360\nexigera qu'un formulaire d'autorisation de dépenses soit soumis pour le voyage et remboursera les frais de\nvoyage admissibles. Avis de non-responsabilité et clauses de protection FHI 360\nFHI 360 peut annuler la sollicitation et ne pas attribuer. FHI 360 peut rejeter une ou toutes les réponses reçues. L'émission de la sollicitation ne constitue pas un engagement d'attribution par FHI 360.",
+      "overlap_text": "Niveau d'effort et rémunération\nLa consultation consistera en un maximum de 65 jours ouvrables/de facturation (1 jour = 8 heures) entre le\n20 Octobre et le 31 Janvier 2023.",
+      "length": 777,
+      "overlap_length": 172,
+      "sentence_count": 7,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "TDRs-Boite-de-consulting-formation-des-artisans-ACEA_chunk_0018",
+      "text": "FHI 360 se réserve le droit de disqualifier toute offre basée sur le non-respect par l'offrant des\ninstructions de sollicitation. FHI 360 n'indemnisera pas les offres pour la réponse à la sollicitation. FHI 360 se réserve le droit d'attribuer une récompense sur la base de l'évaluation initiale des offres\nsans autre discussion. FHI 360 peut choisir de n'attribuer qu'une partie des activités de la sollicitation ou d'attribuer\nplusieurs prix en fonction des activités de la sollicitation. FHI 360 se réserve le droit de renoncer aux lacunes mineures de la proposition qui peuvent être\ncorrigées avant la détermination de l'attribution afin de promouvoir la concurrence. soumise pour cette sollicitation.",
+      "overlap_text": "FHI 360 peut rejeter une ou toutes les réponses reçues. L'émission de la sollicitation ne constitue pas un engagement d'attribution par FHI 360.",
+      "length": 704,
+      "overlap_length": 144,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 18
+    }
+  ]
+}

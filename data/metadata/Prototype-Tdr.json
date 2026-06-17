@@ -1,0 +1,31 @@
+{
+  "document_id": "Prototype-Tdr",
+  "intitule": "Termes de référence pour la sélection d’un Expert « Pour la Réalisation",
+  "domaine": "agriculture",
+  "bailleur": "Union Européenne",
+  "pays": [
+    "Tunisie"
+  ],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "coordinateur",
+    "ingénieur",
+    "agronome"
+  ],
+  "competences": [
+    "sensibilisation",
+    "microsoft office",
+    "statistiques"
+  ],
+  "objectif": "NG= (Note CV + Note entretien)/2.",
+  "livrables": [],
+  "duree": null,
+  "budget": null,
+  "date_limite": "31/12/2022",
+  "langue_document": "fr",
+  "filename": "Prototype-Tdr.pdf",
+  "num_pages": 8,
+  "_method": "rules_v6"
+}

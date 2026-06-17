@@ -1,0 +1,36 @@
+{
+  "document_id": "tdr-mission-d-appui-a-la-gestion-des-subventions-cs-fg",
+  "intitule": "Termes de référence (TdR-20-MR1181)",
+  "domaine": "environnement",
+  "bailleur": "Agence Française De Développement",
+  "pays": [
+    "Mali",
+    "Kenya",
+    "Togo",
+    "Ouganda"
+  ],
+  "region": [
+    "Afrique de l'Ouest",
+    "Grands Lacs",
+    "Afrique de l'Est"
+  ],
+  "profils": [
+    "expert senior",
+    "auditeur"
+  ],
+  "competences": [
+    "gestion de projet",
+    "français",
+    "anglais",
+    "espagnol"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": null,
+  "budget": "200 000 eur",
+  "date_limite": "22 décembre 2018",
+  "langue_document": "fr",
+  "filename": "tdr-mission-d-appui-a-la-gestion-des-subventions-cs-fg.pdf",
+  "num_pages": 5,
+  "_method": "rules_v6"
+}

@@ -1,0 +1,549 @@
+{
+  "filename": "Annexe G - Annexe VII.1 - Modèle de rapport de constatations factuelles et de spécifications techniques.pdf",
+  "language": "fr",
+  "num_pages": 21,
+  "is_tdr": true,
+  "skipped": false,
+  "sections": [
+    {
+      "title": "[Préambule]",
+      "level": 0,
+      "page_start": 1,
+      "page_end": 1,
+      "content": "TdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 1,
+      "page_end": 1,
+      "content": "Décembre 2021"
+    },
+    {
+      "title": "EUROPÉENNE",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "content": "S’il existe un numéro de demande de prestations de service\n<numéro de la demande>"
+    },
+    {
+      "title": "Comment utiliser ce modèle de termes de référence:",
+      "level": 2,
+      "page_start": 1,
+      "page_end": 2,
+      "content": "(Ces instructions s’appliquent également à l’annexe 1)\nInsérer les informations demandées entre les <...>\nChoisir, le cas échéant, le texte optionnel surligné en gris entre [...], ou le supprimer\nSupprimer toutes les instructions en jaune et la présente zone de texte\nLes présents termes de référence s’appliquent à la vérification des dépenses déclarées dans les\nrapports financiers dans le cadre des contrats suivants:\n1) Numéro de contrat1et intitulé de l’action : <…>\n[2) Numéro de contrat2 et intitulé de l’action : <…>\n<Le cas échéant, indiquer les autres contrats/rapports>\nDes informations détaillées sont fournies sur la page de couverture de l’annexe 1.\n1 Contrat pour lequel le rapport financier soumis à vérification est émis. Le contrat établi avec le vérificateur des dépenses sera\nappelé «contrat de vérification».\n2 Contrat pour lequel le rapport financier soumis à vérification est émis. Le contrat établi avec le vérificateur des dépenses sera\nappelé «contrat de vérification».\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "Décembre 2021\nTable des matières"
+    },
+    {
+      "title": "OBJECTIFS ET CONTEXTE",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "NORMES ET ETHIQUE ............................................................................................................."
+    },
+    {
+      "title": "EXIGENCES VISANT LE VERIFICATEUR DES DEPENSES",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "PRINCIPES GENERAUX .........................................................\nERROR! BOOKMARK NOT DEFINED.\nQUALIFICATIONS, EXPERIENCE ET COMPOSITION DE L’EQUIPEERROR! BOOKMARK NOT DEFINED."
+    },
+    {
+      "title": "Qualifications et expérience .................................................. Error! Bookmark not defined.",
+      "level": 2,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "Composition de l’équipe ........................................................ Error! Bookmark not defined.\nCatégories de personnel/d’experts ........................................ Error! Bookmark not defined.\nCurriculums vitæ (CV)\n........................................................... Error! Bookmark not defined.\nCHAMP D’APPLICATION ........................................................................................................\nCONTRATS ET RAPPORTS FINANCIERS COUVERTS PAR LES PRESENTS TERMES DE REFERENCE"
+    },
+    {
+      "title": "CONDITIONS D’ELIGIBILITE DES DEPENSES",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "PROCESSUS DE VERIFICATION ET METHODOLOGIE ..................................................\nPREPARATION DE LA VERIFICATION ............................................................................................\nREUNION PREPARATOIRE, TRAVAIL SUR LE TERRAIN, EXAMEN DOCUMENTAIRE\nContexte du mandat, signification, analyse des risques, échantillonnage\nTravail sur le terrain / examen documentaire .......................................................................\nNote de fin de mission et réunion de clôture\nLettre complémentaire ........................................................... Error! Bookmark not defined.\nDocumentation et informations de vérification ....................................................................."
+    },
+    {
+      "title": "ÉTABLISSEMENT DU RAPPORT",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "Structure et contenu du rapport"
+    },
+    {
+      "title": "Résultats de la vérification des dépenses et recommandations..............................................",
+      "level": 2,
+      "page_start": 2,
+      "page_end": 2,
+      "content": "[Réunion de fin de mission avec le pouvoir adjudicateur\n...... Error! Bookmark not defined.\n[Accès aux pièces justificatives\n.............................................. Error! Bookmark not defined.\nAUTRES QUESTIONS ................................................................................................................\n[PROCEDURE CONTRADICTOIRE ET SUIVI ............................\nERROR! BOOKMARK NOT DEFINED."
+    },
+    {
+      "title": "SOUS-TRAITANCE",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 3,
+      "content": "ANNEXES .....................................................................................................................................\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 3,
+      "page_end": 3,
+      "content": "Décembre 2021"
+    },
+    {
+      "title": "1 Introduction",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3,
+      "content": "Le présent document et les annexes énumérées à l’article 8 sont les termes de référence\n(«TdR») sur la base desquels le coordinateur (le terme «coordinateur» désigne le bénéficiaire\nidentifié comme le coordinateur dans les conditions particulières) accepte d’engager «le\nvérificateur des dépenses» afin qu’il procède à une vérification des dépenses déclarées.\nLorsqu’il est fait référence à l’administration contractante dans les présents TdR, il s’agit de\n< la Commission européenne ou nom d’une autre administration contractante >, qui a signé le\ncontrat de subvention avec le bénéficiaire et fournit les subventions. L’administration\ncontractante n’est pas partie à cet accord.\nCes TdR deviendront partie intégrante du contrat conclu entre le coordinateur et le vérificateur\ndes dépenses.\nIls s’appliquent aux vérifications des dépenses contractées par le coordinateur et couvrent la\nvérification des dépenses encourues au titre des contrats financés par l’Union européenne (UE)\nqui sont indiqués sur la page de couverture."
+    },
+    {
+      "title": "2 Objectifs et contexte",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3,
+      "content": "Le vérificateur des dépenses doit:\n- mettre en œuvre les procédures convenues qui sont énumérées à l’annexe 2 et\n- fournir des rapports à partir du modèle figurant à l’annexe 3 qui étaieront les conclusions\nde l’administration contractante sur l’éligibilité des dépenses déclarées et le suivi qui en\ndécoule.\nLa vérification des dépenses sera effectuée sous la forme [Choisir une option ou les deux d’un\nexamen documentaire et/ou d’un travail sur le terrain au lieu indiqué à l’annexe 1.]\nLe vérificateur des dépenses ne fournira pas d’avis d’audit."
+    },
+    {
+      "title": "Le vérificateur des dépenses exécute ce mandat dans le respect:",
+      "level": 2,
+      "page_start": 3,
+      "page_end": 4,
+      "content": " de la norme internationale de services connexes, the International Standard on Related\nServices (\"ISRS\") 4400 applicable aux missions de procédures convenues relatives aux\n du Code de déontologie des comptables professionnels de l'IFAC, élaboré et publié par le\nConseil international pour les normes éthiques des comptables (International Ethics\nStandards Board for Accountants - IESBA) de l’IFAC. Ce Code établit des principes\néthiques fondamentaux pour les auditeurs portant sur l’intégrité, l’objectivité,\nl’indépendance, la compétence et la diligence professionnelle, la confidentialité, le\ncomportement professionnel et les normes techniques.\nBien que l’ISRS 4400 ne prévoie pas l’indépendance comme critère pour les missions sur\ndes procédures convenues, le coordinateur exige que le vérificateur des dépenses soit\nindépendant du coordinateur et se conforme aux exigences d’indépendance du code\nd’éthique de l’IFAC pour comptables professionnels.\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 4,
+      "page_end": 4,
+      "content": "Décembre 2021"
+    },
+    {
+      "title": "4 Exigences visant le vérificateur des dépenses",
+      "level": 1,
+      "page_start": 4,
+      "page_end": 4,
+      "content": "En acceptant les présents TdR, le vérificateur des dépenses confirme qu’il remplit au moins\nl’une des conditions suivantes:\n le vérificateur des dépenses est membre d’un organe ou un institut national de comptabilité\nou d'audit qui est, lui-même, membre de la Fédération internationale des comptables\n(International Federation of Accountants, - IFAC);\n le vérificateur des dépenses est membre d’un organe ou un institut national de comptabilité\nou d'audit. Bien que l’organisme ne soit pas membre de IFAC, le vérificateur des dépenses\ns’engage à réaliser cette vérification des dépenses conformément aux normes de l’IFAC et\nà la déontologie indiqués dans les présents TdR;\n le vérificateur des dépenses est inscrit comme contrôleur légal des comptes au registre\npublic d’un organisme de supervision publique dans un État membre de l’UE,\nconformément aux principes de supervision publique exposés dans la directive 2006/43/CE\ndu Parlement européen et du Conseil3 (ceci s’applique aux auditeurs et cabinets d’audit\nétablis dans un État membre de l’UE).\n le vérificateur des dépenses est inscrit comme contrôleur légal des comptes au registre\npublic d’un organisme de supervision publique dans un pays tiers, et ce registre applique\nles principes de supervision publique exposés dans la législation du pays concerné (ceci\ns’applique aux auditeurs et cabinets d’audit établis dans un pays tiers)."
+    },
+    {
+      "title": "5 Champ d’application",
+      "level": 1,
+      "page_start": 4,
+      "page_end": 4,
+      "content": "Contrats et rapports financiers couverts par les présents termes de référence\nLe(s) contrat(s) et les rapports financiers soumis à cette vérification des dépenses sont\nindiqués sur la page de couverture et à l’annexe 1.\nConditions d’éligibilité des dépenses\nLes conditions d’éligibilité sont stipulées dans les contrats (avenants compris) fournis à\nl’annexe 1."
+    },
+    {
+      "title": "6 Processus de vérification et méthodologie",
+      "level": 1,
+      "page_start": 4,
+      "page_end": 5,
+      "content": "Préparation de la vérification\nLe vérificateur des dépenses doit préparer la vérification et convenir de son calendrier\nd’exécution, notamment pour le travail sur le terrain (le cas échéant) (voir l’article 6.2 pour les\ndélais maximums applicables). Le vérificateur des dépenses s’assurera ensuite auprès du\ncoordinateur que le ou les lieux indiqués à l’annexe 1 sont exacts et que les pièces\njustificatives pertinentes ainsi que le personnel clé seront disponibles pendant la vérification.\nDirective 2006/43/CE du Parlement européen et du Conseil du 17 mai 2006 concernant les contrôles légaux\ndes comptes annuels et des comptes consolidés et modifiant les directives 78/660/CEE et 83/349/CEE du\nConseil, et abrogeant la directive 84/253/CEE du Conseil.\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 5,
+      "page_end": 6,
+      "content": "Décembre 2021\nRéunion préparatoire, travail sur le terrain, examen documentaire\n[Le coordinateur prévoit une réunion préparatoire avec le vérificateur des dépenses qui aura\nlieu de la réunion doivent être clairement indiqués>].\nLe travail sur le terrain ou l’examen documentaire débutera dès que possible et au plus tard\n<nombre> jours calendrier après la signature du contrat de vérification ou après la date de\ndisponibilité du rapport financier (c’est-à-dire du rapport financier, des pièces justificatives et\ndes autres informations pertinentes).\nContexte du mandat, signification, analyse des risques, échantillonnage\nLes procédures du vérificateur des dépenses doivent notamment consister à:\n acquérir une compréhension suffisante du contexte du mandat, notamment des conditions\ncontractuelles, du coordinateur et des lois et réglementations applicables de la CE qui sont\nénoncées à l’article 5 ci-dessus (Champ d’application). Le vérificateur des dépenses devra\naccorder une attention particulière aux dispositions contractuelles concernant les aspects\nsuivants:\nla documentation, l’archivage et la tenue de registres concernant les dépenses et\nles recettes;\nl’éligibilité des dépenses et recettes;\nles règles de marché public et d’origine dans la mesure où ces conditions sont\npertinentes pour déterminer l’éligibilité des dépenses;\nla gestion des actifs (gestion et contrôle des actifs immobilisés, par exemple\nl’équipement);\nla gestion de la caisse et des comptes bancaires (trésorerie);\nla gestion des salaires et du temps de travail;\nl’information comptable (incluant l’utilisation des taux de change) et\nfinancière\nsur les dépenses et les recettes; et\nles contrôles internes et notamment les contrôles internes financiers.\nCette compréhension devra être suffisante pour détecter et évaluer les risques d’erreurs ou\nd’inexactitudes significatives (qu’il s’agisse d’erreurs ou de fraudes) parmi les dépenses et les\nrecettes déclarées dans le rapport financier afin de déterminer la taille et la structure de\nl’échantillon de dépenses à tester; cette compréhension devra être suffisante également pour\nmettre au point et exécuter d’autres procédures de vérification;\n effectuer une analyse des risques (annexe 2).\nLe résultat de l’analyse des risques doit être clairement exposé dans le rapport de vérification\n(annexe 3, section 2.1);\n déterminer la taille de l’échantillon.\nAfin de déterminer quelle est l’inexactitude ou l’erreur significative globale, le vérificateur des\ndépenses appliquera un seuil de signification de 2 % du montant total des dépenses brutes\ndéclarées avec un niveau de confiance de 95 %;\n établir l’échantillon et choisir les postes de dépenses individuels à tester (annexe 2).\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 6,
+      "page_end": 7,
+      "content": "Décembre 2021\nLe lien entre l’évaluation des risques et la taille et la composition de l’échantillon ainsi que la\nméthode d’échantillonnage (statistique/non statistique) doivent être clairement indiqués dans\nle rapport de vérification (annexe 3, section 2.2).\nTravail sur le terrain / examen documentaire\nLa principale tâche du travail sur le terrain ou de l’examen documentaire consistera à effectuer\nles tests de corroboration (annexe 2, section 2). Les informations essentielles sur le processus\nde test devront être fournies dans le rapport de vérification (annexe 3, section 4).\nNote de fin de mission et réunion de clôture\nÀ la fin du travail sur le terrain ou de l’examen documentaire, le vérificateur des dépenses\nrédigera une note de fin de mission et organisera une réunion de clôture avec le coordinateur\nafin de discuter des résultats de la vérification, de recueillir les premières observations de\nl’entité déclarante et de convenir d’informations supplémentaires à fournir ultérieurement. [Si\nl’entité déclarante n’est pas l’administration contractante ayant ordonné la vérification des\ndépenses, le représentant de la Commission chargé de l’audit sera invité à assister à la réunion\nde clôture.]\nDocumentation et informations de vérification\nLes preuves à utiliser pour l’exécution des procédures prévues à l’annexe 2 correspondent à\ntoutes les informations financières et non financières permettant d’examiner les dépenses\ndéclarées dans le rapport financier.\nLe vérificateur des dépenses assortit les points importants de justificatifs qui serviront à étayer\nle rapport d’observations factuelles et à garantir que le travail a été réalisé dans le respect de\nl’ISRS 4400 et des présents TdR.\nÉtablissement du rapport\nStructure et contenu du rapport\nL’utilisation du modèle de rapport de vérification des dépenses (tableaux annexés inclus)\nfigurant à l’annexe 3 des présents termes de référence est obligatoire.\nSi le champ d’application de la vérification couvre des rapports financiers concernant\ndifférents contrats, un rapport spécifique séparé devra être établi pour chaque contrat.\nLe rapport doit fournir les informations essentielles sur le contrat et indiquer les résultats de\nl’analyse des risques ainsi que ses conséquences sur l’échantillonnage. Le rapport doit\négalement donner un aperçu des tests de corroboration et présenter exhaustivement les\ninformations sur les éléments compris dans la population des dépenses et dans l’échantillon.\nEnfin, le rapport doit exposer en détail les résultats auxquels a abouti l’exécution des\nprocédures convenues.\nLe rapport doit être rédigé en <langue>.\nLe vérificateur des dépenses soumettra un projet de rapport au coordinateur dans un délai de <\nnombre de jours ouvrables à indiquer par le coordinateur > jours ouvrables après la fin du\ntravail sur le terrain ou de l’examen documentaire afin de recevoir les commentaires dans un\ndélai de < nombre de jours ouvrables à indiquer par le coordinateur > jours ouvrables. Passé ce\ndélai, le vérificateur des dépenses fournira le rapport final au coordinateur dans un délai de <\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 7,
+      "page_end": 7,
+      "content": "Décembre 2021\nnombre de jours ouvrables à indiquer par le coordinateur > jours ouvrables à compter de la\nréception des commentaires (le cas échéant)."
+    },
+    {
+      "title": "Résultats de la vérification des dépenses et recommandations",
+      "level": 2,
+      "page_start": 7,
+      "page_end": 7,
+      "content": "Les observations factuelles seront communiquées sous la forme et selon les critères indiqués\ndans le modèle de rapport de vérification des dépenses (annexe 3). L’exposé des résultats\nprésentera la norme appliquée (par exemple l’article xx des conditions générales du contrat),\nles faits et l’analyse du vérificateur des dépenses.\nLe rapport de vérification devra comprendre toutes les observations financières effectuées par\nle vérificateur des dépenses, quel que soit le montant en cause. Les modifications apportées\naux observations financières entre le projet de rapport et le rapport final à la suite de la\nprocédure de consultation devront être clairement indiquées, dans l’ordre où elles ont été\neffectuées."
+    },
+    {
+      "title": "7 Autres questions",
+      "level": 1,
+      "page_start": 7,
+      "page_end": 7,
+      "content": "Sous-traitance\nLe vérificateur des dépenses ne recourra pas à la sous-traitance sans l’autorisation écrite\npréalable du coordinateur."
+    },
+    {
+      "title": "Annexe 2 – Lignes directrices relatives à l’analyse des risques et aux procédures de",
+      "level": 2,
+      "page_start": 7,
+      "page_end": 7,
+      "content": "vérification"
+    },
+    {
+      "title": "Annexe 3 – Modèle de rapport de vérification des dépenses",
+      "level": 2,
+      "page_start": 7,
+      "page_end": 8,
+      "content": "TdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 8,
+      "page_end": 8,
+      "content": "Décembre 2021"
+    },
+    {
+      "title": "Annexe 1 : Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 8,
+      "page_end": 8,
+      "content": "Résumé du contrat4 et du rapport\n[Annexe à remplir par le coordinateur]\nInformations relatives au contrat de subvention\nNuméro de référence et date du contrat de\nsubvention\n< Référence du contrat de subvention auprès\nde l’administration contractante >\nIntitulé du contrat de subvention\nPays\nCoordinateur\nconformément au contrat de subvention >\nBénéficiaire(s) et entité(s) affiliée(s)\nbénéficiaires et de la ou des entités affiliées,\nconformément au contrat de subvention >\nDate de début de la période d’exécution de\nl’action\nDate de fin de la période d’exécution de\nl’action\nRapport(s) financier(s) soumis à vérification:\n<JJ/MM/AAAA-JJ/MM/AAAA>\n< JJ/MM/AAAA-JJ/MM/AAAA>\n< JJ/MM/AAAA-JJ/MM/AAAA>\nMontant total reçu à ce jour de l’administration\ncontractante par le coordinateur\n< Montant total reçu au jj.mm.aaaa >\nMontant total de la demande de paiement\n[< Indiquer le montant total du paiement\ndemandé conformément à l’annexe V des\nconditions particulières des contrats de\nsubvention (demande de paiement au titre d’un\ncontrat de subvention dans le cadre des actions\nextérieures de l’Union européenne) >\nAdministration contractante\n[< Indiquer le nom, la fonction/le titre, le\nde la personne de contact auprès de\nl’administration contractante>.\n(à remplir uniquement si la Commission n’est\npas l’administration contractante.)]"
+    },
+    {
+      "title": "Commission européenne",
+      "level": 2,
+      "page_start": 8,
+      "page_end": 9,
+      "content": "< Indiquer le nom, la fonction/le titre, le\nde la personne de contact au sein de la\ndélégation de l’Union européenne auprès du\npays concerné ou, le cas échéant, au siège >\nAuditeur\nnoms/fonctions des auditeurs >\n4 Contrat pour lequel le rapport financier soumis à vérification est établi. Le contrat passé avec le vérificateur des dépenses sera\nappelé «contrat de vérification».\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 9,
+      "page_end": 9,
+      "content": "Décembre 2021\nRapport financier (annexe 1.1)\nRapport\nfinancier\n12. Quel est, approximativement, le nombre d’opérations de\ndépenses qui ont été déclarées / devraient être déclarées\ndans le rapport financier?\n13. Quelle est la ventilation de ces opérations (par exemple\ndépenses en capital, dépenses d'exploitation, honoraires,\ncoûts simplifiés, indemnités journalières, etc.)? Les\nopérations sont-elles peu nombreuses/nombreuses de\ngrande/faible valeur?"
+    },
+    {
+      "title": "14. Dans quelle mesure les opérations liées au projet ontelles été effectuées en espèces?",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 9,
+      "content": "<large, moyenne, faible>\nLogistique\nObjet\nQuestion\nRéponse\nLieux"
+    },
+    {
+      "title": "1. Où le coordinateur et les autres bénéficiaires et entités",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 9,
+      "content": "affiliées conservent-ils les documents comptables?"
+    },
+    {
+      "title": "2. Oùle coordinateur et les autres bénéficiaires et entités",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 9,
+      "content": "affiliées conservent-ils les originaux des pièces\njustificatives?"
+    },
+    {
+      "title": "3. Où les activités prévues par le contrat ont-elles été",
+      "level": 1,
+      "page_start": 9,
+      "page_end": 10,
+      "content": "exécutées?\n4. Où peut-on trouver les principaux membres du personnel\nchargé de la mise en œuvre du projet pour leur demander\ndes informations et des explications?\nLangues\n5. Quelle est la langue du contrat?\n6. Quelle est la langue des documents comptables?\n7. Quelles sont les langues des pièces justificatives?\n8. Quelles langues sont parlées par les principaux membres\ndu personnel chargés de la mise en œuvre du projet?\nConditions contractuelles\nMontant du\ncontrat\n9. Quel est le montant total du contrat?\nContribution\nde la CE\n10. Quel est le montant de la contribution de la CE?\nAutres\ncontributions\n11. Quelles sont les autres sources de financement\n(coordinateur compris)?\nSource 1 / montant\nSource 2 / montant\nSource 3 / montant\nSource 4 / montant\nSource 5 / montant\nTdR pour une vérification des dépenses"
+    },
+    {
+      "title": "Annexe 1 - Contexte du mandat / Informations essentielles",
+      "level": 2,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "Décembre 2021"
+    },
+    {
+      "title": "15. Dans quelles devises les dépenses ont-elles été",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "effectuées?\n16. Dans quelle devise le rapport est-il présenté?"
+    },
+    {
+      "title": "17. Combien d’autres rapports financiers le coordinateur a-t-il déjà présentés dans le cadre de ce contrat?",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "Passation des marchés\nPassation des\nmarchés"
+    },
+    {
+      "title": "18. Combien y-a-til eu de procédures de passation de",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "marchés au cours de la période couverte par le rapport\nfinancier?"
+    },
+    {
+      "title": "19. La CE a-t-elle pris part à l’une des procédures de",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "passation de marchés visées à la question 18 (par exemple\ncontrôles ex ante ou dérogations à la règle d’origine)?\n20. Dans le cadre du contrat, les travaux ont-ils été réalisés\net les fournitures livrées en un point central ou dans des\nlieux dispersés?\nVérifications, audits ou suivi antérieurs des contrats\nVérifications,\naudits ou suivi\nantérieurs"
+    },
+    {
+      "title": "21. Quelle expérience l’entité avait-elle déjà des contrats de",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "la CE et des réglementations associées?"
+    },
+    {
+      "title": "22. Le cas échéant, combien de rapports financiers déjà",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "présentés ont-ils fait l’objet d’un audit ou d’une vérification\npar des consultants externes mandatés par le coordinateur?"
+    },
+    {
+      "title": "23. Des travaux de vérification, d’audit ou de suivi autres",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "que ceux visés au point 22 et pertinents dans le cadre de la\nvérification actuelle, ont-ils eu lieu pour le contrat ou le\ncoordinateur?"
+    },
+    {
+      "title": "24. Des résultats significatifs ont-ils été obtenus dans le",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 10,
+      "content": "cadre des travaux visés aux questions 22 et 23? Si oui,\nlesquels?"
+    },
+    {
+      "title": "25. Des cas de fraude ou d’irrégularité ont-ils été relevés",
+      "level": 1,
+      "page_start": 10,
+      "page_end": 11,
+      "content": "pour des opérations antérieures avec cette entité\nparticulière?"
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 11,
+      "page_end": 11,
+      "content": "Coordonnées\nCoordinateur: <dénomination complète de l’entité>\nPays\nFax\nSite web\nPrincipale personne de contact"
+    },
+    {
+      "title": "Annexe 1/<… >.2: Contrat et avenants",
+      "level": 2,
+      "page_start": 11,
+      "page_end": 12,
+      "content": "[Autres documents à envoyer à l’auditeur (par ex. rapports narratifs, rapports d’audit antérieurs)]"
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 12,
+      "page_end": 12,
+      "content": "Version Août 2020"
+    },
+    {
+      "title": "Annexe 2: Lignes directrices relatives à l'analyse des risques et",
+      "level": 2,
+      "page_start": 12,
+      "page_end": 12,
+      "content": "aux procédures de vérification\nTable des matières"
+    },
+    {
+      "title": "2. PROCÉDURES DE VÉRIFICATION DES DÉPENSES .............................................................",
+      "level": 1,
+      "page_start": 12,
+      "page_end": 12,
+      "content": "LES DEPENSES ONT ETE ENGAGEES PAR L’ENTITE ET CONCERNENT L’ENTITE\nLES DEPENSES SONT ENREGISTREES DANS LE SYSTEME COMPTABLE DE L’ENTITE DECLARANTE\nOU DES AUTRES ENTITES AYANT ENGAGE DES DEPENSES .....................................................\nLES DEPENSES ONT ETE ENGAGEES PENDANT LA PERIODE D’ELIGIBILITE CONTRACTUELLE ."
+    },
+    {
+      "title": "LES DEPENSES ETAIENT INDIQUEES DANS LE BUDGET PREVISIONNEL CONTRACTUEL",
+      "level": 1,
+      "page_start": 12,
+      "page_end": 12,
+      "content": "LES DEPENSES NECESSAIRES A LA MISE EN ŒUVRE DES ACTIVITES CONTRACTUELLES SONT"
+    },
+    {
+      "title": "RAISONNABLES ET JUSTIFIEES",
+      "level": 1,
+      "page_start": 12,
+      "page_end": 12,
+      "content": "LES DEPENSES SONT IDENTIFIABLES ET VERIFIABLES ...........................................................\nCONFORMITE AUX REGLES DE PASSATION DE MARCHES ET AUX REGLES DE NATIONALITE ET\nD’ORIGINE ...........................................................................................................................\nLES DEPENSES SONT CONFORMES AUX EXIGENCES DE LA LEGISLATION FISCALE ET SOCIALE\nAPPLICABLE\nSOUTIEN FINANCIER A DES TIERS (SUBVENTIONS EN CASCADE) ...........................................\nAUTRES CONDITIONS D’ELIGIBILITE ....................................................................................."
+    },
+    {
+      "title": "CONTROLES SUPPLEMENTAIRES NON INCLUS DANS LA PROCEDURE DE VERIFICATION STANDARD",
+      "level": 1,
+      "page_start": 12,
+      "page_end": 13,
+      "content": "ERROR! BOOKMARK NOT DEFINED."
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 13,
+      "page_end": 13,
+      "content": "Version Août 2020\nANALYSE\nDES\nRISQUES"
+    },
+    {
+      "title": "L’ÉCHANTILLON",
+      "level": 1,
+      "page_start": 13,
+      "page_end": 13,
+      "content": "Le vérificateur des dépenses doit évaluer les risques d’erreurs ou d’inexactitudes\nsignificatives parmi les dépenses et les recettes déclarées dans le rapport financier afin\nde déterminer la taille et la structure de l’échantillon de dépenses à examiner\nconformément aux procédures décrites à la section 2.\nCe travail implique d’évaluer les risques inhérents que:\nle rapport financier ne soit pas fiable, c’est-à-dire qu’il ne présente pas, dans tous\nleurs aspects significatifs, les dépenses réelles engagées et les recettes effectivement\nperçues conformément aux conditions contractuelles applicables;\nles dépenses déclarées dans le rapport financier n’aient pas, dans tous leurs\naspects significatifs, été engagées conformément aux conditions applicables;\nles recettes générées par le coordinateur dans le cadre de l’exécution du contrat\nne soient pas déduites des dépenses déclarées conformément aux conditions applicables;\ndes fraudes et des irrégularités aient eu lieu, susceptibles d’avoir eu une\nincidence sur les dépenses et/ou les recettes déclarées dans le cadre du contrat.\nLe vérificateur des dépenses doit évaluer le risque inhérent en fonction, notamment, du\nnombre et de la complexité des transactions, de la complexité des activités prévues par le\ncontrat, du nombre d’entités participant à la mise en œuvre et de l’environnement dans\nlequel le contrat est exécuté. En outre, le vérificateur des dépenses, en se fondant\nnotamment sur les informations fournies à l’annexe 1 des termes de référence (contexte\ndu mandat / informations essentielles), prendra en considération le risque de non-contrôle, c’est-à-dire la question de savoir si la conception du système de contrôle\ninterne atténue suffisamment les risques inhérents détectés et s’il est plausible qu’il\nfonctionne efficacement."
+    },
+    {
+      "title": "2. PROCÉDURES DE VÉRIFICATION DES DÉPENSES",
+      "level": 1,
+      "page_start": 13,
+      "page_end": 14,
+      "content": "Le vérificateur des dépenses doit procéder aux contrôles suivants, sauf s’ils ne sont pas\npertinents compte tenu des critères d’éligibilité applicables au type de contrat. Le\nvérificateur des dépenses est donc tenu d’acquérir une compréhension suffisante de ces\nexigences afin d'effectuer uniquement les contrôles pertinents et appliquer correctement\nles conditions d’éligibilité pertinentes.\nLes dépenses ont été engagées par l’entité et concernent l’entité\nLes dépenses sont enregistrées dans le système comptable du\ncoordinateur et des autres bénéficiaires et entités affiliées\nLes dépenses sont enregistrées dans le système comptable du coordinateur et des autres\nbénéficiaires et entités affiliées conformément aux normes comptables applicables et aux\npratiques habituelles du coordinateur en matière de comptabilité analytique."
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 14,
+      "page_end": 15,
+      "content": "Version Août 2020\nLes dépenses ont été engagées pendant la période d’éligibilité\ncontractuelle\nLes dépenses déclarées dans le rapport financier ont été engagées pendant la période\ncontractuelle de mise en œuvre de l’action, à l’exception des dépenses relatives aux\nrapports finaux, à la vérification des dépenses, à l’audit et à l’évaluation. Les dépenses\npayées après la présentation du rapport financier sont indiquées dans le rapport final\navec la date de paiement estimée.\nLes dépenses étaient indiquées dans le budget prévisionnel\ncontractuel\nLes dépenses figurant dans le rapport financier étaient indiquées dans le budget\ncontractuel.\nLes plafonds budgétaires applicables n’ont pas été dépassés.\nLes dépenses ont été affectées aux bonnes rubriques du rapport financier.\nLes dépenses nécessaires à la mise en œuvre des activités\ncontractuelles sont raisonnables et justifiées\nSelon toute vraisemblance, les dépenses directes et indirectes comprises dans le rapport\nfinancier étaient nécessaires à la réalisation des activités contractuelles.\nLe montant des postes de dépenses figurant dans le rapport financier est raisonnable et\njustifié et respecte le principe de bonne gestion financière.\nLes dépenses sont identifiables et vérifiables\nLes dépenses sont étayées par des pièces justificatives suffisantes (par exemple factures,\ncontrats, bons de commande, fiches de paie, feuilles de présence) et par des preuves de\npaiement.\nLorsque les dépenses ont été réparties, la clé de répartition appliquée s'est appuyé sur\ndes informations sous-jacentes suffisantes, appropriées et vérifiables.\nLes dépenses sont confirmées par des preuves que les travaux ont été réalisés, les biens\nreçus ou les services rendus. L’existence d’actifs est vérifiable.\nConformité aux règles de passation de marchés et aux règles de\nnationalité et d’origine\nPour les postes de dépenses concernés, le coordinateur s'est conformé aux exigences\ncontractuelles en matière de passation de marchés. Les règles contractuelles de\nnationalité et d’origine ont été appliquées, y compris les règles relatives aux dérogations\nqui doivent être accordées par la Commission."
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 15,
+      "page_end": 15,
+      "content": "Version Août 2020\nLes dépenses sont conformes aux exigences de la législation\nfiscale et sociale applicable\nPour les postes de dépenses concernés, le coordinateur respecte les exigences de la\nlégislation fiscale et sociale (concernant par exemple la part des employeurs à l’impôt,\nles cotisations de retraite et les cotisations de sécurité sociale).\nSoutien financier à des tiers (subventions en cascade)\nLe soutien financier à des tiers est prévu par les conditions contractuelles et son montant\nn’excède pas les limites contractuelles.\nLes dépenses engagées par les tiers répondent aux conditions d’éligibilité pertinentes. En\nparticulier, elles ont été engagées par le tiers et concernent le tiers, elles ont été\nencourues pendant la période d’éligibilité contractuelle, elles sont nécessaires à la mise\nen œuvre des activités contractuelles et sont identifiables et vérifiables (voir la définition\nau point 2.6)."
+    },
+    {
+      "title": "2.10 Autres conditions d’éligibilité",
+      "level": 2,
+      "page_start": 15,
+      "page_end": 16,
+      "content": "Les droits, impôts et taxes (par exemple la TVA) indiqués dans le rapport financier ne\npeuvent pas être récupérés par l’entité, sauf dispositions contraires des conditions\ncontractuelles (système de coûts acceptés). Dans ce dernier cas, ces dépenses sont\ndéclarées séparément et relèvent des dépenses directes éligibles.\nDes taux de change corrects sont utilisés, le cas échéant.\nLa réserve pour imprévus a été créée conformément aux conditions contractuelles et son\nutilisation est autorisée par l’administration contractante.\nLes coûts indirects n’excèdent pas le pourcentage maximal contractuel des coûts directs\néligibles et ne comprennent pas de dépenses inéligibles ni de dépenses déjà déclarées\ncomme directes.\nLes contributions en nature ne sont pas incluses dans le rapport financier, sauf\ndisposition contraire des conditions contractuelles.\nLes dépenses spécifiquement considérées comme inéligibles par les conditions\ncontractuelles ne sont pas incluses dans le rapport financier.\nLes dépenses déclarées dans le cadre des options de coûts simplifiés respectent les\nexigences contractuelles.\nLes recettes générées par le coordinateur dans le cadre de l’exécution du contrat sont\ndéclarées dans le rapport financier et sont déduites des dépenses déclarées, sauf\ndisposition contraire des conditions contractuelles."
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 16,
+      "page_end": 17,
+      "content": "Version Août 2020\n<Annexe 3 : Modèle de>Rapport de vérification des dépenses\n<À imprimer sur le papier à en-tête de l’auditeur>\nRapport de vérification des dépenses dans le cadre d’un contrat de\nsubvention applicable aux actions extérieures de l’Union européenne\n<Intitulé et numéro du contrat de subvention>\nModèle à compléter comme suit par le vérificateur des dépenses:\nInsérer les informations demandées entre les <…>\nChoisir, le cas échéant, le texte optionnel surligné en gris entre [...], ou le supprimer\nSupprimer toutes les instructions en jaune et la présente zone de texte"
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 17,
+      "page_end": 17,
+      "content": "Version Août 2020"
+    },
+    {
+      "title": "1.1. Brève description de l’action soumise à vérification",
+      "level": 2,
+      "page_start": 17,
+      "page_end": 17,
+      "content": "Numéro et intitulé du contrat:\nType de contrat\ncontrat de subvention\nRapport(s) financier(s) soumis à\nvérification\n<JJ/MM/AAAA-JJ/MM/AAAA>\n<JJ/MM/AAAA-JJ/MM/AAAA>\n<JJ/MM/AAAA-JJ/MM/AAAA>\nCoordinateur et autres\nbénéficiaires et entités affiliées\n<Indiquer le nom du coordinateur et des autres bénéficiaires et entités\naffiliées et fournir les informations essentielles sur leur forme juridique,\nleur nationalité, leur taille, leur(s) domaine(s) d’activité\nprincipal/principaux et les autres éléments jugés pertinents – 200 mots\nmaximum>\nLieu(x) où le contrat est mis en\nœuvre\nPériode d’exécution du contrat\nStade de la mise en œuvre du\ncontrat\n<indiquer en cours ou terminé>"
+    },
+    {
+      "title": "Objectifs généraux et spécifiques",
+      "level": 2,
+      "page_start": 17,
+      "page_end": 17,
+      "content": "du contrat"
+    },
+    {
+      "title": "Description synthétique des",
+      "level": 2,
+      "page_start": 17,
+      "page_end": 17,
+      "content": "activités, des résultats et du\ngroupe cible\n<300 mots maximum>"
+    },
+    {
+      "title": "1.2. Informations financières de base sur le contrat (au moment de la",
+      "level": 2,
+      "page_start": 17,
+      "page_end": 18,
+      "content": "vérification)\nDépenses\nPostes budgétaires\nDépenses prévues\n(montant)\nDépenses déclarées\n(montant)\nPoste budgétaire \"…\"\nTotal"
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 18,
+      "page_end": 18,
+      "content": "Version Août 2020\nContributions\nOrigine de la contribution\nContribution prévue\n(montant)\nContribution effective\n(montant)\nCoordinateur\nAutres bénéficiaires et entités\naffiliées\nAutre donateur 1\nTotal\nRecettes\nTypes de recette\nRecettes prévues\n(montant)\nRecettes effectives\n(montant)\nType \"…\"\nType \"…\"\nTotal"
+    },
+    {
+      "title": "1.3. Rapports financiers vérifiés",
+      "level": 2,
+      "page_start": 18,
+      "page_end": 19,
+      "content": "Voir l’annexe 3.1."
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 19,
+      "page_end": 19,
+      "content": "Version Août 2020"
+    },
+    {
+      "title": "2.1. Résultat de l’analyse des risques",
+      "level": 2,
+      "page_start": 19,
+      "page_end": 19,
+      "content": "À partir de l’analyse des risques effectuée conformément aux termes de référence, indiquez\nsuccinctement les risques identifiés susceptibles d’avoir une incidence sur le rapport vérifié, sur\nl’action, le contexte dans lequel celle-ci est mise en œuvre, les bénéficiaires et le groupe cible.\n<Par ex. action mise en œuvre via des procédures complexes de passation de marchés, soutien\nfinancier à des tiers (subventions en cascade) ou fonds renouvelables, transactions effectuées\nen plusieurs devises, complexité technique, indice de perception de la corruption élevé, cas\nd’interférence politique, prédominance des paiements en espèces, nombre de parties\nconcernées, partenaires manquant de capacités administratives, faiblesses notoires des\nsystèmes de contrôle interne, manque de participation ou de coopération du groupe cible,\nantécédents de fraude. (300 mots maximum)>\nVeuillez également indiquer les éventuels facteurs atténuants.\n<Par ex. travaux d’audit ou de vérification antérieurs, preuves d’un suivi étroit par\nl’administration contractante, bons résultats obtenus par le partenaire de mise en œuvre dans\nle passé, etc. (150 mots maximum)>"
+    },
+    {
+      "title": "2.2 Conséquences sur l’échantillonnage",
+      "level": 2,
+      "page_start": 19,
+      "page_end": 19,
+      "content": "Indiquez comment les facteurs de risque identifiés sont reflétés dans la structure et la taille de\nl’échantillon.\n<À partir des facteurs de risque identifiés, expliquez comment l’échantillon a été choisi (par\nexemple par échantillonnage statistique/libre, par stratification, etc.), à quel type de\ntransactions la priorité a été accordée (par exemple aux transactions d’un montant supérieur à\nxx EUR, aux dépenses déclarées par le co-bénéficiaire XY, aux dépenses de personnel, aux\npaiements aux bénéficiaires de subventions en cascade, etc.), quel est le ratio de couverture en\nmontant et en nombre de transactions.(200 mots maximum)>"
+    },
+    {
+      "title": "3. Population des transactions et échantillon",
+      "level": 1,
+      "page_start": 19,
+      "page_end": 20,
+      "content": "Eléments clés/vue d’ensemble de l’échantillonnage\nLa taille de l’échantillon a été déterminée sur la base d’un seuil de signification de 2 % du\nmontant total des dépenses déclarées, avec un niveau de confiance de 95 % et en tenant compte\nde l’analyse des risques présentée ci-dessus."
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 20,
+      "page_end": 20,
+      "content": "Version Août 2020\nRapport/facture: <indiquez le numéro du rapport/de la facture et les dates de clôture des comptes>\nPopulation\nÉchantillon vérifié\nNombre de transactions\nValeur des transactions en EUR\n[Remplir un tableau par rapport financier/facture vérifié(e)]\nUne liste complète des transactions comprises dans la population doit être jointe à l’annexe 3.3."
+    },
+    {
+      "title": "4. Tests de validation",
+      "level": 1,
+      "page_start": 20,
+      "page_end": 20,
+      "content": "Brève description de la procédure des tests de validation\nConformité aux termes de référence et à la norme internationale de services connexes, the\nInternational Standard on Related Services (\"ISRS\") 4400.\n<Confirmez que les procédures de test définies à l’annexe 2 des termes de référence ont été\npleinement appliquées ou indiquez toute limitation de leur champ d’application. Confirmez\négalement que les tests ont été effectués conformément à la norme internationale de services\nconnexes (\"ISRS\") 4400, missions de procédures convenues relatives aux informations\nfinancières\n(Engagements\nperform\nAgreed-upon\nProcedures\nregarding\nFinancial\nInformation»).\nInformations essentielles sur la procédure de test.\n<Par ex. indiquez si les travaux de vérification ont eu lieu dans les locaux du partenaire chargé\nde la mise en œuvre, si des représentants qualifiés de l’entité déclarante étaient présents, s’ils se\nsont montrés coopératifs, si les pièces justificatives étaient disponibles dans leur intégralité, si\ndes documents supplémentaires ont dû être reçus après la mission sur le terrain, si des preuves de\nla transmission du matériel sont disponibles, si des contrôles physiques ont été effectués, s’il y a\neu des limitations du champ d’application, etc. (300 mots maximum)>"
+    },
+    {
+      "title": "5.1. Résumé des erreurs détectées",
+      "level": 2,
+      "page_start": 20,
+      "page_end": 20,
+      "content": "<Description des principaux résultats des tests effectués sur les transactions (par exemple type\nd’erreurs détectées, type de transactions, étendue géographique, secteur, partenaires chargés de\nla mise en œuvre, etc.). (200 mots maximum)>"
+    },
+    {
+      "title": "5.2 Équipe d’audit",
+      "level": 2,
+      "page_start": 20,
+      "page_end": 21,
+      "content": "<Énumérez les noms et catégories des experts employés pour ce rapport.>\n<Nom et signature du Vérificateur>\n[pour les rapports finaux <Date de signature> qui est la date de signature du rapport final]"
+    },
+    {
+      "title": "Termes de référence pour une vérification des dépenses",
+      "level": 2,
+      "page_start": 21,
+      "page_end": 21,
+      "content": "Version Août 2020"
+    },
+    {
+      "title": "Annexe 3.3: Tableau des transactions - fourni sous forme de fichier",
+      "level": 2,
+      "page_start": 21,
+      "page_end": 21,
+      "content": "Excel"
+    }
+  ],
+  "total_sections": 77
+}

@@ -1,0 +1,31 @@
+.filters-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  padding: 16px 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.filter-clear {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px; font-weight: 600;
+  padding: 8px 16px; border-radius: 8px;
+  cursor: pointer; transition: all 0.2s;
+  font-family: 'Inter', sans-serif;
+  margin-left: auto;
+}
+
+.filter-clear:hover {
+  border-color: var(--red);
+  color: var(--red);
+  background: rgba(239,68,68,0.06);
+}
+
+@media (max-width: 640px) {
+  .filters-bar { gap: 8px; }
+  .filter-select { min-width: 100%; }
+  .filter-clear { margin-left: 0; width: 100%; text-align: center; }
+}

@@ -1,0 +1,149 @@
+{
+  "source_file": "TDR-agence-communication EBSOMED.json",
+  "chunk_count": 14,
+  "total_chars": 8871,
+  "overlap_chars": 2952,
+  "avg_overlap_pct": 33.27696990192763,
+  "chunks": [
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0000",
+      "text": "[Préambule]\nTermes de référence\nConsultation relative au choix d’une Agence de Communication\nAPPUI A LA CONCEPTION ET A LA MISE EN ŒUVRE DE LA VISIBILITE DU PROJET EBSO\nMed\n\n1. BUSINESSMED\nL’Union Méditerranéenne des Confédérations d’Entreprises (BUSINESSMED) est le\nprincipal représentant régional du secteur privé reflétant les intérêts de 22 Confédérations\nd’Entreprises issues de la rive Nord/ Sud de la Méditerranée. Depuis sa création en 2002, BUSINESSMED est devenue une plateforme privilégiée de\ncoopération multilatérale au profit des Confédérations Membres et des entreprises\naffiliées, vecteur de la promotion de l’investissement direct étranger à l’international, levier pour\nla promotion du dialogue et de l’intégration socio-économique inter-méditerranéenne.",
+      "overlap_text": "",
+      "length": 772,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0001",
+      "text": "Le projet EBSO Med\nEBSO Med est un projet de 4 ans cofinancé par la commission européenne mené par l’Union\nMéditerranéenne des Confédérations d’Entreprises (BUSINESSMED) et implémenté par le\nconsortium MEDALLIANCE constitué de 5 partenaires : Eurochambres (Association des\nChambres de Commerce Européennes); ASCAME (Association des Chambres de Commerce de\nMéditerranée) ; ANIMA Investment Network ; CAWTAR (Centre de la Femme Arabe pour la\nFormation et la Recherche); GACIC (Chambre de Commerce Germano-Arabe). EBSO Med vise à stimuler l'écosystème d'affaires Méditerranéen en promouvant un\ndéveloppement économique inclusif et la création d'emploi via le renforcement des\norganisations du secteur privé dans les pays du voisinage Sud de la Méditerranée.",
+      "overlap_text": "Depuis sa création en 2002, BUSINESSMED est devenue une plateforme privilégiée de\ncoopération multilatérale au profit des Confédérations Membres et des entreprises\naffiliées, vecteur de la promotion de l’investissement direct étranger à l’international, levier pour\nla promotion du dialogue et de l’intégration socio-économique inter-méditerranéenne.",
+      "length": 754,
+      "overlap_length": 350,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0002",
+      "text": "Plus spécifiquement, EBSO Med permettra d'améliorer la capacité de gestion des organisations\nde soutien aux entreprises (OSE) dans la zone Euro-méditerranéenne grâce à l'amélioration\ndes services offerts aux entreprises affiliées et l’établissement de normes de qualité. L'action\nsoutiendra les acteurs du secteur privé de la Méditerranée dans le développement des liens\nd'affaires en vue d’une plus étroite collaboration entre les Pays de la Rive Sud de la Méditerranée\net leurs homologues en Europe, en les supportant dans le financement de leurs projets en\nentrepreneuriat et les orientant dans la prospection de fonds des institutions de financement et\nde développement.",
+      "overlap_text": "EBSO Med vise à stimuler l'écosystème d'affaires Méditerranéen en promouvant un\ndéveloppement économique inclusif et la création d'emploi via le renforcement des\norganisations du secteur privé dans les pays du voisinage Sud de la Méditerranée.",
+      "length": 674,
+      "overlap_length": 243,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0003",
+      "text": "Au niveau entrepreneurial, EBSO Med stimulera le commerce et les\ninvestissements en promouvant l'internationalisation des PME. EBSO Med consentira ainsi de\nconsolider l’intégration régionale économique et de stimuler la communauté d’affaires par la\ncréation d'un hub durable pour l'élaboration de partenariats fructueux dans des secteurs clés\nd'intérêt commun dans la région Euromed.",
+      "overlap_text": "",
+      "length": 383,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 3
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0004",
+      "text": "Le projet a pour ambition d’obtenir des résultats concrets à plusieurs niveaux :\n Amélioration des services, de la performance et de la compétitivité des organisations\nintermédiaires de la région Euromed via des missions d’assistance technique, le\nrenforcement de capacités et la création d’un label de qualité pour les services businessoriented ciblant en particulier les femmes leader et les jeunes entrepreneurs ;\n Etablissement d’un réseau dynamique supporté par la plateforme Business Country\nDesk, les événements régionaux, la signature de nouveaux protocoles d'entente entre les\nOSE du Sud et l’UE, les mentorats ainsi que les activités de formation ;\n Développement d’une stratégie régionale et des plans d'action par le biais de la\ncoopération inter-régionale et l'identification de clust",
+      "overlap_text": "Au niveau entrepreneurial, EBSO Med stimulera le commerce et les\ninvestissements en promouvant l'internationalisation des PME. EBSO Med consentira ainsi de\nconsolider l’intégration régionale économique et de stimuler la communauté d’affaires par la\ncréation d'un hub durable pour l'élaboration de partenariats fructueux dans des secteurs clés\nd'intérêt commun dans la région Euromed.",
+      "length": 800,
+      "overlap_length": 383,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0005",
+      "text": "ers sectoriels et les chaînes de\nvaleur ;\n Renforcement du Partenariat Institutionnel entre l’UE et les Pays du Voisinage Sud de la\nMéditerranée à travers l’organisation de fora, roadshows et rencontres de haut niveau à\nl’échelle régionale ou sous régional, B2B et C2C ;\n Amélioration de l’image des Pays Sud de la Méditerranée grâce à l’implication des\nmédias et la promotion de best practices dans la région Euromed ;\n Augmentation des flux commerciaux et d'investissements entre les Pays de la Rive\nNord/Sud de la Méditerranée ;\n Coordination étroite et visibilité internationale afin de maintenir la viabilité des projets\nfinancés par l'UE dans la région.",
+      "overlap_text": "Desk, les événements régionaux, la signature de nouveaux protocoles d'entente entre les\nOSE du Sud et l’UE, les mentorats ainsi que les activités de formation ;\n Développement d’une stratégie régionale et des plans d'action par le biais de la\ncoopération inter-régionale et l'identification de clust",
+      "length": 663,
+      "overlap_length": 300,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0006",
+      "text": "Objet de la mission du soumissionnaire\nIl s’agit dans le cadre de cette prestation de choisir une agence de communication qui sera\nchargée de l’expertise nécessaire à BUSINESSMED pour assurer la visibilité du projet EBSO\nMed à travers :\n La conception de la charte graphique du projet ainsi que tous les supports de\ncommunication transversaux et spécifiques nécessaires.",
+      "overlap_text": "Nord/Sud de la Méditerranée ;\n Coordination étroite et visibilité internationale afin de maintenir la viabilité des projets\nfinancés par l'UE dans la région.",
+      "length": 371,
+      "overlap_length": 158,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0007",
+      "text": "Taches et Mission à accomplir\nEn étroite collaboration avec l’équipe de BUSINESSMED, le prestataire devra travailler sur 3\ndirections distinctes pour la piste du logo et sera chargé par la suite d’accomplir les tâches\nsuivantes :\n Concevoir et finaliser une charte graphique pour le projet ;\n Concevoir l’iconographie ;\n Concevoir un modèle de Roll-up institutionnel ;\n Concevoir un Template de newsletter ;\nAprès la phase de conception, l’agence de communication devra désigner un responsable qui\nsera le vis-à-vis et le facilitateur pour BUSINESSMED dans la réalisation des travaux\nd’impression et de reproduction auprès des différents prestataires de services sélectionnés.",
+      "overlap_text": "Objet de la mission du soumissionnaire\nIl s’agit dans le cadre de cette prestation de choisir une agence de communication qui sera\nchargée de l’expertise nécessaire à BUSINESSMED pour assurer la visibilité du projet EBSO\nMed à travers :\n La conception de la charte graphique du projet ainsi que tous les supports de\ncommunication transversaux et spécifiques nécessaires.",
+      "length": 680,
+      "overlap_length": 371,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0008",
+      "text": "Les livrables\nL’agence doit transmettre à l’organisation les différents produits finaux (outils et supports de\ncommunication transversaux et spécifiques conçus…) sous plusieurs formats (PSD, TIFF,\nJEPEG, PDF, AI Vectorisé…). Livrables\nDate de Livraison\nCharte Graphique\n26/03/2018 : 1ère proposition de logo\n26/03/ au 29/03 : debrief et modifications\n30/03/2018: livraison dulogo final\n15/04/2018 : livraison du reste de la charte\n\n5. Durée de la mission\nLa mission de l’agence de Communication va s’étendre de la date de signature du contrat jusqu’à\nla fin de la livraison finale de la charte complète. Qualifications de l’Agence de Communication\nL’agence de communication devra être une Agence-Conseil en communication.",
+      "overlap_text": "Après la phase de conception, l’agence de communication devra désigner un responsable qui\nsera le vis-à-vis et le facilitateur pour BUSINESSMED dans la réalisation des travaux\nd’impression et de reproduction auprès des différents prestataires de services sélectionnés.",
+      "length": 721,
+      "overlap_length": 268,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0009",
+      "text": "Elle devra\njustifier d’au moins 3 (trois) références dans les prestations similaires au cours au moins des cinq\ndernières années. Elle devra également avoir une expérience confirmée en matière de :\n Création et conception des logos ;\n Conception et production d’outils de communication ;\n Prestations similaires, notamment avec des projets financés ou menés par l’Union\nEuropéenne. Ce critère sera un atout. Méthodologie de choix de l’Agence\nSeules les offres ayant obtenu un minimum de 70 points, sur le plan technique, seront retenues\npour l’évaluation financière.",
+      "overlap_text": "Durée de la mission\nLa mission de l’agence de Communication va s’étendre de la date de signature du contrat jusqu’à\nla fin de la livraison finale de la charte complète. Qualifications de l’Agence de Communication\nL’agence de communication devra être une Agence-Conseil en communication.",
+      "length": 569,
+      "overlap_length": 286,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0010",
+      "text": "Critères\nPondération\nPoints\n\nOffre technique\n60%\n100points\nCritère 1\n– Expertise du soumissionnaire\nCritère 2\n– Démarche méthodologique\nCritère 3\n– L’équipe dédiée\nCritère 4\n– Des\nprestations\nsimilaires,\nnotamment\navec\ndes\nprojets\nfinancés ou menés par l’Union\nEuropéenne\nCritère 5\n– Respect des délais\n\nOffre financière\n40 %\nChaque soumissionnaire devra préciser le prix unitaire (en hors taxes et en TTC) de ses\nprestations. Soumission des offres\nLes offres doivent être transmises à BUSINESSMED par écrit au plus tard le 17/03/2018 le\ncachet du bureau d’ordre de l’organisation faisant foi.",
+      "overlap_text": "Ce critère sera un atout. Méthodologie de choix de l’Agence\nSeules les offres ayant obtenu un minimum de 70 points, sur le plan technique, seront retenues\npour l’évaluation financière.",
+      "length": 593,
+      "overlap_length": 184,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0011",
+      "text": "Les agences intéressées doivent fournir toutes les informations requises indiquant qu’elles sont\nqualifiées pour exécuter la mission (références concernant l’exécution de missions similaires,\ncurriculum vitae du personnel-clé, portfolio de création, etc.). Tunisie\nvia\nles\nemail\nsuivantes :\n\n9. Modalité de paiement et pénalité de retard\nLors de la signature du compromis\n30%\nLors de la livraison\n70%\nSi les délais de livraison ne sont pas respectés, une pénalité de retard sera appliquée sur le\nmontant du solde global :\nà hauteur de 10% pour un retard ne dépassant pas les 7 jours\nà hauteur de 20% pour un retard au-delà d’une semaine\n\n10. Validité des offres\nLes agences soumissionnaires seront liées par leurs offres pendant la durée du contrat\n\n11.",
+      "overlap_text": "Soumission des offres\nLes offres doivent être transmises à BUSINESSMED par écrit au plus tard le 17/03/2018 le\ncachet du bureau d’ordre de l’organisation faisant foi.",
+      "length": 753,
+      "overlap_length": 166,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0012",
+      "text": "Propriété intellectuelle\nTout support de communication et de visibilité développé dans le cadre de cette consultation\npourra être utilisé, reproduit ou modifié par la Commission Européenne. En aucun cas le créateur\npourra détenir le droit d’auteur. Obligation de confidentialité\nL’agence s’engage à ne pas divulguer, directement ou indirectement, en partie ou en totalité, les\ninformations confidentielles, à tenir confidentiel tout renseignement ou tout document obtenu et à\nne pas faire de communication à des tiers sur les missions qui lui sont confiées sans accord et\nautorisation préalable, expresse et écrite de l’organisation. Régime juridique et litiges\nUne relation contractuelle liera l’organisation et l’agence, le droit applicable sera le droit tunisien.",
+      "overlap_text": "Validité des offres\nLes agences soumissionnaires seront liées par leurs offres pendant la durée du contrat\n\n11.",
+      "length": 766,
+      "overlap_length": 111,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TDR-agence-communication EBSOMED_chunk_0013",
+      "text": "En cas de litige éventuel, il sera résolu à l’amiable. Faute d’accord et d’entente entre les parties,\nle litige fera l’objet de recours devant le tribunal compétent à Tunis. En cas de force majeure, aucune partie ne sera tenue de dédommager l’autre pour les\nobligations non remplies le cas échéant. Tunis le, ………………. Lu et approuvé\nNom& prénom et Signature\n…………….…………………….",
+      "overlap_text": "Régime juridique et litiges\nUne relation contractuelle liera l’organisation et l’agence, le droit applicable sera le droit tunisien.",
+      "length": 372,
+      "overlap_length": 132,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 13
+    }
+  ]
+}

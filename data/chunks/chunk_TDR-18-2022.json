@@ -1,0 +1,239 @@
+{
+  "source_file": "TDR-18-2022.json",
+  "chunk_count": 23,
+  "total_chars": 16175,
+  "overlap_chars": 4735,
+  "avg_overlap_pct": 29.273570324574962,
+  "chunks": [
+    {
+      "id": "TDR-18-2022_chunk_0000",
+      "text": "REPUBLIQUE TUNISIENNE\nMinistére de I’Enseignement Supérieur |\nEt de la Recherche Scientifique\nUniversité de Sfax |\nsd PAQ -DGSU m |\noa! RAIED cis Université de Sfax\nfa4 OCT 202,\n\nTERMES DE REFERENCE\nPour la Sélection d’un consultant pour assister l'Université\nde Sfax a la migration au Statut EPST\nLie GONDEKEC scusssinessxsiannavissdnenoresanesnenensanerennsennvxcenssxaxenriasusenanenencnsesvnenseveneocl\n\n2. ODIGCUIS Ge la TUS OM eacisesscdssvnvevecnsnsvernsssacenndsssadssicinannnsannnnenenanneancrneanacl™\nMe | ae:\n\n11. Négociation du Contrat..........ccccccccscccsscscsescsesestssecscssessessesesessscsvscsesesesscecavaee\nTZ COMMIS GE EE scscassvcscsacssasnncsicesectannnnenccnensnvarrxnemnneenennncvecenrnentensnenvaueacell\nTS.",
+      "overlap_text": "",
+      "length": 734,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDR-18-2022_chunk_0001",
+      "text": "GOR NGG NIG sas cxxveesvecsecsaceenascacsaneecasccaseeravsarancinearicadacnnnaeanneanennancanennnal\n155) 8 site. } ay |\nDans le cadre du Projet de Modernisation de |l’Enseignement Supérieur en soutien a\n’Employabilité « PromESsE », le Ministére de l’Enseignement Supérieur et de la Recherche\nScientifique (MESRS) a lancé un Fonds d’Innovation pour le Développement de la Gestion\nStratégique des Universités (PAQ-DGSU), financé en partie par l’accord de prét n° 8590-TN de la Banque Internationale pour la Reconstruction et le Développement (BIRD), avec l’objectif de faciliter et d’accélérer la migration des universités publiques vers davantage d’autonomie\ninstitutionnelle, de redevabilité et de performance.",
+      "overlap_text": "ODIGCUIS Ge la TUS OM eacisesscdssvnvevecnsnsvernsssacenndsssadssicinannnsannnnenenanneancrneanacl™\nMe | ae:\n\n11. Négociation du Contrat..........ccccccccscccsscscsescsesestssecscssessessesesessscsvscsesesesscecavaee\nTZ COMMIS GE EE scscassvcscsacssasnncsicesectannnnenccnensnvarrxnemnneenennncvecenrnentensnenvaueacell\nTS.",
+      "length": 710,
+      "overlap_length": 323,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDR-18-2022_chunk_0002",
+      "text": "L’Université de Sfax envisage de bien cadrer sa stratégie de migration vers le nouveau régime\njuridique « EPST» applicable a partir du 01 janvier 2023, comme stipulé par le décret\n213/2022 du 04 Mars 2022. Dans le cadre de ce projet PAQ-DGSU, l'Université de Sfax invite les bureaux d’expertise\ncomptable et les organismes concernés a manifester leur intérét pour assurer les services\ndécrits dans les présents termes de références. Le lieu et la date de réception de candidature\nsont indiqués dans |’avis de manifestation d’intérét AMI-18-2022.",
+      "overlap_text": "Stratégique des Universités (PAQ-DGSU), financé en partie par l’accord de prét n° 8590-TN de la Banque Internationale pour la Reconstruction et le Développement (BIRD), avec l’objectif de faciliter et d’accélérer la migration des universités publiques vers davantage d’autonomie\ninstitutionnelle, de redevabilité et de performance.",
+      "length": 545,
+      "overlap_length": 331,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TDR-18-2022_chunk_0003",
+      "text": "L’objectif de cette mission est de réaliser et d’assister |’Université de Sfax dans sa démarche de mise en ceuvre des procédures et actions nécessaires pour la migration vers le nouveau\nrégime juridique « EPST » applicable a partir du 01 janvier 2023, comme stipulé par le décret\nn°213/2022 du 04 Mars 2022. Taches rattachées aux obligations comptables et fiscales\n> Assurer |’Inventaire des différents articles gérés par l’Université selon les régles\ncomptables et conformément aux besoins de I’élaboration du bilan d’ouverture ;\n» Assurer la valorisation des immobilisations corporelles et incorporelles :\ne Nombre d’articles : 2650 ;\ne Des terrains et des constructions : Annexe 1;\ne Des immobilisations incorporelles : Annexe 2.",
+      "overlap_text": "Dans le cadre de ce projet PAQ-DGSU, l'Université de Sfax invite les bureaux d’expertise\ncomptable et les organismes concernés a manifester leur intérét pour assurer les services\ndécrits dans les présents termes de références. Le lieu et la date de réception de candidature\nsont indiqués dans |’avis de manifestation d’intérét AMI-18-2022.",
+      "length": 732,
+      "overlap_length": 339,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TDR-18-2022_chunk_0004",
+      "text": ">» Assurer toutes les opérations de la tenue comptable pour l’année budgétaire 2023 ; |\n>» Assister l’Université dans toutes les opérations et les obligations réglementaires de la\ntenue comptable pour les années budgétaires 2024 et 2025, notamment :\ne Assister et superviser les imputations comptables, la saisie des écritures |\ncomptables et vérifier leur conformité avec les piéces justificatives, les factures\nd’achats fournisseurs, les factures d’achats par la caisse et les factures de vente... etc. ;\ne Assister et superviser les enregistrements comptables des réglements para.",
+      "overlap_text": "",
+      "length": 583,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 4
+    },
+    {
+      "id": "TDR-18-2022_chunk_0005",
+      "text": "banque, la caisse et le CCP ; fs oN\n2/9 Tearen:snause : Renforcement des Activités d'Innovation, d'Entrepreneuriat et de Développement des SMQ de I'Université de St a\ne Réaliser des contréles inopinés de la caisse et confronter les soldes d’inventaire |\n; avec les soldes quotidiens sur le journal de caisse ; |\ne Suivre les comptes courants en banque et postale, contrdler le rapprochement |\nmensuel entre les relevés bancaires avec la comptabilité ; |\ne Assister a la justification périodique des comptes et le rapprochement avec les situations extra-comptables détenues ; |\ne Assister et superviser le bon déroulement des inventaires physiques notamment\ninventaires physiques des stocks et de la caisse ;\ne Assister a la préparation des états financiers et de leurs annexes et leur envoie a\nl’'adm inistration concernée dans les délais reglementaires et sans tomber dans les pénalités ;\ne Assister et superviser l’édition des journaux, grand livre et balances ;\ne Assister et superviser la tenue du journal général et du livre d’inventaire.",
+      "overlap_text": "",
+      "length": 1043,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 5
+    },
+    {
+      "id": "TDR-18-2022_chunk_0006",
+      "text": "» Assister l'Université dans toutes les obligations reglementaires de la tenue fiscale de activité commerciale de |’Université de Sfax pour toute la durée de la mission,\nnotamment :\ne S’assurer du respect de la législation fiscale en vigueur en termes de lois et de délais ;\ne Contréler les déclarations fiscales sur le chiffre d’affaires, retenues a la source, TFP,\nFOPROLOS... ;\ne Contrdler les déclarations fiscales d’acompte provisionnel ;\ne Contrdler les déclarations fiscales d’employeur ;\ne Contréler la déclaration fiscale des résultats de fin d’exercice ;\ne Le cabinet est responsable de toute faute de déclaration ou tout retard accusé\ne L’expert-comptable doit rédiger un rapport mensuel de la mission indiquant les différentes anomalies signalées et les améliorations proposées.",
+      "overlap_text": "",
+      "length": 790,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 6
+    },
+    {
+      "id": "TDR-18-2022_chunk_0007",
+      "text": "Ce rapport doit étre\nsoumis a l’Université de Sfax sous plis fermé et contenant la mention « A ne pas ouvrir, Confidentiel » ;\nB. Elaboration des Termes de références (TDR)\n>» Préparer des TDR pour les missions suivantes :\ne Acquisition d’un logiciel de gestion comptable adapté aux besoins ;\ne Elaboration d’un manuel de procédures comptables ;\ne Elaboration d’un manuel comptable. Formations eae es |\n>» Assurer des formations au personnel de |’Université portant sur les themes suivants:\ne L’élaboration d’un bilan d’ouverture, début d’exercice (4HJ) ;\ne Latenue comptable (7 HJ) ; ALON\ne Les travaux de cléture de fin d’exercice (3HJ) ; Gn NEN\ne L’écriture dédiée aux subventions et aux projets PRF (2HJ) ; sd a is,\ne L’audit interne et contréle de gestion (5HJ).",
+      "overlap_text": "",
+      "length": 767,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 7
+    },
+    {
+      "id": "TDR-18-2022_chunk_0008",
+      "text": "NONI\nLe candidat travaillera en lien étroit avec les services compétents de I’Université de Sfax. > Inventaire réalisé ;\n» Terrains, constructions, immobilisations corporelles et incorporelles valorisés ; |\n» Comptabilité tenue et personnel chargé assisté pour la tenue de la comptabilité ; |\n>» Termes De Références pour les consultations d’acquisition d’un logiciel de gestion\ncomptable, d’élaboration du manuel de procédures et du manuel comptables |\npréparés ; |\n» Personnel de |’Université qualifié et formé pour la tenue de la comptabilité de\nl'Université, les travaux de cléture de fin d’exercice, I’écriture dédiée aux subventions |\net aux projets PRF et |’audit interne et le contrdéle de gestion.",
+      "overlap_text": "Formations eae es |\n>» Assurer des formations au personnel de |’Université portant sur les themes suivants:\ne L’élaboration d’un bilan d’ouverture, début d’exercice (4HJ) ;\ne Latenue comptable (7 HJ) ; ALON\ne Les travaux de cléture de fin d’exercice (3HJ) ; Gn NEN\ne L’écriture dédiée aux subventions et aux projets PRF (2HJ) ; sd a is,\ne L’audit interne et contréle de gestion (5HJ).",
+      "length": 706,
+      "overlap_length": 384,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDR-18-2022_chunk_0009",
+      "text": ">» Linventaire ;\n> Leplan comptable ;\n» Tous les documents produits lors de la réalisation de la mission en format brut (Word,\nExcel...etc.) ;\n» Les obligations comptables et fiscales assurées ;\n>» Les termes de référence des consultations pour l’acquisition du logiciel de gestion\ncomptable, I’élaboration du manuel de procédures et du manuel comptables ;\n» Le plan, les supports et les attestations des formations pour I’élaboration du bilan de début d’exercice, la tenue comptable, les travaux de cléture de fin d’exercice, |’écriture\ndédiée aux subventions et aux projets PRF et l’audit interne et contréle de gestion. Les livrables doivent étre fournis selon la forme et le format jugés satisfaisants par le comité technique du projet PAQ-DGSU-RAIED.",
+      "overlap_text": "Références pour les consultations d’acquisition d’un logiciel de gestion\ncomptable, d’élaboration du manuel de procédures et du manuel comptables |\npréparés ; |\n» Personnel de |’Université qualifié et formé pour la tenue de la comptabilité de\nl'Université, les travaux de cléture de fin d’exercice, I’écriture dédiée aux subventions |\net aux projets PRF et |’audit interne et le contrdéle de gestion.",
+      "length": 755,
+      "overlap_length": 400,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDR-18-2022_chunk_0010",
+      "text": "Une fois validés, tous les documents seront\nremis a l’Université de Sfax version papier, en trois (3) exemplaires, avec un envoi en paralléle par courrier électronique (sous format Word et PDF). L’envoi du rapport final de la mission a Université de Sfax devra étre effectué, dans les 15 jours qui suivent la fin de la mission. Lieu de travail : les locaux de |’Université de Sfax. Durée du contrat : la mission s’étalera sur 3 années. Date de démarrage de la mission : elle sera fixée par |’Université de Sfax lors de la négociation du contrat. |\nPeuvent participer a cette mission les bureaux d’expertise comptable et les organismes |\nconcernés qui : |\n> Ont un statut juridique et qui sont reconnus dans le domaine d’expertise comptable et |\nd’audit.",
+      "overlap_text": "Les livrables doivent étre fournis selon la forme et le format jugés satisfaisants par le comité technique du projet PAQ-DGSU-RAIED.",
+      "length": 753,
+      "overlap_length": 132,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TDR-18-2022_chunk_0011",
+      "text": "|\n, >» Ont au moins un expert chef de file et un collaborateur qui doivent répondre aux critéres [\nsuivants :\ne tre titulaire au moins du diploéme d’expertise comptable pour le chef de file et responsable de la gestion de la mission en collaboration avec les services compétents\nde l'université de Sfax.",
+      "overlap_text": "Date de démarrage de la mission : elle sera fixée par |’Université de Sfax lors de la négociation du contrat. |\nPeuvent participer a cette mission les bureaux d’expertise comptable et les organismes |\nconcernés qui : |\n> Ont un statut juridique et qui sont reconnus dans le domaine d’expertise comptable et |\nd’audit.",
+      "length": 303,
+      "overlap_length": 317,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TDR-18-2022_chunk_0012",
+      "text": "Le chef de file doit étre inscrit a |’ordre des experts comptables ;\ne tre titulaire au moins d’un dipléme de niveau équivalent a une licence ou une maitrise |\nen comptabilité pour le(s) collaborateur(s) ; |\ne Avoir des justificatifs prouvant les missions d’expertise et d’audit ; |\ne Avoir une expérience d’accompagnement dans la mise en ceuvre de la migration au statut EPST dans le secteur de l’enseignement supérieur et de la recherche\nscientifique est souhaité ;\ne Avoir des qualifications et des références solides dans des activités similaires a celles\nobjet de la présente mission.",
+      "overlap_text": "|\n, >» Ont au moins un expert chef de file et un collaborateur qui doivent répondre aux critéres [\nsuivants :\ne tre titulaire au moins du diploéme d’expertise comptable pour le chef de file et responsable de la gestion de la mission en collaboration avec les services compétents\nde l'université de Sfax.",
+      "length": 589,
+      "overlap_length": 303,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TDR-18-2022_chunk_0013",
+      "text": "> Une lettre de soumission dGment datée et signée, au nom du Président de |’Université de\nSfax ; y mentionner « pour assister l’Université de Sfax a la migration au statut EPST » ;\n> Les piéces justifiant l’expérience générale et les qualifications de l’expert (chef de file) en missions similaires ;\n> Les piéces justifiant l’expérience générale et les qualifications du ou des collaborateur(s)\n(proposé(s) par le consultant) ;\n» Toute autre référence récente et pertinente pour la mission ;\n» Les curriculums vitae (C.V) du chef de file et du ou des collaborateurs ;\n> Loffre technique (méthodologie de travail, techniques de conduite de la mission, étalement\ndes assistances (HJ) sur la période de la mission...) ;\n> Loffre financiére : Le nombre d’HJ nécessaires a la réalisation des taches feron t l’objet\nd’une offre technique et financiére proposée par le consultant qui sera négociée lors de la réunion de négociation technique et financiére ;\n> Déclaration de conflits d’intérét (le cas échéant).",
+      "overlap_text": "",
+      "length": 1005,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 13
+    },
+    {
+      "id": "TDR-18-2022_chunk_0014",
+      "text": "L’Université de Sfax s’engage a mettre a la disposition du consultant, toutes les données\nnécessaires a l’exécution de sa mission et de mettre a sa disposition les @quipements et les moyens matériels nécessaires durant l’exécution de la mission. Le consultant prend a sa charge les frais de transport : transport urbain et interurbain,\n’hébergement et tous les frais engendrés par le séjour des personnes impliquées\n(Alimentation, etc.). Il est tenu de mobiliser par ses soins les moyens logistiques primordiaux\npour sa propre utilisation. ASLO\nLe consultant est censé s’acquitter de sa mission avec la diligence voulue et selon les régles de\n, l'art. La responsabilité du consultant envers |’Université de Sfax est régie par les directives de la banque mondiale.",
+      "overlap_text": "",
+      "length": 763,
+      "overlap_length": 0,
+      "sentence_count": 5,
+      "has_overlap": false,
+      "order": 14
+    },
+    {
+      "id": "TDR-18-2022_chunk_0015",
+      "text": "MODE DE SELECTION\nPeuvent participer a cette consultation les bureaux d’expertise comptable et les organismes\nconcernés qualifiés pour la mission susmentionnée. La sélection du consultant (bureau\nd’expertise ou organismes concernés est effectuée conformément aux procédures définies\ndans les Directives de la banque mondiale (Passation des marchés dans le cadre du\nFinancement de Projets d’Investissement) version juillet 2016. Une commission de sélection (CS) établira un classement des consultants selon les critéres\nsuivants :\n\nCriteres de sélection Plafond Notation\nNotation\nee Aaltlontione Al conciitant lesnce chatdetia)\nExperience générale et carriere professionnelle 10 (1 point par année d’expérience avec un plafond\npertinente de |’expert chef de file de 10 points\n.",
+      "overlap_text": "ASLO\nLe consultant est censé s’acquitter de sa mission avec la diligence voulue et selon les régles de\n, l'art. La responsabilité du consultant envers |’Université de Sfax est régie par les directives de la banque mondiale.",
+      "length": 776,
+      "overlap_length": 223,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TDR-18-2022_chunk_0016",
+      "text": ": © §=©10 points pour (niveau Bac+8 ou équivalent\nNiveau de formation 10 Pr P ( , qu )\nle §=©8 points pour (niveau bac+ 5 ou equivalent)\nExpérience dans l’exécution des missions . 5 points par mission avec un plafond de 15\nd’accompagnement a la migration au statut 15 sits\nEPST e mi he eal : 3 poi ue formation réalisée dans\nExpérience dans la réalisation des formations 15 | BOIRES Our cha les domaines cités. Qualifications du (des) collaborateurs (s)*\nExpérience générale du collaborateur 1 | 1 point par année d’expérience avec un plafond de 10 points\ne 10 points pour (niveau Bac+8 ou équivalent)\nNiveau de formation 10 |¢ 8 points pour (niveau bact+ 5 ou équivalent)\nle 6 points pour (niveau bac+4 ou équivalent)\nExpérience dans |l’exécution des missions .",
+      "overlap_text": "Une commission de sélection (CS) établira un classement des consultants selon les critéres\nsuivants :\n\nCriteres de sélection Plafond Notation\nNotation\nee Aaltlontione Al conciitant lesnce chatdetia)\nExperience générale et carriere professionnelle 10 (1 point par année d’expérience avec un plafond\npertinente de |’expert chef de file de 10 points\n.",
+      "length": 762,
+      "overlap_length": 348,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "TDR-18-2022_chunk_0017",
+      "text": "5 points par mission avec un plafond de 10\nd’accompagnement a la migration au statut 10 state\nEPST\noT 2 ie et : © 5 points pour chaque formation réalisée dans\nExpérience dans la réalisation des formations 10 P P . “4\nles domaines cités. Offre technique | 10 | Ne\n* : au cas o le consultant participe avec plus qu’un collaborateur, la notation retenue sera celle de l’expert\nle moins qualifié. Le consultant doit présenter les références démontrant toutes les qualifications exigées par la mission ainsi que toutes les preuves correspondantes pour tous les experts proposés a la mission (chef de file et experts).",
+      "overlap_text": "Qualifications du (des) collaborateurs (s)*\nExpérience générale du collaborateur 1 | 1 point par année d’expérience avec un plafond de 10 points\ne 10 points pour (niveau Bac+8 ou équivalent)\nNiveau de formation 10 |¢ 8 points pour (niveau bact+ 5 ou équivalent)\nle 6 points pour (niveau bac+4 ou équivalent)\nExpérience dans |l’exécution des missions .",
+      "length": 612,
+      "overlap_length": 351,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "TDR-18-2022_chunk_0018",
+      "text": "GEE ED\n= Uere is ay |\n6/9 RAIED:SMQ-USF : Renforcement des Activités d'lnnovation, d'Entrepreneuriat et de Développement des SMQ de thie -\nUn PV d’évaluation des consultants ayant manifesté leur intérét a assurer cette mission est |\nrédigé au terme de la sélection par le Comité de Sélection (CS) qui établira une liste restreinte [\ndes bureaux d’études ayant eu un score minimum de 70/100. Le consultant (bureau d’études / |\nconsulting) ayant obtenu une note inférieure a 70 points, verra son offre rejetée de droit. NEGOCIATION ATTRIBUTION DU CONTRAT |\nLe consultant le moins disant et classé premier sera invité pour négocier ses offres technique\net financiére. En cas d'accord suite aux négociations, le consultant sera désigné attributaire de la mission et appelé a signer le contrat.",
+      "overlap_text": "Offre technique | 10 | Ne\n* : au cas o le consultant participe avec plus qu’un collaborateur, la notation retenue sera celle de l’expert\nle moins qualifié. Le consultant doit présenter les références démontrant toutes les qualifications exigées par la mission ainsi que toutes les preuves correspondantes pour tous les experts proposés a la mission (chef de file et experts).",
+      "length": 789,
+      "overlap_length": 375,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "TDR-18-2022_chunk_0019",
+      "text": "En cas de désaccord, le comité technique passera au consultant classé 2e@me dans la liste restreinte. Les négociations avec le consultant porteront essentiellement sur :\n= Les conditions techniques de mise en ceuvre de la mission, notamment le calendrier\ndétaillé de déroulement de la mission ;\n= L’approche méthodologique et les modalités d’exécution des formations ;\n= Le contenu des livrables ;\n= L’offre financiére. CONFLITS D’INTERET\nLes consultants en conflits d’intérét, c'est-a-dire qui auraient un intérét quelconque direct ou indirect au projet ou qui sont en relation personnelle ou professionnelle avec I’Université de\nSfax doivent déclarer leurs conflits d’intérét au moment de la transmission de la lettre de candidature pour la mission.",
+      "overlap_text": "NEGOCIATION ATTRIBUTION DU CONTRAT |\nLe consultant le moins disant et classé premier sera invité pour négocier ses offres technique\net financiére. En cas d'accord suite aux négociations, le consultant sera désigné attributaire de la mission et appelé a signer le contrat.",
+      "length": 751,
+      "overlap_length": 271,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "TDR-18-2022_chunk_0020",
+      "text": "CONFIDENTIALITE\nLe consultant retenu pour la présente mission est tenu de respecter une stricte confidentialité\nvis-a-vis des tiers, pour toute information relative a la mission ou collectée a cette occasion. Tout manquement a cette clause entraine l’interruption immédiate de la mission. Cette\nconfidentialité reste de régle et sans limitation aprés la fin de la mission. a\nee oer\n7/9 : RAIED:SMQ-USF : Renforcement des Activités d'lInnovation, d’Entrepreneuriat et de Développement des SMQ de l'Université de Sfax\n\nAnnexe 1: Immobilisations corporelles : Terrains et constructions\nJeu a4 it a !",
+      "overlap_text": "CONFLITS D’INTERET\nLes consultants en conflits d’intérét, c'est-a-dire qui auraient un intérét quelconque direct ou indirect au projet ou qui sont en relation personnelle ou professionnelle avec I’Université de\nSfax doivent déclarer leurs conflits d’intérét au moment de la transmission de la lettre de candidature pour la mission.",
+      "length": 596,
+      "overlap_length": 331,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "TDR-18-2022_chunk_0021",
+      "text": "Fgigal) Abowd) | Apdagts datinall | dbaeay aun sill ie if : cil giadl Asus gall\nHi gall ctytaj | CB celal male\ngated\n2356+2220+\n550+550+1000 1206 silicadiieieall iciiaaih i 4 eS lll Liye deal>\n5782 ¢yaztl\noS Jac] elisd dyayetes slau ast |\nfo 4422 wilt 1077 ste | 1526 sue aayle Ce ee al ° 9288 & & 4 pls 5S Garb 4.8152)) 4 diSU ole bad\nBisuag Led 13/05/2004 01/11/2007 oS ylbs yo lesly degaleyllg |\nniidlg olay bal Slike e (\n280 5 fay ls 134 sac 1673 suc lis ? liye te\nEen Ayla 623 suc dalz 1060 ate 45 slay ely '\ni DHaLA Guliw G AO (Solan (G4 pba olan | 2\n28/04/1992 44/05/1992 pS roves ten Gurl | ageaiie gute Sylar eliaas oy\n. ols sscsagtel\n\n13 AS yprale gam Gob G2 Y Aull Aba\nA gall lle ausly (lie 23983 ore (5 lial!",
+      "overlap_text": "Cette\nconfidentialité reste de régle et sans limitation aprés la fin de la mission. a\nee oer\n7/9 : RAIED:SMQ-USF : Renforcement des Activités d'lInnovation, d’Entrepreneuriat et de Développement des SMQ de l'Université de Sfax\n\nAnnexe 1: Immobilisations corporelles : Terrains et constructions\nJeu a4 it a !",
+      "length": 720,
+      "overlap_length": 307,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "TDR-18-2022_chunk_0022",
+      "text": "aw pl 4) paske (4073 163-4 8\n£1 5 dae oh y saad calle Al parti Adarwe ye Clalue 5221 181-85 cll\n8/9 RAIED:SMQ-USF : Renforcement des Activités d'lInnovation, d'Entrepreneuriat et de Développement des SMQ de I'Université de Sfax\n‘ |\n\nAnnexe 2 : Immobilisations incorporelles\né nt irs ah\nAe sea fg i}\n/ _ nape : manson Hea ‘Nitin Saaesialts, Eiiiataah aiid ia Siwlssperraridles de FE ive %s ee",
+      "overlap_text": "",
+      "length": 391,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 22
+    }
+  ]
+}

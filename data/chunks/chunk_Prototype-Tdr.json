@@ -1,0 +1,199 @@
+{
+  "source_file": "Prototype-Tdr.json",
+  "chunk_count": 19,
+  "total_chars": 13464,
+  "overlap_chars": 4443,
+  "avg_overlap_pct": 32.99910873440285,
+  "chunks": [
+    {
+      "id": "Prototype-Tdr_chunk_0000",
+      "text": "[Préambule]\n- 4 ITALIETUNISIE ae A\nBeg 5 oo, = EO\nSERVAGRI 7: Ref. n° 1S_1.1_034\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\nInstitut de l’Olivier\nProgramme IEV de Coopération Transfrontaliére - Italie-Tunisie 2014-2020\nConsultation® 03/2022\n\nTermes de référence pour la sélection d’un Expert « Pour la Réalisation\nde Prototypes de Certification »\nPROJET\nCLUSTER transfrontalier 4a SERVice du réseautage et qualification des filieres AGRIcoles en oléiculture\n« CLUSTER SERVAGRI »\nRef. n° IS_1.1_034\nrey Emm = nstitut de |’Olivier (10 Sousse) ‘)\ney U'Institut del'Olivier ue /bn Khaldoun N°14, Soussse +216 73 236 135 \\\nK 4 ITALIETUNISIE ya (G) Ay va CLUSTER mnie 7 es\n\n4 SERVAGRI - .",
+      "overlap_text": "",
+      "length": 742,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0001",
+      "text": "n° IS_1.1_034\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRIcoles en oléiculture\nArt. 1 - Objet de Pappel\nL’objet de ce Terme de référence (TdR) est d’organiser la sélection d’un expert « pour la réalisation de prototypes de certification » pour la préparation et la mise en ceuvre des actions\npilotes dans les gouvernorats de Monastir et Sousse pour la réalisation de prototypes de certification (IGP, AOC, BIO) dans la zone transfrontaliére\nll s'agit d’activités de comparaison et d’échange de savoir-faire a travers des sessions de formation « learning by doing» destinées aux acteurs de la filiere oléicole de l’espace\ntransfrontalier axé sur l'application de prototypes de certification.",
+      "overlap_text": "PROJET\nCLUSTER transfrontalier 4a SERVice du réseautage et qualification des filieres AGRIcoles en oléiculture\n« CLUSTER SERVAGRI »\nRef. n° IS_1.1_034\nrey Emm = nstitut de |’Olivier (10 Sousse) ‘)\ney U'Institut del'Olivier ue /bn Khaldoun N°14, Soussse +216 73 236 135 \\\nK 4 ITALIETUNISIE ya (G) Ay va CLUSTER mnie 7 es\n\n4 SERVAGRI - .",
+      "length": 728,
+      "overlap_length": 335,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0002",
+      "text": "L’expert est appelé a :\n- Préparer les supports de communication et/ou de formation visant a sensibiliser les opérateurs sur les modalités opérationnelles de certification. - Lancer une campagne de sensibilisation en collaborant avec les partenaires et les experts externes pour la réalisation de prototypes de certification dans l'espace transfrontalier\nvisant a identifier et engager les opérateurs (unites de trituration et unites de conditionnement)\ndans la démarche liée aux modalités opérationnelles de certification. - Accompagner les opérateurs engagés afin d’appliquer les exigences de certification et les orienter dans la redaction des documents et des registres nécessaires et la mise en place des activités exigées pour la préparation des dossiers de certification.",
+      "overlap_text": "",
+      "length": 778,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 2
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0003",
+      "text": "- Mener les discussions avec les organismes de certification (Tunisie/Italie) capables de certifier les opérateurs engagés dans la démarche liée a la certification du produit. - Rendre compte, au terme de chaque activité énumérée ci-dessus, un rapport de synthése transmis a I'lO Sousse et au coordinateur du GT4, relatif a l'avancement et a la concrétisation de l'action correspondante\nLes services du dit expert débuteront de la date de signature du contrat jusqu’au 31/12/2022\nsans préjudice de la possibilité d'une extension ou d’un renouvellement de celui-ci, de maniere\ncompatible avec les besoins des deux parties et avec les ressources financiéres applicables, les prévisions et les disponibilités budgétaires du projet CLUSTER SERVAGRI.",
+      "overlap_text": "",
+      "length": 745,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 3
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0004",
+      "text": "La langue du contrat\nde prestation de services et de toutes les communications écrites, y compris les rapports, doit\n6tre le francais. Bam = nstitut de I’Olivier (10 Sousse) 2\nx OF sellin\nx - ITALIETUNISIE _ a @ 44\n\n4 SERVAGRI . n° IS_1.1_034\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRIcoles en oléiculture\nL’expert pour la réalisation de prototypes de certification doit exécuter les taches qui lui sont\nconfiées par l'Institut de |’Olivier, partenaire n°2 du projet « CLUSTER SERVAGRI », et conformément aux procédures de mise en ceuvre par le Programme.",
+      "overlap_text": "Les services du dit expert débuteront de la date de signature du contrat jusqu’au 31/12/2022\nsans préjudice de la possibilité d'une extension ou d’un renouvellement de celui-ci, de maniere\ncompatible avec les besoins des deux parties et avec les ressources financiéres applicables, les prévisions et les disponibilités budgétaires du projet CLUSTER SERVAGRI.",
+      "length": 595,
+      "overlap_length": 358,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0005",
+      "text": "2 - Conditions de participation\nAfin de participer 4 cette consultation l’expert de réalisation de prototype de certification doit\nremplir au moins les conditions générales et professionnelles suivantes:\n\n2.1 Conditions générales d’admission a la sélection :\ne Avoir une citoyenneté tunisienne ou d’un pays tiers éligible. Dans ce dernier cas, le prestataire devra démontrer une parfaite connaissance de la langue francaise et la langue\nitalienne\ne Jouir des droits civils et politiques dans le pays d’origine. Et encore souvent selon la législation nationale de référence, ne peuvent pas participer aux sélections les personnes :\ne Ayant une condamnation pénale qui prévoie |'interdiction des bureaux publics ou d’autres\ntypes de privations.",
+      "overlap_text": "CLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRIcoles en oléiculture\nL’expert pour la réalisation de prototypes de certification doit exécuter les taches qui lui sont\nconfiées par l'Institut de |’Olivier, partenaire n°2 du projet « CLUSTER SERVAGRI », et conformément aux procédures de mise en ceuvre par le Programme.",
+      "length": 742,
+      "overlap_length": 352,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0006",
+      "text": "e Licenciées ou exclues d'un emploi dans une administration publique pour insuffisance\npersistante de prestations ;\ne Déclarées exclues pour avoir obtenu un emploi par la production de faux documents ou de documents frappés d'une invalidité inamovible ;\ne Interdites d'exercer une fonction publique sur la base d'un jugement devenu deéfinitif ;\ne Qui sont en tout cas empéchées d'accéder a un emploi public conformément a la législation nationale en vigueur. e Qui ne disposent pas d'un passeport de vaccination anti Covid-19\n\n2.2 Procédures et Critéres de Sélection : évaluation du curriculum et de |’entretien :\nLa sélection des candidats comprend une procédure a deux étapes : une premiére phase\nd'évaluation du CV et une phase ultérieure d’évaluation des capacités du candidat avec un entretien.",
+      "overlap_text": "Et encore souvent selon la législation nationale de référence, ne peuvent pas participer aux sélections les personnes :\ne Ayant une condamnation pénale qui prévoie |'interdiction des bureaux publics ou d’autres\ntypes de privations.",
+      "length": 799,
+      "overlap_length": 231,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0007",
+      "text": "Le CV du candidat doit comprendre :\ne Le niveau d’étude : Le niveau minimum requis est celui d'un dipl6me universitaire\nd’Ingénieur Agronome, avec un avantage pour ceux qui ont une experience de travail > le rey [Depuls19tt] Institut de |’Olivier (10 Sousse)\n© | L'Institut de I'Olivier ®ve Ibn Khaldoun N°14, Soussse +216 73 236 135 '\nPa ae |\n+gr ARE FON Sc Om &\nx CLUSTER > eS ma esi\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\ndomaine de l’agriculture, de l'agroalimentaire ou de l'agroéconomie consolidée par une expérience dans les démarches de certification. e L’expérience professionnelle :\n«Expérience consolidée dans dans la formation et/ou la communication autour des modalités opérationnelles de certification.",
+      "overlap_text": "La sélection des candidats comprend une procédure a deux étapes : une premiére phase\nd'évaluation du CV et une phase ultérieure d’évaluation des capacités du candidat avec un entretien.",
+      "length": 780,
+      "overlap_length": 185,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0008",
+      "text": "*Une experience consolidée en tant qu’accompagnateur dans les démarches de certification. «Une experience consolidée dans l’application, la mise en place des prototypes de certification\n« Uneexperience avecdes organisations internationales, y compris laparticipation ade grands\nprojets réussis en tant qu’expert externe. = Une experience dans des projets transfrontaliers finances par l'Union européenne est un avantage. \"Une experience de travail avec des partenariats public-prives (PPP) dans les zones\ntransfrontalieres, ainsi que dans l'application pratique de la méthode participative et des dynamiques associées.",
+      "overlap_text": "CLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\ndomaine de l’agriculture, de l'agroalimentaire ou de l'agroéconomie consolidée par une expérience dans les démarches de certification. e L’expérience professionnelle :\n«Expérience consolidée dans dans la formation et/ou la communication autour des modalités opérationnelles de certification.",
+      "length": 618,
+      "overlap_length": 394,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0009",
+      "text": "«Excellentes capacités communication avec une maitrise complete et fluidité dans le frangais écrit et verbal ;\nPour chacun des critéres susmentionnés, une note sera attribuée en se basant sur la grille\nd’évaluation suivante :\nDipl6me : (Master =25 pts ; Ingénieur=20pts ; Maitrise=15\npts)\nExpérience dans la formation et/ou la communication\nautour\ndes modalités opérationnelles de certification (une activité\nformation/communication=5pt\nExpérience dans l’application, la mise en place des 15\nprototypes de certification (une expérience=5pt)\nExpérience en tant qu’accompagnateur dans_ les Pa ee démarches de certification (une expérience=5pt\nExpérience de travail avec des partenariats public-privés\n(PPP) dans les zones transfrontaliéres, ainsi que dans 10\napplication pratique de la méthode particip ative et des dynamiques associées (une expérience=5pt)\nBam =—snstitut de |’Olivier (10 Sousse)\nKR ITALIETUNISIE a 14.",
+      "overlap_text": "= Une experience dans des projets transfrontaliers finances par l'Union européenne est un avantage. \"Une experience de travail avec des partenariats public-prives (PPP) dans les zones\ntransfrontalieres, ainsi que dans l'application pratique de la méthode participative et des dynamiques associées.",
+      "length": 918,
+      "overlap_length": 297,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0010",
+      "text": "“a CLUSTER eee Sm OC Bes\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\nExpérience dans les projets de coopération (un projet\neuropéen =10 pts; un projet européen de coopération 15\ntransfrontaliére =15 pts)\nLe comité d’évaluation sera responsable de rédiger la liste des candidats qui ne seront pas admis,\nen précisant la raison de l'exclusion et le classement des candidats admis avec leurs scores\nrespectifs. Un score total minimal de 60/100 est requis pour étre eligible a l’entretien oral.",
+      "overlap_text": "",
+      "length": 549,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 10
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0011",
+      "text": "L’évaluation des candidats retenus, par entretien orale, se fait selon les criteres deétaillés dans le tableau suivant\nCritéres de sélections (spécifiques)\nConnaissance de la législation européenne et des programmes a8 ae communautaires de coopération transfrontaliére\nConnaissance de |’objectif du projet Cluster Servagri, de ses activités et des résultats attendus de ce projet\nPertinence des compétences professionnelles par rapport aux activités demandées dans ce projet\nAprés |’entretien orale, une note globale (NG) sera attribué a chaque candidat et qui sera\ncalculée selon la formule suivante:\nNG= (Note CV + Note entretien)/2.",
+      "overlap_text": "Un score total minimal de 60/100 est requis pour étre eligible a l’entretien oral.",
+      "length": 635,
+      "overlap_length": 82,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0012",
+      "text": "Les conditions susmentionnées doivent étre remplies par les candidats a la date limite de présentation des candidatures indiquée dans l’avis lancé par l’Institut de I’Olivier. \\ Bam = Mstitut de |’Olivier (10 Sousse) 2\n0 | L'Institut de l'Olivier ue Ibn Khaldoun N°14, Soussse +216 73 236135\n- ITALIETUNISIE _ > 4\n¥. CLUSTER Ne se © Be. CLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRIcoles en oléiculture\nL’absence de l’une des conditions générales ou professionnelles requises entraine\nl’exclusion de la candidature de la procédure de sélection. 3 - Modalités de soumission\nLes candidats doivent envoyer leurs dossiers par voie postale ou les remettre directement au bureau d’ordre de I’Institut de l’Olivier contre décharge, a l’'adresse indiquée dans I'avis.",
+      "overlap_text": "Connaissance de |’objectif du projet Cluster Servagri, de ses activités et des résultats attendus de ce projet\nPertinence des compétences professionnelles par rapport aux activités demandées dans ce projet\nAprés |’entretien orale, une note globale (NG) sera attribué a chaque candidat et qui sera\ncalculée selon la formule suivante:\nNG= (Note CV + Note entretien)/2.",
+      "length": 796,
+      "overlap_length": 366,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0013",
+      "text": "Institut de l’Olivier Route de l’Aéroport Km 1.5 — Sfax (Tunisie)\nLa date et l'heure limites de la réception des offres est fixée dans l’avis le cachet du bureau d'ordre faisant foi. Les offres parvenues apres la date et l'heure mentionnées ne seront pas prises en considération. Toute offre ne remplissant pas les conditions susmentionnées sera exclue. Le participant soumet l'offre avec les documents nécessaires a la présentation de la candidature,\nToutes les pages des Termes de référence doivent étre paraphées. La derniére page doit\ncontenir la date, la signature et le cachet du participant.",
+      "overlap_text": "L’absence de l’une des conditions générales ou professionnelles requises entraine\nl’exclusion de la candidature de la procédure de sélection. 3 - Modalités de soumission\nLes candidats doivent envoyer leurs dossiers par voie postale ou les remettre directement au bureau d’ordre de I’Institut de l’Olivier contre décharge, a l’'adresse indiquée dans I'avis.",
+      "length": 598,
+      "overlap_length": 356,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0014",
+      "text": "L’enveloppe doit mentionner la spécification suivante :\n« Sélection d’un Expert Marque de Qualité dans le cadre du projet CLUSTER\nSERVAGRI_IS_1.1_034»\n« Ane pas ouvrir avant la séance d’évaluation »\nEst rejetée toute offre :\n- parvenue aprés les délais (le cachet du bureau d’ordre faisant foi). - dont un document ou plusieurs documents demandés ne sont pas présentes ou ne sont\npas presentés conformément aux exigences de l'article 4 des présents TdR. - ne répondant pas aux termes de référence ou dont le participant y a apporté des modifications. Bam =snstitut de lV’Olivier (IO Sousse) ‘)\n- 4 ITALIETUNISIE a LA wa CLUSTER ‘See sm © Bex\n\n4 SERVAGRI - Réf.n°IS_1.1_034\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\nArt.",
+      "overlap_text": "Le participant soumet l'offre avec les documents nécessaires a la présentation de la candidature,\nToutes les pages des Termes de référence doivent étre paraphées. La derniére page doit\ncontenir la date, la signature et le cachet du participant.",
+      "length": 780,
+      "overlap_length": 244,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0015",
+      "text": "4 - Pieces constitutives de l’offre\nLe dossier comprend obligatoirement les pieces suivantes :\nLes documents requis | Les obligations du participant\nLes TdR Diment signés et approuvés par le candidat\nLe CV du participant avec photo récente présentant les détails de son expérience professionnelle\nUne copie de la carte d’identité nationale Pt sea\nUne copie des deux premiéres pages du passeport en cours de validité\nUne déclaration sur I’'honneur présentée par le | Déclaration portant la signature du participant attestant qu’il n’est pas dans l'un des cas | participant et la date.",
+      "overlap_text": "- ne répondant pas aux termes de référence ou dont le participant y a apporté des modifications. Bam =snstitut de lV’Olivier (IO Sousse) ‘)\n- 4 ITALIETUNISIE a LA wa CLUSTER ‘See sm © Bex\n\n4 SERVAGRI - Réf.n°IS_1.1_034\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\nArt.",
+      "length": 583,
+      "overlap_length": 326,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0016",
+      "text": "d'exclusion prévus dans la législation en vigueur\nUne copie du passeport de vaccination anti Covid-19 a\nUne copie des dipl6mes universitaires AEte pee\nPiéces justificatives de l’expérience Piéces justificatives de l’expérience\nPiéces justificatives des competences recherches Piéces justificatives de l’expérience\nPieces justificative de l'expérience dans les projets de | Piéces justificatives de l’expérience\ncoopération européenne et/ou transfrontaliére du candidat\nArt. 5 - Examen des candidatures\nLes candidatures présentées dans les délais prévus dans |’avis de sélection d'un expert pour la réalisation de prototypes de certification sont examinées par la Commission compétente auprés\ndu Partenaire 2 du projet CLUSTER SERVAGRI_IS_1.1_034 (Institut de I’Olivier).",
+      "overlap_text": "Le CV du participant avec photo récente présentant les détails de son expérience professionnelle\nUne copie de la carte d’identité nationale Pt sea\nUne copie des deux premiéres pages du passeport en cours de validité\nUne déclaration sur I’'honneur présentée par le | Déclaration portant la signature du participant attestant qu’il n’est pas dans l'un des cas | participant et la date.",
+      "length": 770,
+      "overlap_length": 383,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0017",
+      "text": "Seuls les candidats qui remplissent toutes les conditions seront admis a la sélection. L’offre est exclue en cas de non-présentation des documents requis. r¢ \\ Gam = snstitut de |’Olivier (10 Sousse) ‘)\nfe ITALIETUNISIE A\nPa CLUSTER paneer @ Be:\nSERVAGRI emai ad\nCLUSTER transfrontalier a SERVice du réseautage et qualification des filiéres AGRicoles en oléiculture\nArt. 6 - Méthodologie de dépouillement des offres\nLa Commission compétente sera responsable de :\n- Arréter la liste de candidats qui ne sont pas admis, en précisant la raison de I’exclusion. - Arréter la liste des participants admis (classement avec les notes correspondantes). La commission se réserve la possibilité de ne pas donner suite a l’appel 4 candidature si elle juge\nqu'elle n'a pas obtenu des offres acceptables.",
+      "overlap_text": "Art. 5 - Examen des candidatures\nLes candidatures présentées dans les délais prévus dans |’avis de sélection d'un expert pour la réalisation de prototypes de certification sont examinées par la Commission compétente auprés\ndu Partenaire 2 du projet CLUSTER SERVAGRI_IS_1.1_034 (Institut de I’Olivier).",
+      "length": 790,
+      "overlap_length": 301,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "Prototype-Tdr_chunk_0018",
+      "text": ": LA PRESENTATION DE LA CANDIDATURE N'IMPORTE AUCUNE OBLIGATION D'ATTRIBUTION D'UNE\nCHARGE PROFESSIONNELLE OU DE RECRUTEMENT. Directeur Général de |’Institut de |’Olivier Coordinateur local du Projet Cluster Servagri\nPr Kame! Gargouri Pr Mohamed Braham\nO &\n— wee\n—— rer - - ®\nChargaoela direction\nde bamee olivier\nKamel G RGOURI -\nInstituhide Qbivies (oseussed) )\n; Rei bp KARA AY NA fa SOUSSEEe +23: fe? P3?3G61BS5\n| F PRESCARRS ORL OBKEGE PAUL HePoiRe: NIRDRSRESLARAK AMA Bs eh eaneDs DRY ens! tr WW USES PREMADE HOM",
+      "overlap_text": "- Arréter la liste des participants admis (classement avec les notes correspondantes). La commission se réserve la possibilité de ne pas donner suite a l’appel 4 candidature si elle juge\nqu'elle n'a pas obtenu des offres acceptables.",
+      "length": 518,
+      "overlap_length": 233,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 18
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "filename": "OTRIS_Tech Doc 1 (Parts A and B) to XFEL Conv 90813.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\OTRIS_Tech Doc 1 (Parts A and B) to XFEL Conv 90813.pdf",
+  "num_pages": 17,
+  "language": "en",
+  "ocr_used": true,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "May 30, 2007 \n\nTechnical Document 1 \nattached to the European XFEL Convention \n\nExecutive Summary of the Technical Design Report (Part A) \nand \nScenario for the Rapid Start-up of the European XFEL Facility \n(Part B) \n\nIntroduction \nThe XFEL Technical Design Report (TDR), adopted by the XFEL Steering Committee in \nJuly 2006, foresees a facility comprising an accelerator complex for an electron energy of up \nto 20 GeV (17.5 GeV in the standard operation mode), five undulator branches with ten \nexperimental stations, and various office, laboratory and general utility buildings distributed \nover three different sites. An executive summary of the TDR is given in part A of this Annex \nto the “Convention concerning the construction and operation of a European X-ray FreeElectron Laser Facility” (XFEL Convention). \nThe total project cost of the XFEL Facility as set out in the Technical Design Report (TDR) \nand in Annex 3 to the XFEL Convention amounts to 1081.6 M€, out of which 38.8 M€ for the \npreparation, 986.4 M€ for construction and 56.4 M€ for commissioning (all in 2005 prices). \nIn order to begin the construction as early as possible, the Contracting Parties agreed that the \nfacility be realised in steps, with initial commitments covering only the costs of the first step. \nThe construction costs for the first step were set at approximately 850 M€ (instead of \n986.4 M€). \nIn part B of this Annex the characteristics of the rapid start-up scenario of the XFEL project \nare briefly outlined. A reference configuration, corresponding to a construction cost of \n850 M€ is described; this configuration is not unique and alternative ones, all of which have \nconstruction costs not exceeding 850 M€, are also exemplified. A timeline for the final \ndecision on the adoption of a specific configuration is also indicated. All alternatives are \nupgradeable to the full facility as described in the TDR.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "Part A of \nTechnical Document 1 \n\nEXECUTIVE SUMMARY \nof the \nTECHNICAL DESIGN REPORT",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "Executive Summary\n\nExecutive Summary \n1 Basic Objectives \nThis report contains a full technical description of the European X-ray Free-Electron Laser \nFacility, a new international scientific infrastructure to be built in the north west of Hamburg. \nThe purpose of the facility is to generate extremely brilliant (peak brilliance ~ 1033 \nphotons/s/mm2/mrad2/0.1%BW), ultra-short (~ 100 fs) pulses of spatially coherent x-rays \nwith wavelengths down to 0.1 nm, and to exploit them for revolutionary scientific \nexperiments in a variety of disciplines spanning physics, chemistry, materials science and \nbiology. The design contains a baseline facility and provisions to facilitate future extensions \nand improvements, in preparation of further progress in the relevant technologies. The basic \nprocess adopted to generate the x-ray pulses is SASE (Self-Amplified Spontaneous Emission), \nwhereby electron bunches are generated in a high-brightness gun, brought to high energy (up \nto 20 GeV) through a superconducting linear accelerator, and conveyed to long (up to ~200 \nm) undulators where the x-rays are generated. Five photon beamlines deliver the x-ray pulses \nto ten experimental stations, where state-of-the-art equipment is available for the experiments. \nFrom this new user facility, novel results of fundamental importance can be expected in \nmaterials physics, plasma physics, planet science and astrophysics, chemistry, structural \nbiology and biochemistry, with significant possible impact on technologies such as nuclear \nfusion, catalysis, combustion (and their environmental aspects), as well as on biomedical and \npharmaceutical technologies. Thanks to its superconducting accelerator technology, in spite of \ncompeting American and Japanese projects, the European X-ray Free-Electron Laser Facility \nwill allow Europe to keep its leadership in basic and applied science with accelerator-based \nlight sources, a leadership it acquired in the early 90’s with the construction and operation of \nthe European Synchrotron Radiation Facility (ESRF) in Grenoble. \n2 History of the Project \nThe basic technology underlying the European X-ray Free-Electron Laser Facility is the \nsuperconducting linear accelerator technology, developed by an international collaboration \ncoordinated by the DESY laboratory in Hamburg, with the initial objective to create TESLA \n(Tera-Electronvolt Superconducting Linear Accelerator), an electron-positron linear collider \nwith TeV energy, for particle physics studies, hence the name TESLA technology. It was soon \nrealized that this type of innovative linear accelerator had ideal characteristics for an x-ray \nfree-electron laser. Proposals to build a free-electron laser, first as a side branch of the linear \ncollider, and later as a self-standing facility were put forward by DESY to the German \ngovernment. The construction of a test facility (TESLA Test Facility 1, or TTF1) was \nundertaken, and lasing down to ~90 nm wavelengths was successfully demonstrated in 2000. \nTTF2 had the more ambitious goal to push lasing to 6 nm wavelengths, with a 1 GeV linear \naccelerator. This should be achieved in 2007; in the meantime, acceleration of electrons up to \n0.75 GeV has obtained lasing at 32 nm (Jan. 2005) and at 13 nm (April 2006), and a vigorous \nuser program was started in August 2005 in the experiments hall downstream from the freeelectron laser, forming what is now called the FLASH facility. In 2003, the German \ngovernment decided to launch the proposal to constitute a European Facility for the \nconstruction and operation of an x-ray free-electron laser in Hamburg, undertaking the",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "Executive Summary \niii\n\ncommitment to finance the new facility by providing up to 60% of its construction costs, and \nup to 40% of the operation costs. The choice of the location in Hamburg is motivated by the \npossibility to take advantage of the unique experience and know-how of the DESY Machine \nDivision in the area of superconducting linacs, and of the possibility to gain first-hand \nexperience on the operation of an FEL through the FLASH facility. \n3 The Scientific Case and the X-ray FEL International Context \nAll natural sciences benefit from the use of photons (light waves) of different wavelengths to \nprobe the phenomena of nature. The use of infrared, visible and near ultraviolet light has been \nrevolutionized by the invention of gas lasers and of solid-state lasers, with their properties of \nhigh brilliance, spatial coherence and, in more recent decades, ultrashort pulses, with duration \ndown to a few femtoseconds or less (1 femtosecond, or 1 fs, equals a billionth of a millionth \nof a second; light travels a distance of 0.3 μm in 1 fs). This time scale is of particular \nimportance because atoms in molecules and solids oscillate around their equilibrium positions \nwith typical periods of a few hundreds of fs, and in general, movements of atoms during the \nrearrangement of their positions in chemical reactions, or phase transformations also occur on \nsuch a time scale. \nIn the range of the ultraviolet, soft x-ray and hard x-ray wavelengths, great progress was \nachieved by the exploitation of synchrotron radiation, the brilliant emission by electrons or \npositrons orbiting in a circular accelerator. Synchrotron radiation, however, is far less brilliant \nthan a powerful laser, has a very limited degree of spatial coherence, and it comes typically in \npulses of ~ 30 ps = 30,000 fs duration. The objective of the modern projects for the realization \nof x-ray free-electron lasers is the extension of the scientific and technological revolution, \nushered by lasers in the visible light range, to the x-ray range, providing spatially coherent \npulses of < 100 fs duration, with peak powers of many GW. \nAs discussed in four international workshops organized between October 2005 and March \n2006 in Hamburg, Paris, Copenhagen, and near Oxford, the outstanding properties of the \nEuropean XFEL beams (coherence, ultra-high brilliance and time structure) and the \ndevelopment of appropriate detectors and instrumentation will allow completely new \nexperiments. A few examples are listed below. \nCoherence can be used for holographic and lensless imaging in materials science and in \nbiology. Spectacular possibilities open up, as detailed theoretical studies and simulations \npredict that, with a single very short and intense coherent x-ray pulse from the XFEL, a \ndiffraction pattern may be recorded from a large macromolecule, a virus, or a cell, without the \nneed for crystalline periodicity. This would eliminate a formidable bottleneck for many \nsystems of high interest, e.g. membrane proteins, viruses and viral genomes. Measurement of \nthe over-sampled x-ray diffraction pattern permits phase retrieval and hence structure \ndetermination. Although individual samples would eventually be destroyed by the very \nintense x-ray pulse, a three-dimensional data set could be assembled, when copies of a \nreproducible sample are exposed to the beam one by one. \nThe high intensity can also be used to produce highly ionized states of atoms, generating \nin the laboratory conditions and processes occurring in interstellar gases. In conjunction with \nthe ultra short pulse duration, it can be exploited in pump-and-probe experiments, where \nconventional laser pulses (pump) are used to trigger a chemical reaction or a phase transition,",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "Executive Summary\n\nand the XFEL pulses (probe), each following the pump pulse with a well determined delay \n(from ~50 fs up to ns or even μs), provide a “movie” of the atomic displacements and \nrearrangement of chemical bonds. In this way, catalytic mechanisms in chemical and \nbiochemical reactions can be elucidated, fast reactions (e.g. combustion) can be subject to \ndetailed investigation, nucleation of ordered phases at phase transitions can be imaged, and \nhitherto inaccessible states of matter can be brought to experimental investigation: if the pump \npulse is sufficiently powerful to produce a plasma, the x-ray pulse can still penetrate the \nhighly ionized medium (opaque to visible light) and provide information on the propagation \nof the shock front, on the time evolution of temperature and pressure distributions, on the \nequation of state. \nAs already emphasized, the potential relevance of scientific breakthroughs of this caliber \nextends beyond basic science, to technologies of essential importance for Europe. It would not \nbe wise to leave a competitive advantage in this field to United States, where the LCLS (Linac \nCoherent Light Source) project is well under way at Stanford, and to Japan, where the SCSS \n(Spring-8 Compact SASE Source) has obtained financial green light for start-up already in \n2006. Although these projects started already, and are probably going to be completed earlier, \nthe European XFEL adoption of the superconducting accelerator technology allows producing \n30,000 x-ray pulses per second (and possibly even more in the future), to be compared to the \n120 of the LCLS and 60 of the SCSS. In addition to this decisive technical advantage, \nreducing the time necessary to complete some experiments by two orders of magnitude, the \nuseful experience acquired with FLASH could considerably benefit the rapid establishment of \na successful scientific exploitation. If the European XFEL Facility keeps a schedule \ncomparable to that of the competing projects, it can occupy the leading position in this field. \nA European laboratory in Hamburg, pursuing excellence in the physics and applications of \nhard x-ray free-electron laser radiation would be complementary to other projects in Europe \nemphasizing the soft x-ray part of the spectrum, and benefit all of them through the \ndevelopment and sharing of common technologies. \n4 Layout and Performance Goals of the Facility \nThe main components of the Facility are (see Figure 4.1): \n\n• the injector \n• the linear accelerator \n• the beam distribution system \n• the undulators \n• the photon beamlines \n• the instruments in the Experiments Hall. \n\nThese components are disposed along an essentially linear geometry, 3.4 km long, starting on \nthe DESY campus in the northwest part of the city of Hamburg, and ending in the \nneighboring Federal State of Schleswig-Holstein, south of the city of Schenefeld, where the \nExperimental Hall is located. \nThe basic functions of the main components are schematically described in the following. In \nthe injector, electron bunches are extracted from a solid cathode by a laser beam, accelerated",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "Executive Summary \n\n3.4km\nInjector\nLinac Tunnel, 2 km\nExperimental Hall\nBeam \nDistribution \nSystem\nUndulators\nand Photon \nBeamlines,\n1.2 km\n(Possible future extension)\n3.4km\n3.4km\nInjector\nLinac Tunnel, 2 km\nExperimental Hall\nBeam \nDistribution \nSystem\nUndulators\nand Photon \nBeamlines,\n1.2 km\n(Possible future extension)\n\nFigure 4.1: Schematic layout of the main components of the European XFEL Facility. \n\nby an electron RF gun and directed towards the linear accelerator (linac) with an exit energy \nof 120 MeV. In the linear accelerator, consisting of a 1.6 km long sequence of \nsuperconducting accelerating modules, magnets for beam steering and focusing, and \ndiagnostic equipment, the electrons are accelerated to energies of up to 20 GeV (17.5 GeV is \nthe energy foreseen for the standard mode of operation of the XFEL facility). Along the \naccelerator, two stages of bunch compression are located, to produce the short and very dense \nelectron bunches required to trigger the SASE process. At the end of the linac, the individual \nelectron bunches are channeled down one or the other of two electron beamlines by the beam \ndistribution system (Figure 4.2). Electron bunches channeled down the electron beamline 1 \npass through the undulators SASE1 and SASE3, producing respectively hard x-ray photons \nwith 0.1 nm wavelength (SASE1) and softer x-ray photons with 0.4 -1.6 nm wavelength \n(SASE3), by the SASE free electron laser process. After going through SASE3, electrons are \ndeviated towards a beam dump. Electron bunches channeled through the electron beamline 2 \nare led through the undulator SASE2, where hard x-ray photons with wavelengths 0.1-0.4 nm \nare produced by the SASE process; and then through the undulators U1 and U2, before ending \nin the second beam dump. In U1 and U2, very hard x-ray photons (wavelengths down to \n0.014 and 0.06 nm, respectively) are generated by the spontaneous emission process. The \nphotons generated by the five undulators are transported through the respective photon beam \nline to the Experimental Hall, where they are fed into ten experimental stations. Reducing the \nelectron energy at the end of the accelerator would generate longer wavelengths, in case they",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "Executive Summary\n\nare required by some experiments; for example an electron energy of 10 GeV would \ncorrespond to x-rays of 4.9 nm wavelength from the SASE3 undulator. \n\nSASE 2\ntunable, planar\n0.1 – 0.4 nm\nSASE 1\ntunable, planar\n0.1 nm\nSASE 3\ntunable, helical\n0.4 – 1.6 nm electrons\n17.5 GeV\nExperiments\nU 1\nU 2\nSASE 2\ntunable, planar\n0.1 – 0.4 nm\nSASE 1\ntunable, planar\n0.1 nm\nSASE 3\ntunable, helical\n0.4 – 1.6 nm electrons\n17.5 GeV\nExperiments\nU 1\nU 2\n\nFigure 4.2: Schematic view of the branching of electron (black) and photon (red) beamlines \nthrough the different SASE and spontaneous emission undulators. Electron beamlines \nterminate into the two beam dumps, photon beamlines into the Experimental Hall. \n\nThe installation and commissioning of the accelerator, the undulators, beamlines and \nexperimental stations will take place gradually, according to a strategy for the achievement of \nintermediate and final goals of the Facility which was established with the advice of the \nScientific and Technical Issues (STI) Working Group. \nThe first electron beamline and the SASE1 undulator are going to be installed first. \nCommissioning of the accelerator and of the SASE1 undulator, beamline and first station is \npursued, in parallel with installation of the other electron branch, until the first set of \nintermediate goals (see Table 4.1) is reached. \n\nAs recommended by the STI Working Group, the following criteria for the start of \noperation of the accelerator complex and the SASE radiators and beamlines were adopted: \n\n• The accelerator complex and SASE1 start operation when on SASE1 a photon beam is \nobtained with the intermediate values of Table 4.1, and sufficient equipment is \ninstalled and commissioned to perform first scientific experiments. \n• SASE2 starts operation when the same criteria as above are fulfilled, for wavelengths \nbetween 0.2 and 0.4 nm. \n• SASE3 starts operation when the same criteria as above are fulfilled, for wavelengths \nbetween 2 and 6 nm. \n\nFollowing the positive experience of the FLASH facility, developments towards the final \nproject goals on all beamlines will proceed in parallel with early user operation, as soon as the \ncriteria stated above are fulfilled.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 2,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "Executive Summary \nvii\n\nParameter \nSASE1 \nIntermediate \nValues \nSASE1 Final \nProject Values \nUnits \nWavelength \n< 0.2 \n0.1 \nPeak Brilliance \n5×1033 \nPhotons/s/mm2/ \nmrad2/0.1%BW\nDimension at sample (no optics) \n< 1.0 \n~ 0.6 \nmm2, FWHM \nPositional Stability \n% of beam \nsize, rms \nPhoton Energy Stability \n~ 0.1 \n~ 0.1 \nShot-to-Shot Intensity \nFluctuations \nUp to a factor 10 \n0.3 – 0.5 \nDimensionless, \nPeak-to-Peak \n\nTable 4.1: Intermediate and final project values for the accelerator and SASE1 undulator and \ncorresponding photon beamline. \n\n5 Cost, Schedule and Personnel \n5.1 Cost of the Project \nAll costs from the project preparation to the commissioning phase (i.e. prior to the start of \noperation) have to be summed up in order to determine the total project construction cost \n(TPCC). There will be a period of about 2.5 years during which an overlap of construction, \ncommissioning and operation will occur (see also the discussion of time schedule and budget \nprofile below). The contributions to the TPCC, summarized in table 5.1, are: \n\n• The project preparation costs. These are the expenses since the XFEL Memorandum \nof Understanding came into effect (end of 2004) by DESY and by those institutes \nwhich have concluded collaboration contracts with DESY under the XFEL MoU. \n• The construction costs in the proper sense, of the accelerator, the undulators, the \nphoton beamlines, scientific instruments, civil engineering and technical infrastructure \nof the European XFEL Facility, including capital investment and manpower. \n• The cost for commissioning the facility with beam. \n• An addition to the personnel cost, in order to take into account allowances for \npersonnel moving from their home country to work at the XFEL company. \n• An additional personnel cost overhead, taking account of the XFEL company’s \nmanagement & support costs. \n\nRecurrent costs during the construction in the proper sense (electricity, water, helium) are \nnot included in the TPCC, since they will be covered by the DESY operation budget free of \ncharge to the XFEL project. Costs related to land acquisition are also not included in the \nTPCC, since Germany offered to provide the ground free of charge to the project.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "viii \nExecutive Summary \n\nProject preparation \n38.8 M€ \nProject construction, capital investment \n736.3 M€ \nProject construction, personnel \n250.1 M€ \nTotal construction cost \n986.4 M€ \nBeam commissioning \n56.4 M€ \nTotal Project Cost \n1,081.6 M€ \n\nTable 5.1: Total project construction cost, including preparation – commissioning phases. All \ncost figures are on the price basis of the year 2005. . - The original Table 5.1 of the TDR has \nbeen slightly re-arranged: the additional personnel cost (allowances) and the additional \nmanagement overhead of the XFEL GmbH, initially shown in separate lines of the table, are \nnow included in the cost for construction and commissioning. \n\nAs described in detail in chapter 10, the breakdown of this cost between the major \ncomponents of the facility, is displayed in Figure 5.1. \n\nXFEL construction cost distribution\n27%\n24%\n19%\n17%\nLinac\nAcc sub-systems\nUndulator & photon\nControl & operation\nInfrastructure\nCivil construction\n\nFigure 5.1: Breakdown of the proper construction costs (sum of capital investment and \npersonnel cost) into the work package groups corresponding to the main components of the \nfacility. \n\nAn analysis of the risk of overspend was performed according to guidelines specified by \nthe Full Costing Issues (FCI) subgroup of the Administration and Financial Issues (AFI) \nWorking Group. The resulting risk budget (8% of the proper construction costs) amounts to \n78 M€, and is the additional figure required to bring the probability of successful completion \nof the Facility within budget to 98%. \nThe estimated yearly operation costs of the Facility, after the end of all construction, are \n83.6 M€, including all recurrent costs for operation, maintenance and refurbishing, and \nsupport of the international user activities, plus a PhD student and a visiting scientists \nprogram.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "Executive Summary \n\n5.2 Project Time Schedule \nThe time schedule for the project is presented in Figure 5.2, which assumes that the official \nstart of the project construction is January 2007. For each of the major parts of the facility, \nphases during construction (which can partially overlap in time) can be defined as: \n\n• Design, prototyping and industrialization \n• Fabrication (including pre-series) \n• Installation \n• Commissioning (technical and with beam) \n\nIn summary, the construction schedule provides for the milestone of first beam into the \nlinac to be met 6.5 years after the start of construction. At this point in time, the first branch of \nbeam lines with the SASE1 undulator will also have been installed. Beam commissioning will \nthen progress until the intermediate performance milestones of SASE1 radiation are reached, \n7.5 years after the start of construction. This beamline will then become operational for first \nexperiments. Commissioning of the other beamlines follows. \n5.3 Budget Profile \nWith the different contributions to the TPCC as summarized above, the construction time \nschedule and the operation costs as described in chapter 8, a complete budget profile for all \nphases from preparation to operation can be constructed. The result is displayed in figure 5.3 \nshowing the yearly budget from 2005 – 2016 on the price basis of the year 2005 (i.e. without \napplying an escalation to take inflation into account). \n\nEuropean XFEL budget profile\n50,000\n100,000\n150,000\n200,000\n250,000\ny2005\ny2006\ny2007\ny2008\ny2009\ny2010\ny2011\ny2012\ny2013\ny2014\ny2015\ny2016\nkEURO\nOperation\nCommissioning\nConstruction\nPreparation\n\nFigure 5.3: Budget profile (sum of capital investment and personnel cost on year 2005 price \nbasis) from preparation to operation phase of the project. \n\nPersonnel costs, as given explicitly in Table 5.1 and implicitly in Figure 5.3 correspond to the \ncost of the personnel hired by the Facility, plus the personnel costs for those work packages of \nthe project, which are provided as an in-kind contribution by laboratories of the participating \ncountries.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "Executive Summary\n\ny2007\ny2008\ny2009\ny2010\ny2011\ny2012\ny2013\ny2014\ny2015\nCivil construction\nLinac\nAccelerator sub-systems\nTechnical Infrastruct.\nOperation & control\nUndulator & photon b.l.\n1st beam injector\n1st beam linac\nSASE1 gain at 0.2nm\nall beam lines oper.\ndesign, prototyping\nfabrication (incl.\ninstallation\ncommissioning\noperation\n & industrialization\npre-series)\n(tech. & beam)\n\nFigure 5.2: Sketch of the schedule for the main components of the Facility from start of construction to beginning of operation. \n[Schedule taken from XFEL Technical Design Report, July 2006]",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "Part B of \nTechnical Document 1 \n\nSCENARIO FOR THE RAPID START-UP \nof the \nEUROPEAN XFEL FACILITY",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "Scenario for rapid start-up \nMay 30, 2007 \nScenario for the rapid start-up \nof the European XFEL Facility \n\nBasic Features of the Start-up Reference Configuration \nThe entire photon spectrum specified in the TDR will be made available, however the start-up \nconfiguration will comprise only three photon beamlines (instead of five) and six experimental stations (instead of ten). The performances of the accelerator as specified in the TDR \nare maintained, so that the facility can reach the reference parameters for operation at 0.1 nm \nphoton wavelength. However, the energy surplus of the accelerator with respect to the \nstandard mode (17.5 GeV) will be removed. Cost reductions are planned to be made in such a \nway that the start-up configuration remains expandable to the Facility specified in the TDR. \nAll suppressed or reduced items can be inserted back, during the construction period or later, \ndepending on whether and when the required funding will become available. However, in \norder to avoid additional effort and cost, the decision to reinstall a certain item has to be taken \nwithin a certain time frame. These critical points in time are indicated below for the main \nreduction items. \nDetails on cost reductions and their impact \nAccelerator complex \nFour units (four accelerator modules and one radio frequency station per unit) in the main \nsection of the linac (after the 2nd bunch compression stage) will not be installed. This reduces \nthe linac design energy from 20 to 17.5 GeV and the number of reserve units from two to one \nin this part of the accelerator (another reserve unit remains in the section between the bunch \ncompressors). Operation at the reference energy of 17.5 GeV with the TDR reference \nparameters is guaranteed. However, the possibility of increasing the beam energy and \nrepetition rate is severely restricted. The decision to install the initially suppressed units \nwould have to be taken by the time the tender process for linac components is launched (mid-2008). \nThe complete system of electron beamlines up to the beam dumps will be built as part of startup configuration, whereas the installation of some special beam diagnostics will be postponed. \nUndulators and Experiments \nA reduction in the number of undulators from five to three is considered. The number of \nexperimental stations with their infrastructure is correspondingly reduced (six instead of ten). \nFurther cuts in experimental facilities affect optical laser installations, sample environment \nR&D, sample preparation laboratories, specific instrumentation (all reduced by 50%) and \ngeneric detector R&D (40%). One out of three full developments for area detectors and \nparticle detectors will be delayed until the upgrade to the full project. Later extension towards \nthe initial design remains possible. The following figure illustrates one possibility of coping \nwith this change. It aims at having the same spectral interval of photon energies covered as \nforeseen in the TDR, although with reduced possibility of parallel exploitation of instruments. \nIn the figure, the option to move SASE 3 from its original position to the position of U 1 is \nindicated.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 3,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "Scenario for rapid start-up \nMay 30, 2007 \n\nFig. 1: Option for undulator layout in Step 1 of the XFEL \n\nSASE 1 \ntunable, planar\n0.1 nm \nSASE 2 \ntunable, planar\n0.1 – 0.4 nm \nU 2 \nU 1 \nelectrons \n17.5 GeV \nExperiments \nSASE 3\ntunable, helical\n0.4 – 1.6 nm \nnot installed\nThis could be advantageous in case the recovery of the SASE 2 beam line has to be postponed \nfor a longer time, because the two initially installed SASE beam lines could be operated in the \ntwo separate electron beam lines, providing more operational flexibility. Further below in this \ndocument, four possible variations of the above reference scenario are outlined, showing that \nthere is still great flexibility in the choice of photon beam lines and stations within the first \nstep of the project. The time line for deciding the undulator number and configuration is \ndetermined by the time of the first order to be placed. This order is currently scheduled for the \nsecond half of 2009. Earlier impacts are however expected for the development of area \ndetectors, where a decision is due during the first half of 2007. \nTechnical Infrastructure \nInstead of constructing a new liquid helium plant, the existing HERA plant shall be \nrefurbished and upgraded. Two out of three liquefier units will be used for XFEL, the other \none for FLASH. This will lead to a reduced redundancy in case of failures, but one of the two \nunits is still sufficient to keep the linac cold and even to operate it with restricted parameters. \nDESY looses the option to use part of the plant for other purposes. \nThe module test facility will be reduced by merging the (originally separate) horizontal cavity \ntest stand with one of the three module test stations. Thus only two module test stands are \navailable during the time when single cavity tests take place in the horizontal cryostat. Since \nthis is expected to happen only during the initial phase of module production at low rate, it is \nnot expected to cause delays in the series production and testing of accelerator modules. \nThe possible decision to restore these reduction items is urgent (mid – end 2007). \nBuildings \nThe layout of the underground buildings is preserved completely, in order to be able to \nexpand the start-up configuration to the Facility specified in the TDR. The size of the Office \nBuilding and of the canteen at the Schenefeld Campus can be reduced, but later extensions of \nthese buildings remain possible. The hall for a new cryogenic plant is removed. \nA decision to implement the originally planned full-size Campus buildings would have to be \ntaken at the time of the calls for tender (in 2008), or at the latest in mid 2009, if a call for \ntender in tranches is envisaged.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "Scenario for rapid start-up \nMay 30, 2007 \n\nCost estimation \nThe start-up configuration, based on these assumptions, allows a cost reduction of approximately 137 M€ with respect to the 986 M€ for the full facility set out in the TDR and in \nAnnex 3 to the Convention. The cost reduction refers to 106.9 M€ under investments and \n30.1 M€ under Personnel, which leaves construction costs of 849.3 M€ (in 2005 prices) still \nto be covered. A breakdown of the cost reductions is given in the table below. \n\nCost reduction1 \nwith respect to \nTechnical Design Report \nReduced \nconstruction cost1 \n(Investment + Personnel) \nWork package group \nunder \nInvestment\nunder \nPersonnel \nof XFEL Facility in \nstart-up configuration \nWPG1 Linac \n24,9 \n4,0 \n231,2 \nWPG2 Accelerator sub-systems \n1,6 \n1,1 \n83,6 \nWPG3 Undulators & photon beam lines \n57,9 \n18,5 \n149,5 \nWPG4 Control & operation \n0,2 \n0,8 \n38,4 \nWPG5 Infrastructure \n15,2 \n2,4 \n171,7 \nWPG6 Site & Buildings \n7,1 \n161,6 \nGmbH personnel additional overhead \n\n3,3 \n13,3 \nTotal: \n106,9 \n30,1 \n849,3 \n1 (in M€, year 2005 price basis) \n\nAlternative scenarios for the Start-up Facility \n\nIn the following paragraphs, alternative scenarios for the realisation of a start-up configuration \nof the European XFEL are discussed. These alternatives show that the budget for the start-up \nconfiguration of the European XFEL, and in particular the reduced budget for the photon \nbeam systems, still offers the flexibility required to respond to the requests of the scientific \ncommunity. Since the final decision for one of these options is not immediately required (if \nnecessary at all), it will be thoroughly discussed with representatives of the scientific \ncommunities involved. \nThe cost figures given are relative to the numbers quoted above for the reference scenario. \nAlternative Scenario A \nIn this scenario only a moderate modification is applied, in that, instead of SASE 1, the gaptuneable device SASE 2 is initially installed. This would allow operating the accelerator at \nconstant energy, while tuning the photon energy by gap variation of the undulator. To cope \nwith the higher cost of SASE 2 with respect to SASE 1, the soft X-ray FEL undulator SASE 3 \nis not built in helical technology, but as a more conventional planar device. Reduced R&D \nand construction costs for the planar devices allow substantial savings. A later extension to a",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 2,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "Scenario for rapid start-up \nMay 30, 2007 \n\nhelical FEL providing circular polarized radiation could be implemented by replacing only the \nundulator segments in the final gain lengths. \nThe cost for this scenario is 2.7 M€ lower than the reference one. The time line to decide in \nfavour of this scenario depends on the number of undulator segments to be ordered (mid \n2009) and the R&D phase for the helical undulators (latest start end 2008). \nAlternative Scenario B \nIn this scenario emphasis is given to the supply of hard X-ray FEL radiation, by keeping both \nhard X-ray FELs SASE 1 and SASE 2. To compensate for the higher cost of these devices, no \nother undulators will be built during the first step of the project. However, since the \nexperimental hall provides sufficient space, it is still possible to build six instruments around \nthese two undulators. Considerable resources for undulator and beamline could be used in this \nscenario to increase the budget for sample environment and detector R&D. \nThis cost for this scenario is 1.1 M€ lower than the reference one. This scenario can be \nupgraded to full scale at any moment without specific cost increase. However, for the SASE 3 \nhelical undulator, it is to be kept in mind that an R&D phase must start 2.5 years prior to \ninstallation date. \nAlternative Scenario C \nIn this scenario all three FEL undulators SASE 1, SASE 2 and SASE 3 are kept in the first \nstep of the full project. The soft X-ray FEL undulator is considered to have planar magnetic \nfield configuration (see Scenario A.). In order to cover the increased cost for undulators, it is \nproposed that the number of instruments be reduced from six to four. One could envisage to \ninstall these four instruments at the hard X-ray FEL beamlines of SASE 1 and SASE 2, and to \nprovide an open port at the soft X-ray beamline, where experiment groups could assemble \ntheir own apparatuses (FLASH concept). Alternatively, scientific instruments on SASE 3 \ncould be built with funds provided by consortia of experimentalists. \nThe cost for this scenario is 0.9 M€ lower than the reference one. This scenario can be \nupgraded to full scale at any moment without specific cost increase. For the helical \nconfiguration of SASE 3 it is valid what is written under scenario A. \nConclusion \nConstruction costs of 850 M€ allow the facility to be built in a start-up configuration with the \nfollowing features: \n1. It can later be expanded to recover the full facility as specified in the TDR, with no \nadditional costs if the corresponding decisions are taken early enough. \n2. It offers a variety of possibilities in the choice of the radiators in the first step, and \ntherefore in the corresponding experimental program, with more or less priority given to \nhard vs. soft X-rays, coherence vs. spontaneous emission, etc.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 8,
+    "letter_newline": 2,
+    "double_space": 0,
+    "total": 10
+  },
+  "title": "configuration, corresponding to a construction cost of"
+}

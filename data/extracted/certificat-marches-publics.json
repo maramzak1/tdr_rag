@@ -1,0 +1,46 @@
+{
+  "filename": "certificat-marches-publics.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\certificat-marches-publics.pdf",
+  "num_pages": 2,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.5,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "\nCERTIFICAT UNIVERSITAIRE PROFESSIONNEL \nMARCHES PUBLICS \n\nEn partenariat avec le cabinet \nAgora Consulting \n\nContexte et justification : \n\nLa gestion de la commande publique constitue, pour les diverses administrations de l’appareil étatique, une \npréoccupation et un défi. Préoccupation, au regard des taux d’exécution anormalement bas d’investissement public \nconstatés ces dernières années ; Défi en raison du souci des acteurs étatiques d’améliorer lesdits taux, en traquant les \ndiverses entraves à l’exécution optimale des budgets de l’Etat et de ses organismes annexes. \n\nLes diverses observations et études ont en effet permis de constater que l’absence ou l’insuffisante maîtrise des \ndifférentes composantes de l’achat public ont un effet particulièrement néfaste sur l’aboutissement et la qualité des \nréalisations et des prestations. De fait, nombre d’acteurs ont une connaissance lacunaire des règles qui gouvernent la \ncommande publique. \n\nPar ailleurs, la désignation à des postes sensibles dans la chaîne de la dépense d’agents n’ayant pas acquis, au \npréalable, une maîtrise éprouvée des règles et usages dans la gouvernance des marchés publics, dans la définition de \nl’objet de la commande, l’expression et la formulation des besoins des administrations, a parfois privé les clients des \nadministrations de disposer d’une vision claire des services et matières à livrer. Nombre de malfaçons et abandons \nseraient donc la résultante d’une définition erronée ou insuffisante des besoins réels des administrations. De surcroît, la \nqualité de la commande publique constitue un défi global pour la gestion des affaires publiques, en raison de \nl’inefficacité attachée à la mise en œuvre de projets peu ou non matures. \n\nD’où la nécessité de donner aux différents acteurs de ce domaine des opportunités de maîtriser les outils juridiques, \ninstitutionnels et pratiques leur permettant d’optimiser leur participation à la gestion de la commande publique. \n\nObjectifs : \n\nCette formation-action constitue un atelier de travail visant à : \n Sensibiliser les participants sur les enjeux et défis liés à la gouvernance des marchés publics ; \n Maîtriser les modalités de la petite commande publique ; \n Se familiariser avec l'ensemble des dispositions du Code des marchés publics et des textes y afférents ; \n Identifier les différents acteurs intervenant dans la commande publique : acheteur public, prestataire, régulateur, \nautorité des marchés, etc., en préciser les rôles et responsabilités ; \n Identifier et maîtriser les étapes préalables à la présentation des projets d'investissement acceptables \n Elaborer des TDR, confectionner des DAO et lancer des AO ; \n Identifier les étapes de l'exécution des marchés publics ; \n Examiner les litiges pouvant survenir entre les parties à l’occasion de la passation ou de l’exécution des marchés ; \n Se familiariser avec les procédures des principaux bailleurs de fonds internationaux (Banque Mondiale, UE, BAD, \netc.), maîtriser les règles communes et les particularités.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "\nPublic visé : \n\nCette formation s'adresse aux personnels et collaborateurs du Ministère des Marchés publics, ainsi qu’aux autres \nacteurs de la commande publique, notamment les entreprises cocontractantes de l’administration. Elle s’adresse \négalement aux particuliers souhaitant acquérir une certification universitaire en la matière. \n\nLieu et horaires de formation : \n\n Yaoundé : Cabinet Agora Consulting \n Douala : Collège Libermann \n Les cours ont lieu les mardi, mercredi et jeudi, de 18h à 21h \n Volume horaire : 105 heures \n Possibilité de suivre les cours et conférences à distance via la plateforme E-learning. \n\nENSEIGNEMENTS \n\nN° Thématique \nFormat \nDurée \nAnthropologie de la commande publique au Cameroun \nSéminaire \nLa petite commande publique \nSéminaire \nIntroduction aux MP : processus de PM, planification, principes, règles, méthodes, \nacteurs \nSéminaire \n Public procurement bodies \nSéminaire \n10 La maturation des projets d'investissement public et cycle de projets \nSéminaire \n11 L'élaboration des spécifications techniques, TdR et DAO (critères d'évaluation \ninclus) \nSéminaire + TP \n12 L'exécution et le suivi des contrats \nSéminaire \n13 Culture judiciaire appliquée aux marchés publics \nConférence \n14 Contentieux et résolution des litiges \nSéminaire \n15 Éthique professionnelle appliquée aux marchés publics \nSéminaire \n16 Élaboration d'une charte d'éthique appliquée aux marchés publics \nTravaux Pratiques \n17 Délégation de services publics et PPP \nSéminaire \n18 E-Procurement \nSéminaire \n19 Marchés Publics et aspects socio-environnementaux (ou Achat public durable \n\"APD\") \nSéminaire \n20 Revues et audit \nSéminaire + TP \n21 Règlementation et procédures des bailleurs de fonds \nSéminaire \n22 La gouvernance des marchés publics : enjeux et défis \nConférence \n105h",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "de la commande, l’expression et la formulation des besoins des administrations, a parfois privé les clients des"
+}

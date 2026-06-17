@@ -1,0 +1,26 @@
+{
+  "document_id": "TDR-ERP",
+  "intitule": "REPUBLIQUE TUNISIENNE",
+  "domaine": "éducation",
+  "bailleur": "Banque Mondiale",
+  "pays": [],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "consultant"
+  ],
+  "competences": [
+    "microsoft office",
+    "sig / cartographie"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "15 jours",
+  "budget": null,
+  "date_limite": "20/12/2021",
+  "langue_document": "fr",
+  "filename": "TDR-ERP.pdf",
+  "num_pages": 9,
+  "_method": "rules_v6"
+}

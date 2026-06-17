@@ -1,0 +1,123 @@
+{
+  "filename": "TDR-ERP.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TDR-ERP.pdf",
+  "num_pages": 9,
+  "language": "fr",
+  "ocr_used": true,
+  "is_tdr": true,
+  "tdr_classification": {
+    "is_tdr": true,
+    "confidence": 0.97,
+    "score": 17.0,
+    "reason": "Signaux TdR très forts",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "REPUBLIQUE TUNISIENNE\nMinistére de l’Enseignement Supérieur\net de la Recherche Scientifique\nUniversité Virtuelle de Tunis\nx = a a ss aA fe) =\nAppel a Manifestation D’interét N°4Bis/2021\nRecrutement d’un consultant individuel\nPADGEVII-CI 14 .1\nActivité associée : A 1.3.1.1\nDate Limite de Réception des Offres: le 20/12/2021\nDate d'Ouverture: le 21/12/2021 RSS ey\nQe KS\nTERMES DE REFERENCE <a\nRecrutement d’un consultant individuel pour\nla mission d’assistance technique en vue de I'Identification des besoins\net ’élaboration des spécificités techniques d’un ERP pour ’UVT",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "SOMMAIRE\n1. CONTEXTE DE L’ACTION 3\n2, ACTIVITES A REALISER ET LIVRABLES 3\n3. DUREE ET LIEU D'EXECUTION DE LA MISSION 5\n4. PROFIL DU CONSULTANT 5\n5. PIECES CONSTITUTIVES DE LA MANIFESTATION D’INTERET 6\n6. MODE DE SELECTION ET NEGOCIATION DU CONTRAT 6\n7. CONFLITS D'INTERET 7\n8. CONFIDENTIALITE 7\n9. ANNEXES 7\n\\ » fy\n230 aes id",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "“S$\nBS \\\n\nOre iy\n\n1. CONTEXTE DE L’ACTION UP ig ime >\nLe Ministére de l’Enseignement Supérieur et de la Recherche Scientifique (MESRS) met en ceuvre un Projet de\nModernisation de |’Enseignement Supérieur en soutien a I’Employabilité des jeunes diplamés (PromESsE),\nfinancé en partie par la Banque Internationale pour la Reconstruction et le Développement (Accord de prét n°\n8590-TN). Dans ce cadre, le MESRS a lancé un Fonds d’Innovation pour les Projets d’Appui a la Qualité PAQ visant le Développement de la Gestion Stratégique des Universités (PAQ-DGSU) avec l’objectif de faciliter et\nd’accélérer la migration des universités publiques vers davantage d’autonomie institutionnelle, de redevabilité\net de performance.\nDans ce cadre, l'Université Virtuelle de Tunis (UVT) met en oeuvre son second Projet PAQ-DGSU pour\nl'amélioration du Dispositif de Gestion de l’Enseignement Virtuel PADGEV-// qui contribuera au soutien de\nl'accomplissement de ses missions, notamment, a travers le renforcement de sa capacité de gestion et de gouvernance, |’amélioration de la qualité de ses formations, le développement d’une recherche innovante et\nl’'amélioration de la qualité des services de soutien aux étudiants.\nAinsi, 'UVT lance un appel a candidatures pour recruter un consultant individuel pour effectuer une étude des besoins et pour élaborer les spécificités techniques d’un ERP (Enterprise Resource Planning) selon les normes\ninternationales.\nLe consultant travaillera en étroite collaboration avec les équipes concernées et le chef des projets PAQs de\nl’UVT, auquel il rendra compte de la mission qui lui est confiée.\n2. OBJECTIF(S) DE LA MISSION\nCet appel a manifestation d'intérét vise a assister l’(UVT dans l’identification des besoins et |’élaboration des spécificités techniques de |’ensemble des composantes et du cahier des charges pour les acquisitions de l’/ERP pour l’UVT.\n3. ACTIVITES A REALISER ET LIVRABLES\nEn étroite collaboration avec le chef du projet ainsi que les chefs des domaines du PAQ PADGEVII, le consultant\nsera chargé de I’étude des besoins et de l’élaboration des spécificités techniques de l’ensemble des composantes d’un ERP (Entreprise Resource Planning) pour |’UVT selon les normes internationales.\n3.1. ACTIVITES A REALISER\nLe consultant devra accomplir notamment les activités suivantes:\n. Faire un état des lieux et analyser l'existant (diagnostic organisationnel, diagnostic des applications et des composantes du systéme d’Information actuel, diagnostic des plateformes d'enseignement, etc.). Ceci consiste\na établir une cartographie de |’état existant.\n. Réaliser une étude comparative (benchmark national et international) des stratégies et des bonnes\npratiques de management du systéme d'information du secteur de |’enseignement supérieur (formations\nprésentielles et a distance, recherche, ...) et proposer, de maniére argumentée, quelques solutions ERP\n(propriétaires et open source) couvrant toutes les fonctionnalités administratives, techniques, financiéres,\npédagogiques, etc. de l’UVT.\n- Proposer une feuille de route et un plan d’actions détaillé & court et & moyen terme pour\nl’implémentation de l’ERP\n. Elaborer un cahier des charges de I'ERP couvrant toutes les fonctionnalités administratives, techniques,\nfinanciéres et pédagogiques de |’UVT.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 7,
+        "double_space": 0,
+        "total": 7
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "\" Proposer un/des schéma(s) de transformation en matiére de systeme d'information (systeme existant et améliorations proposées) et du progiciel de Gestion Intégré,\n. L’animation et le reporting des diverses réunions en relation avec les différentes phases du projet.\n3.2. LIVRABLES\nSous la supervision directe du chef des projets PAQs de |’UVT, et en collaboration avec I’équipe technique, le consultant conduit la mission selon les taches indiquées afin de produire les livrables demandés. Le passage\nd’une phase a une autre est soumis a la validation du comité du pilotage du projet.\nLe planning pourra étre adapté au cours de la mission, sur proposition du consultant et aprés accord de |’UVT sans que cela n’entraine une augmentation de la durée et/ou du budget de la mission.\nLe consultant appréciera, sous sa seule responsabilité, |’étendue des prestations pour chaque phase pour\nrépondre aux objectifs de la mission.\nAfin d’assurer le succés de la mission, celle-ci sera exécutée en étroite collaboration avec les responsables de\nl’UVT. Le consultant devra, dans la réalisation de la mission, s’adapter aux capacités, contraintes et rythmes\ndes différents services. L’UVT appuiera le consultant pour assurer les contacts nécessaires avec les différents\nservices de l’institution et tout autre organisme dont la consultation ou |’intervention sera jugée nécessaire.\n| Phase | Taches | sivrables\nL1 : Un rapport de diagnostic et cartographie des\nEtat des lieux et analyse de applications et des composantes du _ systéme\n\"existant, établir une d'information utilisées actuellement a l’UVT.\ncartographie de |’état existant\n-Réaliser une étude comparative L2: Un rapport présentant:\n(benchmark national et - un benchmarking national et international\ninternational) concernant les des solutions ERP (open source et propriétaires) dans\nsystemes d’information et les ERP les établissements universitaires,\ndans le secteur de l’enseignement | — une analyse des écarts par rapport a supérieur l'existant a CUvT (et ses institutions),\n. - les améliorations possibles siete s\nProposer quelques solutions ERP ey, _\nL3 : Un rapport opérationnel qui comporte: 5 (- a)\n- une feuille de route, On om A\n- un plan d’actions, 3 iRiUiN we\n- le détail de chaque action, ses modalités, ses outils et les supports de pilotage pour son exécution,\nFeuille de route, plan d’actions 3 , ;\nson suivi et son évaluation.\nopérationnel et élaboration des spécifications techniques de L4 : Spécifications techniques : en fonction du toutes les composantes d'un ERP benchmark et de I’état des lieux du systéme\nopérationnel a l'UVT d’information existant, le consultant doit élaborer:\n- les spécifications techniques des différentes\ncomposantes de |’ERP, couvrant toutes les taches\nexécutées dans les différents services de l’UVT et ses flux d’intéractions entre autres avec I’ISEFC,\n- les Cahiers des Clauses Techniques\nParticulie¢res-CCTP- pour les nouvelles acquisitions et les modules a développer avec une estimation\nfinanciére bien étudiée",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 9,
+        "double_space": 0,
+        "total": 9
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "LS : Avis techniques motivés sur les offres recues\n4 Suivi du marché jusqu'a son | - Participer au dépouillement technique et attribution choix des candidats.\n- Mise a jour du cahier des charges jusqu’a attribution du marché\nTous les livrables sont rédigés en frangais. Ils doivent étre fournis par courrier électronique (sous format Word\net PDF) et en version papier (2 exemplaires) selon la forme jugée satisfaisante par l’UVT.\nU’envoi du rapport final de mission a l’UVT doit étre effectué, dans les 15 jours qui suivent la fin de la mission.\nLe planning de réalisation de la mission ainsi que les délais de soumission des livrables seront définis lors de la négociation de |’offre méthodologique du consultant. Ils peuvent étre modifiés au cours de la mission d’un commun accord entre le consultant et l’UVT.\n4. DUREE ET LIEU D'EXECUTION DE LA MISSION\nrN en eee nee\nLa durée de cette mission sera de 20 hommes jours répartis sur une période de 2 mois a partir de la date\nde signature du contrat.\nLa présence du consultant au siége de |’UVT doit étre conforme au planning convenu lors de la phase de négociation de |’offre méthodologique.\nDans le cas ou les réunions ou missions auront lieu en dehors du Grand Tunis, le transport et I’hébergement du consultant seront organisés par |l’UVT dans les mémes conditions que pour ses cadres.\n5. MODALITES DE PAIEMENT |\nLe consultant sera rémunéré sur la base des livrables validés par le chef du projet et relatifs a chaque phase de la mission.\nLe paiement sera opéré en 3 tranches aprés validation des livrables des 3 phases conformément a la pondération convenue lors des négociations.\n6. Critére d’éligibilité\nsi eae!\nLe profil recherché pour cette mission est un(e) candidat(e) disposant du dipl6me bac+4 au minimum en informatique ou disciplines connexes.\neee 7 - 7 |\n7. PIECES CONSTITUTIVES DE LA MANIFESTATION D’INTERET |\nLes dossiers de candidatures soumis par le (la) consultant(e) intéressé(e)s doivent impérativement\ncontenir :\ne Une lettre de candidature au nom du Président de I’Université Virtuelle de Tunis ;\ne Un Curriculum Vitae, selon le modéle joint en annexe des présents termes de référence,\nincluant toute information indiquant que le candidat atteste de l'expérience et des compétences\nnécessaires et qu'il est qualifié pour exécuter les prestations demandées ;\ne Une liste des références du consultant dans des missions similaires (avec les coordonnées\ndes personnes de contact) ;",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 9,
+        "double_space": 0,
+        "total": 9
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "Une copie des piéces justificatives (i) des diplémes, (ii) des expériences du candidat, et (iii) des qualifications du candidat en rapport avec la nature de la mission..\nChaque soumissionnaire est tenu de proposer un planning de réalisation et une démarche de réalisation des diverses phases.\nLes dossiers de candidature peuvent parvenir par :\n- voie postale, ou étre déposées directement au bureau d’ordre de |'UVT, a l’'adresse suivante\n13, rue Ibn Nadim Montplaisir 1073 — Tunis (mettre une indication sur l'intitulé de la manifestation d’intérét)\n- mail a l'adresse électronique padgev@uvt.tn (mettre en objet l’intitulé de la manifestation\nd’intérét en question)\nLa date limite de recevabilité des dossiers est fixée au 20/12/2021; le cachet du bureau d’ordre ou cachet de la poste faisant foi. aia\na AY\n8. MODE DE SELECTION ET NEGOCIATION DU CONTRAT Or SY mS,\nERSTE nee\nPour cette mission, le (la) consultant(e) sera choisi(e) selon la méthode de sélection de Consultant Individuels\n(Cl) en accord avec les procédures définies dans les Directives « Sélection et Emploi de Consultants par les\nEmprunteurs de la Banque Mondiale » (Mai 2004 - Version révisée en Juillet 2014).\nUne commission de sélection des candidatures établira un classement des candidats selon le baréme de notation suivant :\ne Critére 1: Participation 4 des missions pertinentes (50 points)\ne Critére 2 : Qualifications pertinente pour la mission (20 points)\ne Critére 3: Expérience dans l’accompagnement pour I’analyse des besoins, le choix de I’ERP et\nl’élaboration des cahiers des charges (30 points)\nCritéres d’évaluation Note maximale a\n1 Participations 4 des missions pertinentes 50 )\nRéférences dans les ERPs (5 points par mission avec un max de 20 points) 20 s\nRéférences dans les ERPs des établissements universitaires (5 points par 20 ey mission avec un max de 20 points) fi\nExpériences dans I’intégration / développement des ERPs 10\n2 Qualifications pertinentes pour la mission 20\nCertifications ou attestations pertinentes pour la mission (5 points par certificat / attestation avec un maximum de 20 points)\n3 Expériences dans I’accompagnement pour I’analyse des besoins, le choix 30\nde l’ERP et I’élaboration des cahiers des charges\nExpériences dans l’'accompagnement pour I’analyse des besoins et le 15\nchoix de |’ERP\nExpériences dans |’élaboration des cahiers des charges 15\nTotal 100\nLe score technique minimum requis pour étre classé dans la liste restreinte est de 60/100 points.\nLes consultants individuels appartenant 4 un bureau ou groupement peuvent présenter des candidatures. La clause de conflit d’intérét ci-dessous s’appliquera dans ce cas au candidat ainsi qu’au bureau ou regroupement\nou il travaille.\n‘ j",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 8,
+        "double_space": 0,
+        "total": 8
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "Avant l’attribution définitive du contrat, celui-ci sera négocié avec le consultant sélectionné. Les négociations\nporteront essentiellement sur l’offre financiére y compris les obligations fiscales.\n9. CONFLITS D’INTERET\nLes consultants en conflits d’intérét, c'est-a-dire qui auraient un intérét quelconque direct ou indirect au projet\nou qui sont en relation personnelle ou professionnelle avec |’UVT doivent déclarer leurs conflits d’intérét au moment de la transmission de la lettre de candidature pour la mission.\nTout fonctionnaire doit présenter l’autorisation nécessaire pour assurer la mission.\n10. CONFIDENTIALITE |\nLe consultant retenu pour la présente mission est tenu de respecter une stricte confidentialité vis-a-vis des tiers, pour toute information relative a la mission ou collectée a son occasion. Tout manquement a cette clause\nentraine I’interruption immédiate de la mission. Cette confidentialité reste de régle et sans limitation apres la fin de la mission.\n11. ANNEXES\n- Annexe 1. Modéle de Curriculum Vitae. Si, , %\n\n1 »\n\nA yy =\n\na r ~~ +\nSV Pr es\n; 2 MoT NO\nFait a a ea 9 cevcanconancwnenus\nPrésident de l'Université Virtuelle de Tunis \\\n# Pr. Slit ii aud",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 3,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "CV pour la mission d’assistance technique en vue de I'Identification des besoins et\nl’élaboration des spécificités techniques d’un ERP pour l’UVT\nNometprenomdefemen@)s Td\nDatedenaissances\nNationalié: eee ee\nNiveau études ee ee ee |\npAdresseemals |\nInstitution(s) (Dates : début — fin) Dipléme(s) obtenu(s)\n1. Compétences clés : SO\ny >\nSS Le\n2. Affiliation a des associations/groupements professionnels : S, “~y A\n3. Autres formations EI kK, =\n- oa 5\n4. Pays ou l’expert(e) a travaillé : COD KS\n5. Langues : (bon, moyen, médiocre) man\n| tangue ft Prt rt\n6. Expérience professionnelle :\nDepuis -",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "7. Compétences spécifiques de l’expert exigées dans le cadre de sa mission\nParticipations a des missions pertinentes\nQualifications pertinentes pour la mission\n(3) Expériences dans l’accompagnement pour I’analyse des besoins, le choix de l’ERP et I’élaboration des cahiers des charges\nCompétences | 8. Expériences pertinentes de |’expert qui illustrent le mieux sa compétence :\nspécifiques :\nNom du projet: ee\nOBS Annee: nan\nLieu : TO ee\nSupprimer les | Client: ee numéros des | Nom et prénom de la personne de contact chez\nia client: eee ay\n— Coordonnées de la personne de contact chez le spécifiques | client (tél. et email) : ee enn aenEe\nconcernees Activités : COE CET ee ee TE CTE par cette\nexpérience\nNB. Ajouter autant de lignes que d’expériences pertinentes.\n9. Compétences et aptitudes sociales\nVivre et travailler avec d'autres personnes, dans des environnements multiculturels, 4 des postes ou la communication est importante et les situations ou le travail d'équipe est essentiel (activités culturelles et sportives\npar exemple), etc.\n10. Aptitudes et compétences organisationnelles\nCoordination et gestion de personnes, de projets et des budgets; au travail, en bénévolat (activités culturelles et sportives par exemple) et a la maison, etc.\n11. Compétences et expériences personnelles\nAcquises au cours de la vie et de la carriére mais non nécessairement validées par des certificats et diplbmes\nOfficiels\n12. Informations complémentaires\n[Inclure ici toute information jugée pertinente pour la présente mission: contacts de personnes références, publications, etc.]\n13. ANNEXES. _ -\n[Lister toutes les annexes jugées pertinentes pour la mission : exemple : missions d'études et coopération internationale]\nJ'ATTESTE, EN TOUTE BONNE CONSCIENCE, QUE LES RENSEIGNEMENTS SUSMENTIONNES REFLETENT\nEXACTEMENT MA SITUATION, MES QUALIFICATIONS ET MON EXPERIENCE.\nJE M'ENGAGE A ASSUMER LES CONSEQUENCES DE TOUTE DECLARATION VOLONTAIREMENT ERRONEE.\nwes see DATE: JOUR / MOIS / ANNEE\n[Signature du consultant] Kon * Li\nS ,\n= €\n= E\nEa cn,\nea $\n2) Sz",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 6,
+        "double_space": 0,
+        "total": 6
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 44,
+    "double_space": 0,
+    "total": 44
+  },
+  "title": "le 21/12/2021 RSS ey"
+}

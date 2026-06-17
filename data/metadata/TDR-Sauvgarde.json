@@ -1,0 +1,34 @@
+{
+  "document_id": "TDR-Sauvgarde",
+  "intitule": "REPUBLIQUE TUNISIENNE",
+  "domaine": "environnement",
+  "bailleur": "Banque Africaine De Développement",
+  "pays": [
+    "Tunisie"
+  ],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "consultant",
+    "coordinateur",
+    "spécialiste"
+  ],
+  "competences": [
+    "suivi-évaluation",
+    "santé animale",
+    "développement rural",
+    "sensibilisation",
+    "anglais",
+    "microsoft office"
+  ],
+  "objectif": "Le consultant individuel en gestion environnementale et sociale assistera I’Unité de Gestion du",
+  "livrables": [],
+  "duree": "15 jours",
+  "budget": null,
+  "date_limite": null,
+  "langue_document": "fr",
+  "filename": "TDR-Sauvgarde.pdf",
+  "num_pages": 11,
+  "_method": "rules_v6"
+}

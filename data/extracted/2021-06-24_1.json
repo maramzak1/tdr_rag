@@ -1,0 +1,46 @@
+{
+  "filename": "2021-06-24_1.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\2021-06-24_1.pdf",
+  "num_pages": 2,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": true,
+  "tdr_classification": {
+    "is_tdr": true,
+    "confidence": 0.6,
+    "score": 3.0,
+    "reason": "TdR possible",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Consulting/Bauaufsicht, Bau von Bewässerungssystemen \n\n24.06.2021 \nEMA-Referenznummer: 2021-06-24_1 \n\nLand: \nMauretanien \nAbgabetermin: \n14.07.2021 \nFinanzierung: \nWeltbankgruppe (IBRD) \nReferenznummer: \nP154482; WB-P760199-06/21 \nBetreff: \nSahel Irrigation Initiative Support Project; Assurer le contrôle des \ntravaux pour des nouveaux aménagements de 200 ha dans les ZIP du \nGorgol et du Guidimagha \n\nVorgesehen: \n• Übernahme der Bauaufsicht über die Einrichtung von Bewässerungssystemen in \nGorgol und Guidimagha auf 200 ha. \n\nWeitere Details entnehmen Sie bitte dem nachfolgenden Originaltext: \n\nAvis à manifestation d’intérêt \n\nRecrutement d’un consultant (Firme) pour le contrôle des travaux d’aménagement de 200 ha de \nPIV au Gorgol et Gui­ dimagha. \n\nLe Gouvernement de la République Islamique de Mauritanie a obtenu un don de l’Association \nInternationale pour le Développement (IDA) pour financer le Projet d’Appui Régional à \nl’Initiative pour l’Irrigation au Sahel (PARIIS) et a l’intention d’utiliser une partie de ce don \npour effectuer des paiements au titre du Marché de consultant relatif au contrôle des travaux \nd’aménagement de 200 ha de PIV au Gorgol et Guidimagha. \n\nL’Unité de Coordination du Projet d’Appui Régional à l’Initiative pour l’Irrigation au Sahel \n(PARIIS) invite les Consultants (Firmes) éligibles à manifester leur intérêt pour fournir les \nservices décrits ci-dessus. \n\nLes consultants intéressés devront fournir les informations démontrant qu'ils ont les \nqualifications et expériences pertinentes pour fournir les services demandés (la nature des \nactivités du candidat, les qualifications du candidat dans le domaine des prestations et \nnotamment références (DUEMENT ATTESTEES) concernant l’exécution de marchés \nanalogues, l’organisation technique et managériale du cabinet, les qualifications générales et le \nnombre de personnels professionnels permanent et occasionnel (à ce stade les CV ne sont pas \nrequis)). Les candidats peuvent s’associer pour renforcer leurs compétences respectives.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Pour plus de détail consulter les TDR au site www.priis.mr.\n\nLe consultant doit être spécialisé dans le domaine de la construction, en général et des \naménagements hydro agricoles et hydrauliques, en particulier. La mission fera l’objet d’un \ncontrat au temps passé. Le délai estimatif de la mission est de 6 mois y compris les réceptions. \nLe consultant devra fournir dans son dossier toutes les pièces justificatives des références \ntechniques qu'il aura citées. \n\nLe consultant sera sélectionné en accord avec les procédures définies dans les directives « \nSélection et Emploi des Consultants par les Emprunteurs de la Banque Mondiale, publiées \nen janvier 2011 et actualisé en 2014 » suivant la méthode « Sélection Fondée sur la Qualité \nTechnique et le Coût- SFQC décrite dans lesdites directives. \n\nL’attention des candidats est attirée sur les dispositions relatives aux conflits d’intérêt \ndécrits au point 1.9 des directives ci-dessus \n\nLes manifestations d’intérêt en 03 trois exemplaires sous enveloppe fermées doivent être \nenvoyées par courrier à l’adresse indiquée à l’adresse ci-dessous au plus tard le 14 juillet 2021 \nà 12 heures. \n\nCommission de passation des marchés publics du MRD \nRue El Moustapha OULD SALEK \nDerrière d’ancien palais de congrès \n\nLe dossier doit être présenté en français et doit porter la mention « Manifestation d’intérêt \npour recrutement d’un consultant (Firme) pour le contrôle des travaux d’aménagement de \n200 ha de PIV au Gorgol et Guidimagha ». \n\nLe Coordonnateur National du PARIIS \nAhmed Salem EL MARRAKCHI",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "Sahel Irrigation Initiative Support Project; Assurer le contrôle des"
+}

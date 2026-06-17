@@ -1,0 +1,32 @@
+# ─── Core ────────────────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.2
+pydantic-settings==2.6.1
+
+# ─── Embedding ───────────────────────────────────────────────────────────────────
+sentence-transformers==3.3.1
+torch==2.5.1            # CPU-only par défaut, adapter si GPU disponible
+torchvision==0.20.1
+
+# ─── Vector Store ────────────────────────────────────────────────────────────────
+chromadb==0.5.23
+
+# ─── LLM Client (Ollama HTTP) ────────────────────────────────────────────────────
+httpx==0.28.0
+httpx[http2]
+
+# ─── Data processing ─────────────────────────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.3
+
+# ─── Utilitaires ─────────────────────────────────────────────────────────────────
+python-multipart==0.0.20   # pour les uploads via FastAPI
+python-dotenv==1.0.1
+tqdm==4.67.1
+tenacity==9.0.0            # retry avec backoff
+
+# ─── Tests ───────────────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx                      # client de test FastAPI

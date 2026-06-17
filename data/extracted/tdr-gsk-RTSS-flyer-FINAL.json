@@ -1,0 +1,46 @@
+{
+  "filename": "tdr-gsk-RTSS-flyer-FINAL.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\tdr-gsk-RTSS-flyer-FINAL.pdf",
+  "num_pages": 2,
+  "language": "en",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: flyer|poster",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "TDR-supported \nresearch fellows \ncontribute to RTS,S \nmalaria vaccine \ndevelopment\nTDR’s Clinical Research and Development Fellowship (CRDF) programme has supported 19 fellows who have \ncontributed to the development of the RTS,S malaria vaccine. We take a closer look at the impact the fellowship \nprogramme has had on building African R&D capacity to tackle malaria and other infectious diseases in Africa.\nIt’s a testament to the success of TDR’s Clinical Research and Development Fellowship (CRDF) programme that 19 of its \nfellows were involved in the development of RTS,S/AS01 (RTS,S) – the antimalarial vaccine likely to save thousands of \nlives across Africa following WHO’s recent recommendation for its widespread use.\nThe vaccine targets the sporozoite stage of the malaria parasite and is the result of more than 30 years of research \nand development by GlaxoSmithKline (GSK). It was developed through a partnership with PATH, with support from a \nnetwork of African research centres. Here we profile Dr Opokua Ofori-Anyinam from GSK and two of the CRDF fellows \ninvolved.\nDR OPOKUA OFORI-ANYINAM, \nDirector of Clinical Development, GSK Biologicals (Belgium)\nAn ambitious and visionary researcher of Ghanaian origin, \nOpokua played a pivotal role in setting up the capacity \nbuilding partnership between TDR and GSK Biologicals \n(Belgium) and in training several fellows.\n“It all began when we started early field efficacy trials of \nRTS,S in Africa,” said Opokua. “There weren’t many African \nscientists at the time who had the clinical/regulatory \nexperience that we could collaborate with.” It’s through \nher efforts and the support of her senior colleagues and \nTDR staff that the partnership came into being.\nThe partnership started with co-funding and teaching in \ntraining programmes in Africa on Good Clinical Practice \n(GCP) and ethics and regulatory affairs for scientists \nand ethics committees, as well as providing support for \nAfrican-based training organizations such as the African \nMalaria Network Trust and the Pan African Bioethics \nInitiative (PABIN). The capacity building programme then \nexpanded to bringing mid-level African scientists to work \nat GSK Biologicals to gain further insight into vaccine \ndevelopment, as well as providing opportunities for the \nfellows to form networks with international researchers \nwhich would otherwise not have been available to them.\nSince the programme’s establishment, at least 25 \nCRDF fellows have trained at GSK Biologicals, working \non malaria and TB clinical development as well as \npharmacovigilance of vaccines. Those involved in RTS,S \ndevelopment (see Table 1) worked on all three phases \nof clinical vaccine development as well as on ongoing \npharmacovigilance.\nOpokua points out the importance of the on-the-job \ntraining the fellows received: “They are not just there as \nobservers. Fellows are equipped with a broad clinical and \ninternational regulatory and pharmacovigilance skillset \nthat can be used for other things aside from malaria.”\nGSK has been very transparent about why it is building \nresearch capacity. The hope is that fellows will go back to \ntheir home countries and train others, thereby building \na corps of clinical researchers on the continent GSK and \nother companies can collaborate with. “It’s about research \nfor Africa and for African diseases. It isn’t just about GSK,” \nsaid Opokua. “Everyone has gone on to do really great \nthings, in Africa, as well as internationally,” she said.\n“It’s about research for Africa and for African diseases. Fellows are \nequipped with a broad clinical and international regulatory and \npharmacovigilance skillset.”",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "PROFESSOR MAHAMADOU ALI THERA, \nProfessor of Parasitology-Mycology at the Malaria Research and Training \nCenter, University of Sciences, Techniques and Technologies of Bamako, Mali\nDR EFFUA USUF, \nAssociate Professor and Clinical Epidemiologist, \nThe MRC Unit The Gambia at LSHTM\nThrough his work and with the MRC team they were \nable to show that the RTS,S vaccine was efficacious and \nprovided the evidence that allowed age de-escalation \ndevelopment into children. Later during his time at GSK \nhe helped develop the first paediatric study protocol in \nAfrican children. “I was proud to have been part of the \ndevelopment of RTS,S,” he said, adding his belief that \nRTS,S development had lessons for all vaccine developers. \n“I doubt if there is anyone who can say they haven’t learnt \nsomething from it.”\nSince his fellowship, Mahamadou has, together with other \ncolleagues, established GCP training and the capacity for \nundertaking Phase I, II and III clinical trials of vaccines \nand drugs at his host institution. Now a professor, he has \nalso gone on to work on two other promising blood-stage \nmalaria candidate vaccines – AMA1 and MSP3.\nAs well as exploring vaccine schedules, her main focus \nwas assessing the safety and immunogenicity of RTS,S in \nHIV-positive children and looking at the immune response \nto hepatitis B when RTS,S is co-administered with various \nvaccines. Following her fellowship, Effua has completed \na TDR-sponsored project on vaccine wastage, and an \nMRC/LSHTM post-doctoral fellowship on pneumococcal \ncarriage serotypes. Moving on, she conducted a similar \nvaccine wastage study in the Solomon Islands under \na UNICEF consultancy, and she has contributed to the \nCOVID-19 response in the Gambia. \nAs a female scientist with young children (the youngest \nonly 4 years old at the time of her CRDF fellowship), she \nappreciated TDR’s flexibility and found working with \nwomen such as Opokua “really motivating.” Effua’s name \nwould appear on more than five GSK publications, and as \na leading African epidemiologist she was invited to give a \npresentation on her career at the World Health Assembly \nin 2017.\nNow a senior scientist in the Gambia, Effua started her fellowship in May 2013, just \nafter completing her PhD on pneumococcal vaccines and around the time that RTS,S was \nsubmitted to the European Medicines Agency for regulatory review. As a CRDF fellow also \nbased in GSK (Belgium), she split her time between clinical and epidemiological teams.\nTDR’s Clinical Research and Development Fellowship (CRDF) allows \nearly- to mid-career researchers in low- and middle-income countries \nto learn how to conduct clinical trials. Successful applicants are \nplaced for 12 months in host training organizations (pharmaceutical \ncompanies, including members of the International Federation of \nPharmaceutical Manufacturers & Associations, product development \npartnerships, or research organizations) and then receive a \nreintegration grant for 12 months at their home institution. The \nfellowship is implemented by TDR, the UNICEF/UNDP/World Bank/\nWHO Special Programme for Research and Training in Tropical \nDiseases. TDR is able to conduct its work thanks to the commitment \nand support from a variety of funders. For the full list of TDR donors, \nplease visit tdr.who.int/about-us/our-donors. The fellowship is funded \nthrough a grant from the Bill & Melinda Gates Foundation.\nFor more information, please contact Dr Pascal Launois: \nlaunoisp@who.int\nMahamadou, who did his CRDF fellowship at GSK Biologicals (Belgium) back in 2000, \nworked on Phase I and Phase IIb studies for RTS,S in adults and children. “I was the very \nfirst fellow of this kind at GSK,” he points out, before describing how he worked with GSK \nstaff and researchers at the MRC Unit The Gambia at LSHTM on the first proof of concept \nadult study which took place in the Gambia.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "It’s a testament to the success of TDR’s Clinical Research and Development Fellowship (CRDF) programme that 19 of its"
+}

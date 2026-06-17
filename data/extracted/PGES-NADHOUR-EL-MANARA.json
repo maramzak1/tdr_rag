@@ -1,0 +1,1025 @@
+{
+  "filename": "PGES-NADHOUR-EL-MANARA.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\PGES-NADHOUR-EL-MANARA.pdf",
+  "num_pages": 91,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.75,
+    "score": 1.5,
+    "reason": "Score insuffisant (1.5)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Bureau d´Etudes TOTAL Consulting \n\nRépublique Tunisienne \nMinistère des Affaires Locale et de l’Environnement \n\n Gouvernorat de Zaghouan \nCommune d’Ennadhour \nPAI /2016 \n\nProgramme de Développement Urbain et de la Gouvernance Locale \n(PDUGL) \nSous Programme 2 : Réhabilitation des quartiers défavorisés \n\nSous Projet de réhabilitation du quartier ElManara et \nquartier Nord \n(Travaux de réhabilitation des voiries et d´assainissement des eaux usées \ndans la commune d´Ennadhour) \n\nPlan de Gestion Environnementale et Sociale \n« PGES validé et publication autorisée » \nVersion Définitive \n Date : Novembre 2016",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nRésumé du PGES \n\nLa croissance démographique des villes de la Tunisie et l’absence d’investissements pour \nsoutenir cette croissance, conjuguée à la détérioration persistante des infrastructures existantes \na eu pour conséquence une régression de la qualité des services (voirie, assainissement, \néclairage public, etc.) et une dégradation du cadre de vie de la population. \nLe Programme de Développement Urbain et de la Gouvernance Locale (PDUGL/PfR), \ncofinancé par la BM, initié par le Gouvernement Tunisien et appuyé par la BM en finançant \nnotamment les projets municipaux de réhabilitation et l’amélioration des services et \ninfrastructures de base. \nC’est dans ce cadre que s’incère le projet de réhabilitation des quartiers ELMANARA et \nNORD dont les activités projetées portent sur l’aménagement de voiries (2900 ml) et \nl’amélioration de quelque tronçon du réseau d’assainissement des eaux usées \nConformément aux procédures d’évaluation environnementale et sociale du Manuel \nTechnique, le projet a été classé dans la catégorie B. Les projets de cette catégorie peuvent \navoir des incidences environnementales et sociales négatives et nécessitent la préparation d’un \nPGES. Tel est l’objet du présent document.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nPrésentation de la commune dEnnadhour \n\nLa ville d’Ennadhour est située dans le gouvernorat de Zaghouan et elle est chef lieu de \ndélégation, son PAU élaboré en 1984 a été approuvé par décret n° 84-1210 de l’année 1984 \npuis en 2016 par décret n° 264 du 25/02/2016 \n- Superficie (ha) \n\n: 342 \n- Nombre d’habitants \n: 7567 \n- Nombre de ménages \n\n: 1806 \n- Nombre de logements \n: 2176 \n D’après le recensement de l’INS de 2014 \nTéléphone \n\n : 72 678 811 \nFax \n\n :72 678 532 \nAdresse e-mail \n : contact@commune-ennadhour.tn \n\nSITUATION \nLa ville d'Ennadhour est située au sud du gouvernorat de Zaghouan entre les délégations de \nSAOUAF côté Ouest, le FAHS côté Nord Est, la côté Sud de la délégation d'Ennadhour est \ndélimité par le gouvernorat de Kairouan. \n\nLa commune d'Ennadhour a été créée par le décret n°309 en date du 30 septembre 1968. \nLa ville d’Ennadhour est habilitée à jouer un rôle de pôle urbain Vu sa proximité de la \ncapitale et des grandes villes. En effet, elle se trouve à 100 Km de la capitale, à 60Km de la \nville de Kairouan, à 60 km de la ville de Zaghouan et à 60 Km de Sousse. \nElle est aussi traversée, par 2axes routiers importants qui sont la Route Nationale n°3 (RN3) \nqui mène à Kairouan et la route régionale n° 48 qui relie Ennadhour à Sousse à travers \nKondar.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Extrait de PAU\n\nFigure 1: Extrait de PAU",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nPrésentation du bureau d´études \n\nNom ou raison social : TOTAL CONSULTING \nAdresse \n\n : Avenue Al Andalous, BP n° 57. Zaghouan 1100 \nDate de création \n : 17/12/2015 \nTéléphone \n\n : 72 681 546 \nFax \n\n :72 681 543 \nAdresse e-mail \n : totalconsulting@gnet.tn \nInscrit au registre de commerce sous le n° : B06240352015 \nEnregistré au bureau d’enregistrement de : Zaghouan \nDate d’enregistrement \n\n: 17/012/2015 \nNombre de personnels \n\n: 4 Ingénieurs \nPersonnel bénéficiant de procuration et signant les documents :Fakher AMOR, Gérant \nResponsables de la présente étude : \nZouheir JABRI (Ingénieur Génie Civil) \nSameh BEN KHELIFA (Ingénieur Génie Civil)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nTable des matières \n\nINTRODUCTION \nMEMOIRE DESCRIPTIF, EXPLICATIF ET JUSTIFICATIF \nI. DESCRIPTION DU PROJET \nII. DISPOSITIONS LEGISLATIVES ET REGLEMENTAIRES \nIII. IMPACTS ENVIRONNEMENTAUX ET SOCIAUX ET MESURES DE MITIGATION PRECONISEES 23 \n1. IMPACTS ENVIRONNEMENTAUX ET SOCIAUX POSITIFS \n2. IMPACT ENVIRONNEMENTAUX ET SOCIAUX NEGATIFS \nPHASE TRAVAUX \nPHASE EXPLOITATION \nPLAN DE GESTION ENVIRONNEMENTALE ET SOCIALE \n1. MESURES PARTICULIERES SPECIFIQUES A LA NATURE DES INFRASTRUCTURES PROJETEES 37 \n1.1. \nPHASE DE CONCEPTION DU SOUS PROJET (ETUDES, APS, APG, DOSSIER D’EXECUTION) \n1.2. \nPHASE DES TRAVAUX DE CONSTRUCTION DU SOUS PROJET \n1.3. \nPHASE D’EXPLOITATION ET DE MAINTENANCE DU SOUS PROJET \n2. MISE EN ŒUVRE DU PLAN DE GESTION ENVIRONNEMENTALE ET SOCIALE \n2.1. \nPLAN D’ATTENUATION \n2.2. \nPROGRAMME DE SUIVI ENVIRONNEMENTAL \n2.3. \nPROGRAMME DE RENFORCEMENT DES CAPACITES \nANNEXES ",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nListe des Tableaux \nTableau 1: Consistance et cout du projet \nTableau 2. -Arrêté du Président de la commune Maire de Tunis, du 22 août 2000 ............................. \nTableau 3: Les principales mesures à mettre en œuvre en phase d´exploitatiom ................................ \nTableau 4: Mesures d'atténuation ..................................................................................................... \nTableau 5: Programme de suivi environnemental \nTableau 6: Programme de renforcement des capacités \nTableau 7: Modèle de Plan d’Atténuation ......................................................................................... \nTableau 8 : Programme de suivi environnemental \n\nListe des figures \nFigure 1: Extrait de PAU .................................................................................................................................. 4 \nFigure 2: Plan de situation ............................................................................................................................. 12",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "Bureau d´Etudes TOTAL Consulting \n\nListe des abréviations \n\nAEP \nAlimentation en eau potable \nANGE \nAgence Nationale de Gestion des Déchets \nANPE \nAgence Nationale de Protection de l’Environnement \nBanque Mondiale \nCFAD \nCentre de Formation et d'Appui à la Décentralisation \nCollectivité Locale \nCPSCL \nCaisse des Prêts et de Soutien des Collectivités Locales \nEIE \nEtude d’Impact sur l’Environnement \nManuel technique \nONAS \nOffice National de l’Assainissement \nPGES \nPlan de Gestion Environnementale et Sociale \nPDUGL \nAPS \nAPD \nDAO \n\nProgramme de Développement Urbain et de la Gouvernance Locale \nLa route nationale n ° 3 reliant Tunis à Kairouan passant par Ennadhour. \nLa route régionale n ° 48 reliant Tunis à Kondar passant par Ennadhour. \nLa route LOCALE n °644 reliant Ennadhour à la ville d`Ennfidha \nAvant Projet Sommaire \nAvant Projet Détaillé \nDossier d’Appel d’Offres",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nIntroduction \nLe Sous Projet de réhabilitation des voiries et d´assainissement des eaux usées, retenu dans le \nProgramme d’Investissement Annuel (PAI /2016) de la Commune dennadhour (Maitre de \nl’Ouvrage), rentre dans le cadre du Programme de Développement Urbain et de la \nGouvernance Locale (PDUGL) cofinancé par la Banque Mondiale et mise en œuvre par la \nCaisse de Prêt et de Soutien aux Collectivité Locale (Agence d’exécution). \nIl fait partie du Sous Programme 2 du PDUGL qui vise à améliorer l’accès aux infrastructures \nmunicipales (voirie et trottoirs, drainage, assainissement, éclairage public) dans les quartiers \ndéfavorisés. \nLe sous projet comprend les composantes suivantes : \nvoirie (Chaussée et caniveaux et bordures de trottoirs) : \n- longueur totale de 2900 ml \n- Largeur des voies : 6 à 12 m. \n- Largeur de la chaussée : 5 et 6 m. \n- Type de revêtement : Enrobé, corps de chaussée : 6 cm. \nAssainissement des eaux usées : \n- Longueur réseau : 1177 ml \n- Conduite PVC de 250 mm de diamètre. \n- 49 regards de visites et 193 boites de branchement. \nAutres informations sur le projet : \nZone non viabilisée, constructions existantes très dispersées par endroit. \nPrésence d'activités agricoles dans la zone du projet (probablement oliveraie) \nPente parfois élevée dans certains endroit et présence de quelques points bas ou à \nfaible pente. \nLa réalisation du sous projet ne nécessite pas d'acquisition de terrain (Pas \nd'expropriation, ni déplacement de personnes). \nCompte tenu de la nature et la consistance des travaux projetés et de leurs impacts prévisibles \nsur l’environnement, le sous projet a été classé dans la catégorie B sur la base des résultats de",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nla liste de référence définie par le Manuel technique (MT) de l’évaluation environnementale et \nsociale, \nConformément au MT, les sous projets de la dite catégorie doivent faire l’objet d’un Plan de \nGestion Environnementale et Sociale (PGES). \nC’est l’objet du présent document qui comprend deux principales parties : \n Un mémoire descriptif, explicatif et justification du sous projet, de ses impacts et des \nmesures de mitigation y afférentes \n Le PGES proprement dit qui comprend les trois principaux éléments : \nLe plan d’atténuation \nLe suivi environnemental \nLe renforcement des capacités \nLe PGES a fait l’objet d’une Consultation publique (Voir PV en annexe 1) et sera publié sur \nle site web de la CPSCL (lien:http://www.cpscl.com.tn/template.php?code_menu=137) et sur \nle portail des collectivités locales (Lien : http://www.collectiviteslocales.gov.tn/).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nMémoire descriptif, explicatif et justificatif \nDescription du Projet \n\n1. Objectif \nLe présent projet a pour objet l’étude de réhabilitation des voiries et l’assainissement des eaux \nusées dans le périmètre communal d’Ennadhour pour une enveloppe de 850 000.000 dinars. \nCe projet s’inscrit dans le cadre d’investissement communal de la ville d’Ennadhour. \n2. Composantes \n2.1.Etat initial du site et son environnement \n2.1.1. Etat initial du site \nLe Sous projet est situé dans le périmètre communal de la commune Ennadhour \n(gouvernorat Zaghouan) (Voir plan de situation Fig1) :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nFigure 2: Plan de situation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n2.1.2. Consistance et cout du projet \nQuartier/composante \nELMANARA et \nNORD \nCOUT \nTOTAL \nEnveloppe (DT) \n850 000 \nVoirie (ml) \nLongueur de réseau \nd´assainissement en eaux \nusées \n\nTableau 1: Consistance et cout du projet \n\n2.1.3. Aperçu sur la situation actuelle \n Rues revêtues en très mauvais état \n Quartiers desservis par STEG, PTT, SONEDE et l’ONAS \n Collecte OM par la Commune \n Zone incluse dans le PAU \n Absence de site archéologique \n2.1.4. Milieu naturel \n Climat \nAu niveau des précipitations et en considérant les isohyètes Ennadhour se trouvent en \ndessous de ceux-ci de 400 mm. La moyenne des précipitations qui varient entre 300 et 400 \nmm/An, en font une région semi-aride. Ceci s’explique par l’existence d’obstacles naturels \nqui empêchent la circulation de l’humidité vers le centre et qui ont une influence sur le \ntaux d’humidité qui ne dépasse pas les 50%. \nPendant les saisons sèches, la région est sujette aux siroccos avec la dominance du vent \nSud-Est à Sud-Ouest, la température pendant le mois de juillet peut atteindre 45°.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Relief \nLa ville dennadhour se trouve dans la région des plaines Sud du gouvernorat de Zaghouan \nqui constituent d’importantes réserves pour l’activité agricole. \nLa pente ne dépasse pas le 3% les formes de relief sont essentiellement les collines et les \nplateaux. Le milieu naturel et le principal facteur d’établissement humain et de pratique de \ncertaines activités économiques notamment agricoles. \n2.1.3. Milieu humain \n Démographie \nD’après le recensement de l’INS de 2014 le nombre d’habitants d’Ennadhour est de 7567, \nce nombre en 2004 était de 5025 habitants, soit un taux d’accroissement de 2.8%. \nLa commune d’Ennadhour qui n’abrite que 16.7% des habitants, représente une importante \nconcentration urbaine non seulement pour la délégation mais aussi pour l’ensemble de la \nrégion sud du gouvernorat, ce qui lui permet de jouer un rôle au niveau local important de \nrestructuration de la région sud du gouvernorat. La concentration d’habitants dans la \ncommune d’Ennadhour se fait autour du siège de la commune qui constitue une centralité \nurbaine dans la ville. Ou se trouve la plupart des équipements socio-collectifs et les \nactivités économiques. \nLa commune d’Ennadhour a compté en 2014,2176 logements soit une moyenne d’un \nlogement pour 4 habitants ce qui un indicateur acceptable si nous considérons qu’une \nfamille est composé en moyenne de 4.81 individus, notons que le nombre de ménages est \nde 1806. Cependant ces chiffres ne révèlent pas la réalité des choses notamment l’état du \nbâti significatif des disparités sociales visibles sur le tissu urbain hétérogène. Certains \nlogements conservent leur caractère traditionnel constitué de Houch et de Dar arbi qui est \nle modèle architectural le plus suivi. Ce mode de vie rural n’empêche pas l’apparition d’un \nnouveau style architectural plus moderne fait par des villas à niveaux. \n Activités économiques \nL’agriculture : \nLa commune d’Ennadhour est une région essentiellement agricole où l’activité principale \nest l’agriculture. On distingue :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nLes grandes cultures \nLes cultures irriguées. \nL’arboriculture. \nL’olivier est la principale culture de la région qui s’étale sur une superficie de 8200 ha, on \ncompte 844350 pieds la commune compte sept huileries avec une production de 14 tonnes \nd’Olivers qui donnent 2700 tonnes d’huile. \nLa commune d’Ennadhour fait partie de l’association des villes productrices d’huile \nd’olive dont le siège est à Kalaa Kebira depuis 2002. \nL’industrie \nGrâce à la politique de l’état qui vise à encourager les investissements en faveur de \nl’emploi la zone industrielle d’Ennadhour se trouve essentiellement dans la partie Ouest \n(Bir Ennadhour). Comprend 10 usines dont 9 totalement exportatrices qui emploient 1 775 \npersonnes sur une superficie de 19 ha.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nII. \nDispositions législatives et réglementaires \nLes sous projets du PDUGL ne figurent pas dans les listes de projets annexées au décret et \nne sont pas soumis obligatoirement à l’EIE et l’avis préalable de l’ANPE. Comme certains \nd’entre euxsont susceptibles de générer des impacts négatifs, faibles à modérés, ils ont été \nsoumis au PGES conformément aux principes de la PO 9.00 selon les procédures définies \npar le Manuel technique. \nCependant, dans le cas où l’entreprise prévoit l’installation de centrale d’enrobé, de béton \nou l’ouverture de gîte d’emprunt de matériaux de construction, ces installations sont \nsoumis aux dispositions du décret d’EIE. L’entreprise doit préparer l’EIE, la présenter à \nl’ANPE et obtenir son accord avant la mise en place de ces installations. \n\nLa loi organique des communes définit les attributions des CLs, notamment en ce qui \nconcerne : \n l'hygiène, la salubrité publique et la tranquillité des habitants dans les zones situées \nà l'intérieur de leurs limites géographiques \n le respect du PAU et des dispositions du code de l'aménagement du territoire et de \nl'urbanisme (CATU). \n\nLes principales dispositions applicables au sous projet portent notamment sur : \n La protection des ressources en eau Code des Eaux \n Loi n°16-75, modifiée par la loi 2001-116 (Art. 109, 113, 114, 115, 134) \n- Interdit les rejets d'eaux usées et de déchets dans les eaux du domaine public \nhydraulique1, y compris dans les forages désaffectés. \n- Exige une autorisation du ministre de l'agriculture, après avis de la collectivité \nconcernée, avant tout déversement d'eaux résiduaires, autres que domestiques, \npréalablement traitées \n\n1 Définition du domaine hydraulique : C'est un domaine inaliénable et imprescriptible qui comprend les cours d'eau, les \nsources, les nappes d'eau souterraines, les lacs et Sebkhas, les aqueducs, puits et abreuvoirs ainsi que leurs dépendances, \nles canaux d'irrigation ou d'assainissement d'utilité publique ainsi que les terrains qui sont compris dans leurs francs bords \net leurs dépendances.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Décret no 56 du 2/01/85 : définit les conditions des rejets dans le milieu récepteur et \nexige l’autorisation préalable du ministre habilité à agréer le projet \n Décret n° 94-1885 : exige l’autorisation de l’ONAS avant tout déversement des eaux \nrésiduaires autres que domestiques dans les réseaux public d’assainissement (article 2) \n La protection des ressources forestières, de la faune et la flore (Code forestier) \n Article 138 : responsabilise pénalement et civilement le promoteur de l'occupation de \nterrains soumis au régime forestier de tous les délits résultants de cette occupation \nparticulièrement, l’abattage des arbres, ou le défrichement ou l’extraction de \nmatériaux. \n Article 12 : \n- interdit l’autorisation d'occupation temporaire pour les parcs nationaux, les parcs \nnaturels, la protection de la faune et de la flore, ainsi que pour tout ouvrage qui aura \nun impact négatif sur l’environnement et les ressources naturelles ; \n- Exige aux promoteurs d’occupation temporaire dans le domaine forestier de l’État \npour cause d’utilité publique de faire la demande au CRDA, précisant le lieu et la \nsuperficie de la parcelle à occuper et desinstallations et des équipements. \n Article 17 : stipule que, si l’exécution des travaux objet de l’occupation temporaire \nnécessite la coupe d’arbres forestiers, ces arbres ainsi que leurs produits demeurent la \npropriété de l’État et sont mis à la disposition des services forestiers. \n L’interdiction de l’abattage et de l’arrachage des Oliviers \n Loi no 2001-119 (Art. 1 et 6)) \n- L'abattage et I ‘arrachage des oliviers sont interdits sauf autorisation délivrée par le \ngouverneur, territorialement compétent, \n- Toute personne ayant abattu ou arraché des oliviers sans autorisation est punie d'une \namende allant de 100 à 200 dinars pour chaque arbre abattu ou arraché. \n La protection des terres agricoles \n Décret n° 2014-23, relatif à la protection des terres agricoles : exige, préalablement à \nla décision de changement de vocation de terres, l'accord de principe de L'ANPE sur la \nbase d'une étude environnementale préliminaire préparée par le Promoteur. \n La protection des ressources culturelles physiques",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Code du Patrimoine (Art. 68 et 69 de la loi 94-35 relative à la protection des \nmonuments historiques et des sites naturels et urbains : \n- Définit les dispositions de sauvegarde et de protection du patrimoine archéologique, \nhistorique ou traditionnel et culturels intégré dans le domaine public de l’État ; \n- Soumet les travaux, entrepris dans les limites du périmètre d’un site classé ou \nprotégée à l’autorisation préalable du Ministre chargé du patrimoine et au contrôle \nscientifique et technique des services compétents du ministère chargé du patrimoine. \n- Exige, en cas de découvertes fortuites de vestiges, que l’auteur de la découverte \ninforme immédiatement les services chargés du Patrimoine ; \n- Habilite lesdits services à prendre les mesures nécessaires à la conservation, à veiller, \nsi nécessaire, à la supervision des travaux en cours et à ordonner à titre préventif, \nl’arrêt des travaux pendant une période maximale de six mois. \n Cahier des Clauses Administratives Générales (CCAG) applicable aux marchés \npublics des travaux : \n- Définit les précautions et les dispositions à prendre lorsque les travaux mettent au \njour des objets ou des vestiges ayant un caractère archéologique ou historique ; \n- Oblige l'entrepreneur de signaler au maître d'œuvre et faire la déclaration \nréglementaire aux autorités compétentes ; \n- Interdit le déplacement de ces objets ou vestiges sans autorisation du chef du projet. \nCeux qui auraient été détachés fortuitement du sol doivent être placés en lieu sûr. \nLa politique opérationnelle 4.11 : Ressources Physiques et Culturelles (BM) \n\nLes ressources culturelles physiques comprennent « des objets transportables ou \nfixes, des sites, des structures, groupes de structures ainsi que des caractéristiques \nnaturelles et des paysages ayant une valeur archéologique, historique, \narchitecturale, religieuse, esthétique ou toute autre signification culturelle. » \nUn certain nombre de mesures peuvent être prises pour minimiser les effets directs \nsur les biens culturels importants. Selon le type de bien culturel, ces mesures \npeuvent consister à éviter les sites culturels importants, à recouvrir le site, la",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\ncollecte des données et l’expertise in situ par des spécialistes, etc. L'entrepreneur est \nresponsable de se familiariser avec les procédures qui doivent être respectées en cas \nde découverte fortuite d’objet d’importance culturelle dans les fouilles. Il doit à cet \neffet : \nrécupérer, inventorier les artefacts en surface avant et pendant les travaux; \nChanger le lieu d’implantation des ouvrages ou sa conception pour éviter les \nimpacts directs ; \nDélimiter, clôturer, marquer, enfouir, couvrir les sites et vestiges ; \nsuperviser les travaux, par un personnel qualifié et expérimenté pour identifier \nles types de biens culturels ; \nformation et renforcement des capacités institutionnelles. \nArrêter le travail immédiatement après la découverte de tout objet ayant une \npossible valeur historique, archéologique, historique, etc., annoncer les objets \ntrouvés au chef de projet et informer les autorités compétentes; \nProtéger correctement les objets trouvés aussi bien que possible en utilisant les \ncouvertures en plastique et mettant en œuvre si nécessaire des mesures pour \nstabiliser la zone, \nPrévenir et sanctionner tout accès non autorisé aux objets trouvés \nNe reprendre les travaux de construction que sur autorisation des autorités \ncompétentes \n\n La prévention et la lutte contre la pollution \n Rejets liquides \n- Loi 82-66 relative à la normalisation : exige que les eaux usées traitées soient \nconforme à la norme NT 106.02. \n- Décret no 85-56 relatif à la réglementation des rejets dans le milieu récepteur : exige \nle traitement préalable deseaux usées pour les rendre conformes à la norme NT \n106.02 et fixe les conditions d’octroi des autorisations des rejets. \n Qualité de l'air \n- Norme NT 106.04 : fixe les valeurs limites pour différents polluants dans l'air \nambiant, notamment les particules en suspension dont les valeurs limites pour la",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 20,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nsanté publique ne doivent pas dépasser 80 µg /m3 (Moyenne annuelle) et à 260 \nµg/m3 (Moyenne journalière). \n- Décret n° 2010-2519 : fixe les valeurs limites générales des polluants de l'air émis \npar les sources fixes (Annexe 1) et la valeur limite de concentration de poussières des \nunités de production de bitume ou d’autres matériaux pour l’enrobage des routes à \n50mg/ m³ (Annexe 2). \n Nuisances sonores \n- Arrêté du Président de la commune Maire de Tunis, du 22 août 2000 : \nType de zone \nSeuils en décibels \nNuit \nPériode \nintermédiaire 6h - \n7h et 20h - 22h \nJour \nZone d'hôpitaux, zone de repos, aire de \nprotection d'espaces naturels \nZone résidentielle suburbaine avec faible \ncirculation du trafic terrestre, fluvial ou aérien \nZone résidentielle urbaine. \nZone résidentielle urbaine ou suburbaine avec \nquelques ateliers, centre d'affaires, commerces \nou des voies du trafic terrestre, fluvial ou aérien \nimportantes \nZone à prédominance d'activités commerciales \nindustrielles ou agricoles. \nzone à prédominance d'industrie lourde. \nTableau 2. -Arrêté du Président de la commune Maire de Tunis, du 22 août 2000 \n\n- Le Code du Travail : fixe le seuil limite en milieu de travail à 80 dB(A) \n- Le Code de la route : interdit l’utilisation des générateurs de sons multiples ou aigus, \nl’échappement libre des gaz, fixe les niveaux max de bruit pour chaque type de",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 21,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nvéhicule et définit les procédures, les conditions et les règles techniques relatives à \nl’équipement et l’aménagement des véhicules, aux visites techniques des véhicules. \n Les Conditions et les modalités de gestion des déchets \n- La Loi-cadre n° 96-41: \n- Définit le cadre spécifique aux modes de gestion et d'élimination des déchets ainsi \nque les dispositions relatives à : i) la prévention et la réduction de la production des \ndéchets à la source; ii) la valorisation, le recyclage et la réutilisation des déchets; et \niii) l'élimination des déchets ultimes dans les décharges contrôlées. \n- Classe les déchets selon leur origine en déchets ménagers et déchets de chantier et \nselon leurs caractéristiques en déchets dangereux, déchets non dangereux et déchets \ninertes. \n- Interdit : i) l'incinération des déchets en plein air ; ii) le mélange des différents types \nde déchets dangereux avec les déchets non dangereux; et iii) l'enfouissement des \ndéchets dangereux et leur dépôt dans des lieux autres que les décharges et les centres \nautorisés. \n- Prévoit des dispositions pour la mise en place des systèmes de reprise de certains \ntypes de déchets tels que les huiles usagées et les déchets d’emballages, etc. \n Le décret n° 2000 de 2339 définit les déchets d'amiante ciment comme déchets \ndangereux et la loi 96-41 a fixé les conditions de contrôle, de gestion et d'élimination \nde ces déchets, notamment l’interdiction du dépôt et de l’enfouissement des déchets \ndangereux dans des lieux autres que les décharges qui leur sont réservées et les centres \nde stockage autorisée \n Le décret du Ministère de la Santé de 2003 interdit la manipulation de l’amiante \namphibole (amiante bleu). \n La protection de la main d'œuvre et les conditions du travail \n La législation relative aux conditions de travail (Loi n° 94-28 du 21 février 1994) \nétablit une liste des maladies d'origine professionnelle et des travaux et substances \nsusceptibles d'en être à l'origine (substances toxiques, hydrocarbures, matières \nplastiques, poussières, agents infectieux, etc.). \n Le CCAG applicable aux marchés publics de travaux :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 22,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n- Soumet l'entrepreneur aux obligations résultant des textes de lois et règlements \nrelatifs à la protection de la main d'œuvre et aux conditions de travail (le Cahier des \nClauses Administratives Particulières (C.C.A.P) doit fixer les modalités d'application \ndes dispositions de ces textes). \n- Exige de l'entrepreneur d’aviser ses sous-traitants de leurs responsabilités quand à \nl’application desdits obligations. \n Autres dispositions législatives et réglementaires \n Loi n° 97-37, fixant les règles organisant le transport par route des matières \ndangereuses afin d’éviter les risques et les dommages susceptibles d’atteindre les \npersonnes, les biens et l’environnement. \n Décret n° 90-2273 définissant le règlement intérieur des contrôleurs de l'Agence \nNationale pour la Protection de l'Environnement (ANPE). \n Décret n° 68-88 définissant les conditions d’ouverture d’un établissement dangereux, \ninsalubre ou incommode. \n Décret n° 2002-693, fixant les conditions et les modalités de reprise des huiles \nlubrifiantes et des filtres usagés en vue de garantir leur gestion rationnelle et d’éviter \nleur rejet dans l’environnement. \n Arrêté du ministre de l'industrie, de l'énergie et des petites et moyennes entreprises du \n15 novembre 2005, fixant la nomenclature des établissements dangereux, insalubres \nou incommodes.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 23,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nIII. \nImpacts environnementaux et sociaux et mesures de mitigation préconisées \n1. Impacts environnementaux et sociaux positifs \nAmélioration du cadre et des conditions de vie : \nDe manière globale, le projet permettra de renforcer l’accès durable aux infrastructures pour \nles populations des quartiers et de fournir des avantages sociaux significatifs aux bénéficiaires \nen améliorant leurs conditions de vie et leur environnement. \nCréation d’emplois : \nDurant la phase du chantier, les travaux auront un impact positif par la création d'emplois \ndans la ville d’Ennadhour. \nLes travaux participeront aussi à la consolidation et la création d’emplois par le projet et \noccasionneront une forte utilisation de la main d’œuvre locale et de certains ouvriers \nspécialisés (maçons, ferrailleurs, etc.). \nVoirie urbaine : \nLe projet prévoit de réhabiliter environ 3 kilomètres de voirie et environ 1 km de réseau \nd’assainissement des eaux usées, ce qui permettra aux populations des quartiers concernés \nd’accéder à des voies praticables toute l’année. Les impacts positifs liés à la réhabilitation de \nla voirie concernent l’amélioration du niveau et des conditions de circulation et donc de vie \ndes populations. \n2. Impact environnementaux et sociaux négatifs \nLes impacts négatifs potentiels sont inhérents aux perturbations d’activités socioéconomiques \net à la destruction de biens, situés sur les emprises foncières, à l’abattage d’arbres pour \ndégager l’assiette des constructions, à la génération de déchets de chantier, à l’acheminement \ndes matériels. \nPollutions diverses sur le milieu environnant : \nIl s’agit de rejets anarchiques des déchets solides et liquides issus des chantiers : gravats et \ndéblais provenant de la préparation de sites, fouilles, fondations ; huiles de vidange des \nmoteurs ; etc.). Ces pollutions provoquées par les activités de construction sont une menace \nqui pèse sur l’hygiène et la salubrité publique. Il en est de même de la manipulation des",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 24,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nmatériaux fins (ciment et de sables) qui risquent d’altérer le cadre de vie urbain et \nd’indisposer les habitants du voisinage (poussières). \nImpacts sur les ressources en eau : \nLes besoins en eau des chantiers (principalement lors de la réhabilitation de la voirie) vont \noccasionner des prélèvements relativement importants soit à partir de la nappe, ou par le biais \ndu réseau de distribution. Toutefois, compte tenu des besoins limités des chantiers, les risques \nd’épuisement seront relativement faibles. \nImpacts négatifs environnementaux des travaux de réhabilitation de tuyauterie en amiante \nLa réhabilitation de la tuyauterie en amiante constitue un risque majeur pour le personnel \nd’exécution si des dispositions idoines ne sont prises. Un rejet anarchique de ces types de \ndéchets dangereux peut constituer une source de nuisances pour la santé publique si aucun \nsystème de gestion écologique durable n’est mis en place. Il faut préciser que la gestion saine \nde ces déchets va incomber aux entreprises de construction retenues. \nImpacts négatifs environnementaux des travaux de voiries : \nLes travaux de réhabilitation de la voirie urbaine pourraient générer des impacts négatifs sur \nles ressources biophysiques et sur la circulation dans les quartiers concernés. \nRisque de déplacement et/ou de perturbation d’activités socioéconomiques : \nPour la réhabilitation de la chaussée et de drainage, les risques portent beaucoup plus sur la \nperturbation d’activités commerciales et artisanales que sur la démolition d’habitat. \nImpacts liés à la circulation des véhicules d’approvisionnement des chantiers : \nSur le milieu humain, les rotations des véhicules acheminant le matériel et les matériaux de \nconstruction risqueront de gêner la circulation et la mobilité en général, en plus des nuisances \n(bruit, poussières) auxquelles les populations seront exposées. Il en est de même des risques \nd’accident de circulation. L'impact de l'approvisionnement en matériaux de construction sur la \nqualité de l'air se manifestera surtout par l'émission de poussière sur le site de prélèvement, \nsur le trajet de transport et sur les lieux de travaux.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 25,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nPerturbation de la libre circulation et des activités socioéconomiques \nLes travaux s'accompagnent d'une restriction de la circulation visant, entre autres, à assurer la \nsécurité des populations. Très souvent des déviations sont créées à cet effet pour minimiser les \nconséquences sur la circulation. Toutefois, la restriction sera limitée juste autour du chantier. \nEn plus, les travaux peuvent occasionner une perte de revenu limitée notamment à cause des \ndésagréments suivants : perturbation de la circulation pour les commerces, perturbation des \nactivités dans les marchés, perte de jardins publics etc. \n3. Phase Travaux \n Impacts communs à l’ensemble des travaux \n Impact de la poussière \nLes travaux de terrassement, de transports et de déchargement des matériaux de \nconstruction, de gestion des déchets, de démolition, etc. constituent de sources \npotentielles d’émissions de poussières. Ils peuvent être à l’origine de la dégradation \nde la qualité de l’air et du cadre de vie des riverains et présenter un risque sanitaire \npour les personnes vulnérables. \n\nMesures d’atténuation \nArrosage régulier des aires des travaux et des itinéraires des engins \nCouverture obligatoire des bennes des camions de transport \nHumidification des matériaux de construction, des déblais et déchets inertes du \nchantier \nStockage des matériaux de construction et des déblais à l’abri des vents \ndominants \nLimitation de la vitesse des engins de transport dans l’emprise des travaux \n\n Impact du bruit \nEn plus des poussières, les nuisances sonores constituent un facteur potentiel \nd’impact lié aux travaux ((Utilisation d’équipements bruyants : Marteaux piqueurs, \ncompresseurs, etc.) et peuvent constituer une importante gêne pour les riverains,",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 26,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nperturber leurtranquillité ou leurs activités quotidienne, notamment au niveau des \nhôpitaux, écoles, etc. \n\nMesures d’atténuation \nRespect des niveaux réglementaires du bruit : \nInsonorisation des équipements bruyants \nInterdiction destravaux pendant les horaires de repos \n\n Impacts générés par les engins de chantier \nL’utilisation d’engins lourds, particulièrement ceux non conformes aux normes \nd’émission relatives au bruit, vibrations et gaz d’échappement (Pollution de l’air, \nNuisances, effets sur la santé des personnes vulnérable, problèmes aux riverains. \n\nMesures d’atténuation \nContrôle technique obligatoire des engins de chantier \nRéparation des anomalies de fonctionnement (vibration ou bruit excessif, fumée) \nInterdiction de l’utilisation des avertisseurs sonores aigus \n\n Impact sur la santé et la sécurité des travailleurs \nCertain travaux tels que les travaux en hauteur ou en fouille, la manipulation de \nproduits chimiques, l’exposition aux bruits intenses, l’utilisation d’outils tranchants \netc. présentent des risques sur la santé et la sécurité des travailleurs suite aux chutes, \nblessures, brûlures, maladies professionnelles causées par les travaux à risque \n(exposition au bruit intense, aux substances \n\nMesures d’atténuation \nPort obligatoire d’équipement de protection \nEquipement du chantier de moyens nécessaires aux premiers secours (Boite \npharmacie, personnel formés pour intervenir en cas d’accident) \nAssurance RC du chantier",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 2,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 27,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Impact sur la santé et la sécurité des riverains \nUn chantier en zone urbaine constitue undanger pour les habitants et les usagers de \nla voirie à cause des mouvements des engins de chantier, de la présence \nd’excavations, de produits inflammables, etc. Il constitue un handicap pour le \ndéplacement et l’accès des riverains à leurs propriétés. \n\nMesures d’atténuation \nClôture du chantier (zones d’installations, fouilles, ..) \nSignalisation et gardiennage des accès au chantier \nAménagement de passages sécurisés pour les piétons et les usagers de la voirie \n\n Impacts des déchets de chantier \nUn chantier produit divers types de déchets, de quantités variables, provenant des \ntravaux de terrassement, de construction des ouvrages, d’entretien des engins, des \nbaraquements, etc. , pouvant affecter la qualité de l’air, des sols et des eaux, dégrader \nle paysage, présenter des risques sanitaire, obstruer les ouvrages de drainage, etc. \n\nMesures d’atténuation \nInterdiction de bruler les déchets \nTri des déchets et Installation deséquipements de collecte spécifiques aux OM, déchets \nde bois, d’emballage, de métal, etc. \nStockage des déblais et autres déchets inerte à l’abri des vents et des eaux de \nruissellement \nEvacuation quotidienne des OM et déblais vers la décharge contrôlée \nLivraison des déchets métalliques, d’emballage, etc. aux collecteurs et recycleurs agréés \n\n Mesures de protection des ressources culturelles physiques \nLorsque le chantier se trouve à proximité de sites ou monuments culturels classés, il \nfaudra que l’entreprise obtienne l’autorisation du ministère de la culture \npréalablement au démarrage des travaux.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 2,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 28,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nEn cas de découverte fortuite d’objets archéologiques ou ayant une valeur culturelle, \ndes mesures spéciales doivent être prises par l’entreprise, notamment : l’information \nimmédiate des services du ministère de la culture, arrêter les travaux sur les lieux de \nla découverte, protéger et ne pas déplacer les objets découverts, etc. (Voir les \ndispositions prévues par le Code du patrimoine) \n\n Pré-construction \n Installation de chantier \nCertains impacts négatifs (bruits, poussières, etc.) et les mesures d’atténuation y \nafférentes sont semblables à ceux décrits dans la section suivante concernant le \ndégagement des emprises. D’autres impacts négatifs peuvent être générés par les \nfuites de carburants et autres produits chimiques stockés, la production d’eaux usées, \nde déchets ménagers et des déchets issues de l’entretien et la réparation des engins \n(huiles usagées, filtres, etc.). \n\nMesures d’atténuation préconisées \nL’entreprise doit regrouper tous ses équipements et facilités (Baraquements, locaux \nde gestion du chantier, engins mobiles et fixes, aires de stockage des matériaux de \nconstruction et des déchets solides, aires de stockage des carburants, de lubrifiants, \netc.) dans l’emprise autorisée de l’installation du chantier et ne pas empiéter sur les \nespaces environnant. A cet effet, elle doit préparer un plan précisant les \nemplacements, la nature et le nombre de baraquements nécessaires pour le bon \ndéroulement du chantier et veiller au respect des conditions d’hygiène et de \nsécurité. L’entreprise doit effectuer les actions suivantes : \n- Préparer un plan de situation et déterminer la superficie, les limites et le \nstatut foncier du site choisi pour l’installation du chantier ; \n- Obtenir les autorisations d’occupation provisoire du terrain (En cas de \nterrain privé, l’entreprise doit obtenir l’accord du propriétaire et établir un \ndocument légal avec ce dernier définissant les droits et les obligations de \nchaque partie) ; \n- Préparer un plan de masse des différents aménagement de l’installation du",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 29,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nchantier \n(Bureaux, \ncampement, \ninstallation \nsanitaires \nsystème \nd’évacuation \ndes \neaux \nusées, \naires \nstockage \nmatériaux \nconstruction, Atelier d’entretien des engins et véhicules, zone de stockage \nde carburant et de lubrifiant, et l’ensemble du système de gestion des \ndifférents produits et déchets solides et liquides, etc.) ; \n- Préparer un plan accès et de circulation des ouvriers, des piétons et \nusagers de la voirie objet du sous projet, précisant les déviations à \neffectuer, le balisage des aires des travaux, les passages réservés aux \npiétons et aux riverains, la signalisation de sécurité, etc. Ce plan devra \nêtre évolutif en fonction de l’avancement des les travaux. \n- Clôturer le chantier et assurer le gardiennage et la signalisation des accès ; \n- collecter et gérer les eaux usées sanitaires conformément à la norme NT 106.002. \nLes eaux usées seront collectée dans une fosse sceptique étanche, vidangée \nrégulièrement dans les infrastructures d’assainissement (Réseau, STEP) \nconformément aux conditions définies par l’ONAS et après son accord. \n- Prévoir des conteneurs pour la collecte des déchets solides (ménagers et autres) et \nles évacuer quotidiennement vers la décharge contrôlée ; \n- Aménager les aires de stockage des déchets et des matériaux de construction à \nl’abri des vents et des eaux de ruissellement \n- Assurer un stockage sécurisé des produits chimiques, produits inflammables dans \ndes fûts étanches et les éloigner des sources d’étincelles ou de feu pour éviter les \nrisques de fuites, d’incendie et de pollution accidentelle ; \n- Stocker le carburant dans des réservoirs étanches, placés dans un bac de rétention \net assurer la disponibilité de dispersants et matériel d’intervention pour faire face \naux fuites / déversements accidentels et contenir rapidement les éventuelles \npollutions ; \n- Collecter les huiles usagées et les filtres de vidange dans des un conteneur \nspécifique (P.ex. Modèle SOTULUB) et les livrer régulièrement aux entreprises \nde collecte et de régénération autorisées. \n\n Travaux de dégagement des emprises",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 30,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nLe dégagement des emprises nécessaires au sous projet (emprise de la route, de l’aire \nd’installation du chantier, les ouvrages, etc.) va générer des nuisances similaires à \ntous les travaux (Bruits, poussières, débroussaillage et l’arrachage d’arbres, décapage \ndes terres végétales, érosion des sols, travaux de démolition, perturbation de la \ncirculation, production de déchets de décapage etc.) \nIl va génère un volume important de produits de décapage (xx m3) et nécessiter \nenviron xx voyages d’engins de transport pour l’évacuation de ces déblais. \n\nMesures d’atténuation \n- Arroser régulièrement les pistes, des stocks des déblais (2 fois par jour et chaque \nfois que nécessaire), exiger la couverture des bennes des camions et la limitation \nde la vitesse à 20 km/h) pour réduire le dégagement de poussières \n- Interdire les travaux bruyants pendant la nuit et les horaires de repos (arrêté du \nPrésident maire de Tunis fixant les seuils limites), contrôle technique régulier des \nengins pour limiter le niveau de bruit et de vibration aux normes du constructeur \n(Code la route, code du travail seuil limite fixé à 80 dB(A) \n- Fixer les horaires et la fréquence des mouvements des engins de transport \nempruntant les voies publiques. Ces exigences ainsi que les consignes de sécurité \ndoivent être strictement contrôlées par l’entreprise et suivi régulièrement par le \nMO. \n- Assurer un Stockage provisoire des terre végétales pour la remettre en état lors de \nl’achèvement es travaux ou la réutiliser dans les zones vertes aménagées par la \nCL. \n- Procéder à l’Evacuation immédiate des produits de décapage vers la décharge \ncontrôlée ou les zones de dépôts autorisées. \n- Programmer les travaux pendant la saison sèche et/ou limiter les fronts dans les \nzone à forte pente, assurer l’écoulement normal des eaux de ruissellement pour \nprévenir l’érosion des sols et l’ensablement des ouvrages hydrauliques \n- Coordonner les opérations de marquage, d’arrachage et. d’évacuation des arbres \narrachés avec le CRDA et obtenir les autorisations nécessaires conformément à la \nréglementation en vigueur.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 31,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n- Coordonner et assurer la plantation de nouveaux arbres (Identification des zones \nde replantation) avec le CRDA (le nombre d’arbres à replanter doit être au moins \ntrois foisle nombre d’arbres arrachés). \n- Assurer l’entretien des plantations et le remplacement des arbres morts pendant \nles la période de garantie (Responsabilité de l’entreprise) et au-delà \n(responsabilité des services de la CL). \nRemarque : \nLes opérations d’arrachage des arbres sont à la charge du MO qui doit déposer le \nproduit au centre de stockage local rattaché à la Direction générale des forêts. \nEn cas de nombre élevé d’arbres, le coût d’arrachage, de replantation et \nd’entretien des arbres doit faire l’objet des prix spécifiques dans le marché \ntravaux. \n\n Les travaux de déviations des réseaux des concessionnaires. \nCertains réseaux (nature, lieux, tronçons, pour quel besoin, etc. à préciser) \nconstituant des obstacles inévitables, doivent être déviés. Les impacts potentiels de \ncette opération sont liés aux coupures d’eau, d’électricité, de téléphones, etc. qui \npeuvent perturber les activités courantes des habitants et des activités économiques \nbranchées aux réseaux concernés. \nL’ouverture de tranchées présentant des risques d’accidents pour les ouvriers, les \nriverains les usagers de la voirie (chutes, affaissement, etc.). \n Activités connexes \nDans le cas où l’entreprise envisage d’installer des centrale d’enrobé, de béton ou de \nGRH ou si elle compte ouvrir un gîte d’emprunt de matériaux de construction pour \nles besoins des travaux, elle doit prendre certaines précautions et obtenir les \nautorisations nécessaires. \nCes centrales sont soumises à l’EIE et à l’avis préalable de l’ANPE. L’Entreprise \ndoit obtenir l’accord de l’ANPE avant de procéder à leur installation. \nLe site de ces installations doit être bien choisi tenant compte des vents dominants, \nde l’emplacement des zones urbaines et sensibles. Les centrales doivent être équipées",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 32,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nde filtres sur les cheminées, conçues conformément aux normes environnementales \nen vigueur (Respect de la hauteur réglementaire de cheminée, des concentrations \nlimitent des polluants à l’émission.) \n Travaux de démolition \nPour les besoins des travaux, certaines parties de chaussées, des obstacles dans \nl’emprise du projet, quelques ouvrages hydrauliques et en BA inutiles doivent être \ndémolis. \nCes travaux qui utilisent des engins de démolition bruyant (Compresseur, marteau \npiqueur, pelle équipée de brise béton) génèrent beaucoup de nuisances sonores et de \nvibration, des poussières et des déchets de démolition et peuvent considérablement \naffecter la cadre de vie des riverains. \nMesures d’atténuation \n- Utilisation d’équipements insonorisés (Ex. Caisson d’insonorisation) et \ninterdiction des travaux pendant la nuit et les horaires de repos ; \n- Respect des seuils limites de bruit au niveau des logements, écoles, etc. (Seuils \nfixés dans l’arrêté du président de la commune Maire de Tunis) et au niveau du \nsite des travaux (seuil limite fixé à 80 dB(A) fixé par la réglementation relative à \nla santé et la sécurité au travail) ; \n- Collecte et évacuation quotidienne des déchets de démolition vers les sites \nd’élimination autorisés ; \n- Humidifier les ouvrages avant les opérations de démolition et les déchets avant \nleur chargement et mise en œuvre des mesures citées plus haut (limitation de la \nvitesse, couverture des bennes) pour atténuer le dégagement des poussières \n\n Travaux de Construction \nLes travaux de terrassement \nLes travaux de terrassement comprennent les opérations de remblaiement pour le \nrehaussement et de décaissement du niveau de la route pour la rectification du tracé \nen plan, d’exécution de fouilles pour la pose de conduites, etc. qui génèrent de la \npoussière, du bruit, de risques d’accidents et des déblais excédentaires..",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 33,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nLe stockage sur chantier de grands volumes de déblais constitue un obstacle pour \nl’écoulement normal des eaux de ruissellement, favorise l’érosion hydrique des sols \nsur les tronçons à pente élevée ou au niveau des talus et l’ensablement des ouvrages \nhydrauliques. \nL’évacuation des déblais et le ravitaillement du chantier en matériaux de construction \ngénère un trafic lourd supplémentaire (Si possible estimer le nombre de voyage allerretour) qui peut affecter la fluidité de la circulation. \n\nMesures d’atténuation \n Atténuation des impacts des poussières et du bruit (voir mesures préconisées dans \nles sections précédentes) ; \n Sécurisation des fouilles (signalisation, garde corps, blindage, etc.) \n Evacuation immédiate, ou dans la journée, des déblais excédentaires vers la \ndécharge contrôlée ou un autre site de dépôts autorisé; \n Prévention de l’érosion des sols et l’ensablement des ouvrages hydrauliques en : \n- Limitant la longueur du front dans les zones à forte pente et les terrains \naccidentés \n- Programmant les travaux pendant la saison sèche ; \n- Créant des fossés de drainage pour assurer l’écoulement normal des eauxde \naménagement de conservation des sols ; \n Organisation de la circulation des engins de transport en dehors des horaires de \npointe pour prévenir la perturbation du trafic routier \n Mise en place en place les signalisations et les protections requises et application \ndes consignes de sécurité (Information, sensibilisation et sanction des conducteurs \ncontrevenants) \n\n Les travaux de construction du corps de chaussée \nCes travaux comprennent : \n- La mise en place du corps de chaussée (Répandage, arrosage et compactage des \ncouches de chassée), de la couche d'imprégnation et de la couche de roulement \n- La construction des ouvrages en béton, de réseau de drainage, de murs de",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 34,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nsoutènement, etc.) \n- Le ravitaillement en produits bitumineux à partir des usines (ou préparé sur chantier), \nen matériaux de construction \nIls sont susceptibles de générer beaucoup de poussières lors de déchargement des \nmatériaux, des nuisances sonores émises par les engins et les opérations de \ndéchargement, des risques de pollution suite à un déversement accidentel de produits \nbitumineux. \n\nMesures d’atténuation \n Humidification des matériaux pour remblais avant déchargement \n Utilisation d’équipement insonorisé (Compresseur, groupe électrogène, etc.) et \nexécution des travaux bruyant en dehors des horaires de repos \n Eviter la production de produits bitumineux sur chantier (Ravitaillement à partir des \ncentrales existantes dans la région) 2 \n Aménagement d’espaces adéquats pour le stockage provisoire des déchets en \nfonction de leur nature (prévoir des bacs pour la collecte de déchets par type \n(déchets de ferraille, d’enrobé, d’emballage, etc..) et livraison au aux collecteurs et \nrecycleurs agréés \n Evacuation quotidienne desdéblais et les déchets de béton vers les décharges \ncontrôlées \n Respect des consignes de sécurité routières \n Les travaux de construction du réseau d’assainissement \nLes impacts potentiels spécifiques des travaux de construction de réseaux \nd’assainissement sont notamment dus aux interventions sur le réseau existant : \n Perturbation de fonctionnement : coupure du réseau, risque de débordement des \neaux usées brutes (mauvaises odeurs, pollution, risques sanitaires, etc.) ; \n\n2 Les centrales de béton et d’enrobé génèrent : i) des déchets de béton liquide ; ii) des risques de déversement du béton lors \ndu transport; iii) déchets d'enrobé défectueux ; iv) des poussières captées par les filtres des fumées installés au niveau des \ncheminées ; et d’importants problèmes de nuisances et de risques de pollution (poussières, bruit, fumées, etc.).Elles doivent \nfaire l’objet d’une EIE préparée par l’entreprise travaux et de l’avis préalable de l’ANPE conformément au décret 1991-2005. \nLe MO doit s’assurer de l’obtention par l’entreprise de l’accord de l’ANPE et les autorisations requises pour l’installation de \nces centrales. Il doit veiller à ce que l’Entreprise respecte les mesures environnementales prévues dans l’EIE.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 35,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Risque sur la santé des travailleurs à cause des poussières d’amiante3 émises lors \nde la destruction et les sciures des conduites d’AC ainsi que lors de la collecte des \ndéchets (cela concerne essentiellement les sous projet de réhabilitation des réseaux \nexistants comprenant des conduites en AC). \n\nIl est également possible d’être confronté à des problèmes de branchement des \nlogements situés en contrebas de la voirie (Risque ultérieur de retour d’eau) \n\nMesures d’atténuation \n Maintenir le réseau existant en fonctionnement \n Informer à temps les riverains de la date et la durée d’une éventuelle coupure \n Rehaussement des logements et des installations sanitaires par le propriétaire avant \nle branchement (Engagement du propriétaire) \n Les mesures relatives à la protection contre les poussières d’amiante sont décrites \ndans l’annexe 9. \n\n Mesures à prendre lors de l’achèvement des travaux \nL’Entreprise doit Nettoyer le chantier, enlève tous les déchets, répare les dommages \nsubis par les ouvrages et constructions existantes et remettre les lieux dans leur état les \nlieux. \nCes mesures ainsi que les éventuelles réserves doivent être consignées dans le PV de \nréception des travaux. \n\n3 Les poussières d’amiante affectent le système respiratoire et les fibres sont retenues dans les poumons et peuvent \nprovoquer des inflammations causant des maladies telles que l’asbestose, le cancer des poumons etc.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 36,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n4. Phase exploitation \nLes impacts négatifs de la phase exploitation sont souvent directement liés à \nl’insuffisance d’entretien et de maintenance. \nIl est de la responsabilité de la CL de veiller au bon fonctionnement des infrastructures et \nà leur durabilité conformément aux objectifs pour lesquels elles ont étéinitiées. \nDans ce cadre, il est recommandé que la CLélabore un manuel et un plan d’entretien et \nde maintenance et budgétise annuellement le coût des opérations y afférentes. \nLe tableau ci-dessous récapitule les principales mesures à mettre en œuvre. \nOpération d’entretien et de maintenance des infrastructures et équipements \nVoirie et trottoirs \nAssainissement \n Contrôle mensuel de l’état des infrastructures et équipement \n Collecte quotidienne des déchets solides et OM \nRéparation des nids de poule et fissures \nRenouvellement de la couche de \nroulement dégradée \nNettoyage/curage des caniveaux \nAssèchement des eaux stagnantes \nEntretien et réparation des signalisations \nroutières \nCurage du réseau et des boites de \nbranchement \nEntretien régulier du groupe électrogène \net du filtre biologique des stations de \npompage \nContrôle régulier des branchements \nillicites et sanction des contrevenants \nInterdiction de raccordement des eaux de \ntoitures \n\n Collecte et évacuation des déchets d’entretien et de curage à la fin de chaque \nintervention \n Appliquer les mesures de protection des ouvriers et des usagers des voiries lors \ndes interventions \nTableau 3: Les principales mesures à mettre en œuvre en phase d´exploitatiom",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 2,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 37,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nPlan de Gestion Environnementale et Sociale \n1. Mesures particulières spécifiques à la nature des infrastructures projetées \n1.1. Phase de conception du sous projet (études, APS, APG, Dossier d’exécution) \n Contraintes spécifiques aux quartiers défavorisés \nPlusieurs quartiers sont situés dans des zones basses, inondables et non viabilisées (non \nappropriées à l’urbanisation) et souvent bâtis sans permis de construction. Les logements \nne répondant pas aux normes urbanistiques et architecturales peuvent constituer des \ncontraintes au niveau de la conception des infrastructures projetées. \n Conception de la voirie \nPrincipales contraintes \nElles sont liées notamment aux problèmes d’alignement et d’emprise (largeur disponible \nnon homogène très variables), à la présence d’obstacles (Arbres, pylônes électriques, \netc.), à la topographie du terrain (Terrain plat rendant difficile le drainage, terrain \naccidenté posant de problèmes de stabilité, d’érosion, etc.). \nMesures préconisées \nAdaptation de la conception aux contraintes du site : \n- Limiter la largeur de la voirie à l’emprise disponible pour éviter les impacts sociaux liés \nà l’empiètement sur propriétés privées ; \n- Concevoir le profil en long de la voirie de manière à : i) réduire au maximum le nombre \nde logements dont la côte seuil est située au dessous du niveau de la voirie projetée ; et \nii) éviter les points bas pour assurer un bon drainage de la voirie. \n Conception du réseau d’assainissement \nPrincipales contraintes \nElles sont liées notamment aux risques de retour d’eau vers les logements qui seront \nbranchées au réseau d’assainissement projetés (Problème de côte seuil) et aux difficultés \nde raccordement du réseau projeté aux infrastructures d’assainissement existantes.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 38,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nMesures préconisées \n- Modifier le profil en long de la voirie (à prendre en considération dans la conception de \nla voirie (voir deuxième alinéa ci-dessus) ; \n- Pour les logements qui demeurent en contre bas par rapport à la voirie, il sera exigé des \npropriétaires de rehausser le niveau de des installations sanitaires avant de les brancher \nau réseau. Un document légal (Engagement signé) leur sera demandé à cet effet; \n- Prévoir une station de relèvement (Par exemple à l’amont du point de raccordement au \nréseau existant) pour assurer la durabilité du réseau et éviter les fréquents problèmes \nd’obstruction et de débordement dans les zones à faible pente. La station sera équipée \nde groupe électrogène pourfaire face aux éventuelles coupures d’électricité. \n1.2. Phase des travaux de Construction du sous projet \nAvant le lancement de l’AO le MO est tenu de : \n- Inclure dans le DAO une clause contractuelle contraignante engageant l’entreprise à \nmettre en œuvre l’ensemble des mesures environnementales et sociales du PGES \ntravaux et à les prendre en considération dans l’établissement de son offre ; \n- Annexer le PGES, préalablement validé par la CL et publié par la CPSCL, au DAO \ntravaux et ultérieurement au Contrat qui sera établi entre le MO et l’entreprise chargée \ndes travaux. \nAvant le démarrage des travaux, l’entreprise est tenue d’engager les actions suivantes et \nobtenir les autorisations et les accords nécessaires : \nDésignation d’un responsable PGES \nMobiliser un responsable HSE, préalablement désigné par l’entreprise et approuvé \npar le MO, qui sera i) chargé de la mise en œuvre du PGES ; et ii) le vis-à-vis du \npoint focal environnemental et social du MO pendant toute la durée d’exécution du \ncontrat travaux. \nObtention des accords/autorisation nécessaires à l’occupation provisoire de terres \nIdentifier un site approprié et un plan d’installation du chantier et le soumettre à \nl’approbation du MO. Avant l’installation du chantier, l’entreprise doit : \n- Lorsque le site se trouve dans le domaine public ou privé de l’Etat, disposé d’un \ndocument légal (P.ex. Autorisation d’Occupation Provisoire) délivré par les",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 39,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nautorités compétentes ; \n- Lorsque le site se trouve dans un terrain privé, établir un document légal avec le(s) \npropriétaire(s), définissant les droits et les obligations de chaque partie. \nDans le deux cas de figure, le document légal doit définir avec précision : \n- La superficie et la délimitation du terrain nécessaire à l’installation du chantier ; \n- Les dates et la durée et de l’occupation ; \n- L’état et l’occupation et l’exploitation actuelle du terrain (P.ex. les activités \nagricoles, constructions existantes, présence d’arbres, d’ouvrages, etc.) ; \n- Les obligations et les conditions de la remise en état des lieux (réparation des \ndégâts, enlèvement des déchets, élimination des séquelles des travaux, etc.) \n- La contrepartie (en nature et/ou en termes monétaires) convenue entre l’entreprise \naux propriétaires ainsi que les conditions et les modalités de son application. \nPréparation d’un plan de circulation \n- Définition selon les besoins/nécessités et préparation par l’entreprise d’un plans de \ndéviation de la circulation (Automobiles, piétons, …) permettant d’assurer la \nfluidifié du trafic, de minimiser les restrictions d’accès des riverains à leurs \npropriétés, aux services publics, et atténuer les impacts des travaux sur la vie \nquotidienne de la population et les activités économiques. \n- La déviation de la circulation doit être conçue de manière à assurer la sécurité des \nusagers (Signalisation, éclairages, barrières de sécurités, protection des piétons) \n- Le plan de circulation doit être approuvé par les autorités compétentes \n(municipalités, police de circulation, etc.) et le public doit être informé à l’avance \n(Avis dans la presse, affichage aux abords de chantier) \n- L’entreprise doit procéder régulièrement à l’entretien des déviations \nDétermination des travaux à effectuer sur les réseaux des concessionnaires \n- Préparer un plan de récolement des réseaux existants sur la base des informations \nfournies par les concessionnaires (ONAS, SONEDE, STEG, Etc.), les compléter en \ncas de besoin par des constats sur le terrain, des fouilles de reconnaissances ; \n- définir les travaux à effectuer sur ces réseaux pour les besoins du projet, les \npériodes d’intervention, les durées prévisibles de coupure d’eau, d’électricité, etc.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 40,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\nainsi que le nombre d’abonnés touchés en concertation entre le Mo et les \nconcessionnaires ; \n- Soumettre le plan de récolement et les modifications proposées à l’approbation du \nMO et des concessionnaires concernés et obtenir les autorisations nécessaires avant \nle démarrage des travaux. \n- Le MO est tenu de s’assurer que le concessionnaire réalise les travaux de déviation \nconformément à ses obligations contractuelles, notamment l’information de la \npopulation concernée, une semaine à l’avance, de coupure des réseaux (la date et la \ndurée de la coupure), la mise en place des équipements de sécurité nécessaires \n(Blindage des fouilles, isolation du chantier, signalisation) et la gestion des déchets \nproduits (Déblais, déchets de démolition, tronçons de conduites usagées, déchets de \ncâbles, etc.)conformément aux dispositions de la loi cadre sur les déchets et ses \ntextes d’application. \n1.3. Phase d’exploitation et de maintenance du sous projet \nPour assurer le bon fonctionnement et la durabilité des infrastructures projetées, la \ncommune en assurera l’entretien, la maintenance et la réparation. Elle préparera un plan \nde maintenance avant le démarrage de l'exploitation et définira un programme chiffré \nqu’elle influera dans son budget annuel. \n Pour les voiries, l’exploitation et l’entretien relèveront de la responsabilité de la \nCommune. Compte tenu des moyens limités de la commune, un programme de \nrenforcement de ses capacités est prévu pour répondre aux besoins identifiés. Il \ncomprend : \n\nDans le cadre du programme d’assistance technique (Sous programme 3) : \n- La formation de son personnel exploitant, \n- L’appui à l’élaboration du programme et d’un manuel d’exploitation \nDans lecadre su sous programme 1 : \n L’acquisition d’équipements et fournitures nécessaires à l’entretien et la maintenance des \ninfrastructures (notamment en matière de collecte d’OM)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 41,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\nBureau d’études TOTAL Consulting \n\n\n Pour le réseau d’assainissement : l’exploitation et l’entretien seront confiés à la commune \ndans le cadre de ses attributions jusqu’à la prise en charge du réseau par l’ONAS. \nEn effet L’ONAS dispose des moyens et des capacités requis pour valider la conception \ndes ouvrages et la réception des travaux et en assurer la maintenance. \nUn document de passation (Convention ou PV) établi entre la Commune et l’ONAS, qui \ndéfinir entre autres mesures celles relatives à la mise en œuvre du PGES pendant la phase \nd’exploitation du réseau. \nL’ensemble de ces mesures préconisées doit être établi avec précision et mis en place avant \nle démarrage de la Phase exploitation du sous projet. \n2. Mise en œuvre du Plan de Gestion Environnementale et Sociale \nLes mesures de mitigations préconisées sont récapitulées ci dessous, sous un format \npratique et opérationnel, pour faciliter la mise en œuvre et le suivi du PGES. \nLes principaux éléments du PGES couvrent les phases de conception, de construction et \nd’exploitation du sous projet et couvrent : \n Le Plan d’atténuation \n Le suivi environnemental \n Le renforcement des capacités",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 42,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n2.1. Plan d’atténuation \nLes mesures d’atténuation sont identifiées pour assurer l’atteinte des objectifs du projet tout en \nprévenant et minimisant les impacts environnementaux indésirables. Les mesures d’atténuations \nseront exécutées, en principe, par le contractant lors de la phase de construction et par les \nservices techniques concernés lors de la phase d’exploitation. \nLe PGES couvrant les différentes composantes du projet est présenté dans le Tableau.1 : \nMesures d’atténuation.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 43,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nImpact négatif \nMesures d’atténuation \nResponsabilité \nCouts \nArrachage des arbres et arbustes \nd’alignement et d’ornement \nArrachage de 02 oliviers au niveau \nde la voirie Andalus. \n- Choix de tracé de manière à éviter ou minimiser l’arrachage d’arbres. \n- Obtenir au préalable les autorisations requises. \n- Replanter les sujets arrachés (02 arbres d’ornement) \n\nEntreprise des \ntravaux \n\nInclus dans les \nprix du marché \nUtilisation des matériaux toxiques \nStockage des produits toxiques (peinture, bitume, amiante, etc.) dans \ndes récipients étanches et des endroits gardés pour éviter tout risque de \nfuite ou de déversement accidentel. \n\nDéchets solides du chantier \nCollecte et stockage provisoire des déchets de chantier et des déblais et \nleur évacuation régulière vers la décharge contrôlée de la région ou vers \ndes lieux autorisés. \n\nDéchets Hydriques \n- Entretien et réparation des engins de chantier dans les stations de \nservices ayant des autorisations. \n- Collecte des eaux sanitaires. \n- Limiter les écoulements d’eau à partir du site. \n- Collecter les hydrocarbures sur la zone d’entretien des engins. \n\nPropagation de bruit et de poussière \n- Respect des horaires du travail. \n- Eviter le travail pendant la nuit.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 44,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nImpact négatif \nMesures d’atténuation \nResponsabilité \nCouts \n- Arrosage des pistes de circulation des engins, des stocks de matériaux \net couverture des bennes de transport. \n- Utilisation des équipements et des engins insonorisés. \n\nRisques d’accidents \n- Respect des consignes de sécurité. \n- Signalisation et gardiennage du chantier 24/24 et 7/7. \n- Blindage des fouilles. \n- Balisage et éclairage des endroits présentant des risques pour les \nusagers. \n- Assurance RC du chantier \n\nProblèmes sociaux liés à la \nrestriction de l’accès des riverains à \nleurs logements, commerce et \nservices publics \n- Installation des accès provisoires sécurisés (passerelles avec gardecorps) pour faciliter aux riverains l’accès à leurs domiciles, écoles, \nservices publics etc. \n- Limiter la longueur du front (tronçon de la voirie à réhabiliter). \n\nPerturbation / Interdiction de la \ncirculation \n- Définir les itinéraires de déviation de la circulation avec les autorités \nconcernés. \n- Informer les usagers. \n- Installer les panneaux et les signalisations nécessaires.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 45,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nImpact négatif \nMesures d’atténuation \nResponsabilité \nCouts \n\nErosion hydrique pendant la saison \npluvieuse (au niveau des fouilles et \nterrains à fortes pentes) \n- Programmer les travaux d’excavation pendant la saison sèche. \n- Protéger les canaux de drainage contre l’ensablement. \n- Prévenir l’éboulement des terrains et des fouilles (blindage, \nétaiement, drainage provisoire, déviation des eaux de ruissellement). \n\nEntreprise des \ntravaux \n\nInclus dans les \nprix du marché \nEnsablement des ouvrages \nhydrauliques et perturbations des \neaux de ruissellement \n- Assurer l’écoulement normal des eaux de ruissellement. \n- Créer des canaux de déviation en cas de nécessité. \n- Protection des ouvrages hydrauliques existants contre les risques \nd’ensablement générés par les travaux. \n\nEntreprise des \ntravaux \nPollution générée par les eaux usées \névacuées dans le réseau pendant le \nchantier \nProgrammer la réalisation des branchements individuels après le \nraccordement du réseau aux installations de l’ONAS \nONAS sous-traitant \nAccidents dus à l’accumulation des \ngaz toxiques dans les canalisations \nFormation du personnel et Respect des règles de sécurité. \nPort des équipements de protection individuelle. \n\nONAS sous-traitant \nDégradation prématurée de la \nchaussée \n- Contrôle du fonctionnement et entretien du réseau de drainage. \n- Allégement du trafic (interdiction de circulation des engins lourds). \nEntreprise des \ntravaux \nTableau 4: Mesures d'atténuation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 46,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n2.2. Programme de suivi environnemental \nLa surveillance et le suivi d’application des mesures d’atténuation pendant la phase de construction devraient assurer la bonne exécution de ces \nmesures, tandis que le suivi pendant la phase d’exploitation devrait assurer que des impacts imprévus ne se reproduisent pas. Le Tableau.5: \nProgramme de suivi environnemental ; résume les exigences en matière de surveillance et suivi pendant les phases de construction et \nd’exploitation du projet : \nImpact \nLieu \nParamètre \nFréquence \nNorme \nResponsabilité \nPhase des Travaux \nNuisance sonore \nChantier \nBruit \nQuotidien \n85 db \nIngénieur de suivi \nPollution atmosphérique \nChantier \nQualité de l’air/ Poussières \nQuotidien \nDécret 2010-2519 \nIngénieur de suivi \nQualité des eaux \nsuperficielles \nChantier \nQualité des eaux \nMensuel \nnormes anti-pollution du milieu \nnaturel \nIngénieur de suivi \nPhase Exploitation \nDégradation des voiries et \ndes réseaux \n\nLe site \nQualité des ouvrages \nTrimestriel \nObservation visuelle \net visites techniques \nL’exploitant \nTableau 5: Programme de suivi environnemental",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 47,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n2.3. Programme de renforcement des capacités \nIl est important de noter que la commune d’Ennadhour n’a pas l’expérience en matière de \ngestion environnementale des projets. \nLa commune d’Ennadhour ne dispose pas actuellement d’un ingénieur qui peut être désigné \nresponsable PGES, il donc nécessaire de recruter un ingénieur ayant une formation en \nenvironnement ou en génie sanitaires. \nUn renforcement des capacités et de formation du personnel responsable pour la mise en \nœuvre des PGES est indispensable. Il est important de renforcer le responsable chargé de \nl’environnement par des formations relatives aux évaluations et à l’atténuation des impacts \nenvironnementaux des projets de réhabilitation des quartiers. \nIl est recommandé que le responsable PGES bénéficie d’une solide formation pour les \nprincipaux thèmes suivants : \n− Formation pour les bonnes pratiques de l’environnement \n− Formation sur les nouvelles lois et réglementations liées à la gestion environnementale \nNature de l’action \n\nPopulation cible \n\nOrganisme chargée \nde la mise en œuvre \nDurée \nCout \nAtelier de \nsensibilisation sur les \naspects \nenvironnementaux \nassociés au projet \n\nLe personnel des \nstructures \nimpliquées dans \nla gestion de ce \nprojet \nOrganisme de \nformation Ou \nConsultant \nenvironnemental \nCFAD \n600 DT \nAtelier de formation \nsur la mise en œuvre \ndu PGES et du plan \nde surveillance et \nsuivi \n\nLe personnel des \nstructures \nimpliquées dans \nla gestion de ce \nprojet \nOrganisme de \nformation Ou \nConsultant \nenvironnemental \nCFAD et CPSCL \n900 DT \nAtelier de formation \nPersonnel \nOrganisme de \n300 DT",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 48,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nsur la gestion des \ndéchets solides \n(dangereux) \ntechnique \nformation \nConsultant \nenvironnemental \nCampagne de \nsensibilisation sur la \nprotection de la \nressource \n\nLes usagers \nAgence de \ncommunication \nhebdomadaire \n300 DT \nAssistance technique \npour le suivi de la \nmise en œuvre du \nPGES \n\n Composantes du \nprojet \nBureau d’études ou \nConsultant \nenvironnemental \nCPSCL \nTableau 6: Programme de renforcement des capacités",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 49,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nANNEXES",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 50,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nANNEXE 1 \nTDRs",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 51,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nAnnexes \nAnnexe 1 : TDRs du PGES \n Description des sous projets \n- Collectivité Locale, zone, quartiers concernés, caractéristiques des logements, besoins identifiés, \ninfrastructures existantes, type et nombre des bénéficiaires, personnes susceptibles d'être affectés par le projet. \n- Implantation, tracé, types, dimensions, capacités, horizon et coûts des ouvrages projetés, leurs justifications ou \nfaisabilité eu égard aux considérations techniques, économiques, environnementales et sociales. \n- Vocation des terrains utilisés pour les besoins du projet (DPH, DPR, DPM, zone agricole, urbaine, etc.). Dans \nle cas où l'implantation du sous projet requiert le changement de vocation du terrain, une évaluation \nenvironnementale préliminaire doit être préparée conformément à la réglementation en vigueur et transmise à \nl'ANPE pour avis (L'avis de l'ANPE doit être annexé au PGES). \n- Infrastructures existantes de raccordement et leurs caractéristiques (routes, canaux, oueds, réseau ONAS, \nréseau STEG, etc.), accords ou autorisations nécessaires des concessionnaires ou gestionnaires de ces \ninfrastructures. \n\n État initial du site et de son environnement \n- Relief, pente, nature et utilisation actuelle des sols ; \n- Proximité de zones protégés (naturelles, archéologique, historique, ...) ; \n- Problèmes environnementaux actuels (rejets brut des eaux usées, inondation et stagnation des eaux, problèmes de \npollution liés aux activités économiques dans les quartiers, difficultés d'accès et problèmes de collecte des déchets \nménagers liés à l'absence ou au mauvais état de la voirie, etc. \n Analyse des impacts des sous projets \nImpacts négatifs et positif, sur : \n- l'environnement naturel, \n- le cadre de vie, la santé et la salubrité publique, \n- les sites bénéficiant d'une protection juridique, \n- le mode de vie, les revenus, les biens immobilier des bénéficiaires ou des personnes susceptibles d'être affectées par les \nsous projets ; \n- la restriction d'accès des habitants aux services publics, logements, commerce, etc.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 52,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nL'analyse couvrira les impacts pendant la phase des travaux et la phase opérationnelle. \n Plan de Gestion Environnementale et sociale (PGES) \nLe Plan de gestion environnementale et sociale des sous projets doit comprendre les éléments suivants : \n Plan d'atténuation \nAdapter les mesures d'atténuation types (Annexe 3) aux sous projets et éventuellement les compléter. Pour chaque impact \nidentifié et analysé, proposer des mesures appropriées et faisables en favorisant en premier lieu les mesures de prévention, \npuis les mesures d'atténuation et en dernier lieu les mesures de compensation : \n- Mesures de prévention des impacts négatifs à prendre en considération lors de la conception du sous projet (mesures \nintégrées) ; \n- Affiner et compléter les mesures d'atténuation ou de compensation types pour chaque impact susceptible d'être généré \npar les travaux de construction et les opérations d'exploitation et de maintenance des Sous projets. \nLe plan d'atténuation doit définir les responsabilités et les coûts des mesures d'atténuation pendant les travaux et \nl'exploitation ainsi qu'un plan de maintenance et d'entretien des ouvrages, bâtiments et aménagements réalisés. \nModèle de Plan d’Atténuation \nImpacts \nMesures d’atténuation \nResponsables \nCout \nPhase travaux \n\nPhase d’exploitation \n\nTableau 7: Modèle de Plan d’Atténuation \n\n Suivi environnemental \nSur la base des résultats de l'analyse précédente, définir, en fonction de la nature et la sensibilité des milieux affectés, un \nprogramme de suivi des impacts et de la mise en œuvre des mesures d'atténuation pendant les phases travaux et \nexploitation des sous projets. En cas de nécessité, les mesures de suivi doivent préciser les points et les paramètres de \nsuivi (Par exemple, mesure de bruit, de concentration de poussières et H2S dans l'air, etc.). \nProgramme de suivi environnemental \nMesures \nd’atténuation \nMesures de suivi \nFréquence \nResponsables \nCout \nPhase travaux",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 53,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nPhase d’exploitation \n\nTableau 8 : Programme de suivi environnemental \n Renforcement des capacités \nLe programme de renforcement des capacités proposé devrait être actualisé sur la base des résultats des études de \nfaisabilité (Taille, nature, nombre et planning des sous projets) et des besoins formulés par les municipalités concernées. \nIl doit définir le nombre de sessions de formation, leur calendrier et leurs coûts ainsi que la quantification des prestations \nrelatives à l'assistance technique. \nProgramme de renforcement des capacités \nDésignation \nResponsables \nBénéficiaires \nCalendrier \nCouts \nSession de formation \n\nAssistance technique \n\nAutres \n\nTableau 9 : Programme de renforcement des capacités \nLes PGES doivent prendre en considération les avis et préoccupations des personnes affectés et validés en \nconsultation avec les communes par la CPSCL. Ils seront publiés sur le site Web de la CPSCL et mis à la \ndisposition du public dans des lieux accessibles (Sièges des gouvernorats et municipalités, ...). \nLe PGES doit indiquer clairement (Sur la page de garde) la date et le lieu de publication au niveau central \n(CPSCL) et local.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 54,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nANNEXE 2 \nListe de tri",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 55,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 56,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 57,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nANNEXE 3 \nCompte rendu de \nla consultation \npublique",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 58,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nAnnexe 3 : Compte rendu de la consultation publique \n\n اﻟﺟﻣﮭورﯾﺔ اﻟﺗوﻧﺳﯾﺔ\n\n وزارة اﻟﺗﻧﻣﯾﺔ اﻟﻣﺣﻠﯾﺔ واﻟﺑﯾﺋﺔ\n\nﺑﻠدﯾﺔ اﻟﻧﺎظور\n\n ﻣﺣﺿر ﺟﻠﺳﺔ\n اﻻﺳﺗﺷﺎرة اﻟﻌﻣوﻣﯾﺔ ﺣول ﻣﺧطط اﻟﺗﺻرف اﻟﺑﯾﺋﻲ واﻻﺟﺗﻣﺎﻋﻲ\nﺣﻲ اﻟﻣﻧﺎرة واﻟﺣﻲ اﻟﺷﻣﺎﻟﻲ \n\nاﻻرﺑﻌﺎء 30\n\n ﻧوﻓﻣﺑر2016\n\n اﻟﻣدرﺳﺔ اﻻﺑﺗداﺋﯾﺔ اﻟﺣﻲ اﻟﺟدﯾد ﺑﺎﻟﻧﺎظور\n\nﻓﻲ ﯾوم\n\nاﻷرﺑﻌﺎء \nاﻟﺛﻼﺛو\nن ﻣن\n\nﺷﮭر ﻧوﻓﻣﺑر \nﺳﻧﺔ ﺳﺗﺔ ﻋﺷره وأﻟﻔﯾن\n،ﻋﻠﻰ اﻟﺳﺎﻋـــﺔ \nﻣﻧﺗﺻف اﻟﻧﮭﺎر\nاﻧﻌﻘدت ﺑﺎﻟﻣدرﺳﺔ اﻻﺑﺗداﺋﯾﺔ اﻟﺣﻲ اﻟﺟدﯾد\nﺎﻟﻧﺎظور\n\nﺟﻠﺳﺔ ﺧﺻﺻت\n\nﻟﻼﺳﺗﺷﺎرة اﻟﻌﻣوﻣﯾﺔ ﺣول ﻣﺧطط \nاﻟﺗﺻرف اﻟﺑﯾﺋﻲ واﻻﺟﺗﻣﺎﻋﻲ اﻟﺧﺎص ﺑﻣﺷروع ﺗﮭذﯾب اﻷﺣﯾﺎء اﻟﺷﻌﺑﯾﺔ ﺣﻲ اﻟﻣﻧﺎرة واﻟﺣﻲ اﻟﺷﻣﺎﻟﻲ\n\nوذﻟ\nك ﻋﻠﻰ اﺛر\n\nإﻋﻼن اﺳﺗﺷﺎرة\n\nﺗم ﺗﻌﻠﯾﻘ\nﺑﺎﻷﻣﺎﻛن اﻟﻌﻣوﻣﯾﺔ \nﺑﺎﻷﺣﯾﺎء وﺑﺑﮭو ﻣﻘر اﻟﺑﻠدﯾﺔ وﻋﻠﻰ \nﺻﻔﺣﺔ\n\nاﻟﺗواﺻل اﻻﺟﺗﻣﺎﻋﻲ\n\nﻟﻠﺑﻠدﯾﺔ وﻓﯾﻣﺎ ﯾﻠﻲ ﻧص اﻹﻋﻼن",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 59,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n ﺑﻠﺪﻳﺔ اﻟﻨﺎﻇﻮر\n\nدﻋـــــــــــﻮة\n\nﻳﺘﺸﺮف رﺋﻴﺲ اﻟﻨﻴﺎﺑﺔ اﻟﺨﺼﻮﺻﻴﺔ ﻟﺒﻠﺪﻳﺔ اﻟﻨﺎﻇﻮر \n\nﺑﺪﻋﻮة ﻛﺎﻓﺔ \nﻣﺘﺴﺎﻛﻨﻲ \nاﻟﻤﻨﺎرة واﻟﺸﻤﺎﻟﻲ\n\nﻟﺤﻀﻮر \n\nﻻﺳﺘﺸﺎرة اﻟﻌﻤﻮﻣﻴﺔ ﺣﻮل ﻣﺨﻄﻂ اﻟﺘﺼﺮف اﻟﺒﻴﺌﻲ \nواﻻﺟﺘﻤﺎﻋﻲ ﻟﻤﺸﺮوع ﺗﻬﺬﻳﺐ اﻷﺣﻴﺎء اﻟﺸﻌﺒﻴﺔ\n\nوذﻟﻚ ﻳﻮم اﻷرﺑﻌﺎء 30\n\n ﻧﻮﻓﻤﺒﺮ2016\n\n ﻋﻠﻰ\n\nاﻟﺴﺎﻋﺔ \nﻣﻨﺘﺼﻒ اﻟﻨﻬﺎر ﺑﺎﻟﻤﺪرﺳﺔ اﻻﺑﺘﺪاﺋﻴﺔ اﻟﺤﻲ \nاﻟﺠﺪﻳﺪ\nاﻟﺮﺟﺎء اﻟﺤﻀﻮر ﺑﻜﺜﺎﻓﺔ ﻷﻫﻤﻴﺔ اﻟﻤﻮﺿﻮع",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 60,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nاﻟﻣوﺿــوع\nاﺳﺗﺷﺎرة ﻋﻣ\nوﻣﯾﺔ ﺣول ﻣﺧطط اﻟﺗﺻرف اﻟﺑﯾﺋﻲ واﻹﺟﺗﻣﺎﻋﻲ ﻟﺗﮭذب ﺣﻲ اﻟﻣﻧﺎرة واﻟﺣﻲ \nاﻟﺷﻣﺎﻟﻲ\n\nرﺋﺎﺳﺔ اﻟﺟﻠﺳﺔ \nاﻟﺳﯾد رﺿوان طﯾﻣوﻣﻲ ﻛﺎﺗب ﻋﺎم اﻟﺑﻠدﯾﺔ \n\nاﻟﺣﺿور\nـ : \nرﺿﺎ ﺑن ﻋﻠﻲ \n\nﻣﺗﺻرف ﻣﺳﺗﺷﺎر\n\n ﺟﻣﺎل ﺑن ﻓرج\n\nاﻟﻣﺳؤول اﻟﻔﻧﻲ\n\n ﺣﺳن ﺑن ﻋﻠﻲ\n\nﻣﻛﻠف ﺑﺎﻹﻋﻼﻣﯾﺔ \n\n ﺳﻣﺎح ﺑن ﺧﻠﯾﻔﺔ\n\nﻣﻛﺗب دراﺳﺎت\n TOTAL CONSULTING\n\n وﺣو\nﻲ ﻟا38\n ﻣن ﻣﺗﺳﺎﻛﻧﻲ\n\nاﻷﺣﯾﺎء اﻟﺗﻲ\n\nﺳﯾﺷﻣﻠﮭﻣﺎ اﻟﻣﺷروع\n\nاﻓﺗﺗﺢ اﻟﺳﯾد اﻟﻛﺎﺗب اﻟﻌﺎم ﻟﻠﺑﻠدﯾﺔ\n\nاﻟﺟﻠﺳﺔ ﻣرﺣﺑﺎ ﺑﺎﻟﺣﺿور وﻣﺑﯾﻧﺎ أھﻣﯾ\n ﺗﮭﺎ\nوأﻧﮭﺎ ﺗﺄﺗ\nﻲ ﻓﻲ إطﺎر ﻣواﺻﻠﺔ \nاﻹﻋداد ﻹﻧﺟﺎز ﻣﺷروع ﺗﮭذﯾب ﺣﻲ اﻟﻣﻧﺎرة واﻟﺣﻲ اﻟﺷﻣﺎﻟﻲ ﻣن ﺧﻼل ﻋرض ﻧﺗﺎﺋﺞ دارﺳﺔ ﻣﺧطط اﻟﺗﺻرف \nاﻟﺑﯾﺋﻲ و اﻻﺟﺗﻣﺎﻋﻲ ﻟﻠﻣﺷروع ﻋﻠﻰ اﻹﺳﺗﺷﺎرة اﻟﻌﻣوﻣﯾﺔ ﻟﻣﺗﺳﺎﻛﻧﻲ\n\nاﻷﺣﯾﺎء \nاﻟﻣ\nﻧﺗﻔﻌﯾن \nﺑﺎﻟﻣﺷروع\nﺛم أﺣﺎل \nاﻟﻛﻠﻣﺔ إﻟﻰ اﻟﺳﯾد ﺟﻣﺎل ﺑن ﻓرج\n\nاﻟﻣﺳؤول اﻟﻔﻧﻲ\n\nاﻟذي اﺳﺗﻌرض ﻧ\nﺗﺎﺋﺞ اﻟدراﺳﺔ اﻟﻣﺗﻌﻠﻘﺔ ﺑﻣﺧطط اﻟﺗﺻرف \nاﻟﺑﯾﺋﻲ و اﻻﺟﺗﻣﺎ\nﻟﻠﻣﺷروع ﻣن ﺧﻼل \n\n اﻟﺗﻌرﯾف ﺑﺎﻟﻣﺷروع وﻣﺧﺗﻠف ﻋﻧﺎﺻر اﻟﺗدﺧل اﻟﻣﺑرﻣﺞ إﻧﺟﺎزھﺎ\n اﻟﺗﺄﺛﯾرات اﻹﯾﺟﺎﺑﯾﺔ واﻟﺳﻠﺑﯾﺔ ﻟﻠﻣﺷروع\n اﻹﺟراءات اﻟﻣﺑرﻣﺞ إﺗﺧﺎذھﺎ ﻟﺗﺟﺎوز اﻟﺗﺄﺛﯾرات اﻟﺳﻠﺑﯾﺔ ﻟﻠﻣﺷروع ﻗﺑل، أﺛﻧﺎء وﺑﻌد إﻧﺟﺎز اﻟﻣ\nﺷروع\nﺗﻘدﯾم اﻟﻣﺷروع \n\nﺗﮭذﯾب ﺣﻲ اﻟﻣﻧﺎرة واﻟﺣﻲ اﻟﺷﻣﺎﻟﻲ\n\nاﻻﻋﺗﻣﺎدات اﻟﻣﺧﺻﺻﺔ ﻟﻠﻣﺷروع \n: 850\n أﻟف دﯾﻧﺎر\n\nﻣﻧﺎطﻖ اﻟﺗدﺧل \nﺣﻲ اﻟﻣﻧﺎرة\nﻧﮭﺞ اﻟﻌرﺑﻲ زروق \nﻧﮭﺞ اﻟﻣﻌز اﺑن ﺑﺎدﯾس \nﻧﮭﺞ ﺻﻼح اﻟدﯾن اﻷﯾوﺑﻲ ﻧﮭﺞ ﻋﻣر اﻟﻣﺧﺗﺎر \nﺟزء ﻣن ﻧﮭﺞ أﻣﯾﻠﻛﺎر -\n ﻧﮭﺞ اﺑن\n\nﯾدون",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 61,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nاﻟﺣﻲ اﻟﺷ\nﻣﺎﻟﻲ\nﻧﮭﺞ اﻟرﯾﺎض \nﻧﮭﺞ ﺧﯾر اﻟدﯾن ﺑﺎﺷﺎ \nﻧﮭﺞ ﻣوﺳﻰ اﺑن ﻧﺻﯾر \nﻧﮭﺞ ﻣطﻣﺎطﺔ ﻧﮭﺞ \nاﻟﺑرﺗﻘﺎل -\n\n ﻧﮭﺞ دﻗﺔ\n ﻧﮭﺞ ﺗﺳﺗورﻧﮭﺞ اﻷھرام\nﻧﮭﺞ اﻟﻠﺟم -\n\n ﻧﮭﺞ ﺻﻧﻌﺎء\nﻧﮭﺞ ﺳﺑﯾطﻠﺔ \n\nﻧﮭﺞ ﻣﺎطرﺟزء\nﻣن ﻧﮭﺞ اﻟﯾﺎﺳﻣﯾن\nﻣدة اﻻﻧﺟﺎز \n: 240\n ﯾوﻣﺎ\nاﻟﺗﺎرﯾﺦ اﻟﻣﺗوﻗﻊ ﻻﻧطﻼق اﻷﺷﻐﺎل ﻓﯾﻔري 2017\n\nاﻟﺗﺄﺛﯾرات اﻻﯾﺟﺎﺑﯾﺔ واﻟﺳﻠﺑﯾﺔ ﻟﻠﻣﺷروع\nﺗﺄﺛﯾرات اﻟﻣﺷروع ﻋﻠﻰ اﻟﺑﯾﺋﺔ ﻋﻧد اﻧﺟﺎز اﻻﺷﻐﺎل\n إﻣﻛﺎﻧﯾﺔ ﺣدوث ا\nﺿطر\nﺑﺎت ﻓﻲ أﻧﺷطﺔ اﻟﻣﺗﺳﺎﻛﻧﯾن\n\n ﺻﻌوﺑﺔ اﻟﻣرور\n\n ﺻﻌوﺑﺔ اﻟدﺧول واﻟﺧروج ﻣن اﻟﻣﻧﺎزل\n\n إﻣﻛﺎﻧﯾﺔ ﺣدوث ﺗﻠوث اﻟﮭواء\n\n إﻣﻛﺎﻧﯾﺔ وﺟود اﻟﻐﺑﺎر واﻟﺿﺟﯾﺞ\n\n إﻣﻛﺎﻧﯾﺔ ﻗطﻊ ﺷﺑ\nﻛﺔ اﻟﻣﺎء اﻟﺻﺎﻟﺢ ﻟﻠﺷراب\n\nاﻻﺟراءات اﻟﻣزﻣﻊ اﺗﺧﺎذھﺎ أﺛﻧﺎء اﻷﺷﻐﺎل\n اﻟﺣد ﻣن اﻟﺗﻠوث ﻣن ﺧﻼل\n اﻟﺣد ﻣن اﻟﺗﻠوث اﻟﻧﺎﺗﺞ ﻋن ﺿﺟﯾﺞ اﻻﻟﯾﺎت واﻧﺗﺷﺎر اﻟﻐﺑﺎر\n\n اﻟﺣد ﻣن اﻧﺑﻌﺎث اﻟﻐﺎزات\n\n اﻟﺣد ﻣن اﻟﻘﺎء اﻟﻔواﺿل اﻟﺳﺎﺋﻠﺔ\n\n ﺗﻧظﯾف ﻣوﻗﻊ اﻷﺷﻐﺎل\n\n رﻓﻊ اﻟﻔواﺿل اﻟﻣﺧﺗﻠﻔﺔ إﻟ\nﻰ اﻟﻣﺻب اﻟﻧﮭﺎﺋﻲ ﻟﺗﺟﻧب اﻹﺿرار ﺑﺎﻟﺷﺑﻛﺎت اﻟﻣوﺟودة ﺑﻣواﻗﻊ اﻷﺷﻐﺎل \nواﻟﻣﺣﯾطﺔ ﺑﮭﺎ\n\n اﻟﺳﯾر ﺑﺳرﻋﺔ ﻣﻧﺧﻔﺿﺔ\n\n ﺗﻐطﯾﺔ اﻟﺷﺎﺣﻧﺎت ﺑـ\n)bache\n (ﻟﻣﻧﻊ ﺗﺳرب وﺗﺳﺎﻗط اﻷﺗرﺑﺔ\n\n اﺻﻼح اي ﺷﺑﻛﺔ ﯾﻘﻊ ﺑﮭﺎ ﺿرر ﻓﻲ اﻟﺣﯾن",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 2,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 62,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nﺗﺄﺛﯾرات اﻟﻣﺷروع ﻓﻲ ﻓﺗرة اﻻﺳﻐﻼل\n\nﻻ ﺗوﺟد ﺗﺄﺛﯾرات \nﺗذﻛر إﻻ ﻓﻲ ﺻورة \nﻋدم وﺟود ﺻﯾﺎﻧﺔ ﻟﻠﺷﺑﻛﺎت واﻟطرﻗﺎت اﻟﻣﻧﺟزة\n\n ﺣدوث ﻓﯾﺿﺎﻧﺎت أو إﻧﺟرﻓﺎت\n\nﺗﺄﺛﯾرات اﻟﻣﺷروع ﻋﻠﻰ اﻟوﺳط اﻻﺟﺗﻣﺎﻋﻲ و اﻹﻗﺗﺻﺎدي \n\n ﻟﻠﻣﺷروع ﺗﺄﺛﯾرات إﯾﺟﺎﺑﯾﺔ ﻋﻠﻰ اﻟوﺳط اﻻﺟﺗﻣﺎﻋﻲ واﻻﻗﺗﺻﺎدي ﻧﺎﺗﺞ ﻋن ﺗﺣﺳن وﺿﻌﯾﺔ اﻷﻧﮭﺞ\n\nوﺳﮭوﻟﺔ اﻟﻣرور ﻋﻠﻰ اﻷرﺻﻔﺔ \nو اﻟﻣﻌﺑد ﺑﻌد اﻹﻧﺟﺎز\n ﺳﮭوﻟﺔ ﺳﯾﻼن اﻟﻣﺎء وﻋدم ﺗراﻛﻣﮭﺎ\n ﺳﮭوﻟﺔ ﺟﻣﻊ اﻟﻔواﺿل واﻟﻧﻔﺎﯾﺎت\n\nوإﺛر ذﻟك ﻓﺗﺢ ﺑﺎب اﻟﻧﻘﺎش ﻓﺗﻠﻘت اﻟﺑﻠدﯾﺔ اﻟﺗﺳﺎؤﻻت اﻟﺗﺎﻟﯾﺔ وﻛﺎﻧت اﻟردود ﻋﻠﻰ اﻟﻧﺣو اﻟﺗﺎﻟﻲ\n\nاﻟﺳؤال \n\nاﻹﺟﺎﺑﺔ \n\n ﻣﺟﻣوﻋﺔ ﻣن ﻣﺗﺳﺎﻛﻧﻲ اﻷﺣﯾﺎء اﻟﻣﻧﺗﻔﻌﺔ\nﺑﺎﻟﻣﺷروع ﺗﺳﺎءﻟت ﻋ\nن ﻛﯾﻔﯾﺔ ﺗﺻرﯾف ﻣﯾﺎه \nاﻷﻣطﺎر\n\n أﺣد ﻣﺗﺳﺎﻛﻧﻲ ﺣﻲ اﻟﻣﻧﺎرة ﺗﺳﺎءل ﻟﻣﺎذا ﻟم ﯾﻘﻊ\nإدراج ﻧﮭﺞ ﺣﻧﺑﻌل ﺿﻣن ھذا اﻟﻣﺷروع\n\n ﻣﺗﺳﺎﻛﻧﻲ اﻟﺣﻲ اﻟﺷﻣﺎﻟﻲ ﯾﺗﺳﺎءﻟون ﻋن ﻣﺻﯾر\nﻧﮭﺞ ﻟﯾﺑﯾﺎ وﻧﮭﺞ ﷴ ﻋﻠﻲ\n\n ﺗﺻرﯾف ﻣﯾﺎه اﻷﻣطﺎر ﺳﯾﻛون ﺳطﺣﻲ ﺑواﺳطﺔ\n\ncaniveau central CS2-cc2\n\n ﻧﮭﺞ ﺣﻧﺑﻌل ﻣدرج\n\nﺿﻣن ﻣﺷروع ﺗﺣﺳﯾن وﺗدﻋﯾم \nاﻷﻧﮭﺞ ﺑﺎﻟﻣﻧﺎطﻖ اﻟﺑﻠدﯾﺔ اﻟﻣﻌﻠن ﻋﻧﮫ ﻣن رﺋﯾس اﻟﺣﻛوﻣﺔ\n\n ﻛﺎﻧت ﻧﻔس اﻹﺟﺎﺑﺔ اﻷﻧﮭﺞ اﻟﻣذﻛورة ﺿﻣن ﻣﺷروع\nﺗﺣﺳﯾن وﺗدﻋﯾم اﻷﻧﮭﺞ ﺑﺎﻟﻣﻧﺎطﻖ اﻟﺑﻠدﯾﺔ اﻟﻣﻌﻠن ﻋﻧﮫ ﻣن \nرﺋﯾس اﻟﺣﻛوﻣﺔ",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 63,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 64,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 65,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 66,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 67,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 68,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 69,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 70,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nAnnexe 4 : Plans",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 71,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 72,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nAnnexe 5 : Photos",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 73,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 74,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 75,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 76,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 77,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 78,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 79,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 80,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 81,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 82,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 83,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 84,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 85,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 86,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nAnnexe 7 : Plan de protection des travailleurs exposés à l’amiante et clauses environnementales \n1. Introduction \n Le présent plan de sécurité décrit les dispositions relatives à la protection des travailleurs contre les risques \nliés à l'inhalation de poussières d'amiante dans le cadre du sous projet. Ces activités concernent les activités \net les travaux de dépose, perçage, ponçage, découpage, démontage sur des matériaux ou appareils \nsusceptibles de libérer des fibres d'amiante par tous les personnels de chargés des travaux, de maintenance \net d'entretien, et les personnels en contact avec certains appareils et matériaux d’amiante-ciment. \nLe plan de sécurité mentionné ci-dessus doit être transposé textuellement dans les dossiers techniques des \nDAO relatif aux travaux de construction du sous projet. Le non respect de ces clauses est considéré comme \ncritère d'élimination. C'est ainsi qu'au niveau de l'offre technique le soumissionnaire doit s’engager par \nécrit sur le respect des conditions et des modalités de la manipulation des canalisations en amiante ciment \nfaute de quoi son offre sera écartée. \n2. Obligations générales dans les contrats, communes à toutes les activités où il existe une exposition à \nl'amiante \nA. Évaluation des risques \nL’Entreprise travaux doit procéder à une évaluation des risques et à ses frais, afin de déterminer notamment \n la nature de l'exposition (nature des fibres en présence) ; \n la durée de l'exposition ; \n les niveaux d'expositions collectives et individuelles, et les méthodes envisagées pour les réduire. \nLes éléments et les résultats de cette évaluation doivent être transmis : \n au médecin appartenant du Groupement de Médicine de Travail ; \n à la Direction de l’Inspection Médical et de la Sécurité du Travail et au Médecin Inspecteur du travail \ndu Ministère des Affaires Sociales. \nB. Notice aux postes de travail \nPour chaque poste ou situation de travail exposé, l’entreprise travaux doit établir une notice et un dépliant à \nl'intention des travailleurs en arabe et en français comprenant les informant sur les risques et les impacts de \nl’amiante ciment et les moyens de s'en prémunir. L’entreprise travaux pourra avoir recours aux services de \nl’Institut de la Santé et de Sécurité du Travail (ISST) du Ministère des Affaires Sociales pour la publication \nde la notice et le dépliant étant donné que l’ISST est l’institut national qui offre un support technique, \nformation et sensibilisation en matière de sécurité et d’amélioration des conditions de travail. En effet",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 87,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\nl’ISST possède dans sa librairie une très riche documentation sur l’amiante ciment, ses impacts sur la santé \net les précautions à prendre dans le milieu du travail. De même, l’ISST maintient une documentation \npermanente avec l’INRS France et notamment ses fiche toxicologiques telle que No FT 145 sur l’amiante. \nL’ISST possède aussi des cadres formés pour la communication et la diffusion sur la sécurité des \ntravailleurs. \nCette notice devra comporter les rubriques suivantes : \n caractéristiques de l'amiante chrysolite; \n définition du procédé et de ses principaux paramètres ; \n durée d'exposition, contraintes de temps à respecter ; \n niveau d'empoussièrement connu et attendu en fonction des données disponibles ; \n mesures de prévention et équipements de protection individuelle. \nC. Formation et information des travailleurs : \nUne formation à la prévention et à la sécurité doit être organisée et ce au démarrage du projet et \ntrimestriellement par l’entreprise travaux, et à ses frais, à l’intention des travailleurs exposés en forme \nd’atelier. Ces ateliers seront tenus en langue arabe et devront être de nature non technique et \ncompréhensible par les ouvriers. L’entreprise travaux pourra faire appel à l’Institut de la Santé et de \nSécurité du Travail (ISST) du Ministère des Affaires Sociales. \nD. Équipements de protection, moyens de prévention \nQuand la présence d'amiante a été mise en évidence (présence connue ou probable), l'employeur doit mettre \nà disposition des travailleurs susceptibles d'être soumis à des expositions brèves mais intenses un vêtement \nde protection et un équipement individuel de protection respiratoire anti-poussières adapté aux niveaux \nsuivants : \nD1. Premier niveau (ex. : manipulation de conduites en amiante-ciment par l’entrepreneur) : \nLes mesures minimales à mettre en place seront les suivantes : \n protection respiratoire par demi-masque filtrant jetable FFP3 conformes à la norme européenne EN \n149. Ces masques contiennent chacun deux cartouches de charges. L’entreprise travaux, à travers un \norganisme agréé, devra procéder une fois par trimestre au changement des cartouches dans le cas où \ncet organisme a déterminé que la concentration moyenne inhalée par les travailleurs ne dépasse pas \n0,1 fibre par centimètre cube (ou 100 fibres par litre) sur une heure de travail. \n pulvérisation à chaque fois que cela est techniquement possible (en tenant compte en particulier du \nrisque électrique),",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 88,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n sac à déchets à proximité immédiate, \n éponge ou chiffon humide de nettoyage si nécessaire. \n combinaison jetable ; Le port d'une combinaison jetable permet d'éviter la propagation de fibres \nd'amiante en dehors de la zone de travail. Les combinaisons doivent être jetées à la fin de chaque \nutilisation. \n gants jetables \nD2. Deuxième niveau (ex. : travaux à proximité, découpure. sciure, et perçage de conduite d’amiante,): \nLes mesures minimales à mettre en place sont : \n balisage de la zone d’un diamètre de 200 mètres, \n appareil de protection respiratoire filtrant anti- poussières P3 avec masque complet, \n vêtement de protection jetable, \n gants jetables \n protection au sol par film plastique, \n confinement de la conduite d’amiante ciment usé sur place avec couverture en argile \n pulvérisation à chaque fois que cela est techniquement possible (en tenant compte en particulier du \nrisque électrique), \n nettoyage à l’aspirateur à filtre absolu en fin de travail, complété le cas échéant par un \n Nettoyage à l’éponge humide. \n Chaque fois que cela sera possible, des outils manuels ou des outils à vitesse lente de moins de 1.500 \ntours/minute devront être utilisés, et les outils rotatifs dont la vitesse de rotation est de plus de 1.500 \ntours/minute seront à proscrire. Il est par ailleurs conseillé d'équiper les outils rotatifs de dispositifs de \ncaptage de poussières, par arrosage humide. \n\nE. Signalement de la zone d'intervention \nLa zone de travail concernée doit être signalée et ne doit être ni occupée ni traversée par des personnes \nautres que celles chargées de l'intervention conformément à la loi cadre 96-41 relative aux déchets et au \ncontrôle de leur gestion et de leur élimination. \nF. Restitution des locaux \nL’entreprise doit assurer le nettoyage de la zone concernée à la fin des travaux conformément à la loi cadre \n96.41",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 89,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n3. Consignes générales de sécurité pour la gestion des déchets contenant de l'amiante \nA. Stockage des déchets sur le site \nSeuls les matériaux où l'amiante est fortement lié (tels que l'amiante-ciment ou les dalles de sol, par \nexemple) peuvent être stockés et confinés avec des couches d’argiles sur le chantier conformément aux \ndirectives de l’Agence Nationale de la Gestion des Déchets (ANGed) du Ministère de l’Environnement et du \nDéveloppement Durable. Le site de stockage et de confinement doit être aménagé de manière à éviter l'envol \net la migration de fibres. Son accès doit être interdit aux personnes autres que le personnel de l'entreprise \nde travaux. \nB. Elimination des déchets \nLes matériaux où l'amiante est fortement lié (tels que l'amiante-ciment) doivent être éliminés aux frais de \nl’entrepreneur conformément au plan de gestion préparé par le Ministère de l’Environnement dans des \ninstallations de décharges pour déchets inertes telles que les anciennes carrières. Le propriétaire ou son \nmandataire remplit le cadre qui lui est destiné sur le bordereau de suivi des déchets d'amiante considérés \ncomme déchets dangereux conformément à la Loi 96-41. \nB – 1. Elimination des déchets connexes \nLes déchets autres que les déchets de matériaux, tels que les équipements de protection, les déchets de \nmatériels (filtres, par exemple) et les déchets issus du nettoyage seront stockés dans des récipients \ntotalement étanches (par exemple double sac de polyéthylène) correctement étiquetés en jaune « déchets \ndangereux d’amiante ». Ces déchets après consultation avec l’ANGED seront soit stockés sur place dans un \nconteneur en acier avec cloison, soit éliminés conformément à la section B ci-dessus. \n4. Interdiction d’exposer des jeunes \nTous travaux avec l’amiante ciment sont interdits aux jeunes de moins de dix-huit ans, aux salariés sous \ncontrat à durée déterminée et aux salariés des entreprises de travail temporaire. \n5. Respect et contrôle d'une valeur limitée \n Aussi longtemps que le risque d'exposition subsiste, le chef de l’établissement doit veiller à ce que les \nappareils de protection individuelle soient effectivement portés, afin que la concentration moyenne en fibres \nd'amiante dans l'air inhalé par un agent ne dépasse pas 0,1 fibre par centimètre cube (ou 100 fibres par \nlitre) sur une heure de travail. \nDans ce cas le chef de l’établissement est tenu trimestriellement et à ses frais, à prendre les mesures \nsuivantes :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 90,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n Sous-traiter à ses frais, avec un laboratoire agrée par le Gouvernement tunisien : (a) le comptage des \nfibres d’amiante dans la zone du travail ; (b) la mesure de la concentration des poussières dans l’air ( \nvaleur limite 10 mg/m3 ; concentration d’agent pathogènes (valeur limite 5 mg/m3) au niveau (i) du \nsystème automatique d’ouverture des sacs d’amiante ciment ; (ii) des mélangeurs automatiques de \nl’amiante avec ciment ; (iii) du laminage et étuvage de la fabrication des tuyaux d’amiante ciment ; (c) \nla publication de ces mesures en forme de rapport à envoyer à l’ANPE et au Ministère des Affaires \nSociales. En cas de non-conformité, l’entreprise est tenue de prendre les mesures palliatives avec \nl’approbation de l’ANPE. \n\n6. Mesures d'hygiène \nL’entreprise travaux doit veiller à ce que les agents, ouvriers, travailleurs, ne mangent pas, ne boivent pas et \nne fument pas dans les zones de travail concernées, et dans le cadre d'une fonction de nettoyage, mettre des \ndouches à la disposition des travailleurs qui effectuent les travaux occasionnels dans des environnements \nsusceptibles de contenir de la poussière d'amiante. \n7. Dossier médical d’aptitude \nLe chef d’établissement doit se conformer au décret 1985-2000 du Ministère des Affaires Sociales portant \nsur l’organisation et fonctionnement des services médicaux du travail. Dans sa soumission aux dossiers \nd’appel d’offres (DAO), le soumissionnaire soumettra un certificat médical signé par le médecin de travail \ncertifiant que chaque travailleur a été soumis à un examen radiologique. Pendant la mise en œuvre du \ncontrat, le chef de l’établissement contracté devra établir en deux exemplaires et à ses frais pour chacun des \ntravailleurs concernés une fiche d'aptitude annuelle qui précise : \n La nature et la durée des travaux effectués ; \n les procédures de travail et les équipements de protection utilisés ; \n le niveau d'exposition ; \n Une surveillance annuelle radiologique ; \n Une surveillance tous les 2 ans à une épreuve de fonctionnement respiratoire. \nCette fiche doit être transmise au travailleur concerné, au médecin du travail, et à l’inspecteur médical. \n8. Suivi et Surveillance \nLe suivi de la mise en œuvre du Plan de sécurité se fera par chaque CRDA après avoir reçu une formation. \nLa surveillance du Plan de Sécurité se fera par :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 91,
+      "text": "PGES de réhabilitation du quartier ElManara et quartier Nord \nCommune d’Ennadhour \n\n\n L’inspection Médicale et de la Sécurité du Travail du Ministère des Affaires Sociales, pour toutes \nmesures concernant la sécurité du travail, \n L’ANPE pour toute mesure concernant la pollution au milieu du travail, \n L’ANGed pour toute mesure concernant le traitement et l’enfouissement des déchets.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 4,
+    "letter_newline": 0,
+    "double_space": 14,
+    "total": 18
+  },
+  "title": "du présent document."
+}

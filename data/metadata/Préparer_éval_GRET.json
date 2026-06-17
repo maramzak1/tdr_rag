@@ -1,0 +1,27 @@
+{
+  "document_id": "Préparer_éval_GRET",
+  "intitule": "LA COMMANDE D’UNE PRESTATION SUR MESURE",
+  "domaine": "évaluation",
+  "bailleur": null,
+  "pays": [],
+  "region": [
+    "Afrique de l'Ouest"
+  ],
+  "profils": [
+    "évaluateur"
+  ],
+  "competences": [
+    "suivi-évaluation",
+    "évaluation de programme",
+    "statistiques"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": null,
+  "budget": null,
+  "date_limite": null,
+  "langue_document": "fr",
+  "filename": "Préparer_éval_GRET.pdf",
+  "num_pages": 16,
+  "_method": "rules_v6"
+}

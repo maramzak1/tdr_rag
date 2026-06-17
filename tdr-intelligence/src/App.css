@@ -1,0 +1,4 @@
+/* App-level layout overrides */
+main.container {
+  padding-bottom: 60px;
+}

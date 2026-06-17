@@ -1,0 +1,409 @@
+{
+  "source_file": "TDR-Assistance-technique-SMOE.json",
+  "chunk_count": 40,
+  "total_chars": 27088,
+  "overlap_chars": 9219,
+  "avg_overlap_pct": 34.03352037802717,
+  "chunks": [
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0000",
+      "text": "[Préambule]\nAssistance technique et accompagnement dans la mise en place d’un système de\nmanagement pour les organismes d’éducation/formation (SMOE) conforme à la norme\n\nAVIS DE SOLLICITATION DE MANIFESTATION D’INTÉRÊT\nLe Ministère de l’Enseignement Supérieur et de la Recherche Scientifique (MESRS) a reçu de la\nBanque Internationale pour la Reconstruction et le Développement (BIRD) un prêt N°8590-TN pour\nfinancer le Projet d’Appui à la Qualité de l’enseignement supérieur (PAQ). Le MESRS a accordé à\nl’Institut Supérieur des Sciences Infirmières de Tunis (ISSIT) une allocation dans le cadre du PAQDGSE pour le renforcement des capacités de gestion pédagogique, administrative et financière des\nétablissements universitaires.",
+      "overlap_text": "",
+      "length": 729,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0001",
+      "text": "L’ISSIT agissant en tant qu’Établissement gestionnaire du projet, sollicite par le présent avis des\ncandidatures en vue de la fourniture des services de consultant relatif à la formation :\nLes bureaux d’études intéressés par cette mission, sont invités à manifester leur intérêt en faisant acte\nde candidature via le dépôt d’un dossier, les informations pertinentes prouvant qu’ils sont qualifiés pour\nassurer cette mission et en particulier :\nLettre de candidature au nom de Monsieur Ahmed Zaïem, Directeur de l’Institut Supérieur\ndes\nSciences Infirmières Tunis.",
+      "overlap_text": "Le MESRS a accordé à\nl’Institut Supérieur des Sciences Infirmières de Tunis (ISSIT) une allocation dans le cadre du PAQDGSE pour le renforcement des capacités de gestion pédagogique, administrative et financière des\nétablissements universitaires.",
+      "length": 563,
+      "overlap_length": 246,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0002",
+      "text": "Curriculums Vitae selon le modèle en annexe mentionnant les diplômes, certifications,\nqualifications et expériences requises du bureau et de ses consultants proposés pour la mission,\nselon le modèle ci-joint en annexe 1, avec les pièces justificatives ;\nRéférences récentes et pertinentes en missions similaires ;\nLes termes de références TDR signés et cachetés,\nLes soumissionnaires intéressés peuvent retirer le document « les termes de références » sur la\nplateforme des achats publiques en ligne TUNEPS, auprès de l’Institut Supérieur des Sciences\nTunis, colline La Rabta, Jabbari 1007, Tunis ; ou le télécharger sur la page web de l’Université de\nou sur la page Facebook officielle de l’ISSIT: @ISSIT.Page.Officielle\nPour obtenir des informations supplémentaires au sujet des Termes de Référence",
+      "overlap_text": "Les bureaux d’études intéressés par cette mission, sont invités à manifester leur intérêt en faisant acte\nde candidature via le dépôt d’un dossier, les informations pertinentes prouvant qu’ils sont qualifiés pour\nassurer cette mission et en particulier :\nLettre de candidature au nom de Monsieur Ahmed Zaïem, Directeur de l’Institut Supérieur\ndes\nSciences Infirmières Tunis.",
+      "length": 800,
+      "overlap_length": 374,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0003",
+      "text": "s, les consultants\nLes dossiers de manifestation d’intérêt doivent être poster sur la plateforme TUNEPS, parvenir par\nvoie postale (normale, recommandée ou rapide) ou par dépôt direct au bureau d’ordre de l’ISSIT à\nLes soumissions sous pli fermé portant la mention « A NE PAS OUVRIR, Manifestation d'intérêt :\nAssistance technique et accompagnement dans la mise en place d’un système de management pour les\norganismes d’éducation/formation (SMOE) conforme à la norme ISO 21001 :2018 » doivent parvenir\nau bureau d’ordre de l’ISSIT au plus tard le 17 février 2023 à 12h00.",
+      "overlap_text": "Tunis, colline La Rabta, Jabbari 1007, Tunis ; ou le télécharger sur la page web de l’Université de\nou sur la page Facebook officielle de l’ISSIT: @ISSIT.Page.Officielle\nPour obtenir des informations supplémentaires au sujet des Termes de Référence",
+      "length": 571,
+      "overlap_length": 248,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0004",
+      "text": "TERMES DE RÉFÉRENCE\nAction PAQ DGSE\n\nPAQ HARMONIE ISSIT\nRéférence : Domaine 1, Champs 1.1 et 1.2 du projet PAQ HARMONIE ISSIT\nAssistance technique et accompagnement dans la mise en\nplace d’un système de management pour les organismes\nd’éducation/formation (SMOE) conforme à la norme ISO\nde Tunis (ISSIT)\nJanvier 2023\nTable des matières\n\nCONTEXTE DE L’ACTION\n…………………………… 3\n\nPRESENTATION DE L’ISSIT\n…………………………… 3\n\nOBJECTIF DE LA MISSION\n…………………………… 3\n\nETENDUE DES SERVICES\n…………………………… 5\n\nDURÉE ET LIEU D’EXÉCUTION DE LA\nMISSION\n…………………………… 9\n\nMODALIES DE PAIEMENT\n…………………………… 9\n\nQUALIFICATIONS ET COMPÉTENCES\n…………………………… 10\nMODES\nSELECTION\n\nNÉGOCIATION\n…………………………… 10\n\nPIECES CONSTITUTIVES\n…………………………… 12\n\n10. LES BÉNÉFICIAIRES DE LA MISSION\n…………………………… 13\n\n11. LIVRABLES\n…………………………… 13\n\n12.",
+      "overlap_text": "Les soumissions sous pli fermé portant la mention « A NE PAS OUVRIR, Manifestation d'intérêt :\nAssistance technique et accompagnement dans la mise en place d’un système de management pour les\norganismes d’éducation/formation (SMOE) conforme à la norme ISO 21001 :2018 » doivent parvenir\nau bureau d’ordre de l’ISSIT au plus tard le 17 février 2023 à 12h00.",
+      "length": 789,
+      "overlap_length": 356,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0005",
+      "text": "CONFLIT D’INTÉRÊT\n…………………………… 13\n\n13. CONFIDENTIALITÉ\n…………………………… 13\n\n14. NEGOCIATION DU CONTRAT\n…………………………… 13\n\n15. ANNEXES\n…………………………… 14\n\n1. CONTEXTE DE L’ACTION :\nLe Ministère de l’enseignement supérieur et de la recherche scientifique (MESRS) a lancé le\nprogramme « Projet de modernisation de l’enseignement supérieur en soutien à\nl’employabilité (PROMESSE) », financé par la Banque Internationale pour la Reconstruction\net le Développement (BIRD) (Accord de prêt n° 8590-TN), qui vise l’amélioration de\nl’employabilité des diplômés de l’enseignement supérieur et le renforcement de la gestion de\nl’enseignement supérieur.",
+      "overlap_text": "LES BÉNÉFICIAIRES DE LA MISSION\n…………………………… 13\n\n11. LIVRABLES\n…………………………… 13\n\n12.",
+      "length": 627,
+      "overlap_length": 81,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0006",
+      "text": "À la suite de ce programme, le MESRS a conduit le projet de\nDéveloppement de la Gestion Stratégique des Établissements d’Enseignement Supérieur\n(PAQ-DGSE) dont l’objectif principal est le renforcement des capacités de gestion\npédagogique, administrative et financière des établissements universitaires. Le présent TDR\ns’insère dans le cadre du projet PAQ HARMONIE ISSIT, de l’Institut Supérieur des Sciences\nInfirmières de Tunis (ISSIT). Dans le cadre de son projet PAQ HARMONIE ISSIT, l’Institut Supérieur des Sciences\nInfirmières de Tunis (ISSIT), va confier à un Bureau d’Etudes la mission d’assistance\ntechnique pour la mise en place d’un SMOE (ISO 21001 Version 2018) au sein de l'institut en\nvue de la certification.",
+      "overlap_text": "",
+      "length": 722,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 6
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0007",
+      "text": "L’ISSIT invite les Bureaux d’Etudes à manifester leur intérêt pour fournir les services décrits\ndans les présents termes de références de cette mission téléchargeables sur la plateforme\nou sur la page Facebook officielle de l’ISSIT: @ISSIT.Page.Officielle\n\n2. PRESENTATION DE L’ISSIT :\nL'Institut Supérieur des Sciences Infirmières de Tunis a été créé par décret n° 2006 – 2120 du\n31 juillet 2006. L'établissement est placé sous la tutelle des ministères de l’enseignement\nsupérieur et de la santé publique sous-réserve des dispositions de l’article 7 de la loi n° 89-70\ndu 28 juillet 1989.L’ISSIT dispose de 42 enseignants permanents dont 5 sont des enseignants\nuniversitaires appartenant au corps B, 35 enseignants paramédicaux et un EPS.",
+      "overlap_text": "Dans le cadre de son projet PAQ HARMONIE ISSIT, l’Institut Supérieur des Sciences\nInfirmières de Tunis (ISSIT), va confier à un Bureau d’Etudes la mission d’assistance\ntechnique pour la mise en place d’un SMOE (ISO 21001 Version 2018) au sein de l'institut en\nvue de la certification.",
+      "length": 740,
+      "overlap_length": 284,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0008",
+      "text": "Vu la\nspécificité de la formation l’ISSIT fait appel à un nombre important de vacataires, notamment\ndes enseignants hospitalo-universitaires et de docteurs scientifiques. L’ISSIT comporte un\nstaff administratif, technique et ouvrier constitué de 23 personnes. L’ISSIT dispose de 9 salles\nd’enseignements, 2 amphis, 2 salles de TP, une médiathèque, et une bibliothèque. OBJECTIF DE LA MISSION :\na. L’objectif global de la mission :\nAméliorer la compétitivité de l’ISSIT, et renforcer la qualité de gestion de la formation à\ntravers la mise en place d’un Système de Management des Organismes d’Education (SMOE)\npermettant la satisfaction des attentes et des exigences de tous les acteurs de l’ISSIT\n(étudiants, enseignants, personnels administratifs, partenaires, tutelles, etc.).",
+      "overlap_text": "L'établissement est placé sous la tutelle des ministères de l’enseignement\nsupérieur et de la santé publique sous-réserve des dispositions de l’article 7 de la loi n° 89-70\ndu 28 juillet 1989.L’ISSIT dispose de 42 enseignants permanents dont 5 sont des enseignants\nuniversitaires appartenant au corps B, 35 enseignants paramédicaux et un EPS.",
+      "length": 778,
+      "overlap_length": 342,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0009",
+      "text": "b. Les objectifs spécifiques de la mission :\nLa mission doit prendre en considération les spécificités de l’établissement et de la formation\nproposée qui est une formation par alternance (enseignements théoriques & stages pratiques\ndans des structures sanitaires). OB SP1 : Développer les compétences des membres du comité qualité de l’ISSIT et du\ncomité exécutif du projet PAQ HARMONIE, à la mise en œuvre, l'entretien, la maintenance,\nl’évaluation et l'amélioration continue d’un SMOE. OB SP2 : Cerner les risques et les opportunités pour une éventuelle mise en place de la\ngestion des risques.",
+      "overlap_text": "L’objectif global de la mission :\nAméliorer la compétitivité de l’ISSIT, et renforcer la qualité de gestion de la formation à\ntravers la mise en place d’un Système de Management des Organismes d’Education (SMOE)\npermettant la satisfaction des attentes et des exigences de tous les acteurs de l’ISSIT\n(étudiants, enseignants, personnels administratifs, partenaires, tutelles, etc.).",
+      "length": 596,
+      "overlap_length": 381,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0010",
+      "text": "OB SP3 : Implémenter un système de management des organismes d'éducation/formation\n(SMOE) pour le pilotage des cursus à l’ISSIT, en prenant en considération l’environnement et\nles spécificités de la formation. OB SP4 : Garantir l’évaluation interne du SMOE. ETENDUE DES SERVICES :\nLa mission consiste à assister et accompagner l’Institut Supérieur des Sciences Infirmières de\nTunis (ISSIT) à mettre en place un système de management pour les organismes\nd'éducation/formation (SMOE). La mission se déroule selon les phases suivantes :\nPhase 1 : Diagnostic et plan d'action,\n\nPhase 2 : Développement des compétences,\nPhase 3 : Conception et formalisation du système,\nPhase 4 : Mise en œuvre, audit interne et améliorations,\nLe passage de réalisation d’une phase à une autre n’est pas automatique. Il ne peut s’effectuer\nqu’après l’approbation de l’ISSIT et ceci à la suite de la validation des livrables demandées. Phase 1 : Diagnostic et plan d'action :\ni.",
+      "overlap_text": "OB SP1 : Développer les compétences des membres du comité qualité de l’ISSIT et du\ncomité exécutif du projet PAQ HARMONIE, à la mise en œuvre, l'entretien, la maintenance,\nl’évaluation et l'amélioration continue d’un SMOE. OB SP2 : Cerner les risques et les opportunités pour une éventuelle mise en place de la\ngestion des risques.",
+      "length": 955,
+      "overlap_length": 331,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0011",
+      "text": "Visite initiale et prise de contact :\nUne (1/2) journée de prise de contact entre le soumissionnaire, et un comité de pilotage de\ncette action du projet PAQ HARMONIE (formé de représentants des membres du comité\nqualité de l’ISSIT et du comité exécutif du projet PAQ HARMONIE) sera organisée, durant\nlaquelle le Chef de file du bureau de consulting et de formation doit :\n Présenter l'équipe intervenante dans le cadre de la mission de mise en place du\nsystème de management pour les organismes d'éducation/formation (SMOE) de l’ISSIT ;\n Présenter la méthodologie à suivre pour l'accompagnement et l'assistance de toute la\nmission ;\n Présenter le programme de formation à dispenser dans le cadre de cette mission ;\n Le soumissionnaire doit fournir à l'ISSIT pour approbation après une semaine au maximum :\nLe plan d'audit initial (diagnostic) de l'ISSIT ;\nLa composition de l'équipe intervenante, la méthodologie de l'audit initial et la liste\ndes documents à préparer par l'ISSIT.",
+      "overlap_text": "Il ne peut s’effectuer\nqu’après l’approbation de l’ISSIT et ceci à la suite de la validation des livrables demandées. Phase 1 : Diagnostic et plan d'action :\ni.",
+      "length": 985,
+      "overlap_length": 160,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0012",
+      "text": "Audit initial :\nLe soumissionnaire est appelé à réaliser un audit initial qui englobe toutes les activités de\nl’ISSIT par rapport aux exigences de la norme ISO 21001 Version 2018 et des exigences\nlégales et réglementaires.  Conduire une visite de diagnostic afin de prendre connaissances des infrastructures et\ndes dispositions appliquées ;\n Examiner, analyser et évaluer l'organisation existante par rapport aux exigences de la\n Consigner les écarts, émettre des recommandations et établir un plan d'actions relatif\naux différentes phases du projet. L'audit initial de l'ISSIT doit être effectué par le Chef de file ou d'un expert du domaine\naudité.",
+      "overlap_text": "",
+      "length": 653,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 12
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0013",
+      "text": "Livrables :\nÉlaborer un rapport de diagnostic et un plan d'actions global du projet \"Mission d'assistance,\naccompagnement et renforcement des capacités du personnel de l'ISSIT à l'implémentation\nd'un système de Management de la Qualité conformément aux exigences de la Norme ISO\n21001 Version 2018\" en tenant compte des éléments de sortie de l'audit initial. Cette phase est planifiée sur une durée de (02) HJ et sera validée par le comité de pilotage. b. Phase 2 : Développement des compétences :\nCette phase se présente comme suit :\n La sensibilisation du personnel de l'ISSIT, sur les enjeux de la qualité, les exigences de\nla norme ISO 21001 Version 2018 et sur les démarches d'amélioration continue.",
+      "overlap_text": "L'audit initial de l'ISSIT doit être effectué par le Chef de file ou d'un expert du domaine\naudité.",
+      "length": 705,
+      "overlap_length": 99,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0014",
+      "text": " Former les bénéficiaires de la formation sur les techniques de management de la\nqualité conformément au programme de la formation détaillé dans le tableau ci-dessous. Thème\nDurée\nNombre de\npersonnes\n01 jour\n\n15 à 30\nNon\nCertifiantes\nLe management des risques selon la Norme\n01 jour\n\n15 à 30\nFormation sur le principe d’audit interne liée\n01 jour\n\n15 à 30\nLe pilotage des processus du Système\nmanagement des organismes d'éducation ISO\n02 jour\nÉlaboration\ndes\ntableaux\nbord\nindicateurs de qualité\n02 jours\nFormation certifiante Lead Auditor\n4 jours\nCertifiante\nLes formations doivent traiter outre les aspects fondamentaux, des aspects pratiques concrets\nliés à l’établissement.",
+      "overlap_text": "Cette phase est planifiée sur une durée de (02) HJ et sera validée par le comité de pilotage. b. Phase 2 : Développement des compétences :\nCette phase se présente comme suit :\n La sensibilisation du personnel de l'ISSIT, sur les enjeux de la qualité, les exigences de\nla norme ISO 21001 Version 2018 et sur les démarches d'amélioration continue.",
+      "length": 678,
+      "overlap_length": 346,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0015",
+      "text": "i. Livrables :\nA l’issue des formations, le soumissionnaire doit remettre à l'ISSIT :\n Le Programme détaillé des actions de formation ;\n Les supports de formation (numérique et papier) ;\n Les questionnaires d’évaluation complétés par les participants ;\n Les fiches de présence des participants ;\n Les attestations de formation et/ou de qualification professionnelle pour les\nparticipants ;\nii. Durée :\nLa durée de la phase 2 est égale au nombre des jours de formation équivalentes au tableau cidessus soit (11) H.J.",
+      "overlap_text": "Formation sur le principe d’audit interne liée\n01 jour\n\n15 à 30\nLe pilotage des processus du Système\nmanagement des organismes d'éducation ISO\n02 jour\nÉlaboration\ndes\ntableaux\nbord\nindicateurs de qualité\n02 jours\nFormation certifiante Lead Auditor\n4 jours\nCertifiante\nLes formations doivent traiter outre les aspects fondamentaux, des aspects pratiques concrets\nliés à l’établissement.",
+      "length": 520,
+      "overlap_length": 385,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0016",
+      "text": "Phase 3 : Conception et formalisation du système :\nConformément au plan d’action présenté dans le rapport de l'audit initial et validé par le\ncomité de pilotage du projet, le soumissionnaire doit fournir une liste d'experts qui sera\napprouvée avant la planification de cette phase qui comprend les étapes suivantes :\nEtape 1 : Lancement du projet de mise en place du SMOE ;\nEtape 2 : Identification du contexte de l'ISSIT et définition du domaine d’application du\nSMOE, la révision de sa politique qualité « Elaboration d’une politique Qualité » ;\nEtape 3 : Planification des objectifs du système de management pour les organismes\nd'éducation/formation (SMOE) ;\nEtape 4 : Formalisation du SMOE (Élaboration des documents écrits nécessaires à la gestion\ndu système : fiches processus, procédures, inst ructions de travail, formulaire…) ;\nEtape 5 : Suivi de la mise en œuvre du SMOE.",
+      "overlap_text": "Durée :\nLa durée de la phase 2 est égale au nombre des jours de formation équivalentes au tableau cidessus soit (11) H.J.",
+      "length": 881,
+      "overlap_length": 121,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0017",
+      "text": "i. Livrables :\nL'analyse du contexte interne et externe ainsi que les besoins et attentes des parties\nintéressées ;\nLa planification des objectifs et l'établissement de la politique qualité ;\nUn plan d'action face aux risques et opportunités ;\nLa cartographie des processus du système management qualité et leurs interactions ;\nLes informations documentées nécessaires pour le bon fonctionnement des processus\nstratégiques et opérationnelles de l'ISSIT ;\nLes dispositions relatives à la mise en œuvre efficace du système de management pour\nles organismes d'éducation/formation notamment : l'évaluation des compétences, l'évaluation\ndes prestataires externes, le suivi des non-conformités et la maitrise des actions correctives,\netc.",
+      "overlap_text": "",
+      "length": 732,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 17
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0018",
+      "text": "Tout autre information documentée exigée par la norme IS0 21001 Version 2018 et au\nfonctionnement efficace du SMOE. Durée :\nLe délai global alloué à cette phase est de (15) H.J étalés sur six (6) mois, tout en prenant en\nconsidération les exigences suivantes :\n1. Une réunion mensuelle obligatoire de contrôle et de validation, d’une durée de (0.5)\nH.J, en présence du chef de file et, éventuellement, de(s) expert(s) de l’équipe intervenante et\nce à partir du deuxième mois du démarrage de cette phase ;\n2. Le soumissionnaire, en coordination avec le comité de pilotage, doit fournir à l'ISSIT\nun Procès-Verbal qui sera validé par le comité de pilotage de cette action du projet PAQ\nHARMONIE. Cette étape sera clôturée par la remise à l'ISSIT d’une copie complète et finale des documents\ndu SMOE.",
+      "overlap_text": "Les dispositions relatives à la mise en œuvre efficace du système de management pour\nles organismes d'éducation/formation notamment : l'évaluation des compétences, l'évaluation\ndes prestataires externes, le suivi des non-conformités et la maitrise des actions correctives,\netc.",
+      "length": 797,
+      "overlap_length": 277,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0019",
+      "text": "Phase 4 : Mise en œuvre, audit interne et améliorations :\n Mise en œuvre, audits internes :\nCette phase consiste, à réaliser deux Audits qualité internes. Les audits internes doivent\ntoucher l’ensemble du périmètre d’une éventuelle certification du SMOE de l’ISSIT. La durée\nallouée à la mission de chaque audit est de (01) HJ et doit être clôturée par la fourniture d’un\nrapport d’audit renfermant les écarts et les dysfonctionnements constatés ainsi que les\nrecommandations d’amélioration et les actions correctives à mettre en œuvre. La planification\ndes dates des audits internes doit être faite en coordination avec les représentants de l'ISSIT.",
+      "overlap_text": "Le soumissionnaire, en coordination avec le comité de pilotage, doit fournir à l'ISSIT\nun Procès-Verbal qui sera validé par le comité de pilotage de cette action du projet PAQ\nHARMONIE. Cette étape sera clôturée par la remise à l'ISSIT d’une copie complète et finale des documents\ndu SMOE.",
+      "length": 651,
+      "overlap_length": 289,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0020",
+      "text": "i. Livrables :\nLe soumissionnaire doit fournir à l'ISSIT pour approbation, deux semaines au minimum avant\nl’audit qualité interne, un document renfermant :\nLe plan d’audit :contenant la composition de l’équipe d'audit, le planning\nd’intervention, la méthodologie de l’audit, le domaine à auditer, la liste des documents de\ntravail nécessaires pour effectuer la mission d’audit.",
+      "overlap_text": "La durée\nallouée à la mission de chaque audit est de (01) HJ et doit être clôturée par la fourniture d’un\nrapport d’audit renfermant les écarts et les dysfonctionnements constatés ainsi que les\nrecommandations d’amélioration et les actions correctives à mettre en œuvre. La planification\ndes dates des audits internes doit être faite en coordination avec les représentants de l'ISSIT.",
+      "length": 377,
+      "overlap_length": 384,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0021",
+      "text": "etc. ;\n Amélioration :\nÀ la suite de la réalisation de chaque audit interne, les consultants doivent procéder avec les\npilotes processus au traitement des non-conformités d'audit, La durée allouée à cette phase est\nd’un(2x 0.5 = 01) HJ / audit et doit être sanctionnée par :\ni. Livrables :\n Plan d’action des traitements et suivi des Non-Conformités issues des Audits internes ;\n Le suivi des retours d'informations des apprenants, du personnel et des bénéficiaires. La mise en œuvre des actions correctives sera effectuée par les groupes de travail avec\nl’assistance et l’accompagnement de l’expert.",
+      "overlap_text": "Livrables :\nLe soumissionnaire doit fournir à l'ISSIT pour approbation, deux semaines au minimum avant\nl’audit qualité interne, un document renfermant :\nLe plan d’audit :contenant la composition de l’équipe d'audit, le planning\nd’intervention, la méthodologie de l’audit, le domaine à auditer, la liste des documents de\ntravail nécessaires pour effectuer la mission d’audit.",
+      "length": 603,
+      "overlap_length": 374,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0022",
+      "text": "Durant cette phase, le chef de file doit assister et accompagner le personnel de l’ISSIT à\ndévelopper les éléments d'entrées de la revue de direction ainsi réalisée et l'animation de la\npremière Revue de direction du SMOE. Il assure aussi le suivi des éléments de sorties de la\nrevue de direction et ce pendant (02) HJ. DURÉE ET LIEU D’EXÉCUTION DE LA MISSION :\nLe délai global d'exécution des prestations, qui est fixé à environs trente-cinq (35) hommes\njours, s’étalera sur une période de cinq (06) mois à partir du mois d’avril 2023 ou\npendant toute autre période fixée ultérieurement par l’ISSIT après concertation avec le bureau\nretenu. La date définitive de démarrage de la mission sera définitivement fixée par l’ISSIT\nlors de la négociation du contrat.",
+      "overlap_text": "Livrables :\n Plan d’action des traitements et suivi des Non-Conformités issues des Audits internes ;\n Le suivi des retours d'informations des apprenants, du personnel et des bénéficiaires. La mise en œuvre des actions correctives sera effectuée par les groupes de travail avec\nl’assistance et l’accompagnement de l’expert.",
+      "length": 760,
+      "overlap_length": 324,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 22
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0023",
+      "text": "La charge de travail hebdomadaire des consultants fera l’objet de négociation et sera précisée\ndans le contrat. Le titulaire du marché proposera un planning d’exécution du projet qui décrit le déroulement\ndes phases, les délais et les intervenants associés. L’ISSIT validera le planning du projet qu’elle jugera cohérent. Le lieu de travail pour le consultant durant sa mission sont les locaux de l’ISSIT. MODALITES DE PAIEMENT :\nLe paiement sera effectué comme suit :\n30 % du montant global sera payé suite à l’exécution et la validation des phases 1 et 2. 70 % du montant global sera payé suite à l’exécution et la validation de la phase 3 et 4.",
+      "overlap_text": "La date définitive de démarrage de la mission sera définitivement fixée par l’ISSIT\nlors de la négociation du contrat.",
+      "length": 647,
+      "overlap_length": 118,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 23
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0024",
+      "text": "QUALIFICATIONS ET COMPÉTENCES :\nPeuvent participer à cette consultation les consultants (organismes de formation et\nd’expertise/bureau, etc.) qui ont les qualifications suivantes :\n Avoir au minimum deux experts (désigner un chef de fil), qui doivent répondre aux\ncritères suivants :\n- Être titulaire au moins d’un diplôme de niveau Bac+4 ;\n- Avoir une expérience professionnelle dans le domaine universitaire publique ;\n- Le chef de fil doit être certifié “ Lead Implémenter ISO 21001”, “ Lead Auditor\n- Avoir au moins deux expériences réussies d’accompagnement et certification des\nSMQ réussie selon la Norme ISO 9001 Version 2015 dans des misions similaires ;\n- Avoir une expérience pertinente d’accompagnement de la mise en place d'un\nSMOE (ou d'un SMQ) avec certification réussie dans le secteu r de l’enseignement supérieur\net de la recherche scientifique ;\n- Avoir la qualification de formateur des responsables d'audit ISO 21001.",
+      "overlap_text": "MODALITES DE PAIEMENT :\nLe paiement sera effectué comme suit :\n30 % du montant global sera payé suite à l’exécution et la validation des phases 1 et 2. 70 % du montant global sera payé suite à l’exécution et la validation de la phase 3 et 4.",
+      "length": 938,
+      "overlap_length": 241,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 24
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0025",
+      "text": "MODES DE SELECTION ET NÉGOCIATION :\na. Modalité de consultation :\nLes soumissionnaires intéressés à réaliser la mission décrite dans les termes de références,\ndoivent se présenter comme étant une entité à statut juridique reconnu dans le domaine de la\nformation continue ou professionnelle et de l'assistance et de l’accompagnement des\norganismes. Les soumissionnaires doivent présenter les experts qui auront la charge d’assurer les\nde file qui sera le vis-à-vis de l’organisme avec les responsables du projet PAQ-HARMONIE\nde l’ISSIT.",
+      "overlap_text": "",
+      "length": 535,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 25
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0026",
+      "text": "b. Critères de sélection :\nLa sélection du soumissionnaire (organismes de formation, d'accompagnement et de\nconsulting/bureaux ) est effectuée conformément aux procédures définies dans les directives «\n\nSélection et Emploi de Consultants par les Emprunteurs de la Banque Mondiale » éditées en\njanvier 2011 et mises à jour en juillet 2014. Le soumissionnaire pourra présenter une candidature individuelle ou sous forme de\nregroupement.",
+      "overlap_text": "Les soumissionnaires doivent présenter les experts qui auront la charge d’assurer les\nde file qui sera le vis-à-vis de l’organisme avec les responsables du projet PAQ-HARMONIE\nde l’ISSIT.",
+      "length": 434,
+      "overlap_length": 187,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 26
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0027",
+      "text": "Une Commission de Sélection (CS) du projet établira un classement des candidats selon les\ncritères suivants :\n\nCritère d’évaluation\nBarème de\nnotation\nDétails de notation\nNote\nChef de fil certifié Lead\nimplementer\nISO\nCritère éliminatoire\n\nOUI/NON\nDiplôme universitaire\n10 points\n10 points pour (niveau Bac +4)\n….. /10\nExpérience\nformation\n40 points\n40 points : Nb de formations effectuées >=6\n20 points : 4<=Nb de formation < 6\n10 points : 2<=Nb formations < 4\n5 points : Nb formations =1\n….. /40\nExpérience\naccompagnement à la\nmise en place SMOE\n30 points\n30 points : Nb de mission d’accompagnement\njusqu’à certification >= 1\n20 points : Nb de mission d’accompagnement\n>= 3\n15 points : Nb de missions =2\n5 points : Nb de missions =1\n0 points : Nb de missions = 0\n….. /30\nExpérience\naudit\ntierce\npar",
+      "overlap_text": "Le soumissionnaire pourra présenter une candidature individuelle ou sous forme de\nregroupement.",
+      "length": 800,
+      "overlap_length": 95,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 27
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0028",
+      "text": "tie\n\nSMQ/SMOE\n10 points\n10 points : Nb de mission d’accompagnement\n>= 5\n5 points : 3<=Nb de missions < 5\n2 points : 1<=Nb de missions < 3\n0 points : Nb de missions = 0\n….. /10\nExpérience\ninternationale/ nationale 10 points\n10 points : Expérience nationale> 10 ans et /ou\nexpérience internationale > 10 ans\n5 points : 5 < Expérience nationale < 10 ans\net/ou 5<expérience internationale <\n10 ans\n1 points : Expérience nationale < 5 ans et/ou\nexpérience internationale < 5 ans\n….. /10\n\nNOTE FINALE EN POINTS SUR 100\n….. /100\nUn PV d’évaluation des soumissionnaires ayant manifesté leur intérêt à assurer cette mission\nest rédigé au terme de la sélection par le Comité de Sélection (CS) qui établira une liste\nrestreinte des consultants ayant eu un score minimum de 70/100.",
+      "overlap_text": "Expérience\naccompagnement à la\nmise en place SMOE\n30 points\n30 points : Nb de mission d’accompagnement\njusqu’à certification >= 1\n20 points : Nb de mission d’accompagnement\n>= 3\n15 points : Nb de missions =2\n5 points : Nb de missions =1\n0 points : Nb de missions = 0\n….. /30\nExpérience\naudit\ntierce\npar",
+      "length": 769,
+      "overlap_length": 302,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 28
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0029",
+      "text": "Le soumissionnaire ayant\nobtenu une note inférieure à 70 points, verra son offre rejetée de droit. Le soumissionnaire (organismes de formation et d’expertise/bureau, etc.) classé premier sera\ninvité à soumettre une proposition technique et financière détaillée puis à négocier le marché. En cas d'accord par suite des négociations, le soumissionnaire sera désigné attributaire de la\nmission et appelé à signer le contrat. En cas de désaccord, le comité technique passera au\nsoumissionnaire classé 2ème dans la liste restreinte.",
+      "overlap_text": "NOTE FINALE EN POINTS SUR 100\n….. /100\nUn PV d’évaluation des soumissionnaires ayant manifesté leur intérêt à assurer cette mission\nest rédigé au terme de la sélection par le Comité de Sélection (CS) qui établira une liste\nrestreinte des consultants ayant eu un score minimum de 70/100.",
+      "length": 527,
+      "overlap_length": 286,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 29
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0030",
+      "text": "Les négociations avec le soumissionnaire porteront essentiellement sur :\n Les conditions financières et techniques de mise en œuvre de la mission, notamment le\ncalendrier détaillé de déroulement de la mission ;\n L’approche méthodologique et les modalités de la formation et de la certification ;\n Le contenu des livrables. L’ISSIT s’attend à ce que l’organisme sélectionné réalise la mission complète répondant aux\ncritères développés dans les présents termes de références et conformément aux meilleures\npratiques professionnelles dans le domaine.",
+      "overlap_text": "En cas d'accord par suite des négociations, le soumissionnaire sera désigné attributaire de la\nmission et appelé à signer le contrat. En cas de désaccord, le comité technique passera au\nsoumissionnaire classé 2ème dans la liste restreinte.",
+      "length": 551,
+      "overlap_length": 239,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 30
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0031",
+      "text": "PIECES CONSTITUTIVES :\nLettre de candidature au nom du chef du projet PAQ-HARMONIE ISSIT\nCurriculums Vitae selon le modèle en annexe mentionnant les diplômes, certifications,\nqualifications et expériences requises du bureau et de ses consultants proposés pour la\nmission, selon le modèle ci-joint en annexe 1, avec les pièces justificatives ;\nRéférences récentes et pertinentes en missions similaires ;\nLes dossiers de manifestation d’intérêt doivent parvenir sur TUNEPS ou par voie postale\n(normale, recommandée ou rapide) ou par dépôt direct au bureau d’ordre de l’ISSIT à\nInstitut Supérieur des Sciences Infirmières de Tunis, colline La Rabta, Jabbari 1007.",
+      "overlap_text": "L’ISSIT s’attend à ce que l’organisme sélectionné réalise la mission complète répondant aux\ncritères développés dans les présents termes de références et conformément aux meilleures\npratiques professionnelles dans le domaine.",
+      "length": 660,
+      "overlap_length": 225,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 31
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0032",
+      "text": "L’enveloppe extérieure devra porter la mention suivante :\nA NE PAS OUVRIR,\n« Manifestation d’Intérêt pour la mission : Assistance technique pour la mise en place\nLes offres doivent parvenir au plus tard le 17 février 2023 à 12h00. LES BÉNÉFICIAIRES DE LA MISSION :\nEnseignants et administratifs de l’ISSIT + Responsables du centre 4C ISSIT : environ 15\npersonnes au total. LIVRABLES :\nLes livrables, rédigés en langue française, doivent être fournis selon la forme jugée\nsatisfaisante par le comité de suivi du projet PAQ-HARMONIE-ISSIT. Une fois validés, tous\nles rapports seront remis à l’ISSIT en version papier, en trois (3) exemplaires, avec un envoi\nen parallèle par courrier électronique (sous format Word et PDF).",
+      "overlap_text": "Références récentes et pertinentes en missions similaires ;\nLes dossiers de manifestation d’intérêt doivent parvenir sur TUNEPS ou par voie postale\n(normale, recommandée ou rapide) ou par dépôt direct au bureau d’ordre de l’ISSIT à\nInstitut Supérieur des Sciences Infirmières de Tunis, colline La Rabta, Jabbari 1007.",
+      "length": 721,
+      "overlap_length": 317,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 32
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0033",
+      "text": "L’envoi du rapport final de\nla mission à l’ISSIT devra être effectué, dans les 15 jours qui suivent la fin de la mission. Le planning de réalisation de la mission ainsi que les délais de soumission des livrables seront\ndéfinis dans le contrat du soumissionnaire. CONFLIT D’INTÉRÊT :\nLes soumissionnaires en conflit d’intérêt, c'est-à-dire qui auraient un intérêt quelconque direct\nou indirect au projet ou qui sont en relation personnelle ou professionnelle avec l’ISSIT\ndoivent déclarer leurs conflits d’intérêt au moment de la transmission de la lettre de\ncandidature pour la mission. Tout fonctionnaire doit présenter l’autorisation nécessaire pour\nassurer la mission.",
+      "overlap_text": "LIVRABLES :\nLes livrables, rédigés en langue française, doivent être fournis selon la forme jugée\nsatisfaisante par le comité de suivi du projet PAQ-HARMONIE-ISSIT. Une fois validés, tous\nles rapports seront remis à l’ISSIT en version papier, en trois (3) exemplaires, avec un envoi\nen parallèle par courrier électronique (sous format Word et PDF).",
+      "length": 671,
+      "overlap_length": 348,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 33
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0034",
+      "text": "Les consultants intéressés sont priés de bien prendre connaissance des\ndispositions du paragraphe 1.9 des directives de la Banque Mondiale de janvier 2011 révisé en\njuillet 2014. CONFIDENTIALITÉ :\nLe soumissionnaire retenu pour la présente mission est tenu à respecter une stricte\nconfidentialité vis-à-vis des tiers, pour toute information relative à la mission ou collectée à\nson occasion. Tout manquement à cette clause entraine l'interruption immédiate de la mission. Cette confidentialité reste de règle et sans limitation après la fin de la mission. NEGOCIATION DU CONTRAT :\nLes négociations porteront essentiellement sur :\nLes conditions techniques de mise en œuvre de la mission, notamment le calendrier\ndétaillé de déroulement de la mission. L’offre financière.",
+      "overlap_text": "Tout fonctionnaire doit présenter l’autorisation nécessaire pour\nassurer la mission.",
+      "length": 770,
+      "overlap_length": 84,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 34
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0035",
+      "text": "ANNEXES :\nAnnexe 1 : Modèle de Curriculums Vitae. Annexe 2 : Observation et suggestions du soumissionnaire sur les termes de référence. Vu et approuvé\nLu et accepté par le soumissionnaire\nLe chef du projet PAQ-HARMONIE ISSIT\n…………., le ………………………. Tunis le 16 janvier 2023\n\nCV pour la candidature pour la mission de\n……………………………\n\n2. Date de naissance :\nNationalité :\n\n3. Niveau d’études :\nInstitution (Dates : début – fin)\nDiplôme(s) obtenu(s)\n\n10. Compétences spécifiques de l’expert exigées dans le cadre de leur mission\n …………………………….. Langue\nParlé\nÉcrit\nDepuis -\nJusqu’à\nEmployeur\nPoste\n ……………………………..\n ……………………………..\n ……………………………..\n …………………………….. Compétences\nSpécifiques :\n\n11.",
+      "overlap_text": "NEGOCIATION DU CONTRAT :\nLes négociations porteront essentiellement sur :\nLes conditions techniques de mise en œuvre de la mission, notamment le calendrier\ndétaillé de déroulement de la mission. L’offre financière.",
+      "length": 682,
+      "overlap_length": 214,
+      "sentence_count": 9,
+      "has_overlap": true,
+      "order": 35
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0036",
+      "text": "Expériences pertinentes de l’expert qui illustrent le mieux sa compétence :\n\nSupprimer\nles numéros\ndes\ncompétences\nspécifiques\nnon\nconcernées\npar cette\nexpérience\nNom du projet:\nAnnée :\nLieu :\nClient :\nNom et prénom de la personne de contact chez\nle client :\nCoordonnées de la personne de contact chez le\nclient (tél. et email) :\nPoste :\n\nActivités :\n………………………..\n………………………. Ajouter autant de lignes que d’expériences pertinentes. Compétences et aptitudes sociales\nVivre et travailler avec d'autres personnes, dans des environnements multiculturels, à des postes où la\ncommunication est importante et les situations où le travail d'équipe est essentiel (activités culturelles et sportives\npar exemple), etc.\n\n13.",
+      "overlap_text": "Langue\nParlé\nÉcrit\nDepuis -\nJusqu’à\nEmployeur\nPoste\n ……………………………..\n ……………………………..\n ……………………………..\n …………………………….. Compétences\nSpécifiques :\n\n11.",
+      "length": 716,
+      "overlap_length": 146,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 36
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0037",
+      "text": "Aptitudes et compétences organisationnelles\nCoordination et gestion de personnes, de projets et des budgets; au travail, en bénévolat (activités culturelles et\nsportives par exemple) et à la maison, etc.\n\n14. Compétences et expériences personnelles\nAcquises au cours de la vie et de la carrière mais non nécessairement validées par des certificats et diplômes\nofficiels\n\n15. Information complémentaire\n[Inclure ici toute information jugée pertinente pour la présente mission: contacts de personnes références, publications, etc.]\n16.",
+      "overlap_text": "Ajouter autant de lignes que d’expériences pertinentes. Compétences et aptitudes sociales\nVivre et travailler avec d'autres personnes, dans des environnements multiculturels, à des postes où la\ncommunication est importante et les situations où le travail d'équipe est essentiel (activités culturelles et sportives\npar exemple), etc.\n\n13.",
+      "length": 533,
+      "overlap_length": 337,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 37
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0038",
+      "text": "[Lister toutes les annexes jugées pertinentes pour la mission : exemple : missions d’études et coopération internationale]\nJ'ATTESTE, EN TOUTE BONNE CONSCIENCE, QUE LES RENSEIGNEMENTS SUSMENTIONNES REFLETENT\nEXACTEMENT MA SITUATION, MES QUALIFICATIONS ET MON EXPERIENCE. JE M'ENGAGE A ASSUMER LES CONSEQUENCES DE TOUTE DECLARATION VOLONTAIREMENT ERRONEE.",
+      "overlap_text": "Compétences et expériences personnelles\nAcquises au cours de la vie et de la carrière mais non nécessairement validées par des certificats et diplômes\nofficiels\n\n15. Information complémentaire\n[Inclure ici toute information jugée pertinente pour la présente mission: contacts de personnes références, publications, etc.]\n16.",
+      "length": 354,
+      "overlap_length": 324,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 38
+    },
+    {
+      "id": "TDR-Assistance-technique-SMOE_chunk_0039",
+      "text": "DATE: JOUR / MOIS / ANNEE\n[Signature du consultant]\n\nAnnexe 2 : Observations et suggestions du Consultant sur les Termes de référence et sur\nle personnel de contre partie et services devant être fournis par le Client\n\nA – Sur les Termes de référence\n[Présenter et justifier toute modification et/ou amélioration aux Termes de référence que vous\nproposez pour améliorer les résultats de la mission (par exemple, supprimer des activités que vous\nestimez superflues, en ajouter d’autres ou encore proposer un échelonnement différent des activités. Soyez concis et précis]",
+      "overlap_text": "[Lister toutes les annexes jugées pertinentes pour la mission : exemple : missions d’études et coopération internationale]\nJ'ATTESTE, EN TOUTE BONNE CONSCIENCE, QUE LES RENSEIGNEMENTS SUSMENTIONNES REFLETENT\nEXACTEMENT MA SITUATION, MES QUALIFICATIONS ET MON EXPERIENCE. JE M'ENGAGE A ASSUMER LES CONSEQUENCES DE TOUTE DECLARATION VOLONTAIREMENT ERRONEE.",
+      "length": 568,
+      "overlap_length": 354,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 39
+    }
+  ]
+}

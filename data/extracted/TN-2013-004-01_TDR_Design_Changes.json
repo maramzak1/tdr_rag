@@ -1,0 +1,266 @@
+{
+  "filename": "TN-2013-004-01_TDR_Design_Changes.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TN-2013-004-01_TDR_Design_Changes.pdf",
+  "num_pages": 22,
+  "language": "en",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: design[\\s_-]?changes?",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "European X-Ray Free-Electron Laser Facility GmbH \nAlbert-Einstein-Ring 19 \n22761 Hamburg \nGermany \nXFEL.EU TN-2013-004-01 \nTECHNICAL NOTE \nEuropean XFEL \nPost-TDR Description \n\nFebruary 2013 \nW. Decking and T. Limberg \nfor the DESY XFEL Project Group",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n2 of 22 \nEuropean XFEL Post-TDR Description \nContents \nIntroduction \n....................................................................................................... 3 \nDesign Changes \n................................................................................................ 4 \n2.1 \nInjector and Bunch Compression System ................................................ \n2.2 \nChanged Injector and e-Beam Parameters ....................................... \n2.3 \nLinac ......................................................................................................... 6 \n2.3.1 Tunnel Temperature Stabilization .................................................. \n2.4 \nUndulator Position and Lengths ............................................................... \nRegions and Components ............................................................................. \n3.1 \nLaser Heater \n3.2 \nBunch Compression Chicanes ............................................................... \n3.3 \nCollimation and Feedback Section \n3.3.1 Collimator ..................................................................................... \n3.3.2 Collimator Section ........................................................................ \n3.4 \nDiagnostics ............................................................................................. \n3.5 \nPulse Repetition Rate, Bunch Frequencies and Patterns and \nBeam Distribution .............................................................................. \n3.6 \nPersonal Protection System (PPS) ........................................................ \nUpgrades ......................................................................................................... \n4.1 \nX-ray FEL Upgrades \n4.1.1 Seeding schemes \n4.1.2 Harmonic Lasing .......................................................................... \n4.1.3 Circular Polarization ..................................................................... \n4.2 \nBeam Parameter Variations along Bunch Train \n4.2.1 Electron Beam Optics .................................................................. \n4.2.2 rf System Regulation ",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n3 of 22 \nIntroduction \nThis document lists and describes design changes of the European XFEL \nwith respect to the Technical Design Report (TDR), points out regions or \ncomponents which are worked out and documented in much more detail than \nin the TDR and, finally, gives an overview of possible upgrades which are \npresently discussed. \nWe go through these points and describe them briefly and compile a list \nwhich points to the EDMS identifiers of the detailed documents.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n4 of 22 \nEuropean XFEL Post-TDR Description \nDesign Changes \n2.1 \nInjector and Bunch Compression System \nThe design of the bunch compression system was changed for the sake of \nnecessary cost-savings: the 3rd harmonic rf system is reduced in strength \nand length by a factor of three and moves into the injector building. That \nmakes an additional bunch compression chicane (named BC0) at the end of \nthe dogleg necessary. \n\nFig. 1: Side view of the Injector-Bunch Compression area \nTable 1: New R56 ranges and beam energy settings (Ref. 1) \n\nR56 range \n[mm) \nBending Angle \n[deg) \nBmin \n[T) \nBma \n[T) \nBC0 \n(130 MeV) \n\n0, 30–90 \n\n0, 5.67–9.82 \n\n0, 0.08 \n\n0.149 \n(700 MeV) \n\n20–80 \n\n1.93–3.86 \n\n0.16 \n\n0.31 \nBC2 \n(2.4 GeV) \n\n10–60 \n\n1.36–3.34 \n\n0.38 \n\n0.93 \n\nOwing to the fact that the beam has to traverse the dogleg with a \nconsiderable energy chirp, the optical design of the dogleg had to be redone \nin order to improve its chromatic properties (Ref. 21).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n5 of 22 \n2.2 \nChanged Injector and e-Beam \nParameters \nDifferent from table 4.3.1 in the TDR all cavities of the first rf module are \nrun at the same gradient of about 18 MV/m. The beam energy downstream \nof the 3rd harmonic rf system is about 130 MeV. \nMore important, recent measurements at the Photo-Injector Test Stand in \nZeuthen (PITZ) and the experiences with beam transport at the LCLS \nprompted a revision of e-beam parameters and charge scope (Ref. 2). \nTable 2: Modified parameter set for the e-beam \n\nTDR \nNew Parameter Set \nElectron Energy \n17.5 GeV \n10.5/14/17.5 GeV \nBunch charge \n1 nC \n0.02–1 nC \nPeak current \n5 kA \n5 kA \nSlice emittance \n< 1.4 mm mrad \n0.4–1.0 mm mrad \nSlice energy spread \n1.5 MeV \n4–2 MeV \nShortest SASE wavelength \n0.1 nm \n0.05 nm \nPulse repetition rate \n10 Hz \n10 Hz \nBunches per pulse \n\nThe new parameter set enlarges the photon energy range of the facility \n(Fig. 2, Ref. 9), but puts a strain on different sub-systems, especially for \noperation with very low charge. All beam diagnostics are affected as well as \nthe rf stabilization and the beam-stabilizing feedback systems. \nAs a rule, we extended the 1 nC-case specifications down to 0.1 nC and set a \nlimit to the deterioration in performance for even lower charges (see for \ninstance Ref. 3).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n6 of 22 \nEuropean XFEL Post-TDR Description \n\nFig. 2: Photon energy range of the European XFEL \n\n2.3 \nLinac \nIn the TDR the XFEL main linac consisted of 100 modules installed \ndownstream of the last bunch compressor, yielding a maximum energy of \n20 GeV. The operating energy of 17.5 GeV could be reached with a gradient \nof 20.3 MV/m and two RF stations (8 modules) off. Due to financial reasons \nthe number of modules was reduced to 84, reaching the operating energy of \n17.5 GeV at a gradient of 23.4 MV/ m with one RF station (4 modules) off. \nThe tunnel and lattice layout leaves space for the installation of 12 additional \nmodules. \nThe repetition rate was changed from 5 MHz to 4.5 MHz in order to be \ncompatible to FLASH-I/II.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n7 of 22 \nTable 3: Linac RF parameters \nQuantity \nTDR Parameters \nNew Parameters \nelectron energy \n17.5/20 GeV \n10.5/4/17.5 GeV \nmacro pulse repetition rate \n10 Hz \n10 Hz \nRF pulse length (flat top) \n600 µs \n600 µs \nbunch repetition frequency within pulse \n5.0 MHz \n4.5 MHz \nbeam power \n550 kW \n500 kW \n# of 1.3 GHz modules \nInjector \nLinac 1 \nLinac 2 \nLinac 3 \n\n\naccelerating gradient for 17.5 GeV \n20.3 MV/m \n(with 8 modules off) \n23.4 MV/m \n(with 4 modules off) \n# of 10 MW multi-beam klystrons \naverage klystron power \n(for 0.03 mA beam current at 17.5 GeV) \n5.2 MW \n5.2 MW \n\n2.3.1 \nTunnel Temperature Stabilization \nCareful modeling of temperature distribution before and after interrupting rf \noperation, for instance for machine access, showed that the recovery time to \na stable temperature profile is too long. In the transition time, rf stability will be \nlow and tuning will be difficult if not impossible.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n8 of 22 \nEuropean XFEL Post-TDR Description \n\nFig. 3: Component temperatures and heat loads entering temperature simulations of \nthe XFEL linac tunnel. \nA distributed electric heating system will be installed which relatively precisely \nreplaces the heat impact of the rf system if that is switched off (Ref. 8). This \nsystem reduces the temperature change to less than a degree Celsius, as \nspecified by the rf regulation. \n\n2.4 \nUndulator Position and Lengths \nChanges of the layout for undulators SASE 1 and SASE 2 (Ref. 4): The \nbeginning of SASE2 is moved downstream by 26.6 m, leaving additional \nspace of 46.6 m for seeding and/or other beam manipulation schemes in the \ntunnel and shaft. At the proposed undulator length (see below) behind the \nundulator space remains for 18 undulator segments. \nThe beginning of SASE 1 is moved downstream by 66.6 m to match the \ndistance from the undulator to the following electron bend. \nBoth undulator FODO channels shall be of the same length of 35 half cells \nequipped with undulators and intersections. \nThe layout of undulator SASE 3 is not changed.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n9 of 22 \nTable 4: Start and end positions, # of undulator units and available space for future \nupgrades \n\nStart \nUndulator \nMaximum \nextension \n# of FODO half \ncells equipped \nMaximum possible # \nof FODO half cells \nSASE 1 \nSASE 2 \nSASE 3 \n(65 if extended \nupstream) \n\nSource Point Position: \nThe x-ray source position has been defined now to be about 15 m before the \nend of the undulators. Since the source position determines the photon beam \ntransport and, in particular, the focusing schemes and therefore the focal spot \nsizes at the instruments, this source position shall be kept as fix as possible. \nThis requires different undulator settings for FEL operation with different \nsaturation length, e.g. for different photon energy or using different bunch \ncharge. Also the future implementation of self- seeding shall respect this \nrequirement.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n10 of 22 \nEuropean XFEL Post-TDR Description \nRegions and Components \n3.1 \nLaser Heater \nIn the laser heater, a laser beam traveling with the electron beam through an \nundulator magnet increases the width of the energy distribution of the \nelectrons, thus damping the so-called ‘micro-bunching’ instability. In Fig. 4, \nfour (grey) dipole magnets form a chicane to align the laser with the e-beam, \nthe undulator (yellow) in their midst. \nThe laser heater is a contribution in kind by the Vetenskapsrädet (Swedish \nResearch Council) (see Ref. 7). \n\nFig. 4: 3-D model of the Laser Heater \n\n3.2 \nBunch Compression Chicanes \nFig. 5 shows a technical drawing of a bunch compression chicane. They all \nconsist of four dipole magnets with wide gaps and a vacuum chamber with a \nwidth of 400 mm, so that different settings for the longitudinal dispersion R56 \ncan be achieved without mechanically moving parts (Ref. 1).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n11 of 22 \n\nFig. 5: Side view and top view of the XFEL bunch compressor chicane BCl \n\nFig. 6: Photo of an XFEL bunch compressor chicane dipole magnet",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n12 of 22 \nEuropean XFEL Post-TDR Description \n3.3 \nCollimation and Feedback Section \n3.3.1 \nCollimator \nCollimator design for the European XFEL is done. The device is in the \nprototyping stage at the BINP. Different collimation apertures can be moved \ninto the path of the beam. \n\nFig. 7: Collimator for the XFEL \nCollimators will be installed in the bunch compression magnet chicanes to \nassist energy collimation. \n3.3.2 \nCollimator Section \nThe present layout of the collimation section allows for very flexible beam \noptics (Ref. 6). Beta function variation by adjusting matching and phase \nshifter quadrupole magnets can accommodate low tolerance optics for \ncommissioning, beam measurements and fine tuning of energy and amplitude \ncollimation depth. \nVertical adjustments of the magnets can be used to vary the longitudinal \ndispersion R56 between 1 mm and -1 mm.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n13 of 22 \n\nFig. 8: Side view of the ‘dog leg’, where the electron beam collimators are positioned. \nThe vertical height is about 2.5 m \n\n3.4 \nDiagnostics \nThe diagnostic system is now expected to perform for a bunch charge range \nfrom 0.02 nC to 1 nC. The performance of the different components will fulfill \nthe original specifications between 0.1 nC and 1 nC. At lower charges, BPM \nresolution will get worse by a factor of 2 (‘knob’ BPMs) to 5 (cavity BPMs), \nbeam profile measurements should not be affected.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n14 of 22 \nEuropean XFEL Post-TDR Description \n\nFig.9: Upper row: Beam Position Monitor, Charge monitor, dark current monitor. \nLower row: Screen monitor, transverse deflecting rf structure, beam loss monitor \nAll diagnostic components are prototyped or in pre-series, detailed \ndescriptions in Ref. 10-15. \n\n3.5 \nPulse Repetition Rate, Bunch Frequencies \nand Patterns and Beam Distribution \nThe RF pulse repetition rate is 10 Hz. Many systems are laid out to also work \nat 25 Hz for a future upgrade. Operation at 25 Hz might require lowering the \npulse length. In addition, an upgrade of the electron gun cooling capabilities is \nrequired. \nThe bunch repetition frequency within the RF pulse is n* 111 ns resp. \n9 MHz/n with n ≥ 2. This bunch pattern will be produced by the gun laser. \nTable 5 gives an overview of initially available modes.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n15 of 22 \nTable 5: Bunch patterns as produced by the injector laser \nbunch spacing \n[ns) \nbunch repetition \nfrequency [MHz) \nbunches in \n600 /ls train1 \n4.5 \n0.100 \n\nIn the TDR, the operation of the XFEL foresees a constant beam loading in \nthe linac, i.e., a train of bunches is with equal bunch spacing and charge. \nBunch distribution into the two beam lines Elbe (SASE2, ...) and Alster \n(SASE1, SASE3) is obtained with a 10 Hz repetition rate flat top kicker that \nessentially divides the bunch train in two parts, the first being distributed into \nthe Alster branch. A fast bunch kicker is capable of aborting single bunches \nout of a pulse into a dedicated beam dump before the separation in the Elbe \nand Alster branches. \nAlthough this system is very flexible, certain restrictions apply: \n Each dump is rated to 300 kW or approx. 1700 bunches at 1 nC. \n The fast kicker can only kick up to 1500 bunches per 10 Hz pulse. \n Diagnostic, feedback and machine protection systems need to get \ninformation about the bunch pattern well in advance of every pulse. The \ndistribution of this information will be handled by the timing system \n(Ref. 19). \nSASE3 was foreseen to use the spent beam from SASE1 for lasing. This \nconnects the radiation performance of SASE3 to the operation mode of \nSASE1 and might at certain conditions even prevent lasing in SASE3. \n\n1 Number of bunches in the train can be reduced by shortening the laser burst.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n16 of 22 \nEuropean XFEL Post-TDR Description \nA more independent operation of SASE3 is possible with bunches that have \nnot lased in SASE1. This can be achieved by: \n Opening the SASE1 undulator (very slow) \n Applying a DC bump with standard steering magnets (10 Hz switching \nfrequency) \n Applying a fast orbit perturbation within a bunch to allow parts of the train \nto lase in SASE3 and others in SASE1. This could be achieved most \neasily with a dedicated fast kicker magnet in front of SASE1. This magnet \nis not part of the present XFEL hardware. Nevertheless, other means \nmight be sufficient to achieve the same goal like the misuse of feedback \nkickers or beam distribution kickers or an energy change in connection \nwith dispersive orbits in the undulator. \nBecause of the complex interplay of timing, feedbacks and machine \nprotection systems the commissioning and development of the beam \ndistribution is envisioned in stages with a first estimate of the elapsed time in \nbetween the stages \n1 Distribution with a DC magnet and operation of one branch only. \n2 Distribution with flat top kicker but no bunch pattern selection by fast \nkicker (1. + 12 month). \n3 Bunch pattern selection for Alster and Elbe branch with fast kicker (1. + 15 \nmonth). \n4 Operation of SASE3 with ‘fresh’ bunches (not defined yet).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n17 of 22 \n3.6 \nPersonal Protection System (PPS) \nThe personnel protection system has been detailed (Ref. 5). This includes the \ndefinition of accessible areas and access conditions and the design and later \ninstallation of the necessary hardware to secure the accessible areas from \npersons to enter or respectively beams to enter when people are present. \nSome parts of the accelerator can be operated when downstream areas are \naccessed. Beam entering these areas is prevented by redundant deflecting \nsystems, in general a combination of an electromagnet and a moveable \npermanent magnet. At the beginning of each photon beam line T6–T10 a \npermanent magnet dipole will be installed to prevent electrons to enter these \nbeam lines.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n18 of 22 \nEuropean XFEL Post-TDR Description \nUpgrades \n4.1 \nX-ray FEL Upgrades \n4.1.1 \nSeeding schemes \n4.1.1.1 \nSelf-Seeding \nTo provide self-seeding for an hard-X-ray FEL, a relatively simple scheme for \nwas proposed: replace an undulator module with a magnet chicane which \nguides the electron beam around a crystal inserted into the straight-ahead \npath of the photon beam. The photon beam, after its spectral content is \nfiltered by the crystal, seeds the FEL process in the following undulator \nmodules, producing, at the undulator exit, an X-ray pulse with a much \nnarrower spectrum than that of the un-seeded FEL. \nThe scheme has been successfully tested at the LCLS and is, appropriately \nmodified, proposed for the European XFEL (Ref. 17). \nFor self-seeding in the soft X-ray regime, grating monochromators are used \ninstead of the crystal(s). Tests are planned at the LCLS for August–\nSeptember 2013, a similar scheme for the European XFEL is proposed \n(Ref. 18). \n4.1.2 \nHarmonic Lasing \nBy suppressing the first harmonic wavelength of a SASE FEL, the third \nharmonic builds up to a strength comparable to the first. This could be \nexploited either to increase photon energy, or operate the European XFEL at \nbeam energies low enough to allow cw-operation and still deliver 1 Å \nwavelength via the 3rd harmonic (Ref. 16).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n19 of 22 \n4.1.3 \nCircular Polarization \nThere is the User Consortium proposal by the Budker Institute of Nuclear \nPhysics (INP) to upgrade the SASE3 soft X-ray beam line with a set of \nafterburner electromagnetic undulators to provide variable polarization (linear \nand circular). This modification will allow studies of the electronic structure \nand excitations in solids and liquids as well as magnetism and magnetic \nstructures, including their dynamics. \nThe upgrade will be compatible with the burst mode capability of the facility. \nSwitching the polarization will be done on the train frequency level (5–10 Hz). \nThe consortium proposes the following deliverables \n Budker INP is going to provide an elliptically polarized electromagnetic \nundulator with fast polarization switching. The undulator will be installed \ndownstream the SASE3 long undulator line and use a micro-bunched \nelectron beam to generate coherent radiation. \n Budker INP is going to perform research and development of the \nseparation of linear polarized radiation from the main long undulator and \nradiation from the elliptically polarized undulator. \n After approval of the feasibility study by XFEL.EU, Budker INP is going to \nsend a separate proposal for the mechanical design, manufacturing, \ninstallation and commissioning of the separation system. \n Budker INP is responsible for the undulator commissioning. It includes \nachieving the project parameters of the undulator field and a reliable \noperation of the undulator on-site.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 20,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n20 of 22 \nEuropean XFEL Post-TDR Description \n4.2 \nBeam Parameter Variations along Bunch \nTrain \nVarying electron beam parameters like charge, bunch length or energy within \nthe bunch train is planned to be part of the machine development phase \nwhich follows the commissioning. \nDifferent problems arise and are under study: \n4.2.1 \nElectron Beam Optics \nBunches with different charge densities see different effective focusing, due \nto the space charge forces. That can result in beam loss and/or background \nproblems. Furthermore, there is a given optimal beam envelope in the \nundulator to achieve maximum power in the SASE photon pulse. If the optics \ndifference between the different bunch species becomes too big, only one of \nthem will lase efficiently. \nWe are studying this problem, which is complicated by the fact that we are \ndealing with non-linear optic effects, with the help of start-to-end simulations \n(Ref. 20). \n4.2.2 \nrf System Regulation \nThe rf system regulation must cope with a bunch train, which, different to \nsection 3.5, does not have constant beam loading along the rf pulse. \nFurthermore, rf phases and amplitudes have to be changed on very short \ntime scales to allow for different bunch lengths or energies along the train. \nStudies at FLASH are under way to explore the practicability of this approach.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 21,
+      "text": "XFEL.EU TN-2013-004-01 \nFebruary 2013 \nEuropean XFEL Post-TDR Description \n21 of 22 \nReference Documents and EDMS \nIdentifiers \nRef. # \nSubject \nTitle of Note \nEDMS ID \nor other reference \nBC Chicanes \nBunch Compressor Chicane \nSpecification \nD00000001658531 \ne-Beam \nParameters \nBaseline Electron Beam \nParameters \nD00000003317421 \nBPM Specification \nPerformance Specifications \nfor the European XFEL BPM \nSystem \nD00000001767781 \nD00000002604261 \nChange Request of \nUndulator Beam Line \nLayout \nSASE and SASE2 position \nand length change \nD00000002031861 \nPersonal \nInterlock \nPersonal Interlock Beam Line \nComponents \nD00000002795141 \nCollimation \nSection \nV.Balandin, R.Brinkmann, \nW.Decking and N.Golubeva, \nTESLA-FEL 2007-05 \nD00000001073531 \nLaser Heater \nTA 4 – Uppsala University, \n9.07.2010 \nD00000002102441 \nLinac Temperature \nStabilization \nPresentation H.-J. Eckoldt: \nTemperature in XTL \nD00000002060381 \nNew Photon energy \nrange \nPresentation \nT. Tschentscher: Update on \nX-ray layout and parameters \nD00000002164331 \nTechnical description \nCharge Monitor \nSystem \n\nTechnical description \nBeam Position \nMeasurement System \n\nTechnical description \nBeam Loss Monitor \nSystem \nConceptual Design \nDescription for the BLM \nSystem for XFEL \nD00000001969661 \nTechnical description \nDark Current Monitor \nSystem \nCDR – WP 7 – Dark Current \nMonitor System, XFEL \nConceptual Design Review \nD00000001851211",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 22,
+      "text": "February 2013 \nXFEL.EU TN-2013-004-01 \n22 of 22 \nEuropean XFEL Post-TDR Description \nRef. # \nSubject \nTitle of Note \nEDMS ID \nor other reference \nTechnical description \nScreen Monitor \nSystem \n\nTechnical description \nTransverse Deflecting \nrf Structure \n\nHarmonic \nLasing \nHarmonic lasing in X-ray \nFELs \nD00000003099751 \nSelf-Seeding \nHard X-Rays \nExtension of Self- Seeding to \nHard X-Rays $>$ 0 keV \nas a Way to Increase User \nAccess at the European \nXFEL \nDESY \n11-224 \nSelf-Seeding \nSoft X-Rays \nSelf-Seeding Scheme for the \nSoft X-Ray Line in European \nXFEL \nDESY 12-034 \nTiming System \nXFEL Timing System \nSpecification \nD00000003185391 \nSimultaneous XFEL \noperation with different \nbunch charges \nInjector Optimization for \nSimultaneous Operation with \nDifferent Bunch Charges \nhttp://www.desy.de/xfelbeam/talksbyperson.html#akot_evgenij \nXFEL Injector \nDogleg \nLarge Energy Acceptance \nDogleg for the XFEL Injector \nIPAC2011: WEPC007",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 1,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 1
+  },
+  "title": "European X-Ray Free-Electron Laser Facility GmbH"
+}

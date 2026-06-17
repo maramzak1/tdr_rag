@@ -1,0 +1,239 @@
+{
+  "source_file": "Avis_consultation_selection_auditeur.json",
+  "chunk_count": 23,
+  "total_chars": 17168,
+  "overlap_chars": 5769,
+  "avg_overlap_pct": 33.603215284249764,
+  "chunks": [
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0000",
+      "text": "[Préambule]\nTunis le 19 mars 2021\nAvis de consultation\nPour la sélection d’un auditeur externe\ndans le cadre du Projet CEFEL\nL’Institut National du Patrimoine (l'INP), l’Agence de Mise en Valeur du Patrimoine\net de Promotion Culturelle (l'AMVPPC) et l’Institut Supérieur des Métiers\ndu Patrimoine de Tunis (l'ISMPT), en leur qualité de partenaires tunisiens du projet\ntransfrontalier\nCEFEL:\nArchéologie\npublique\n:Communauté,\nEducation,\nFormation, Economie et labour », financé par l'union européenne dans le cadre\ndu Programme IEVP de coopération transfrontalière Italie-Tunisie 2014-2020, lancent\nun Avis pour la sélection d’un auditeur externe pour l’audit de l’ensemble des dépenses\neffectuées dans le cadre de la mise en œuvre dudit projet.",
+      "overlap_text": "",
+      "length": 744,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0001",
+      "text": "Les experts comptables et les cabinets d’expertise comptable désirant participer\nau présent avis, qui doivent obligatoirement faire partie de la liste des auditeurs\nannexée au présent avis, sont invités à consulter les termes de référence annexés\nqui décrivent les conditions générales et professionnelles d’admission ainsi que\nles modalités de soumission et la méthodologie de dépouillement des offres. Les dossiers de candidature doivent parvenir à l’Institut national du patrimoine\n4, place du château 1008 Tunis par voie postale dans une enveloppe fermée et scellée\nou directement au bureau d'ordre centrale de l'INP, ne portant que la mention\n« Sélection d’un auditeur externe pour l’INP, l’AVPPMC et l’ISMPT dans le cadre\ndu projet CEFEL.",
+      "overlap_text": "CEFEL:\nArchéologie\npublique\n:Communauté,\nEducation,\nFormation, Economie et labour », financé par l'union européenne dans le cadre\ndu Programme IEVP de coopération transfrontalière Italie-Tunisie 2014-2020, lancent\nun Avis pour la sélection d’un auditeur externe pour l’audit de l’ensemble des dépenses\neffectuées dans le cadre de la mise en œuvre dudit projet.",
+      "length": 744,
+      "overlap_length": 360,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0002",
+      "text": "A ne pas ouvrir avant la séance d’évaluation » au plus tard\nle 19 avril 2021 à 11h00. Le cachet du bureau d’ordre de l’INP fait foi. Toute offre\nparvenue après la date et l'horaire mentionnés sera rejetée. Les honoraires de l’auditeur ne doivent en aucun cas dépasser le seuil de 4% du budget\nglobal (après déduction des coûts administratifs) alloué aux trois partenaires tunisiens\nsusvisés au sein dudit projet. Etant précisé que ledit budget s’élève à environ\n1 260 000DT (un million deux-cents-soixante-milles Dinars) pour une période\nde 30 mois. Le candidat retenu sera invité à signer un contrat de prestation de service\navec lesdits partenaires tunisiens fixant les clauses contractuelles techniques\net financières reliant les deux parties.",
+      "overlap_text": "Les dossiers de candidature doivent parvenir à l’Institut national du patrimoine\n4, place du château 1008 Tunis par voie postale dans une enveloppe fermée et scellée\nou directement au bureau d'ordre centrale de l'INP, ne portant que la mention\n« Sélection d’un auditeur externe pour l’INP, l’AVPPMC et l’ISMPT dans le cadre\ndu projet CEFEL.",
+      "length": 746,
+      "overlap_length": 340,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0003",
+      "text": "Termes de référence pour la sélection d'un auditeur externe:\nArt. 1 – Objet\nL’objet de ces Termes de référence (TdR) est d’organiser la sélection d’un auditeur externe\npour l’audit de l’ensemble des dépenses effectuées dans le cadre de la mise en œuvre du projet\nCEFEL financés par les programmes de coopération transfrontalière pour la période (2014-2020). L’avis relatif à la sélection de l’auditeur externe sera publié par L’Institut National\ndu Patrimoine (l'INP), l’Agence de Mise en Valeur du Patrimoine et de Promotion Culturelle\n(AMVPPC) et l’Institut Supérieur des Métiers du Patrimoine de Tunis (ISMPT), partenaires tunisiens\nbénéficiaires de financements dans le cadre de programmes de coopération transfrontalière.",
+      "overlap_text": "Etant précisé que ledit budget s’élève à environ\n1 260 000DT (un million deux-cents-soixante-milles Dinars) pour une période\nde 30 mois. Le candidat retenu sera invité à signer un contrat de prestation de service\navec lesdits partenaires tunisiens fixant les clauses contractuelles techniques\net financières reliant les deux parties.",
+      "length": 726,
+      "overlap_length": 333,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0004",
+      "text": "2-Conditions de participation\nL’auditeur externe doit remplir au moins les conditions générales et professionnelles suivantes:\n2-1 Conditions générales:\nL’auditeur doit être un expert comptable ou un bureau d’expertise comptable membre de\nl’Ordre des experts comptables de Tunisie à la date limite de la réception des offres. Pour les bureaux d’expertise comptable, l’équipe intervenante doit comprendre au moins un\nmembre ayant la qualité d’expert comptable. Le participant ne doit pas, à la date limite de la réception des offres, être en train d'accomplir\ndes tâches spéciales liées au suivi, à l'organisation, à la comptabilité ou à l'assistance-conseil\ndans l’organisation concernée. Le participant ne doit pas être dans l'un des cas d'exclusion prévus par la législation en\nvigueur.",
+      "overlap_text": "L’avis relatif à la sélection de l’auditeur externe sera publié par L’Institut National\ndu Patrimoine (l'INP), l’Agence de Mise en Valeur du Patrimoine et de Promotion Culturelle\n(AMVPPC) et l’Institut Supérieur des Métiers du Patrimoine de Tunis (ISMPT), partenaires tunisiens\nbénéficiaires de financements dans le cadre de programmes de coopération transfrontalière.",
+      "length": 788,
+      "overlap_length": 368,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0005",
+      "text": "Ne peuvent participer à la procédure de sélection que les experts comptables et les bureaux\nd’expertise comptable dont les noms figurent sur la liste annexée, détenue au niveau\ndu Contrôle Général des Services publics à la Présidence du Gouvernement désigné en tant\nque Point de Contact de Contrôle (PCC) et arrêtée suite à la session de formation organisée\nle 23 Octobre 2019 au profit des experts comptables en concertation avec l’ordre des experts\ncomptables de la Tunisie. 2-2 Conditions professionnelles:\nLe signataire des rapports d’audit doit être un expert comptable et membre de l’Ordre des\nExperts Comptables de Tunisie. Il s’engage à réaliser la mission conformément aux normes\net à la déontologie exposées dans les TdR du contrat de subvention.",
+      "overlap_text": "Le participant ne doit pas, à la date limite de la réception des offres, être en train d'accomplir\ndes tâches spéciales liées au suivi, à l'organisation, à la comptabilité ou à l'assistance-conseil\ndans l’organisation concernée. Le participant ne doit pas être dans l'un des cas d'exclusion prévus par la législation en\nvigueur.",
+      "length": 756,
+      "overlap_length": 328,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0006",
+      "text": "Les conditions susmentionnées doivent être remplies par les candidats à la date limite de\nprésentation des candidatures indiquée dans l'avis ci-dessus. L’absence de l’une des conditions générales ou professionnelles requises entraîne l’exclusion de\nla candidature de la procédure de sélection. 3 Modalités de soumission:\nLes experts comptables ou les bureaux d’expertise comptable doivent envoyer leurs dossiers\npar courrier postal ou les remettre directement au Bureau d’ordre central de l’institut national\ndu patrimoine 4, place du château Tunis 1008. La date limite de réception des offres est fixée dans l’avis, le cachet du bureau d’ordre faisant\nfoi. Les offres parvenues après la date et l'horaire mentionnés ne seront pas prises en considération.",
+      "overlap_text": "2-2 Conditions professionnelles:\nLe signataire des rapports d’audit doit être un expert comptable et membre de l’Ordre des\nExperts Comptables de Tunisie. Il s’engage à réaliser la mission conformément aux normes\net à la déontologie exposées dans les TdR du contrat de subvention.",
+      "length": 755,
+      "overlap_length": 279,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0007",
+      "text": "La soumission est présentée en une seule étape. Elle comprend l’offre technique et l’offre\nfinancière, ainsi que toutes les pièces et documents demandés. Toute offre ne remplissant pas les conditions susmentionnées sera exclue. Le participant soumet l'offre avec les documents nécessaires à la présentation\nde la candidature. Toutes les pages des Termes de référence doivent être visées. La dernière page doit contenir la date,\nla signature du participant et son cachet. L’enveloppe doit mentionner la spécification suivante« Sélection d’un auditeur externe l'INP,\nl'AMVPPC et l’ISMPT dans le cadre du projet CEFEL. A ne pas ouvrir avant la séance d’évaluation »\nEst rejetée toute offre :\nparvenue après les délais (le cachet du bureau d’ordre faisant foi).",
+      "overlap_text": "La date limite de réception des offres est fixée dans l’avis, le cachet du bureau d’ordre faisant\nfoi. Les offres parvenues après la date et l'horaire mentionnés ne seront pas prises en considération.",
+      "length": 757,
+      "overlap_length": 200,
+      "sentence_count": 8,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0008",
+      "text": "dont un document ou plusieurs documents demandés ne sont pas présentés ou qui ne sont pas\nprésentés conformément aux exigences de l’article 4 de ces TdR. ne répondant pas aux termes de référence ou dont le participant y a apporté des modifications. dont l’expert comptable signataire des rapports ne figure pas parmi l’équipe intervenante. 4 Pièces constitutives de l’offre:\nLe dossier comprend obligatoirement les pièces suivantes :\nLes documents administratifs et techniques\nLes obligations du participant\nles TdR\ndûment signés, visés et portant le\ncachet du candidat (du bureau).",
+      "overlap_text": "L’enveloppe doit mentionner la spécification suivante« Sélection d’un auditeur externe l'INP,\nl'AMVPPC et l’ISMPT dans le cadre du projet CEFEL. A ne pas ouvrir avant la séance d’évaluation »\nEst rejetée toute offre :\nparvenue après les délais (le cachet du bureau d’ordre faisant foi).",
+      "length": 582,
+      "overlap_length": 286,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0009",
+      "text": "Une déclaration sur l'honneur présentée par le participant\nattestant qu’ il n'était pas employé par l'INP ou l'AMVPPC\nou l'ISMPT ou qu’il se sont passés au moins 5 ans de la fin\nde la relation de travail au sein des dites organisations. Déclaration portant signature du\nparticipant, soncachet et la date. Une déclaration sur l’honneur présentée par le participant\nattestant qu’il n’est pas dans l'un des cas d'exclusion prévus\ndans la législation en vigueur\nDéclaration portant signature du\nparticipant, soncachet et la date.",
+      "overlap_text": "",
+      "length": 525,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 9
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0010",
+      "text": "Une déclaration sur l'honneur présentée par le participant,\nportant son engagement à signer l’offre et les rapports de\nvérification financière et qu’il est un représentant du bureau\nde l’expertise (pour les bureaux d’expertise)\nDéclaration portant signature de\nl’expert comptable , le cachet du\ncabinet et la date.",
+      "overlap_text": "Déclaration portant signature du\nparticipant, soncachet et la date. Une déclaration sur l’honneur présentée par le participant\nattestant qu’il n’est pas dans l'un des cas d'exclusion prévus\ndans la législation en vigueur\nDéclaration portant signature du\nparticipant, soncachet et la date.",
+      "length": 314,
+      "overlap_length": 288,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0011",
+      "text": "Une copie du diplôme d’expertise comptable du participant\n(diplôme de l’intervenant catégorie A pour les bureaux ainsi\nqu’une copie des diplômes universitaires des membres de\nl’équipe)1\nUne attestation d’inscription à l’Ordre des Experts\nComptables de la Tunisie (attestation d’inscription à l’ordre\npour l’intervenant catégorie(A)2\n\nCV du participant présentant l’expérience en matière d’audit\ndes projets (les CV de tous les membres de l’équipe pour les\nbureaux d’expertise comptable répondant à cet appel)\n\nCV portant la signature du\nparticipant (pour les CV des autres\nmembres de l’équipe, ils doivent\ncomporter leurs signatures ainsi que\ncelle du participant catégorie ( A)).",
+      "overlap_text": "Une déclaration sur l'honneur présentée par le participant,\nportant son engagement à signer l’offre et les rapports de\nvérification financière et qu’il est un représentant du bureau\nde l’expertise (pour les bureaux d’expertise)\nDéclaration portant signature de\nl’expert comptable , le cachet du\ncabinet et la date.",
+      "length": 680,
+      "overlap_length": 314,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0012",
+      "text": "La liste de l’équipe intervenante (pour les bureaux\nd’expertise)\nliste portant signature de\nl’intervenant catégorie (A), le\ncachet du cabinet et la date\nLa liste des organisations auprès desquelles, le participant a\nréalisé une mission d’audit de dépenses dans le cadre de\nprojets de coopération\nLa liste doit porter la signature du\nparticipant, son cachet et la date\nNB : les missions qui ne sont pas\nappuyées par des justificatifs\n(contrats, note d’honoraire…) ne\nsont pas prises en compte dans la\nnoteattribuée par la commission\nLes documents financiers\nLes obligations du participant\nL’offre financière en toutes lettres et en chiffre\ndûment signée, visée et portant le\ncachet du candidat (ou du bureau).",
+      "overlap_text": "CV du participant présentant l’expérience en matière d’audit\ndes projets (les CV de tous les membres de l’équipe pour les\nbureaux d’expertise comptable répondant à cet appel)\n\nCV portant la signature du\nparticipant (pour les CV des autres\nmembres de l’équipe, ils doivent\ncomporter leurs signatures ainsi que\ncelle du participant catégorie ( A)).",
+      "length": 708,
+      "overlap_length": 346,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0013",
+      "text": "5 Examen des candidatures\nLes candidatures présentées dans les délais prévus dans l’avis de sélection de l’auditeur\nexterne sont examinées par la Commission compétente auprès de l'INP. Seuls les candidats qui remplissent toutes les conditions seront admis à la sélection. La commission compétente peut inviter Le cas échéant, par écrit (fax, e-mail, lettre…), les\nparticipants qui n'ont pas présenté tous les documents administratifs et techniques requis à compléter\nleurs offres dans les sept jours (ouvrables) suivant la date de la demande, par courrier ou en les\ndéposant au bureau d’ordre de l'INP. L’offre est exclue en cas denon-respect du délai supplémentaire ou en cas de la nonprésentation des\ndocuments requis.",
+      "overlap_text": "NB : les missions qui ne sont pas\nappuyées par des justificatifs\n(contrats, note d’honoraire…) ne\nsont pas prises en compte dans la\nnoteattribuée par la commission\nLes documents financiers\nLes obligations du participant\nL’offre financière en toutes lettres et en chiffre\ndûment signée, visée et portant le\ncachet du candidat (ou du bureau).",
+      "length": 720,
+      "overlap_length": 340,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0014",
+      "text": "1 La vérification de ce document sera assurée par la commission compétente\n2Idem\n\nArt. 6 Méthodologie de dépouillement des offres :\n6-1 -Offre technique\nLa Commission évalue les offres techniques des candidats et attribue une note technique (NT) suivant\nles critères suivants :\nLes critères d’évaluation\nLe barème d’évaluation\nNombre\nde points\nAncienneté d’inscription du participant dans\nl’ordre\ndes\nexperts\ncomptables\n(du\nparticipant signataire des rapports pour les\nbureaux d’expertise comptables participants)\nMoins de 03 ans :30 points\nEntre 03 et 07 ans: 35 points\nAu-delà de 07ans:40 points\nNombre de missions en tant qu’auditeur de\nprogrammes ou de projets de coopération\n(internationale,\nrégionale,\nmultilatérale,\nbilatérale…).",
+      "overlap_text": "L’offre est exclue en cas denon-respect du délai supplémentaire ou en cas de la nonprésentation des\ndocuments requis.",
+      "length": 736,
+      "overlap_length": 117,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0015",
+      "text": "10 points pour chaque mission\ndans la limite de 60 points3\nLe Total\n\n6-2 Offre financière\nLa commission classe les offres financières d’une façon croissante. Elle attribue la note\nfinancière (NF) maximale de 100 points à l’offre la moins disante. Les autres notes seront attribuées\nproportionnellement à la note maximale (en application de la règle de trois).",
+      "overlap_text": "Ancienneté d’inscription du participant dans\nl’ordre\ndes\nexperts\ncomptables\n(du\nparticipant signataire des rapports pour les\nbureaux d’expertise comptables participants)\nMoins de 03 ans :30 points\nEntre 03 et 07 ans: 35 points\nAu-delà de 07ans:40 points\nNombre de missions en tant qu’auditeur de\nprogrammes ou de projets de coopération\n(internationale,\nrégionale,\nmultilatérale,\nbilatérale…).",
+      "length": 359,
+      "overlap_length": 392,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0016",
+      "text": "Exemple :\nSupposons que 4 offres financières sont parvenues au bénéficiaire comme suit :\nN° de l’Offre Montant (Milles Dinars)\nLe nombre de points octroyés à chaque offre sera comme suit :\nOffres\n(classées par ordre croissant)\nMontant (Milles Dinars)\nNombre\nde points\nEt ce en appliquant la formule suivante (pour cet exemple) : 100*20 / OF\n3 Ne seront prise en compte par la commission que les missions dont l’auditeur apporte une pièce justificative de son\naccomplissement (contrat, convention, note d’honoraire...)\n6-3 Note globale\nLa note globale (NG) est calculée selon la formule suivante :\nNG = (NT + NF) / 2\nLa Commission compétente sera responsable de :\nArrêter la liste de candidats qui ne sont pas admis, en précisant la raison de l’exclusion.",
+      "overlap_text": "Elle attribue la note\nfinancière (NF) maximale de 100 points à l’offre la moins disante. Les autres notes seront attribuées\nproportionnellement à la note maximale (en application de la règle de trois).",
+      "length": 754,
+      "overlap_length": 201,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0017",
+      "text": "Les\nparticipants non retenus ne pourront contester, pour quelques motifs que ce soit, le bien fondé\ndu choix de la commission, ni être indemnisés de ce fait. Arrêter la liste des participants admis (classement avec les notes correspondantes). La commission se réserve la possibilité de ne pas donner suite à l’appel à candidature si elle\njuge qu’elle n’a pas obtenu des offres acceptables. 7 – Mentions supplémentaires\n- La signature du contrat entre l'INP, l'AMVPPC et l’ISMPT, d’une partet l’auditeur, d’autre part\nnécessite la validation préalable du choix de l’auditeur par le Contrôle Général des services Publics en\nsa qualité de Point de Contact de Contrôle (PCC) des programmes.",
+      "overlap_text": "La note globale (NG) est calculée selon la formule suivante :\nNG = (NT + NF) / 2\nLa Commission compétente sera responsable de :\nArrêter la liste de candidats qui ne sont pas admis, en précisant la raison de l’exclusion.",
+      "length": 686,
+      "overlap_length": 219,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0018",
+      "text": "- Les honoraires de l’auditeur seront pris en charge comme suit :\nPartenaire bénéficiaire du financement\nContribution aux\nhonoraires de l’auditeur\n\nL'INP\n31.65 %\n\nL'AMVPPC\n32.91 %\n\nL'ISMPT\n35.44 %\n\nNOM ET PRENOM/RAISON SOCIALE\nFAX\n2S CONSULTING REPRÉSENTÉE PAR M. SELIM KOUIDHI\nHURON LES BERGES DU LAC TUNIS 1053\nA3C REPRÉSENTÉE PAR M. NOUREDINE ZOUGAH\nAV DU JAPON TOUR NARCISSE BR 5-3 MONTPLAISIR TUNIS 1073\nTUNISIA\n\nABDELHEDI WAJDI\nRESIDENCE LES LILAS BLOC B 5EME ETAGE N B11 CENTRE URBAIN\nNORD TUNIS 1082\nABS REPRÉSENTÉE PAR M. MONCEF SELLAMI\n\nGOLDEN TOWER BLOC B BUREAU 11-1 CENTRE URBAIN NORD TUNIS\nACB REPRÉSENTÉE PAR M. ZIED KHEDIMALLAH\n\nAMMOUS HASSEN\nIMMEUBLE CERCLE DES BUREAUX,B.M7, CENTRE URBAIN NORD,\n1082, TUNIS - TUNISIE\nATS AUDIT REPRÉSENTÉE PAR M. MOHAMED YASSINE\nRABAH\nLES BERGES DU LAC TUNIS 1053\nAUDEXA REPRÉSENTÉE PAR M. WALID BOUCHOUCHA\n\nINTERNATIONAL CITY CENTER 3 BLOC B BUREAU 3-2 CENTRE\nURBAIN NORD TUNIS 1082\nAUDIT & MANAGEMENT PARTNERS REPRÉSENTÉE PAR M. 2 IMP MOHAMED MARZOUKI EL MENZAH 8 ARIANA 2037\nAUDIT AND CONSULTING OFFICE REPRÉSENTÉE PAR M.\n\nRESIDENCE OMAR BLOC B B4-6 MONTPLAISIR TUNIS\nBDO TUNISIE REPRÉSENTÉE PAR M. ADNENE ZGHIDI\nIMMEUBLE ENNOUR 3ÈME ÉTAGE CENTRE URBAIN NORD. 1082 TUNIS\n\nBEN DHAOUIA MOHAMED BÉCHIR\nAV.",
+      "overlap_text": "",
+      "length": 1256,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 18
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0019",
+      "text": "TAHAR GHARSA - IMMEUBLE GOLDEN TOWERS - BLOC B 1ER\nETAGE - APP 1.6 - CENTRE URBAIN NORD - 1003 TUNIS\n\nBEN HADJ MBAREK IMED\nBLOC A 4EME ETAGE BUREAU N°A16 TUNIS 1073\n\nBEN HAMED ABDESLEM\n– 2080 ARIANA\n\nBEN LAKHAL CHOKRI\nESPACE TUNIS,BLOC B, BUREAU 1.4, 1ER ETAGE MONTPLAISIR TUNIS\n\nRESIDENCE MAZAR APPT 1 BLOC A 3EME ETAGE L'AOUINA TUNIS\nListe des auditeurs potentiels des projets financés dans le cadre des programmes de coopération transfrontalière\n\nCENTRE D'AFFAIRES LE MONTPLAISIR - 7EME ETAGE - BUREAU A74 -\nMONTPLAISIR TUNIS 1073\n\nIMM TAMAYOUZ APPARTEMENT E3 3EME ETAGE CENTRE URBAIN\nNORD TUNIS 1082\n\nBS CONSEIL REPRÉSENTÉE PAR MME THOURAYA SAYAH\nBUSINESS ADVICE & ASSURANCE REPRÉSENTÉE PAR MME\n\nCYRINE BEN ROMDHANE EP BEN MLOUKA\nC.C.F.",
+      "overlap_text": "2 IMP MOHAMED MARZOUKI EL MENZAH 8 ARIANA 2037\nAUDIT AND CONSULTING OFFICE REPRÉSENTÉE PAR M.\n\nRESIDENCE OMAR BLOC B B4-6 MONTPLAISIR TUNIS\nBDO TUNISIE REPRÉSENTÉE PAR M. ADNENE ZGHIDI\nIMMEUBLE ENNOUR 3ÈME ÉTAGE CENTRE URBAIN NORD. 1082 TUNIS\n\nBEN DHAOUIA MOHAMED BÉCHIR\nAV.",
+      "length": 740,
+      "overlap_length": 274,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0020",
+      "text": "AUDIT REPRÉSENTÉE PAR M. MOHAMED HABIB\nLANDOULSI\nCAPIF REPRÉSENTÉE PAR M. MOHAMED JEDIDI\n\nIMM ETTAMAYOUZ APPT G2 2EME ETAGE CENTRE URBAIN NORD\nTUNIS\nCEGAUDIT REPRÉSENTÉE PAR M. LOTFI HAMMI\nTERRE CENTRE URBAIN NORD TUNIS 1082\nCFA REPRÉSENTÉE PAR M. ENIS ABID\n45, AV. HABIB BOURGUIBA, LE COLISÉE - ESC.",
+      "overlap_text": "CENTRE D'AFFAIRES LE MONTPLAISIR - 7EME ETAGE - BUREAU A74 -\nMONTPLAISIR TUNIS 1073\n\nIMM TAMAYOUZ APPARTEMENT E3 3EME ETAGE CENTRE URBAIN\nNORD TUNIS 1082\n\nBS CONSEIL REPRÉSENTÉE PAR MME THOURAYA SAYAH\nBUSINESS ADVICE & ASSURANCE REPRÉSENTÉE PAR MME\n\nCYRINE BEN ROMDHANE EP BEN MLOUKA\nC.C.F.",
+      "length": 300,
+      "overlap_length": 290,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0021",
+      "text": "D - BUREAU 326 - TUNIS\n\nCHAARI MOHAMED ANIS\nRTE KAIED MHAMED KM1,5 IMM KRICHEN 3002 - SFAX\n\nCHARFEDDINE MOHAMED AMINE\nESPACE TUNIS BUREAU 1.4 BLOC B MONTPLAISIR TUNIS\nM. WALID BEN AYED\nREPRÉSENTÉE PAR M. HAYTHEM AMOR\nOMEGA CENTER-6ÈME ÉTAGE-APPARTEMENT N° 24, LES BERGES DU\n\nEMRAUD REPRÉSENTÉE PAR MME MAKNI FATMA\nROUTE DE SOUKRA KM 1 IMMEUBLE SOKRA PALACE APPT 32 3EME\nETAGE SFAX 3003\nEXACOM AUDIT REPRÉSENTÉE PAR M. ABDERRAZEK\nSOUEI\nFLORENCE I APPT A43 4EME ETAGE LA SOUKRA ARIANA 2036\nEXPERTISE ET CONSEIL ENTREPRISE REPRÉSENTÉE PAR M.\n\nFATNASSI MOHAMED\nFIDUCIA CONSEIL AUDIT REPRÉSENTÉE PAR M.\n\nMONTASSAR MANSOURI\nCENTRE URBAIN NORD RÉSIDENCE MALEK CENTRE BUREAU N°2\n\nGANTRI MOHAMED ALI\nMEDNINE\nGOLDEN AUDIT & MANAGEMENT REPRÉSENTÉE PAR M.\n\nGUIZANI SAMIA\nESPACE TUNIS BLOC C 4 EME ETAGE APPT 1 MO NTPLAISIR TUNIS 1073\n\nHORIZONS AUDIT AND CONSULTING REPRÉSENTÉE PAR\nM. KARIM SETHOM\nURBAIN-NORD 1003 TUNIS\n\nINFINIA EXPERTISE REPRÉSENTÉE PAR MME IMENE\nRASSAA\n\nJMAL ABDELAZIZ\nA, 5ÈME ÉTAGE, BUR.",
+      "overlap_text": "AUDIT REPRÉSENTÉE PAR M. MOHAMED HABIB\nLANDOULSI\nCAPIF REPRÉSENTÉE PAR M. MOHAMED JEDIDI\n\nIMM ETTAMAYOUZ APPT G2 2EME ETAGE CENTRE URBAIN NORD\nTUNIS\nCEGAUDIT REPRÉSENTÉE PAR M. LOTFI HAMMI\nTERRE CENTRE URBAIN NORD TUNIS 1082\nCFA REPRÉSENTÉE PAR M. ENIS ABID\n45, AV. HABIB BOURGUIBA, LE COLISÉE - ESC.",
+      "length": 995,
+      "overlap_length": 300,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "Avis_consultation_selection_auditeur_chunk_0022",
+      "text": "A23 (AU BORD DE LA ROUTE X) - 2027 ARIANA\n\nKAABI NAIM\nIMM.ZARRAD-A24-JARDINS DU LAC-LAC II-TUNIS\nKDH PARTNERS REPRÉSENTÉE PAR M. KHALIL SABBAGH\n\nKETATA RIDHA\nROUTE DE TENIOUR KM 2 IMM LES JUMEAUX 4EME ETAGE SFAX 3002\n\nLES COMMISSAIRES AUX COMPTES ASSOCIÉS - MTBF\nREPRÉSENTÉE PAR M. LASSAAD BORJI\nTUNIS\n\nLOUATI MOHAMED ALI\nN°1 ARIANA 2080\n\nMALLEK AREF\nCOMPLEXE YASMINE TOWER, BUREAU A5.5, CENTRE URBAIN NORD,\nTUNIS\nMANAGEMENT & AUDIT SERVICES REPRÉSENTÉE PAR M.\n\nMOHAMED MASMOUDI\nIMMEUBLE TUNIS CARTHAGE BLOC C 2EME ETAGE APPT N° C14\nARIANA 2027\n\nMANAGEMENT BUSINESS CONSULTING REPRÉSENTÉE PAR\nM. LOTFI SELLAMI\n3EME ETAGE MONTPLAISIR TUNIS 1073\n\nMARZOUKI FITOURI AWATEF\nMENA AUDIT & ADVISORY REPRÉSENTÉE PAR M. ZAAG\nSEIFALLAH\n\nMZAH MOHAMED HÉDI\nBELVEDERE TUNIS 1002\n\nOUALI HILAL\nBUREAU A13 LES BERGES DU LAC TUNIS 1053\n\nOUANNES SAMI\nRESIDENCE ALEXANDRIN 3EME ETAGE BUREAU B 3.7 10 AVENUE\nHABIB BOURGUIBA MEGRINE - BEN AROUS 2033\n\nOUNI SABER\nÉTAGE LES BERGES DU LAC TUNIS 1053\n\nREJEB KARIM\nN°162 AV DE L'UMA- OMRANE CENTER BUREAU B.2.3- LA SOUKRA-2036 ARIANA\n\nIMM LAGUNA SQUARE BLOC A N° 6 CITÉ LES PINS LES BERGES DU\nLAC II - 1053 TUNIS\n\nSASSI JAMEL\nARIANA\n\nSNOUSSI FAOUZI\nMONTPLAISIR TUNIS 1073\n\nSOCIETE GENERALE D'EXPERTISE COMPTABLE\nREPRÉSENTÉE PAR M. WISSEM OUERHANI\n\nTHABET KHALED\nSOUKRA ARIANA 2036\nTMF CONSULTING REPRÉSENTÉE PAR M. MOUNIR SOUISSI\nIMMEUBLE CARTHAGE PALACE, 5ÈME ÉTAGE, BUREAU A.51, CENTRE\nURBAIN NORD, 1082 - TUNIS, TUNISIE\n\nTRABELSI ACHRAF\nIMMEUBLE SOLTANA APPRT N°22 TAIEB MHIRI LAOUINA 2035\n\nTRIGUI AHMED\nIMMEUBLE TUNIS CARTHAGE BUREAU A24, 5ÈME ÉTAGE BLOC A\nARIANA 2080\nWAYS TO PROGRESS REPRÉSENTÉE PAR M. ISLEM RIDANE\n\nYAICHE ANIS\nROUTE DE TÉNIOUR KM 1,5 IMMEUBLE RAMIA 3002 SFAX TUNISIE\n\nYANGUI CHAMS EDDINE\nMANOUBA 2010\n\nZOUARI GHORBEL CHÉRIFA\nBERGES DU LAC TUNIS 1053",
+      "overlap_text": "NTPLAISIR TUNIS 1073\n\nHORIZONS AUDIT AND CONSULTING REPRÉSENTÉE PAR\nM. KARIM SETHOM\nURBAIN-NORD 1003 TUNIS\n\nINFINIA EXPERTISE REPRÉSENTÉE PAR MME IMENE\nRASSAA\n\nJMAL ABDELAZIZ\nA, 5ÈME ÉTAGE, BUR.",
+      "length": 1797,
+      "overlap_length": 194,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 22
+    }
+  ]
+}

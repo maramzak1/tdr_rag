@@ -1,0 +1,25 @@
+{
+  "document_id": "Avis_consultation_selection_auditeur",
+  "intitule": "Termes de référence pour la sélection d'un auditeur externe:",
+  "domaine": "infrastructure",
+  "bailleur": "Union Européenne",
+  "pays": [
+    "Tunisie"
+  ],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "auditeur"
+  ],
+  "competences": [],
+  "objectif": "",
+  "livrables": [],
+  "duree": "30 mois",
+  "budget": null,
+  "date_limite": "19 mars 2021",
+  "langue_document": "fr",
+  "filename": "Avis_consultation_selection_auditeur.pdf",
+  "num_pages": 11,
+  "_method": "rules_v6"
+}

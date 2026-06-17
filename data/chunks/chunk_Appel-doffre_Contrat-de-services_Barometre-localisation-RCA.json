@@ -1,0 +1,229 @@
+{
+  "source_file": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA.json",
+  "chunk_count": 22,
+  "total_chars": 15902,
+  "overlap_chars": 4792,
+  "avg_overlap_pct": 30.134574267387748,
+  "chunks": [
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0000",
+      "text": "[Préambule]\nAppel d’offre pour contrat de services – déroulement du Projet de\nBaromètre sur la localisation de l’Aide en République centrafricaine\nICVA recherche une organisation nationale pour prendre en charge les activités spécifiques du\nprojet de Baromètre de la localisation de l’Aide dans le pays de mise en œuvre. A propos d’ICVA :\nFondée en 1962, ICVA (International Council of Voluntary Agencies) est un réseau mondial de plus de 160\norganisations non gouvernementales (ONG) actives dans 160 pays, opérant aux niveaux mondial, régional,\nnational et local, dont la mission est de rendre l'action humanitaire mieux fondée sur des principes et plus\nefficace en travaillant collectivement et indépendamment pour influencer les politiques et les pratiques.",
+      "overlap_text": "",
+      "length": 760,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0001",
+      "text": "ICVA promeut et facilite l'engagement efficace des ONG dans le secteur humanitaire, en mettant l'accent sur\nles migrations forcées, la coordination humanitaire, le financement humanitaire et les questions\ntransversales de renforcement du système. A propos du Projet de Baromètre sur la localisation de l’Aide :\nLa localisation est devenue un thème incontournable de l’aide humanitaire ces dernières années.",
+      "overlap_text": "(International Council of Voluntary Agencies) est un réseau mondial de plus de 160\norganisations non gouvernementales (ONG) actives dans 160 pays, opérant aux niveaux mondial, régional,\nnational et local, dont la mission est de rendre l'action humanitaire mieux fondée sur des principes et plus\nefficace en travaillant collectivement et indépendamment pour influencer les politiques et les pratiques.",
+      "length": 406,
+      "overlap_length": 400,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0002",
+      "text": "Depuis les\nengagements du Grand Bargain et spécifiquement ces 2 dernières années en Afrique de l’Ouest et Centrale,\nplusieurs initiatives ont été entreprises pour améliorer et accélérer la place et le rôle des acteurs nationaux\ndans les réponses humanitaires : sièges permanents à l’EHP et dans les principaux forums de coordination,\npartenariats et initiatives de renforcements de capacité plus nombreux, amélioration de l’accessibilité direct\naux fonds, forum/groupes de travail localisation, etc. Cependant, à ce jour, en l’absence d’objectifs clairement établis et de critères de mesures clairs, il est\ndifficile d’estimer les avancées en matière de localisation et les étapes qui restent encore à parcourir.",
+      "overlap_text": "A propos du Projet de Baromètre sur la localisation de l’Aide :\nLa localisation est devenue un thème incontournable de l’aide humanitaire ces dernières années.",
+      "length": 712,
+      "overlap_length": 159,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0003",
+      "text": "A\npartir d’un financement de BHA, ICVA a proposé le développement d’une méthodologie régionale et pays qui\npermettra d’évaluer quantitativement et qualitativement le degré de localisation des réponses humanitaires,\nd’en suivre l’évolution dans le temps et d’identifier les succès et les défis dans chacun des pays d’Afrique de\nl’Ouest et Centrale afin de pouvoir :\n(i)\nAssurer un système d’échanges de bonnes pratiques et de leçons apprises ;\n(ii)\nMener des actions de plaidoyer basées sur des évidences ;\n(iii)\nAméliorer l’agenda localisation des pays avec des propositions concrètes.",
+      "overlap_text": "Cependant, à ce jour, en l’absence d’objectifs clairement établis et de critères de mesures clairs, il est\ndifficile d’estimer les avancées en matière de localisation et les étapes qui restent encore à parcourir.",
+      "length": 585,
+      "overlap_length": 212,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0004",
+      "text": "Le projet se veut régional afin d’assurer une harmonisation, une analyse comparative, un échange\nconstructif de bonnes pratiques et de leçons apprises entre les pays, mais il se base avant tout sur une\nemprise, un leadership et un suivi au niveau national afin de garantir une adéquation avec les besoins et\nattentes des acteurs nationaux, une appropriation complète du projet par ces derniers et donc une\nmeilleure durabilité. L’objectif de cet appel est d’identifier un contractant pour mettre en œuvre les activités du projet au niveau\npays. Services et livrables attendus\nA. Planification et suivi du projet\nLe contractant sera chargé de la gestion et de la coordination générale du projet de Baromètre de la\nlocalisation de l’aide humanitaire à l’échelle du pays.",
+      "overlap_text": "Assurer un système d’échanges de bonnes pratiques et de leçons apprises ;\n(ii)\nMener des actions de plaidoyer basées sur des évidences ;\n(iii)\nAméliorer l’agenda localisation des pays avec des propositions concrètes.",
+      "length": 768,
+      "overlap_length": 216,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0005",
+      "text": "Il devra assurer la planification rigoureuse, l’exécution\net le suivi des activités du projet de Baromètre localisation dans les délais indiqués, à savoir de septembre à\ndécembre 2024. Il assurera le suivi budgétaire des activités du projet ainsi que le rapportage auprès d’ICVA. → Livrables\n➢ Un plan de travail détaillé incluant les délais et les personnes responsables pour chaque étape ;\n➢ Un budget détaillé avec les pièces comptables associées. B. Contacts clés\nLe contractant sera chargé d'identifier les participants concernés d'une manière inclusive et de les mobiliser\npour assurer leur participation et leur adhésion au projet.",
+      "overlap_text": "Services et livrables attendus\nA. Planification et suivi du projet\nLe contractant sera chargé de la gestion et de la coordination générale du projet de Baromètre de la\nlocalisation de l’aide humanitaire à l’échelle du pays.",
+      "length": 638,
+      "overlap_length": 223,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0006",
+      "text": "Le contractant développera une liste de contact\nexhaustive de toutes les personnes impliquées dans le projet, comprenant les contacts complets et à jour de\ntous les acteurs pertinents (nom, organisation, poste, email, etc.) : ONGI, ONGN, associations locales et/ou\nde la société civile, bailleurs de fonds, agences des Nations Unies, structures/organes de coordination,\nGouvernement, etc.\n→ Livrables\n➢ Une liste de contacts complète et à jour.",
+      "overlap_text": "→ Livrables\n➢ Un plan de travail détaillé incluant les délais et les personnes responsables pour chaque étape ;\n➢ Un budget détaillé avec les pièces comptables associées. B. Contacts clés\nLe contractant sera chargé d'identifier les participants concernés d'une manière inclusive et de les mobiliser\npour assurer leur participation et leur adhésion au projet.",
+      "length": 444,
+      "overlap_length": 358,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0007",
+      "text": "Réunions de présentation et d’échanges sur le projet\nUne série de réunions sera organisée par le contractant, avec les différents acteurs parties prenantes du\nprojet (ONGI, OCHA, etc.) et avec la participation d’ICVA, avant le lancement du projet pour en faire la\nprésentation, puis en cours de projet pour un suivi spécifique, en fonction des demandes et des besoins. Le\ncontractant sera chargé de préparer les réunions (agenda, liste de participants), d’envoyer les invitations, de\nrédiger et partager les comptes-rendus ainsi que d’effectuer un suivi avec les personnes ou organisation\npertinentes si nécessaire en fonction des discussions/décisions.",
+      "overlap_text": "Gouvernement, etc.\n→ Livrables\n➢ Une liste de contacts complète et à jour.",
+      "length": 653,
+      "overlap_length": 74,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0008",
+      "text": "→ Livrables\n➢ Invitations dans les calendriers Outlook et par mail, avec agenda attaché ;\n➢ Comptes-rendus de réunions ;\n➢ Listes de présence aux réunions. Management du comité de pilotage national du projet\nEn début de projet, le contractant constituera un comité de pilotage national qui sera constitué de\nreprésentants des principales parties prenantes du projet (composition à discuter avec ICVA) qui fournira des\nconseils et un soutien stratégique tout au long de la mise en œuvre du projet. Il organisera (invitations,\nagendas, participants, comptes-rendus, listes de présence) des réunions régulières du comité pour surveiller\nl’avancement du projet, identifier les défis potentiels, formuler des recommandations et apporter un appui à\nl’équipe technique de mise en œuvre au niveau national.",
+      "overlap_text": "Le\ncontractant sera chargé de préparer les réunions (agenda, liste de participants), d’envoyer les invitations, de\nrédiger et partager les comptes-rendus ainsi que d’effectuer un suivi avec les personnes ou organisation\npertinentes si nécessaire en fonction des discussions/décisions.",
+      "length": 798,
+      "overlap_length": 284,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0009",
+      "text": "→ Livrables\n➢ TDR du comité de pilotage national ;\n➢ Invitations dans les calendriers Outlook et par email, avec agenda attaché ;\n➢ Comptes-rendus de réunions et plan d’actions si pertinent ;\n➢ Listes de présence aux réunions ;\n➢ Document de suivi des recommandations. E. Management d’un consultant national ou d’une équipe de consultants nationaux\nLe contractant recrutera et gèrera un consultant national ou une équipe de consultants nationaux (en\nfonction des besoins et des capacités du contractant). Il s’agira d’effectuer le processus de recrutement avec\nla participation d’ICVA, d’accompagner le(s) consultant(s) dans la prise en main et la compréhension du\nprojet, dans le suivi des activités ainsi que de suivre les jours travaillés et les livrables attendus.",
+      "overlap_text": "Il organisera (invitations,\nagendas, participants, comptes-rendus, listes de présence) des réunions régulières du comité pour surveiller\nl’avancement du projet, identifier les défis potentiels, formuler des recommandations et apporter un appui à\nl’équipe technique de mise en œuvre au niveau national.",
+      "length": 768,
+      "overlap_length": 301,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0010",
+      "text": "Le(s)\nconsultant(s) national(ux) bénéficiera(ont) d’un appui technique de la part d’ICVA pendant toute la durée du\nprojet. → Livrables\n➢ Documents du processus de recrutement (TDR de la (des) consultance(s), shortlist, fiches\nd’entretien, contrat(s)) ;\n➢ Document de suivi du(es) consultant(s) : plan de travail, jours travaillés, livrables. Revue et finalisation de la documentation et des outils du projet\nLe contractant devra fournir des retours détaillés et concertés (si nécessaire) sur les documents et les outils\nde projet produits par ICVA et/ou par le(s) consultant(s) et sera chargé de finaliser la documentation\nnécessaire avant envoi, diffusion et/ou utilisation.",
+      "overlap_text": "Il s’agira d’effectuer le processus de recrutement avec\nla participation d’ICVA, d’accompagner le(s) consultant(s) dans la prise en main et la compréhension du\nprojet, dans le suivi des activités ainsi que de suivre les jours travaillés et les livrables attendus.",
+      "length": 675,
+      "overlap_length": 263,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0011",
+      "text": "Cela permettra d’assurer une qualité et une cohérence\ndes documents et des outils selon les attentes et les besoins des participants et/ou des parties prenantes\net/ou d’ICVA. → Livrables\n➢ Matrice des indicateurs, questions clés, méthodes de collectes et pondération ;\n➢ Questionnaires ;\n➢ Fiches d’entretiens ;\n➢ Bases de données. G. Productions\nLe contractant est responsable du processus d’étude dans son ensemble et de la production du rapport issue\nde celle-ci.",
+      "overlap_text": "Revue et finalisation de la documentation et des outils du projet\nLe contractant devra fournir des retours détaillés et concertés (si nécessaire) sur les documents et les outils\nde projet produits par ICVA et/ou par le(s) consultant(s) et sera chargé de finaliser la documentation\nnécessaire avant envoi, diffusion et/ou utilisation.",
+      "length": 466,
+      "overlap_length": 333,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0012",
+      "text": "Le(s) consultant(s) pourra effectuer le travail d’analyse et le premier draft de rapport, mais le\ncontractant devra y contribuer et s’assurer que le rapport final attendu contienne une analyse approfondie\nde la situation de l’agenda localisation dans le pays, basée sur la définition qui en sera réalisée lors de\nl’atelier d’introduction ainsi que sur les données qui seront collectées sur cette même base. Ce rapport devra\nrespecter la trame fournie par ICVA. → Livrables\n➢ Rapport final de l’étude ;\n➢ Annexes.",
+      "overlap_text": "→ Livrables\n➢ Matrice des indicateurs, questions clés, méthodes de collectes et pondération ;\n➢ Questionnaires ;\n➢ Fiches d’entretiens ;\n➢ Bases de données. G. Productions\nLe contractant est responsable du processus d’étude dans son ensemble et de la production du rapport issue\nde celle-ci.",
+      "length": 512,
+      "overlap_length": 291,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0013",
+      "text": "Liste de documents clés et de contacts pour la collecte de données\nLe contractant constituera une liste de documents clés adaptés au contexte ainsi qu’une liste de contacts\ndes personnes pressenties pour les entretiens et/ou focus groupes afin de supporter le travail du consultant\ndans sa collecte de données secondaires et de données qualitatives. → Livrables\n➢ Liste complète et à jour de documents clés ;\n➢ Liste complète et à jour de contacts des personnes pressenties pour les entretiens/focus groupes. Invitations et relances internes et externes\nLe contractant appuiera le(s) consultant(s) dans la collecte de données primaires, secondaires et qualitatives.",
+      "overlap_text": "Ce rapport devra\nrespecter la trame fournie par ICVA. → Livrables\n➢ Rapport final de l’étude ;\n➢ Annexes.",
+      "length": 665,
+      "overlap_length": 105,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0014",
+      "text": "Il enverra des demandes spécifiques aux personnes ciblées (recherche de documentation, questionnaires,\nentretiens/focus groupes), suivra les taux de réponses reçues et effectuera des relances régulières par email\n→ Livrables\n➢ Emails de demandes et de relances ;\n➢ Tableau de suivi des envois/réponses. Organisation des ateliers en lien avec le projet\nLe contractant organisera, avec l’appui du(des) consultant(s) et d’ICVA au minimum 2 ateliers pendant la\ndurée du projet.",
+      "overlap_text": "→ Livrables\n➢ Liste complète et à jour de documents clés ;\n➢ Liste complète et à jour de contacts des personnes pressenties pour les entretiens/focus groupes. Invitations et relances internes et externes\nLe contractant appuiera le(s) consultant(s) dans la collecte de données primaires, secondaires et qualitatives.",
+      "length": 473,
+      "overlap_length": 315,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0015",
+      "text": "Le premier en début de projet sera un atelier de 2 jours basé sur la bibliothèque d'indicateurs développée\nprécédemment dont l’objectif sera de :\nDéterminer les composantes à évaluer et les ambitions ;\nSélectionner et contextualiser les indicateurs les plus pertinents ;\nDéfinir, pour chaque indicateur, le public cible et la mesure d'évaluation. Le deuxième en fin de projet, sera un atelier d’une journée qui aura pour objectif de restituer les résultats de\nl’étude mais également d’entamer la discussion sur ses suites/son utilisation. Pour chaque atelier, le contractant devra assurer une représentation inclusive et équilibrée des différents\nacteurs (ONGN, ONGI, UN, bailleurs, Gouvernement) en fonction de la pertinence, du contexte et des\nattentes. Il assurera la logistique de l’atelier, la communication (invitations, réservation de salle, repas,\nsupports, presse, matériel, etc.), la restitution et le suivi si nécessaire (en fonction des décisions/discussions).",
+      "overlap_text": "Organisation des ateliers en lien avec le projet\nLe contractant organisera, avec l’appui du(des) consultant(s) et d’ICVA au minimum 2 ateliers pendant la\ndurée du projet.",
+      "length": 972,
+      "overlap_length": 170,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0016",
+      "text": "→ Livrables\n➢ Concept note des ateliers ;\n➢ Liste de participants ;\n➢ Agenda, déroulé détaillé et répartition des rôles (facilitation, prise de notes, etc.) ;\n➢ Budget détaillé de l’atelier ;\n➢ Supports des présentations (PPT, etc.) ;\n➢ Liste du matériel nécessaire (banderoles, impressions, papeteries, etc.) ;\n➢ Contrat avec la presse / les médias ;\n➢ Perdiems et organisation logistique pour participants des régions (transport, etc.) et de la capitale ;\n➢ Contrat de réservation de salles, restauration et hébergement si nécessaire ;\n➢ Invitations dans les calendriers Outlook et par email, avec agenda attaché ;\n➢ Listes de présence aux ateliers ;\n➢ Compte rendu de l’atelier introductif avec la liste des indicateurs finalisée ;\n➢ Compte rendu de l’atelier de conclusion avec plan d’actions.",
+      "overlap_text": "Il assurera la logistique de l’atelier, la communication (invitations, réservation de salle, repas,\nsupports, presse, matériel, etc.), la restitution et le suivi si nécessaire (en fonction des décisions/discussions).",
+      "length": 797,
+      "overlap_length": 216,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0017",
+      "text": "Conditions obligatoires\nA. Communication\nLe contractant devra inclure ICVA dans toutes les communications internes ou externes liées au projet. ICVA\nfournira la liste de contacts pour ce faire en début de contrat. Par ailleurs, le contractant s’engagera à faciliter une communication fluide, réactive et respectueuse entre\ntoutes les parties prenantes du projet, au niveau national ainsi qu’avec le niveau régional. B. Inclusivité\nLe contractant s’engage à adopter une approche inclusive, en établissant des partenariats diversifiés et\nrespectueux. En tant qu’organisation nationale, il devra s’assurer que les autres parties prenantes nationales\nsoient également parties prenantes du projet.",
+      "overlap_text": "",
+      "length": 692,
+      "overlap_length": 0,
+      "sentence_count": 6,
+      "has_overlap": false,
+      "order": 17
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0018",
+      "text": "Cohérence\nLe contractant devra assurer que le projet contribue positivement et devra assurer l’alignement du projet\navec les priorités du niveau pays autour de la localisation et/ou du plan de réponse humanitaire, ou de toute\nautre initiative/approche/guidance nationale en lien avec la localisation. Relations avec ICVA\nICVA fournira un accompagnement pendant toute la durée du contrat. Le contractant s’engagera à utiliser les formats des documents et outils qui seront fournis par ICVA pour\nl’ensemble des documents et outils nécessaires pour la conduite et la gestion du projet. Le contractant s’engagera à documenter l’espace en ligne qui lui sera mis à disposition avec toute la\ndocumentation de gestion et de suivi de projet ainsi que l’ensemble des livrables.",
+      "overlap_text": "B. Inclusivité\nLe contractant s’engage à adopter une approche inclusive, en établissant des partenariats diversifiés et\nrespectueux. En tant qu’organisation nationale, il devra s’assurer que les autres parties prenantes nationales\nsoient également parties prenantes du projet.",
+      "length": 767,
+      "overlap_length": 276,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0019",
+      "text": "ICVA, en tant que client, validera l’ensemble des livrables qui lui seront envoyés. Il est attendu que le\ncontractant prenne en considération les retours qui seront fait de sorte à répondre aux attentes qui seront\nprécisées. ICVA, en tant que client, reste propriétaire des données et des livrables du projet. Le partage et l’utilisation\nexterne des documents, des outils, des données et des livrables se fera uniquement avec l’accord préalable\nd’ICVA. Le contractant s’engagera à respecter une clause de confidentialité sur les documents, outils,\ndonnées et livrables en lien avec ce projet. Les contractants intéressés doivent démontrer leur capacité à atteindre ces objectifs et à produire les\nrésultats attendus dans le cadre de la mise en œuvre du Baromètre de la localisation et dans les délais\nimpartis.",
+      "overlap_text": "Le contractant s’engagera à utiliser les formats des documents et outils qui seront fournis par ICVA pour\nl’ensemble des documents et outils nécessaires pour la conduite et la gestion du projet. Le contractant s’engagera à documenter l’espace en ligne qui lui sera mis à disposition avec toute la\ndocumentation de gestion et de suivi de projet ainsi que l’ensemble des livrables.",
+      "length": 810,
+      "overlap_length": 379,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0020",
+      "text": "Critères d’Éligibilité : les organisations intéressées doivent répondre aux\ncritères suivants :\nÊtre un forum/réseau/groupement/Faitière d’organisations locales/Nationales ;\nÊtre un forum actif et reconnu dans le secteur de l’humanitaire ;\nÊtre enregistré légalement en tant qu'entité dans le pays ;\nDisposer d'un compte bancaire spécifique dans le pays ;\nDisposer au sein de l’organisation, des capacités de gestion financière : Présence d'un trésorier,\ncomptable ou d'une personne responsable du suivi et de la supervision des budgets ;\nDémontrer la capacité à mettre en œuvre des projets au niveau national, en coordonnant efficacement\navec divers acteurs et en assurant une exécution rigoureuse des activités planifiées ;\nDisposer des ressources humaines nécessaires, dédiées ou volontaires, pour suivre et mener le projet\ndans les délais impartis ;\nÊtre engagé en faveur de la localisation de l’aide humanitaire, que ce soit au niveau national ou\ninternational, à travers des expériences antérieures pertinentes.",
+      "overlap_text": "Les contractants intéressés doivent démontrer leur capacité à atteindre ces objectifs et à produire les\nrésultats attendus dans le cadre de la mise en œuvre du Baromètre de la localisation et dans les délais\nimpartis.",
+      "length": 1017,
+      "overlap_length": 217,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA_chunk_0021",
+      "text": "Soumission des candidatures :\nLes organisations intéressées sont invitées à soumettre leur candidature, comprenant :\n\nUne proposition technique (maximum 10 pages hors annexes) composée de :\no Une lettre d’intérêt précisant :\n▪ L’engagement, les expériences et/ou les produits (plaidoyer, documents, etc.) sur la\nthématique de la localisation de l’aide humanitaire ;\n▪ L’implication et la reconnaissance du forum au sein de l’architecture de coordination\nhumanitaire ;\n▪ Les derniers projets / dernières initiatives menées au niveau national par l’organisation, en\nprécisant les soutiens financiers reçus (montant et source) et en précisant les interactions\navec diverses parties prenantes au sein du pays. o Les documents cadres de l’organisation :\n▪ Le récépissé d’enregistrement de l’organisation dans le pays ;\n▪ Les statuts et/ou le règlement intérieur et/ou les TdR ;\n▪ Le Relevé d’Identité Bancaire prouvant l’existence d’un compte bancaire au nom de\nl’organisation. o Un planning de réalisation détaillé. Une proposition financière composée de :\no Un budget détaillé pour mener à bien le projet ;\no Un organigramme ou un document précisant quel sera le point focal du projet et quelles seront les\npersonnes (dédiées, volontaires, et/ou consultantes) impliquées dans le management du projet ;\no Un document précisant le mécanisme et les ressources internes de gestion financière. Date limite de soumission : Veuillez soumettre vos candidatures avant le lundi 7 octobre à minuit (UTC). ICVA_Baromètre localisation RCA».",
+      "overlap_text": "",
+      "length": 1524,
+      "overlap_length": 0,
+      "sentence_count": 6,
+      "has_overlap": false,
+      "order": 21
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "filename": "EN-C05.050.5-BDR45-V-Rectangular-vertical-bends-45°.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\EN-C05.050.5-BDR45-V-Rectangular-vertical-bends-45°.pdf",
+  "num_pages": 2,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Client:\nAdresse de livraison:\nPortable:\nDevis\nCommande\nSDR\nA (mm)\nB (mm)\nL (mm)\nC20/C30\nQuantité\n*Longueur standard du conduit = 1500mm \nBDR90-H\nH / V\nBDR90-V\nA (mm)\nB (mm)\nC (mm)\nC20/C30\nQuantité\nBDR45-H\nH / V\nBDR45-V\nA (mm)\nB (mm)\nC20/C30\nQuantité\nTDR\nA (mm)\nB (mm)\nC (mm)\nL (mm)\nC20/C30\nQuantité\nRDR\nA (mm)\nB (mm)\nC (mm)\nD (mm)\nE (mm)\nF (mm)\nL (mm)\nC20/C30\nQuantité\nSi les valeurs E et F ne sont pas spécifiées \n= CENTRIQUE\nSi les valeurs E et F ne sont pas spécifiées \n= CENTRIQUE\nCOUVERCLE\nA (mm)\nB (mm)\nC20/C30\nQuantité:\n© 2025 CAIROX BELGIUM. Tous droits réservés",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "A (mm)\nB (mm)\nØD (mm)\nL (mm)\nE (mm)\nF (mm)\nX (mm)\nM (mm)\n0/C20/C30\nQuantité\nM = 50 mm en standard\n X = 30 mm en standard\nSi la valeur X est spécifiée, \nla valeur L sera plus longue. \nSi les valeurs E et F ne sont pas \nspécifiées = CENTRIQUE\nVDR-H\nH / V\nVDR-V\nA (mm)\nB (mm)\nD (mm)\nE (mm)\nL (mm)\nC20/C30\nQuantité\nUTR 45°\nB (mm)\nH (mm)\nC20/C30\nQuantité\nDAD-R\nA (mm)\nB (mm)\nQuantité\nSOD-R\nA (mm)\nB (mm)\nQuantité\nQuantité\nQuantité\nProfils de conduits d'air\nClames d'assemblage\nProfils de conduits d'air\nMousse autocollante\nProfils d'angle\nBande adhésive alu\nProfils d'angle\nBoulons avec écrous\nTiges filetées M8\nRails de montage crantés\nVis à béton M8\nRails de montage crantés\nBoulons + écrous GT\nKit d'étanchéité (gris)\nSupports en L\nAccessoires\nAccessoires\nTHA M8 L= 1m\nHCCS 06L35M8 (100pcs)\nHLC (100pcs)\nSL (3m) \nSKC (200pcs)\nGAS 15 x 6 mm (10 x 10m)\nALUTAPE 40 - 75 mm\nMR20 - L=2m\nMR-GT 41x21 L=2m - 2,0\nMR-GT 41x41 L=3m - 2,0\nSDD 400\nKPL-D 20 (L=3M)\nKPL-D 30 (L=3M)\nSFX-20/3 \nSFX-30/3\nBNU M8x25\nDimensions A x B = Dimensions du conduit SDR\nDimensions A x B = Dimensions du conduit SDR\n\nSLNB-GT M8 L=40 (100pcs)\nSLN M8\nRail de montage\nEcrous coulissants\nGlissières pour profils",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "*Longueur standard du conduit = 1500mm"
+}

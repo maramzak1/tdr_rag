@@ -1,0 +1,79 @@
+{
+  "filename": "Kleemola_Short-presentation-by-the-panelists.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\Kleemola_Short-presentation-by-the-panelists.pdf",
+  "num_pages": 5,
+  "language": "en",
+  "ocr_used": true,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: slides?|presentation|seminar|webinar",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "(Long-Term) Data Retention\nimpulse presentation\nMari Kleemola, FSD/TAU & CESSDA\neosc Symposium, Berlin\nOctober 22nd 2024",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "What constitutes a TDR in the context of \nEOSC?\n• Repositories are key actors in preserving data\n• Current repository landscape is very diverse\n• Definition of ’trustworthy digital repository’ volatile\n• TF on Long Term Data Preservation emphasised that “repositories that undertake to \noffer preservation services and can meet defined criteria for their organisational \ninfrastructure, digital object management, technical infrastructure and security \nprovision are candidates to be a Trustworthy Digital Repository (TDR)”\n• The European Commission groups “trusted” repositories into three categories \n(Open Science HE MGA requirements) and requires that trusted repositories e.g. \ndisplay specific characteristics of organisational, technical and procedural quality, \nsuch as services, mechanisms and/or provisions that are intended to secure the \nintegrity and authenticity of their contents, thus facilitating their use and re-use in \nthe short- and long-term\n• How to best assess trustworthiness? \n• Should a TDR have a certification?",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "24 partners\nGoals\nConsensus on what constitutes a TDR in the \ncontext of EOSC\nImprove repositories’ FAIR-enabling \ncapabilities\nEnhanced interoperability across repositories \nand accelerated adoption of best practices\nOperational Network of TDRs\nFacilitation of future TDR collective action\nBetter alignment of the EOSC ecosystem with \nthe requirements of repositories and their \nNetwork of TDRs can deliver \nbenefits of taking action \ncollaboratively, e.g.\nunite the repository community beyond finite \nproject efforts\noffer a coordination and networking \nmechanism for addressing common \nchallenges\nfoster a supportive open science \nenvironment\nguarantee FAIR data sharing also in the \nfuture \nThe five project pillars\nProject management and \ncoordination \nNetwork governance & value-add \nTDR harmonization & interoperability \nTraining & support \nCommunication & outreach \n1/2025 - 12/2027 \ncoordinated by \nCSC - IT Centre for \nScience \nPI Damien Lecarpentier\nvarious domains, \nrepository types and \ncountries",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "•FIDELIS will address this issue by providing an overall matrix of \ncharacteristics, functions and activities exhibited across a \nbroad range of repositories \n•The matrix will act as a reference model for alignment and \ncooperation \n•We expect to harmonise, inform and validate existing criteria \nrather than replace them\n•FIDELIS will support and guide repositories in achieving a TDR \nstatus and their continuous improvement in the EOSC context",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "Thank you!",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "integrity and authenticity of their contents, thus facilitating their use and re-use in"
+}

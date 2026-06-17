@@ -1,0 +1,559 @@
+{
+  "source_file": "20180528_TdR-Assistance-tech_Alternative-CareVF.json",
+  "chunk_count": 55,
+  "total_chars": 38317,
+  "overlap_chars": 10928,
+  "avg_overlap_pct": 28.519978077615683,
+  "chunks": [
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0000",
+      "text": "[Préambule]\nTermes de Référence\nAppel à consultation\nASSISTANCE TECHNIQUE POUR LA MISE EN ŒUVRE DE PILOTES ET\n\nREMPLACEMENT\nMission\nAssistance technique pour la mise en œuvre de pilotes visant le\nrenforcement de la qualité de la protection de remplacement au Maroc\nincluant le développement de modèles nationaux et le renforcement de\ncapacités de travailleurs sociaux. Appui aux adolescents et jeunes pris en charge par des Etablissements\nde protection sociale incluant ceux en situation d’handicap,\n\n3. Renforcement familial\n4. Mécanismes de Gatekeeping.",
+      "overlap_text": "",
+      "length": 555,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0001",
+      "text": "Type de contrat\nContrat de consultance\nDurée\n100 jours étalés sur une période de 10 mois (de juillet 2018 à avril 2019)\nDate de début\nJuillet 2018\nDate limite\nPropositions\n\n25 Juin 2018 avant Midi\nProcessus de sélection Appel à consultation\nP a g e 2 | 15\nCONTENU\n\nContexte général :\nP a g e 3 | 15\n\n1. Termes & Acronymes\nCIDE\nConvention internationale des droits\nde l’enfant\nPPIPEM\nPolitique publique intégrée de la\nprotection de l’enfance\nMSFEDS\nMinistère de la Solidarité, de la\nFamille, de l’Egalité et du\nDéveloppement Social\nPNMO\nProgramme National de Mise en\nŒuvre de la PPIPEM\nEntraide Nationale\nREC\nRéférentiel national des emplois et\ncompétences\nEPS\nEtablissements de Protection Sociale\nTdR\n\n2.",
+      "overlap_text": "Renforcement familial\n4. Mécanismes de Gatekeeping.",
+      "length": 704,
+      "overlap_length": 51,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0002",
+      "text": "Contexte général :\nTous les enfants devraient grandir au sein de familles protectrices et la perte de la protection\nparentale et familiale est un grand facteur de vulnérabilité qui nécessite la mise en place de mesures\nde protection en termes de prévention et de prise en charge. Tous les enfants qui sont\ntemporairement ou définitivement privés de milieu familial et grandissent dans des Institutions\ndevraient recevoir l’appui et l’accompagnement nécessaire pour pouvoir vivre autant que possible de\nmanière autonome et inclusive et avoir accès aux services de base selon leurs besoins spécifiques. Ils\ndevraient aussi réintégrer leurs familles et/ou communautés afin de participer à la vie de leur société\net transiter vers la vie active et citoyenne.",
+      "overlap_text": "CIDE\nConvention internationale des droits\nde l’enfant\nPPIPEM\nPolitique publique intégrée de la\nprotection de l’enfance\nMSFEDS\nMinistère de la Solidarité, de la\nFamille, de l’Egalité et du\nDéveloppement Social\nPNMO\nProgramme National de Mise en\nŒuvre de la PPIPEM\nEntraide Nationale\nREC\nRéférentiel national des emplois et\ncompétences\nEPS\nEtablissements de Protection Sociale\nTdR\n\n2.",
+      "length": 754,
+      "overlap_length": 382,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0003",
+      "text": "La prévention de la perte de la protection familiale est un axe majeur de la protection de\nremplacement qui vise à éviter des séparations familiales nuisibles suivies de longs et couteux\nplacements non nécessaires en institution. La prévention doit s’adapter aux différents besoins des\nparents et de l’enfant en termes d’information, de conseil, d’orientation, d’appui juridique, de\nmédiation familiale, d’accompagnement ou de soutien, elle est nécessairement personnalisée,\nmultidimensionnelle et globale. En effet, privés de protection familiale et de réseaux de soutien, les\nenfants et jeunes pris en charge par les établissements de protection sociale, constituent un groupe\nparticulièrement vulnérable aux problèmes sociaux.",
+      "overlap_text": "Ils\ndevraient aussi réintégrer leurs familles et/ou communautés afin de participer à la vie de leur société\net transiter vers la vie active et citoyenne.",
+      "length": 729,
+      "overlap_length": 153,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0004",
+      "text": "Parmi les ruptures auxquelles ils sont exposés,\ncelle qu’ils vivent en quittant les structures à leur majorité est sans doute l’une des plus violentes. Devant s’engager dans la vie adulte « autonome » à un âge beaucoup plus précoce que leurs pairs\nvivant dans un cadre familial communautaire, beaucoup d’entre eux témoignent de grandes difficultés\nà s’engager dans la vie d’adulte suite à l’arrêt des services sociaux lors de leur sortie de l’institution,\nsans préparation, ni transition, ni accompagnement à l’autonomie.",
+      "overlap_text": "En effet, privés de protection familiale et de réseaux de soutien, les\nenfants et jeunes pris en charge par les établissements de protection sociale, constituent un groupe\nparticulièrement vulnérable aux problèmes sociaux.",
+      "length": 521,
+      "overlap_length": 222,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0005",
+      "text": "Globalement, la convention internationale des droits de l’enfant (CIDE) et celle relative aux droits des\npersonnes en situation d’handicap promeuvent la non-discrimination, l‘approche droits, l’accès aux\nservices essentiels notamment la Santé, Education, Formation, Protection sociale, l’Equité en termes\nd’employabilité, et l’inclusion sociale pour tous les enfants et jeunes. Par ailleurs la CIDE cite dès son préambule que chaque enfant a le droit de grandir au sein d’une\nfamille qui lui apporte affection, respect et sécurité et l’opportunité d’intégration sociale la plus\nnaturelle.",
+      "overlap_text": "Devant s’engager dans la vie adulte « autonome » à un âge beaucoup plus précoce que leurs pairs\nvivant dans un cadre familial communautaire, beaucoup d’entre eux témoignent de grandes difficultés\nà s’engager dans la vie d’adulte suite à l’arrêt des services sociaux lors de leur sortie de l’institution,\nsans préparation, ni transition, ni accompagnement à l’autonomie.",
+      "length": 588,
+      "overlap_length": 369,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0006",
+      "text": "En 2005, s’ajoute l’observation générale no 7 de ladite convention concernant la petite\nP a g e 4 | 15\nenfance laquelle stipule que quand l’enfant grandit en dehors d’un cadre familial protecteur, le droit\nde l’enfant au développement est sérieusement compromis. Les lignes directrices des Nations Unies de 2009, relatives à la protection de remplacement pour les\nenfants, expliciteront que si malgré tous les efforts mis en œuvre pour le maintien ou le retour de\nl’enfant dans sa famille biologique ou élargie, cela s’avère impossible dans des délais appropriés, ou\nest jugé contraire à l’intérêt supérieur de l’enfant, des solutions durables et définitives comme la\nKafala devraient être envisagées.",
+      "overlap_text": "Par ailleurs la CIDE cite dès son préambule que chaque enfant a le droit de grandir au sein d’une\nfamille qui lui apporte affection, respect et sécurité et l’opportunité d’intégration sociale la plus\nnaturelle.",
+      "length": 701,
+      "overlap_length": 210,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0007",
+      "text": "À défaut, ou en attendant, La prise en charge de l’enfant au sein de\nsa communauté, par une famille d’accueil, devrait être encouragée, dans la mesure où elle permet une\ncontinuité dans la socialisation et le développement. Plus particulièrement, les Lignes directrices proposent de structurer les services d’accompagnement\ndes jeunes placés en prévoyant une phase de transition pour une préparation progressive, se basant\nsur un projet de vie, régulièrement revu, un volet d’insertion socio-professionnel, une approche\ninclusive et participative.",
+      "overlap_text": "Kafala devraient être envisagées.",
+      "length": 547,
+      "overlap_length": 33,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0008",
+      "text": "Et, concernant les enfants et jeunes ayant des besoins spécifiques, les lignes\ndirectrices, mettent en exergue avant tout la prévention de tout placement, initiale ou prolongé,\ninutile en institution, au détriment de la mise en place de services intégrés de réhabilitation et/ou\nréinsertion de type communautaire et indiquent que le processus (notamment la durée) et panier des\nservices de transition et de post placement devraient prendre en compte le sexe, l’âge, la maturité de\nd’handicap ou le cas de jeunes parents et leurs enfants.",
+      "overlap_text": "Plus particulièrement, les Lignes directrices proposent de structurer les services d’accompagnement\ndes jeunes placés en prévoyant une phase de transition pour une préparation progressive, se basant\nsur un projet de vie, régulièrement revu, un volet d’insertion socio-professionnel, une approche\ninclusive et participative.",
+      "length": 537,
+      "overlap_length": 323,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0009",
+      "text": "Au Maroc, on estime que près de 1150001 enfants vivent dans des établissements de protection\nsociale au Maroc2 et sont privés de milieu familial, principalement en raison de leur pauvreté, de leur\nabandon, de leur handicap ou non accès aux services de proximité notamment l’éducation et les soins\nspécifiques liés à l’handicap. Actuellement, plus de 1300 établissements de protection sociale (EPS)\nexistent au Maroc. La prise en charge en fonction du type d’établissement de protection sociale, est\npermanente ou provisoire, totale ou partielle. Elle comprend des services d’accueil, d’orientation,\nd’hébergement, d’alimentation, des soins paramédicaux et le suivi socio-éducatif.",
+      "overlap_text": "",
+      "length": 680,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 9
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0010",
+      "text": "Les EPS au Maroc\npeuvent être des maisons de prise en charge des enfants (Dar Al Atfal), des maisons d’étudiant et\nd’étudiante (Dar Attalib), des établissements de protection, de rééducation ou de requalification des\npersonnes en situation de handicap ou des établissements de protection, de rééducation et de\nrequalification des enfants dans des situations difficiles. L’étude nationale sur les enfants en situation de handicap abandonnés dans des institutions au Maroc3\nestime que les enfants en situation de handicap représentent en moyenne entre 20% à 50%.",
+      "overlap_text": "La prise en charge en fonction du type d’établissement de protection sociale, est\npermanente ou provisoire, totale ou partielle. Elle comprend des services d’accueil, d’orientation,\nd’hébergement, d’alimentation, des soins paramédicaux et le suivi socio-éducatif.",
+      "length": 560,
+      "overlap_length": 263,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0011",
+      "text": "Cette\nsituation représentant un défi majeur pour ces établissements, qui créés initialement pour venir en\naide à la prise en charge, temporaire, d’enfants abandonnés se retrouvent progressivement\nresponsables de la prise en charge, à vie, d’enfants lourdement handicapés. De plus, cette forte institutionnalisation de la protection de remplacement au Maroc cause de grandes\ndifficultés d’insertion socio-professionnelle des jeunes dans la vie active et nécessite le renforcement\ndes réponses en termes d’appui aux familles et de mesures alternatives à l’institutionnalisation.",
+      "overlap_text": "L’étude nationale sur les enfants en situation de handicap abandonnés dans des institutions au Maroc3\nestime que les enfants en situation de handicap représentent en moyenne entre 20% à 50%.",
+      "length": 576,
+      "overlap_length": 190,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0012",
+      "text": "2 Incluant les établissements d’appui à la scolarisation (Dar Talib.a)\n3 Menée par Handicap international au Maroc en 2014\nP a g e 5 | 15\nL’Entraide Nationale (EN), sous la tutelle du Ministère de la Solidarité, de la Famille, de l’Egalité et du\nDéveloppement Social (MSFEDS) est l’agence nationale, qui gère avec le secteur associatif, les\nEtablissements de Protection Sociale (EPS) en charge d’accueillir les enfants placés pour leurs\nprotections sociales4.",
+      "overlap_text": "De plus, cette forte institutionnalisation de la protection de remplacement au Maroc cause de grandes\ndifficultés d’insertion socio-professionnelle des jeunes dans la vie active et nécessite le renforcement\ndes réponses en termes d’appui aux familles et de mesures alternatives à l’institutionnalisation.",
+      "length": 459,
+      "overlap_length": 304,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0013",
+      "text": "En 2006, la loi n°14-05 relative aux conditions d’ouverture et de gestion des EPS, avait pour objectif de\nrehausser la qualité de prise en charge et d’encadrement des EPS, à travers les normes techniques\nminima à respecter en fonction de la capacité d’accueil de l’établissement, les conditions d’hygiène, de\nprévention et de sécurité, les normes d’encadrement et d’équipement de l’établissement, les\nqualifications requises du personnel chargé de la direction et de l’encadrement des activités de\nl’établissement, notamment socio-éducatif et les règles à observer en matière de gestion\nadministrative et financière.",
+      "overlap_text": "P a g e 5 | 15\nL’Entraide Nationale (EN), sous la tutelle du Ministère de la Solidarité, de la Famille, de l’Egalité et du\nDéveloppement Social (MSFEDS) est l’agence nationale, qui gère avec le secteur associatif, les\nEtablissements de Protection Sociale (EPS) en charge d’accueillir les enfants placés pour leurs\nprotections sociales4.",
+      "length": 616,
+      "overlap_length": 336,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0014",
+      "text": "En 2014 Le MSFFDS a lancé une politique publique intégrée de la protection de l’enfance (PPIPEM) qui\nprévoit de mettre en place un cadre légal aligné avec les conventions internationales, un dispositif\nterritorial de protection de l’enfance, une standardisation des services, des normes sociales\nprotectrices ainsi que des mesures de suivi & évaluation et de suivi indépendant. Le Programme\nNational de Mise en Œuvre (PNMO) 2016-2020 prévoit, à travers de nombreuses mesures, la mise en\nplace de standards minima pour les structures d’accueil et de prise en charge en matière de protection\ndes enfants pérennisé par la mise en place d’un système d’accréditation et d’évaluation régulière de la\nconformité.",
+      "overlap_text": "",
+      "length": 705,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 14
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0015",
+      "text": "Il inclut également des mesures en lien avec le renforcement des services et structures de\nprotection sociale et visant à valoriser la famille comme premier acteur pour la protection et le\ndéveloppement de l’enfant pour l’aider à répondre aussi bien aux besoins matériels de l’enfant qu’à\nses besoins en matière d’affection, de santé, d’éducation, etc. Il inclut aussi le renforcement du\nplacement familial à travers le développement d’un cadre réglementaire pour les familles d’accueil, la\nréforme de la Kafala.",
+      "overlap_text": "Le Programme\nNational de Mise en Œuvre (PNMO) 2016-2020 prévoit, à travers de nombreuses mesures, la mise en\nplace de standards minima pour les structures d’accueil et de prise en charge en matière de protection\ndes enfants pérennisé par la mise en place d’un système d’accréditation et d’évaluation régulière de la\nconformité.",
+      "length": 512,
+      "overlap_length": 327,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0016",
+      "text": "En 2016 la loi cadre 97.13 relative à la protection et la promotion des droits des PSH prévoit un\npartenariat avec les institutions et les associations concernées, ayant pour objet de fournir, au-delà de\nl’accès aux services de base (santé, éducation, …), des services spécialisés d’éducation et de formation\nprofessionnelles et différentes formes de soutien et d’assistance sociaux entre autres au profit des EPS\nchargées des PSH. En 2017, la nouvelle loi 65-15 relative aux établissements de protection sociale, récemment\npromulguée, se caractérise par la prise en charge selon l’approche « droits humains », l’élargissement\ndu panier des services, la responsabilisation des Directeurs des EPS et l’adoption de cahiers des\ncharges, générales et spécifiques pour chaque type d’établissement.",
+      "overlap_text": "Il inclut aussi le renforcement du\nplacement familial à travers le développement d’un cadre réglementaire pour les familles d’accueil, la\nréforme de la Kafala.",
+      "length": 792,
+      "overlap_length": 159,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0017",
+      "text": "Le MFESDS et l’EN, avec l’appui de l’UNICEF, prévoient de poursuivre dans le cadre du programme\npays 2017-2021 de coopération du bureau de l’UNICEF avec le gouvernement du Maroc, des actions\nen lien avec le renforcement du travail social, la standardisation des normes des structures et services\nde prise en charge des enfants privés de protection familiale et le renforcement des alternatives au\nplacement des enfants dans les institutions, incluant l’axe prévention. 4 Les enfants en conflit avec la loi ne font pas partie des groupes cibles des EPS. P a g e 6 | 15\nParmi les chantiers lancés en 2017-2018, il y a le renforcement du travail, la standardisation des\nnormes de prise en charge et le programme Mouakaba d’appui à l’insertion socio-professionnelle des\nadolescents et jeunes placés au sein des EPS.",
+      "overlap_text": "En 2017, la nouvelle loi 65-15 relative aux établissements de protection sociale, récemment\npromulguée, se caractérise par la prise en charge selon l’approche « droits humains », l’élargissement\ndu panier des services, la responsabilisation des Directeurs des EPS et l’adoption de cahiers des\ncharges, générales et spécifiques pour chaque type d’établissement.",
+      "length": 811,
+      "overlap_length": 360,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0018",
+      "text": "En 2017, le MFSEDS avec l’appui de l’UNICEF a lancé une étude visant l’établissement d’un Référentiel\nnational des emplois et compétences (REC) du travail social, qui définisse les catégories, les profils, les\ncompétences clés correspondantes et les conditions d’accès ainsi que d’un Référentiel national des\nformation initiales (filières de formation, programmes et compétences).Un rapport intérmédiaire\ndéfinissant des propositions pour ces 2 référentiels (Emplois-Formations initiales) a été élaboré et il\nreste à compléter un cadre national d’orientation pour la formation continue, l’élaboration d’un socle\ncommun de savoirs et savoir-faire nécessaires à l’exercice optimal du travail social dans le secteur de\nla protection de l’enfance et les modalités de mise en application des référentiels",
+      "overlap_text": "P a g e 6 | 15\nParmi les chantiers lancés en 2017-2018, il y a le renforcement du travail, la standardisation des\nnormes de prise en charge et le programme Mouakaba d’appui à l’insertion socio-professionnelle des\nadolescents et jeunes placés au sein des EPS.",
+      "length": 799,
+      "overlap_length": 258,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0019",
+      "text": "Fin 2017, Le MFSEDS et l’EN, avec l’appui de l’UNICEF, ont également lancé une étude visant la\ncatégorisation (nomenclature)\ndes différents établissements de protection des enfants,\nl’établissement d’un référentiel des normes et standards et la proposition d’un programme de\nperfectionnement, d’accompagnement et de suivi pour la mise en application du référentiel. Ces\nrésultats serviront de base à l’élaboration des futurs cahiers des charges généraux et spécifiques de la\nnouvelle Loi 65-15 pour chaque type EPS.",
+      "overlap_text": "",
+      "length": 515,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 19
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0020",
+      "text": "Enfin en novembre 2017, le MFSEDS a lancé le programme national « Mouakaba » visant à élargir le\npanier de services de protection pour intégrer l’amélioration de la qualité de prise en charge des\nenfants dans les institutions, leur préparation à la sortie des structures de prise en charge et leur\naccompagnement vers l’autonomie et l’insertion socioprofessionnelle. C’est dans ce contexte qu’il a été convenu d’entreprendre la présente assistante technique. Plus\nparticulièrement, cette assistance technique est inscrite dans l’axe « Expérimentation des approches\ninclusives et novatrices en matière de prévention de l’institutionnalisation et de réintégration des\nenfants dans leur environnement familial et communautaire ».",
+      "overlap_text": "Ces\nrésultats serviront de base à l’élaboration des futurs cahiers des charges généraux et spécifiques de la\nnouvelle Loi 65-15 pour chaque type EPS.",
+      "length": 726,
+      "overlap_length": 149,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0021",
+      "text": "Elle vise particulièrement à soutenir le\nMFESDS et l’EN, à partir de la capitalisation des expériences existantes au Maroc, à développer des\nmodèles spécifiant les paniers de services multisectoriels (services sociaux, éducation, formation, aide\nà l’emploi, aide au logement, santé et protection sociale), les lignes guide d’interventions et des\nstandards minima tout en renforçant le rôle et l’action des travailleurs sociaux. Le rôle des projets pilotes est de créer une plateforme de travail, faisant le pont entre les réalités du\nterrain et les standards visés par les politiques, et créant des espaces de collaboration et de\ndéveloppement de mécanismes de coordination entre les différentes parties prenantes et acteurs\nconcernés afin de valider et enrichir les modèles développés.",
+      "overlap_text": "C’est dans ce contexte qu’il a été convenu d’entreprendre la présente assistante technique. Plus\nparticulièrement, cette assistance technique est inscrite dans l’axe « Expérimentation des approches\ninclusives et novatrices en matière de prévention de l’institutionnalisation et de réintégration des\nenfants dans leur environnement familial et communautaire ».",
+      "length": 786,
+      "overlap_length": 359,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0022",
+      "text": "L’objectif recherché est\nd’institutionnaliser dans les politiques des services appropriés, réalistes et déployable à l’échelle\nnationale. P a g e 7 | 15\n\n3. Objectifs de l’assistance technique\nL’objectif global est de fournir une assistance technique afin de soutenir le MFSEDS, l’EN, les EPS\npilotes et les partenaires concernés dans l’opérationnalisation de programmes nationaux pour les 4\ndomaines :\n1. L’appui aux adolescents et jeunes pris en charge à leur sortie des EPS (préparation, Transition et\nsoutien Post-sortie), incluant ceux à besoins spécifiques,\n2. Le renforcement familial, notamment l’appui aux jeunes mères en détresse (incluant les Unité\nMère-Enfants) pour prévenir l’abandon,\n3. La réunification d’enfants placés en EPS avec leurs familles d’origine,\n4.",
+      "overlap_text": "Le rôle des projets pilotes est de créer une plateforme de travail, faisant le pont entre les réalités du\nterrain et les standards visés par les politiques, et créant des espaces de collaboration et de\ndéveloppement de mécanismes de coordination entre les différentes parties prenantes et acteurs\nconcernés afin de valider et enrichir les modèles développés.",
+      "length": 776,
+      "overlap_length": 358,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 22
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0023",
+      "text": "Les mécanismes de régulation et suivi des placements en EPS (Gatekeeping). Les objectifs spécifiques sont, pour chacun des 4 domaines:\n\n1. L’appui à la modélisation de cadres nationaux qu’il s’agira d’opérationnaliser via un processus\nitératif et participatif en programmes nationaux à l’aide de cadre logique générique et feuille de\nroute multi-sectorielle. L’appui au développement et à la capitalisation des projets pilotes en termes de cadre logique\nspécifique aux pilotes, de paniers de services, de lignes guides, d’outils de travail et descriptifs de\npostes.",
+      "overlap_text": "Le renforcement familial, notamment l’appui aux jeunes mères en détresse (incluant les Unité\nMère-Enfants) pour prévenir l’abandon,\n3. La réunification d’enfants placés en EPS avec leurs familles d’origine,\n4.",
+      "length": 565,
+      "overlap_length": 209,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 23
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0024",
+      "text": "Il est à noter que ce travail devrait se faire en synergie avec les résultats des deux études\nencours citées ci-dessus (Référentiel des emplois et compétences des travailleurs sociaux et la\nstandardisation des normes de prise en charge au sein des EPS). Le renforcement des capacités des travailleurs sociaux via des ateliers de formation-action. Concrètement, les consultants seront donc amenés, pour chacune des 4 domaines de l’assistance\ntechnique, à :\nSoutenir les acteurs au niveau central à concevoir un modèle national et approche\nd’opérationnalisation, en dressant une cartographie des acteurs, des besoins et ressources\ndisponibles.",
+      "overlap_text": "L’appui au développement et à la capitalisation des projets pilotes en termes de cadre logique\nspécifique aux pilotes, de paniers de services, de lignes guides, d’outils de travail et descriptifs de\npostes.",
+      "length": 641,
+      "overlap_length": 206,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 24
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0025",
+      "text": "Il s’agira dans ce sens d’animer une série d’ateliers de conceptualisation, de\nconsolidation, de concertation, de dissémination ainsi que de planification aboutissant au\ndéveloppement d’une feuille de route pour le déploiement national. Appuyer le développement et ensuite capitalisation de projets pilotes au niveau de 4 sites pilotes\nse localisant respectivement à (Rabat, Casablanca et Souss-Massa) via des ateliers de\ndéveloppement, d’auto-évaluation et de capitalisation des pilotes. Animer des ateliers de formation-action des travailleurs sociaux aboutissant à la validation et\nappropriation des modules de formation et outils de travail ainsi que de modules de renforcement\ndes compétences de vie des jeunes care Leavers, en termes d’autonomie et d’inclusion sociale.",
+      "overlap_text": "Le renforcement des capacités des travailleurs sociaux via des ateliers de formation-action. Concrètement, les consultants seront donc amenés, pour chacune des 4 domaines de l’assistance\ntechnique, à :\nSoutenir les acteurs au niveau central à concevoir un modèle national et approche\nd’opérationnalisation, en dressant une cartographie des acteurs, des besoins et ressources\ndisponibles.",
+      "length": 775,
+      "overlap_length": 387,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 25
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0026",
+      "text": "Référence de la Consultation :\nLa Constitution de 2011 ;\nLa Loi 14-05 et la loi 65-15 relative aux établissements de protection sociale ;\nP a g e 8 | 15\nLa politique publique intégrée de protection de l’enfance et son programme national de mise en\nœuvre ;\nLa politique publique intégrée pour la promotion des droits des personnes en situation de\nhandicap au Maroc ;\nLe rapport du diagnostic des établissements de protection sociale de 2013 ;\nLa Convention internationale relative aux droits des personnes handicapées ;\nLes Principes Directeurs de la Convention des Droits de l’Enfant et de ses protocoles facultatifs ;\nLes recommandations et observations finales du Comité des Droits de l’Enfant 2014 ;\nLes Lignes Directrices relatives à la Protection de Remplacement pour les Enfants ;\nL’Étude du Se crétaire Général des Nations Unies sur la violence contre les enfants ;\nL’analyse de la situation des enfants et des femmes UNICEF – ONDE 2014 ;\nRapport de l’étude relative au référentiel des emploi et des compétences de travailleurs sociaux\nau Maroc.",
+      "overlap_text": "Animer des ateliers de formation-action des travailleurs sociaux aboutissant à la validation et\nappropriation des modules de formation et outils de travail ainsi que de modules de renforcement\ndes compétences de vie des jeunes care Leavers, en termes d’autonomie et d’inclusion sociale.",
+      "length": 1052,
+      "overlap_length": 286,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 26
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0027",
+      "text": "(en cours de finalisation). Chronogramme Global Prévisionnel & Résultats Attendus\nLa mission de l’équipe de consultants se déroulera à partir du mois de juillet 2018 pour une durée\ntotale de 10 mois. La consultation prévoit un accompagnement régional sur 3 régions cibles et devra\nprendre fin au plus tard au 30 juin 2019. Méthodologie de l’assistance technique\nCes pilotes s’appuieront sur des ateliers de réflexion, d’échange et de formation-action, avec\ncollaboration pour la production et appropriation des livrables.",
+      "overlap_text": "",
+      "length": 521,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 27
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0028",
+      "text": "En étroite collaboration avec la section\nProtection de l’Enfance du bureau de l’UNICEF Maroc, les consultants appuieront les équipes centrales\net régionales du Ministère de la Famille, de la Solidarité, de l’Egalité, et du développement Social et de\nl’Entraide Nationale ainsi que les équipes des EPS pilotes partenaires (Point focal, Responsable\npédagogiques, Travailleurs sociaux). P a g e 9 | 15\nLes consultants devront également proposer un mode optimal de gouvernance de la présente\nassistance.",
+      "overlap_text": "La consultation prévoit un accompagnement régional sur 3 régions cibles et devra\nprendre fin au plus tard au 30 juin 2019. Méthodologie de l’assistance technique\nCes pilotes s’appuieront sur des ateliers de réflexion, d’échange et de formation-action, avec\ncollaboration pour la production et appropriation des livrables.",
+      "length": 499,
+      "overlap_length": 321,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 28
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0029",
+      "text": "A titre d’orientation ci-dessous un tableau récapitulatif des tâches et Livrables de\nl’assistance :\n\nLivrables Clés\nMobilisation &\nConceptualisation\n1.Mobiliser les acteurs concernés à travers\ndes ateliers intersectoriels visant le\ndéveloppement de modèle de Panier de\nservices et approches d’Opérationnalisation\nTdR Ateliers Lancement/Conceptualisation\nCartographie des acteurs par Domaine\nModèles & Approches d’opérationnalisation par Domaine\n\nMécanismes de Coordination et Interfaces au niveau\nterritorial et national\n2.Contribuer au développement des Pilotes\nincluant la modélisation des Programmes et\nmodes opératoires de mise en œuvre\nTdR Ateliers Lancement/Développement Pilotes\nDocuments projet revus par Domaine (Cadres logiques,\nplans d’action et Matrice Programmes /services mis en\nœuvre, Ressources mobilisées)\nMécanismes de Suivi et Coordination au niveau territorial\nAppui Soutenu aux Projets Pilotes\n\n3.",
+      "overlap_text": "P a g e 9 | 15\nLes consultants devront également proposer un mode optimal de gouvernance de la présente\nassistance.",
+      "length": 918,
+      "overlap_length": 115,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 29
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0030",
+      "text": "Animer des ateliers d’encadrement\nrapproché avec les travailleurs sociaux des\nprojets pilotes et des ateliers de formationsactions en groupe plus élargi pour partage\nd’expérience entre ONG. Assurer la participation active des\nadolescents et jeunes à travers des\nTdR des formations par Domaine\nKits formation des travailleurs sociaux\nTdR des ateliers avec les jeunes\nModules de renforcement des jeunes pour la participation\nincluant des modules Life skills ciblant l’autonomie et\nl’inclusion sociale\nRéférentiel des Concepts (Arabe et Français)\nSupports destinés aux jeunes (Youth friendly)\n(Arabe,Français)\n\n4.",
+      "overlap_text": "Ressources mobilisées)\nMécanismes de Suivi et Coordination au niveau territorial\nAppui Soutenu aux Projets Pilotes\n\n3.",
+      "length": 610,
+      "overlap_length": 118,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 30
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0031",
+      "text": "Assurer une assistance technique\nsoutenue visant l’appui à la mise en œuvre\nainsi que la Documentation & Capitalisation\nvisant à\nconsolider les projets pilotes en dégageant\ndes recommandations, explorant les\nchallenges de mise en œuvre, les défis de\ncoordination et d’interface au niveau\nterritorial.",
+      "overlap_text": "TdR des formations par Domaine\nKits formation des travailleurs sociaux\nTdR des ateliers avec les jeunes\nModules de renforcement des jeunes pour la participation\nincluant des modules Life skills ciblant l’autonomie et\nl’inclusion sociale\nRéférentiel des Concepts (Arabe et Français)\nSupports destinés aux jeunes (Youth friendly)\n(Arabe,Français)\n\n4.",
+      "length": 300,
+      "overlap_length": 348,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 31
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0032",
+      "text": "TdR Ateliers de Capitalisation, Supports & Compte rendu ;\nVersions successives par Domaine suite à l’avancement des\npilotes des lignes guides, & Standards\n\nTdR Ateliers d’auto-évaluation\nDocuments de Capitalisation narratif\nConsolidation & Dissémination\npour Appui au Déploiement\nNational\n5.Réajuster Modèles Nationaux\nTdR Ateliers Consolidation, Supports & Compte rendu ;\nVersions des Modèles Nationaux réajustées et consolidées\nsuite retour Capitalisation Pilotes\n\n6.Développer Cadre Institutionnel\nHarmonisé\nTdR Ateliers Concertation, Supports & Compte rendu ;\nProposition de cadre institutionnel harmonisé\n7.Contribuer à la dissémination finale ayant\npour objectif la mobilisation des acteurs\npour le déploiement de programmes\nnationaux\nTdR Ateliers de dissémination, Supports & Compte rendu ;\nSu pports de communication;\n8.Elaborer une feuille de route\nmultisectorielle\nTdR Ateliers Planification, Supports & Compte rendu ;\nProposition de Plan d’action coordonné, ciblé et chiffré.",
+      "overlap_text": "Assurer une assistance technique\nsoutenue visant l’appui à la mise en œuvre\nainsi que la Documentation & Capitalisation\nvisant à\nconsolider les projets pilotes en dégageant\ndes recommandations, explorant les\nchallenges de mise en œuvre, les défis de\ncoordination et d’interface au niveau\nterritorial.",
+      "length": 986,
+      "overlap_length": 300,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 32
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0033",
+      "text": "P a g e 10 | 15\n\nDélais & Durée\n% de paiement\nDate de démarrage souhaitée : Juillet 2018\n\nLOT Livrables 1: RAPPORT DE LANCEMENT\n15 jours\n15%\nPV points clé des Réunions Cadrage avec les acteurs institutionnels et Equipes Projets Pilotes ;\nTdR, Supports et ensuite rapport des Ateliers de lancement par Domaine (Nationaux et Pilotes);\nBenchmarks pertinents (2-3 pays) ;\nCartographie des acteurs par Domaine ;\nRapport résumant la phase Lancement incluant un résumé du référentiel documentaire, l’approche méthodologique préconisée,\nl’analyse sommaire des acteurs, l’Organisation des Equipes proposée (Pôle social, autres secteurs & projets Pilotes) &\nChronogramme détaillé incluant les tâches, responsables et livrables, tenant compte des phases et domaines ;\nVersion ppt du rapport pour Présentation au comité de suivi & PV comité de suivi.",
+      "overlap_text": "",
+      "length": 838,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 33
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0034",
+      "text": "LOT Livrables 2 : RAPPORT ANALYTIQUE INTERMÉDIAIRE\n35 jours\n35%\nRapports de visite terrain;\nTdR, Supports et ensuite rapport des Ateliers de Conceptualisation par Domaine ;\nVersions initiales des Modèles-Panier de Services & Approches d’opérationnalisation et Coordination par Domaine (Appui aux\njeunes, Prévention de l’abandon via Unité Mère-enfants, Réunification, Gatekeeping);\nTdR, Supports et ensuite rapport des Ateliers de Développement site par Domaine ;\nDocuments Projets Pilotes revus par Domaine (Matrice Programme/Services, Cadre logique, Plan d’action, Mode opératoire et\nRessources/Parties prenantes mobilisés, Mécanismes de Suivi et Coordination au niveau territorial…) ;\nTdR des formations par Domaine;\nPartie 1- Modules de formation des travailleurs sociaux ;\nTdR des ateliers avec l",
+      "overlap_text": "",
+      "length": 800,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 34
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0035",
+      "text": "es jeunes ;\nPartie 1-Modules de renforcement des jeunes pour la participation incluant des modules Life skills ciblant l’autonomie et\nl’inclusion sociale ;\nVersions initiales Supports destinés aux jeunes (Youth friendly) (Arabe et Français)\nVersion ppt du rapport pour Présentation au comité de suivi & PV comité de suivi.",
+      "overlap_text": "Documents Projets Pilotes revus par Domaine (Matrice Programme/Services, Cadre logique, Plan d’action, Mode opératoire et\nRessources/Parties prenantes mobilisés, Mécanismes de Suivi et Coordination au niveau territorial…) ;\nTdR des formations par Domaine;\nPartie 1- Modules de formation des travailleurs sociaux ;\nTdR des ateliers avec l",
+      "length": 322,
+      "overlap_length": 337,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 35
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0036",
+      "text": "Référentiel des Concepts (Arabe et Français)\n\nLOT Livrables 3 : RAPPORT CAPITALISATION\n30 jours\n30%\nRapports de visite terrain ;\nTdR Ateliers de Capitalisation, Supports & Compte rendu ;\nVersions finalisées par Domaine suite à l’avancement des pilotes des lignes guides, outils de travail (Projet de vie, outils\nd’évaluation des compétences et analyse de situations individuelles des bénéficiaires, outils de suivi,…), Descriptifs de postes,\nWorkflows de travail,…\n\nTdR Ateliers d’auto-évaluation Supports & Compte rendu ;\nDocuments de Capitalisation narratif exhaustif, illustré par la synthèse des réalisations, mécanismes et schémas organisationnels\net procédures, en identifiant les exemples et bonnes pratiques à consolider, le cas des jeunes à besoins spécifiques, Gaps,\nContraintes, Leçons app rises, succes stories, expériences les plus marquantes, témoignages, photos.",
+      "overlap_text": "",
+      "length": 877,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 36
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0037",
+      "text": "Partie 2- Modules de formation des travailleurs sociaux ;\nPartie 2-Modules de renforcement des jeunes pour la participation et à travers les Life skills par Domaine (Approche\ndéveloppemental visant l’autonomie et l’inclusion sociale) ;\nVersions finalisées Supports destinés aux jeunes (Youth friendly). Document de Capitalisation narratif exhaustif, illustré par la synthèse des réalisations, mécanismes et modes opératoires, Lignes\nguides et Outils, Standards retenus, Modules de formation, en identifiant les exemples et bonnes pratiques à consolider, le cas\ndes jeunes à besoins spécifiques, Gaps, Contraintes, Leçons apprises, expériences les plus marquantes, témoignages, photos et. Version PPt pour Présentation au comité de suivi & PV comité de suivi.",
+      "overlap_text": "",
+      "length": 758,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 37
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0038",
+      "text": "TdR Ateliers Consolidation, Supports & Compte rendu ;\nVersions des Modèles Nationaux réajustées et consolidées suite retour Capitalisation Pilotes\nTdR Ateliers Concertation, Supports & Compte rendu ;\nProposition de cadre institutionnel harmonisé\nP a g e 11 | 15\n\nDélais & Durée\n% de paiement\n\nLOT Livrables 4 : RAPPORT FINAL DE L’ASSISTANCE\n20 jours\n20%\nTdR Ateliers de dissémination, Supports & Compte rendu ;\nDocument de Capitalisation validé ainsi que les Modules finalisés de formation travailleurs sociaux et renforcement des jeunes ;\nSupports de communication sous forme de synthèse du document de capitalisation (2-3 pages) en version word et Powerpoint,\nplus attractive pour être accessible aussi bien à un large public, qu’à des acteurs plus spécialisés ;\nSynthèse des recommandations explor",
+      "overlap_text": "Version PPt pour Présentation au comité de suivi & PV comité de suivi.",
+      "length": 800,
+      "overlap_length": 70,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 38
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0039",
+      "text": "ant les challenges lors de la mise en œuvre des pilotes au niveau territorial ;\nProposition de Cadre National harmonisé et Feuille de route pour déploiement à l’échelle nationale ;\nTdR Ateliers Planification, Supports & Compte rendu ;\nProposition de Feuille de route sous forme de Plan d’action incluant les rôles et responsabilités,· les activités correspondant aux\nobjectifs des cadre logiques validés, · le calendrier, ·les paniers de services à développer,· les coûts, les ressources disponibles et\nle financement requis; · le cadre de suivi et d’évaluation ainsi queles responsabilités quant à la coordination du processus)\nVersion résumé du rapport final en anglais et en arabe et Version PPt pour Présentation au dernier comité de suivi.",
+      "overlap_text": "Document de Capitalisation validé ainsi que les Modules finalisés de formation travailleurs sociaux et renforcement des jeunes ;\nSupports de communication sous forme de synthèse du document de capitalisation (2-3 pages) en version word et Powerpoint,\nplus attractive pour être accessible aussi bien à un large public, qu’à des acteurs plus spécialisés ;\nSynthèse des recommandations explor",
+      "length": 744,
+      "overlap_length": 389,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 39
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0040",
+      "text": "TOTAL\n100 jours\n100%\n\n8. Assurance qualité\nLes informations collectées devront être soumises à un mécanisme d’assurance qualité rigoureux visant la\nvalidation des données, et ce, en utilisant une variété d’outils dont la triangulation des sources d’informations et\nl’échange permanent avec les gestionnaires de programmes au niveau de l’UNICEF et du Pôle social. Participation et inclusion\nPar ailleurs, l’étude devra être conduite selon une approche participative et inclusive, impliquant un large\néventail de parties prenantes, d'intervenants et de populations cibles.",
+      "overlap_text": "Version résumé du rapport final en anglais et en arabe et Version PPt pour Présentation au dernier comité de suivi.",
+      "length": 570,
+      "overlap_length": 115,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 40
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0041",
+      "text": "Considérations d’ordre éthique pour les consultations avec les\nenfants\nUn comité indépendant d’éthique composé de quatre membres représentants, entre autres, d’un département\ngouvernemental, d’une ONG, d’une université/centre de recherches/Observatoire, d’une agence des NationsUnies, sera chargé de l’examen du respect des considérations éthiques tout au long du processus de l’enquête. Le bureau d’étude/équipe de consultants devra répondre aux critères contenus dans la check-list des\nconsidérations éthiques qui figure en annexe des présents termes de référence. Informations sur l’appel d’offres\na. Participation au marché\nLa participation à l’appel d’offres est ouverte à égalité de conditions à toutes les sociétés (nationales\nou internationales).",
+      "overlap_text": "Participation et inclusion\nPar ailleurs, l’étude devra être conduite selon une approche participative et inclusive, impliquant un large\néventail de parties prenantes, d'intervenants et de populations cibles.",
+      "length": 754,
+      "overlap_length": 207,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 41
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0042",
+      "text": "b. Répartition en lots\nCompte tenu de la nature potentiellement indépendante des 4 domaines, les soumissionnaires\npourront présenter une offre pour une, plusieurs ou l’ensemble des domaines de l’assistance\ntechnique:\n1. L’appui aux adolescents et jeunes pris en charge à leur sortie des EPS (préparation, Transition et\nsoutien Post-sortie), incluant ceux à besoins spécifiques,\nP a g e 12 | 15\n\n2. L’appui aux jeunes mères en détresse (notamment les Unité Mère-Enfants) pour prévenir\nl’abandon,\n3. La réunification d’enfants placés en EPS avec leurs familles d’origine,\n4. Les mécanismes de régulation et suivi des placements en EPS (Gatekeeping). A condition bien sûr d’assurer l’ensemble des étapes et livrables décrits ci-dessus dans les paragraphes\n6 et 7.",
+      "overlap_text": "Informations sur l’appel d’offres\na. Participation au marché\nLa participation à l’appel d’offres est ouverte à égalité de conditions à toutes les sociétés (nationales\nou internationales).",
+      "length": 760,
+      "overlap_length": 187,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 42
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0043",
+      "text": "La soumission pour une partie des étapes et livrables faisant l’objet d’un domaine est exclue et\nentraînera le rejet de l’offre. Expertise en Gestion de projet & Démarche Capitalisation Pilotes :\nUn niveau d’expertise et une solide expérience dans le développement de projets, Approche Cadre logique et\nPlanification axée sur les Résultats ainsi que dans les démarches de capitalisations des pilotes. Les tâches\nincluront également les rapports de suivi, les réajustements des plans d’actions des projets, la finalisation des\nlivrables, l’appui et suivi de la mise en œuvre, et enfin la capitalisation des Pratiques incluant les\nrecommandations pour l’institutionnalisation.",
+      "overlap_text": "Les mécanismes de régulation et suivi des placements en EPS (Gatekeeping). A condition bien sûr d’assurer l’ensemble des étapes et livrables décrits ci-dessus dans les paragraphes\n6 et 7.",
+      "length": 674,
+      "overlap_length": 187,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 43
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0044",
+      "text": "Expertise technique dans les programmes Care Leaving:\nUn niveau d’expertise élevé et une solide expérience dans le développement et le renforcement de dispositifs de\npréparation à la sortie et d’appui aux jeunes Care Leavers est requis, aussi bien au niveau Politique qu’au niveau\nTerrain pour fournir les orientations et conseils nécessaires aux acteurs institutionnels, associatifs et travailleurs\nsociaux en charge de la mise en œuvre des pilotes. Les tâches incluront la modélisation du panier de services\nciblé, le renforcement de capacités avec le développement d’outils et lignes guides adaptés au contexte en\nconstruisant sur le capital des bonnes pratiques existant.",
+      "overlap_text": "Les tâches\nincluront également les rapports de suivi, les réajustements des plans d’actions des projets, la finalisation des\nlivrables, l’appui et suivi de la mise en œuvre, et enfin la capitalisation des Pratiques incluant les\nrecommandations pour l’institutionnalisation.",
+      "length": 675,
+      "overlap_length": 273,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 44
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0045",
+      "text": "Le (s) consultants (s) vont également coordonner et\nsuperviser la production de modules de formation, en prenant en compte l’existant. Expertise technique dans les programmes de Réunification, de Prévention de l’abandon et les\nmécanismes de Gatekeeping:\nUn niveau d’expertise élevé et une solide expérience dans le développement des mécanismes de Gatekeeping,\nde réunification des enfants placés avec leurs familles d’origine, les programmes de prévention de l’abandon, tel\nque les unités Mère-Enfant et le renforcement des familles vulnérables est requis, aussi bien au niveau Politique\nqu’au niveau Terrain pour fournir les orientations et conseils nécessaires aux acteurs institutionnels, associatifs\net travailleurs sociaux en charge de la mise en œuvre des pilotes.",
+      "overlap_text": "Les tâches incluront la modélisation du panier de services\nciblé, le renforcement de capacités avec le développement d’outils et lignes guides adaptés au contexte en\nconstruisant sur le capital des bonnes pratiques existant.",
+      "length": 770,
+      "overlap_length": 224,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 45
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0046",
+      "text": "Les tâches incluront la modélisation du panier\nde services ciblé, le renforcement de capacités avec le développement d’outils et lignes guides adaptés au\ncontexte en construisant sur le capital des bonnes pratiques existant. Le (s) consultants (s) vont également\ncoordonner et superviser la production de modules de formation, en prenant en compte l’existant. Compétences Interpersonnelles et Sensibilité Culturelle\nBien qu’il y ait un engagement politique à promouvoir l’appui aux jeunes Care Leavers au Maroc, en même\ntemps ; il faut savoir que c’est un sujet sensible et qu’il s’agit d’une population stigmatisée.",
+      "overlap_text": "",
+      "length": 616,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 46
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0047",
+      "text": "Il est donc de la plus\nhaute importance pour le(s) consultant(s) de posséder des compétences interpersonnelles excellentes et une\nsensibilité culturelle qui leur facilitera la compréhension des enjeux locaux et leur permettra d’adresser leurs\nconseils et formations de manière sensitive et pertinente. Profils conjugués des Consultants:\nEducation :\nEtre détenteur/trice (s) d’un diplôme supérieur en sciences-sociales-économiques ou équivalent, de niveau\nMaster ou Doctorat.",
+      "overlap_text": "Le (s) consultants (s) vont également\ncoordonner et superviser la production de modules de formation, en prenant en compte l’existant. Compétences Interpersonnelles et Sensibilité Culturelle\nBien qu’il y ait un engagement politique à promouvoir l’appui aux jeunes Care Leavers au Maroc, en même\ntemps ; il faut savoir que c’est un sujet sensible et qu’il s’agit d’une population stigmatisée.",
+      "length": 474,
+      "overlap_length": 391,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 47
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0048",
+      "text": "P a g e 13 | 15\n\nCompétences fonctionnelles :\nAutonomie, sens de l’initiative et de l’anticipation ;\nEsprit d’analyse et capacités de synthèse ;\nForte capacité d’adaptation et de communication ;\nCapacité d’animation de groupe de travail ;\nTrès bonne capacité rédactionnelle en français dans un style simple et accessible pour tous, avec un\nangle éditorial attractif, l’arabe serait un atout ;\nTrès bonne capacité de collecte et d'analyse des besoins ;\nBonne expérience en matière de synthèse de l’information et de rédaction de supports à des fins de\nvalorisation/capitalisation d’expériences\nExpérience :\n10 ans d’expérience minimum dans les expertises ci-dessus liées aux prestations demandées ;\nAvoir des connaissances sur le système de protection de l’enfance marocain en termes de politiques et",
+      "overlap_text": "Profils conjugués des Consultants:\nEducation :\nEtre détenteur/trice (s) d’un diplôme supérieur en sciences-sociales-économiques ou équivalent, de niveau\nMaster ou Doctorat.",
+      "length": 799,
+      "overlap_length": 172,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 48
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0049",
+      "text": "de pratiques;\n\nExpertise spécifique dans les domaines liés à la protection de remplacement et à l’accompagnement\ndes jeunes et des familles, particulièrement les jeunes mères en détresse;\nAvoir une expérience avérée en pédagogie et formation des jeunes en situation difficile, placement &\nCare leaving ;\nAvoir une expérience avérée en assistance sociale et renforcement des familles vulnérables ;\nAvoir une expérience avérée en Case management, mise en œuvre de plans d’interventions sociaux\nsectoriels et formation des travailleurs sociaux de la protection de l’enfance ;\nAvoir une expérience avérée dans la mise en œuvre des lignes directrices de la protection de\nremplacement des nations Unies ;\nAvoir une expérience pertinente en coordination, gestion de projets, et planification ainsi qu’en sui vi et\névaluation de projets.",
+      "overlap_text": "Bonne expérience en matière de synthèse de l’information et de rédaction de supports à des fins de\nvalorisation/capitalisation d’expériences\nExpérience :\n10 ans d’expérience minimum dans les expertises ci-dessus liées aux prestations demandées ;\nAvoir des connaissances sur le système de protection de l’enfance marocain en termes de politiques et",
+      "length": 829,
+      "overlap_length": 347,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 49
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0050",
+      "text": "Dossier De L’offre\nLes consultant(es) / bureaux d’études sont invités à fournir les documents suivants pour soumettre\nleur candidature. Offre technique\nL’offre technique doit comprendre, mais sans s’y limiter, ce qui suit :\nUne synthèse de la compréhension des termes de référence, incluant la méthodologie proposée ;\nUne fiche descriptive de la structure juridique (pour les bureaux d’études)\nLes CV du consultant principal candidat à la présente mise en concurrence et de son équipe,\nLe formulaire P11 du consultant principal dûment complété, y compris trois références (le\nFormulaire P11 est disponible en pièce jointe.",
+      "overlap_text": "",
+      "length": 622,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 50
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0051",
+      "text": "Les références pertinentes des études similaires menées par les consultants/bureaux d’études\n(maximum 10 pages) ;\nSur la base des présents TdR, Le/La consultant(e) / bureau d’études devra proposer un échéancier\napproximatif incluant une réunion de lacement/cadrage (kick-off), ainsi qu’un atelier de restitution\npour l’ensemble des parties-prenantes impliquées dans le projet. P a g e 14 | 15\nb. Offre Financière :\nLe/la consultant(e) / bureau d’études devra fournir une offre financière détaillée incluant tous les frais\npour compléter l’ensemble du projet (coûts journaliers ; frais de déplacement etc.). La prestation sera entamée après la signature du contrat entre Le/la consultant(e) / bureau d’études\net l’UNICEF.",
+      "overlap_text": "Une synthèse de la compréhension des termes de référence, incluant la méthodologie proposée ;\nUne fiche descriptive de la structure juridique (pour les bureaux d’études)\nLes CV du consultant principal candidat à la présente mise en concurrence et de son équipe,\nLe formulaire P11 du consultant principal dûment complété, y compris trois références (le\nFormulaire P11 est disponible en pièce jointe.",
+      "length": 720,
+      "overlap_length": 398,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 51
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0052",
+      "text": "Evaluation Des Offres\nL’évaluation finale des offres sera faite en fonction d’une pondération des Critères d’évaluation\nTechnique et Financière. a. Evaluation offre technique (pondération de 80% de la note globale)\nUn score technique (St) avec un maximum de 100 points est attribué à la proposition technique, et\nune offre qui ne répond pas aux critères d’éligibilité des TDR ou qui n’atteint pas le seuil technique\nminimal de qualification de 70 points sur 100 sera rejeté à l’issue de cette première étape. Les candidats retenus peuvent être invités à un entretien pour une nouvelle évaluation technique. Le score technique (St) sera attribué selon le tableau ci-dessous :\nEVALUATION TECHNIQUE (max.",
+      "overlap_text": "P a g e 14 | 15\nb. Offre Financière :\nLe/la consultant(e) / bureau d’études devra fournir une offre financière détaillée incluant tous les frais\npour compléter l’ensemble du projet (coûts journaliers ; frais de déplacement etc.). La prestation sera entamée après la signature du contrat entre Le/la consultant(e) / bureau d’études\net l’UNICEF.",
+      "length": 701,
+      "overlap_length": 343,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 52
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0053",
+      "text": "100 points)\nRéponse globale (20 points)\nCompréhension des tâches, les objectifs et l'exhaustivité et la cohérence de la\nréponse\nCorrespondance globale entre les exigences de TDR et la proposition\n\nMéthodologie et approche proposée (40 points)\nQualité de l'approche proposée / méthodologie\nQualité du plan de travail proposé\n\nProfil du candidat / Capacité technique (40 points)\nPertinence du Profil et de l'expérience du consultant avec des projets similaires et\nselon les qualifications requises\nLa qualité du travail précédent\nLes références\nEVALUATION TECHNIQUE - Total des Points\nb. Evaluation offre financière (pondération 20% de la note globale)\nLa proposition financière de l’offre économiquement la moins chère (Om) appréciée en fonction du\nprix Global et de la cohérence dans la décomposition du prix global recevra un score financier (Sf) de\n100 points.",
+      "overlap_text": "Les candidats retenus peuvent être invités à un entretien pour une nouvelle évaluation technique. Le score technique (St) sera attribué selon le tableau ci-dessous :\nEVALUATION TECHNIQUE (max.",
+      "length": 862,
+      "overlap_length": 192,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 53
+    },
+    {
+      "id": "20180528_TdR-Assistance-tech_Alternative-CareVF_chunk_0054",
+      "text": "Les scores financiers des autres offres (F) seront calculés selon la formule suivante :\nSf = 100 x Om/F\nOm : l’offre économiquement la moins chère - F : Prix de l’offre\nP a g e 15 | 15\nEvaluation Finale offre globale\nL’évaluation finale de l’offre sera faite en fonction d’une pondération des Critères d'évaluation\nTechnique et Financière:\nLe score technique (St) et le score financier (Sf) de chaque offre seront ensuite combinés en un score\nglobal (Sg) par offre selon la répartition suivante :\nSt = 80% de la note globale et Sf = 20% de la note globale. Le score global attribué aux offres permettra un classement des offres par l’application de la formule\nsuivante, qui déterminera l’offre la meilleure au regard des critères de sélection proposés pour la\nmission : Sg = (St x 80%) + (Sf x 20%)\nLe Contrat sera adjugé à l’offre ayant obtenu le score global (Sg) le plus élevé. Soumission et processus de sélection\nCette consultation est ouverte aux consultants (es) individuels (lles) et aux bureaux d’études et de\nconsulting. Les soumissionnaires sont invités à soumettre leurs offres en format électronique exclusivement à\nréception des offres. La proposition financière doit être soumise dans un message distinct de la proposition technique. Les\nprix ou les taux ne doivent apparaitre dans aucune autre partie de l’offre. Tout dossier incomplet sera considéré comme irrecevable. Toute question concernant cette consultation, (uniquement pour des informations et non pas pour\nFonds des Nations Unies pour l’Enfance Bureau du Maroc",
+      "overlap_text": "",
+      "length": 1536,
+      "overlap_length": 0,
+      "sentence_count": 8,
+      "has_overlap": false,
+      "order": 54
+    }
+  ]
+}

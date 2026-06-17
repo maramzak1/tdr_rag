@@ -1,0 +1,46 @@
+{
+  "filename": "pdf00002567fr.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\pdf00002567fr.pdf",
+  "num_pages": 2,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "* Possibilité de fabrication « sur-mesure »\nExemple concret : TDR de 6M de large par 12.00m de long, en 3 travées de 4.00m\nE Entraxe de travée\n3.00m\n3.33m\n4.00m\n1 travée\n3.00m\n4.00m\n2 travées\n6.00m\n8.00m\n3 travées\n9.00m\n10.00m\n12.00m\n4 travées\n12.00m\n16.00m\n5 travées\n15.00m\nCHAMPAGNE \n± RAL 1013\nSABLE\n± RAL 1019\nBLANC\n± RAL 9003\nTAUPE\n± RAL 7013\nJAUNE\n± RAL 1018\nCRÈME\n± RAL 1015\nGRIS CLAIR\n± RAL 7040\nORANGE\n± RAL 2008\nNOIR\n± RAL 9017\nROUGE\n± RAL 3020\nGRIS ANTHRACITE\n± RAL 7016\nBRUN\n± RAL 8017\nVERT CLAIR\n± RAL 6018\nBLEU CLAIR\n± RAL 5015\nBLEU FONCÉ\n± RAL 5002\nVERT FONCÉ\n± RAL 6005\n1. NOS STRUCTURES - Dimensions standards\nFabricant de bâches & chapiteaux\nTENTE DE RÉCEPTION\nTENTES SPÉCIALES POUR COLLECTIVITÉS\nMade in Belgium\n Conforme aux normes CTS (vent 100km/h - neige 10kg/m²) \n Toile standard PVC 650gr/m² - Ignifuge M2 et traitée LOWICK\n Proﬁlés en acier électrozingué\n Approvisionnement en pièces détachées pendant 25 ans\n Service de réparation et d’entretien ouvert 6 jours sur 7\n► Livraison et montage sur site sur demande\n Garantie de 5 ans\nBesoin d’une information supplémentaire? \n+32 (0)87 88 33 66 \ninfo@schreiber.be\n\nCTS\nDroits réservés - Copyright © 2025\nCette ﬁche technique est la propriété de S.A. Schreiber.\nwww.schreiber.be\nChaussée de Liège, 52 - B-4710 - LONTZEN - BELGIUM\n2. ENTOILAGE - Toile standard PVC 650gr/m² - Ignifuge M2 et traitée LOWICK\nA Largeur de la tente\nB Hauteur sablière\nC Hauteur passage libre \nD Hauteur faîtière\nPente de toit\nNombre de mât\n3.00m\n2.12m\n1.85m\n2.64m\n20°\n5.00m\n2.12m\n1.85m \n2.98m\n20°\n8.00m\n2.40m\n2.13m \n3.82m\n20°\n4.00m\n2.12m\n1.85m\n2.82m\n20°\n6.00m\n2.12m\n1.85m\n3.15m\n20°\nDétails des structures*\nLongueurs des structures disponibles*",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Sangle d’aubannage avec Racagnac à chaque pied\n1,4m\nMade in Belgium\nV 20250408 - FR page 2\nTENTE DE RÉCEPTION\nTENTES SPÉCIALES POUR COLLECTIVITÉS\n3. TENTES COMPLÈTES\nPack de sécurité\ne de secours » de 140cm de large \n2 portes « sorti\n avec encadrement vert ( ouleur au choix).\n→ 2 barres de sol rabaissées sur 140cm pour permettre le passage.\n\navec barre de sol rabaissée\nDroits réservés - Copyright © 2025\nCette ﬁche technique est la propriété de S.A. Schreiber.\nwww.schreiber.be\nChaussée de Liège, 52 - B-4710 - LONTZEN - BELGIUM\nIndispensable pour obtenir le registre de sécurité, \nobligatoire pour les tentes de plus de 50 m² en espace public.\n5. OPTIONS POUR TENTE DE RÉCEPTION\nFenêtres à croisillons\nFenêtres rectangulaire\nPorte enroulable\nPorte enroulable XL\nLettrage\nFermeture éclair\n4. INFORMATIONS PRATIQUES\nNormes CTS\nNormes \nde sécurité EU\nNorme M2\nanti feu\nGarantie\n5 ans\n100%\npersonnalisable\nUtilisation\nintensive\nPoids indicatifs\nPersonnes assises\n3 x 3m \n65 kg\n6 x 9m\n310 kg\n6 x 15m\n460 kg\n6 x 6m\n235 kg\n6 x 12m\n385 kg\nPoids et capacités des tentes\nDimensions standards\nAcier électrozingé\n40x40x2mm ou 60x60x2mm\nPiquets d’ançrage\nHousse de rangement\nBarres de sol\n30x30x2mm\nPlancher avec soubassement\nSapin Rouge du Nord\nRack de rangement\nLestage 125 kg\n\n4 x 30KG\n+ Support \nHousse",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "Exemple concret : TDR de 6M de large par 12.00m de long, en 3 travées de 4.00m"
+}

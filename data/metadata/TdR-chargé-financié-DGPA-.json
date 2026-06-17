@@ -1,0 +1,30 @@
+{
+  "document_id": "TdR-chargé-financié-DGPA-",
+  "intitule": "DU PROJET OENOMED (IEV CTF MED)",
+  "domaine": "gouvernance",
+  "bailleur": null,
+  "pays": [],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "coordinateur",
+    "auditeur",
+    "responsable"
+  ],
+  "competences": [
+    "analyse financière",
+    "français",
+    "anglais",
+    "microsoft office"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "30 mois",
+  "budget": null,
+  "date_limite": "17 Novembre 2020",
+  "langue_document": "fr",
+  "filename": "TdR-chargé-financié-DGPA-.pdf",
+  "num_pages": 4,
+  "_method": "rules_v6"
+}

@@ -1,0 +1,299 @@
+{
+  "source_file": "TdR-Enquetepanel-2024-Publication.json",
+  "chunk_count": 29,
+  "total_chars": 20920,
+  "overlap_chars": 5783,
+  "avg_overlap_pct": 27.6434034416826,
+  "chunks": [
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0000",
+      "text": "[Préambule]\nTermes de référence\nRecrutement d’un bureau de consulting pour mener une enquête panel auprès des ménages\nbénéficiaires du programme d’allocations monétaires pour les enfants de 0-18 ans\nType de contrat :\nContrat Individuel\nContrat Institutionnel\nType de Consultation\nNational\nInternational\nNon applicable\nProgramme\nPolitiques Sociales\nLieu de travail :\nTunis\n\nDurée de l’appui :\n18 mois\n\n1. Contexte et justification de la consultation :\nL'UNICEF soutient le ministère des affaires sociales dans la conception et la mise en œuvre d'un\nprogramme de transferts sociaux monétaires en faveur des enfants de 0-18 ans les plus vulnérables\nen Tunisie et la mise en place progressive d’une allocation universelle pour les enfants.",
+      "overlap_text": "",
+      "length": 735,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0001",
+      "text": "Ce programme,\nqui bénéficie de l’appui financier de plusieurs bailleurs de fonds, vise à protéger les enfants des effets\nsocio-économiques négatifs dérivant de la pandémie de la COVID-19, de la crise ukrainienne et de la\nsituation socio-economique en Tunisie pour garantir à tous les enfants une chance équitable de\ndévelopper pleinement leur potentiel. Ce programme a deux objectifs :\n1- Améliorer le bien-être des enfants vulnérables et de leurs ménages en leur facilitant l’accès à\nl’alimentation et aux services sociaux de base (éducation et santé) et à d'autres services de\nprotection sociale (éducation spécialisée, soins de santé et nutrition, protection de la famille). 2- Réduire le décrochage scolaire.",
+      "overlap_text": "Contexte et justification de la consultation :\nL'UNICEF soutient le ministère des affaires sociales dans la conception et la mise en œuvre d'un\nprogramme de transferts sociaux monétaires en faveur des enfants de 0-18 ans les plus vulnérables\nen Tunisie et la mise en place progressive d’une allocation universelle pour les enfants.",
+      "length": 712,
+      "overlap_length": 331,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0002",
+      "text": "Le programme mis en œuvre par le Ministère des Affaires Sociales se concentre sur l'amélioration des\nmoyens de subsistance des ménages pauvres et vulnérables ayant des enfants de 0-18 ans. Le\nprogramme comprend la sensibilisation des parents, le transfert mensuel d'argent, et le renforcement\ndes compétences et des capacités des parties prenantes. Grâce à ce programme, dont les allocations\nenfants sont versées tous les mois, le Ministères des Affaires Sociales, la Banque Mondiale, l'UNICEF\net ses partenaires prévoient de :\nVerser une allocation enfance mensuelle octroyés à tous les enfants âgés entre 0 à 18 ans et\nmembres des ménages bénéficiaires des programmes PNAFN, AMG1, AMG2 et sans\ncouverture (environ 450,000 enfants) de 30 dinars par mois.",
+      "overlap_text": "Ce programme a deux objectifs :\n1- Améliorer le bien-être des enfants vulnérables et de leurs ménages en leur facilitant l’accès à\nl’alimentation et aux services sociaux de base (éducation et santé) et à d'autres services de\nprotection sociale (éducation spécialisée, soins de santé et nutrition, protection de la famille). 2- Réduire le décrochage scolaire.",
+      "length": 755,
+      "overlap_length": 358,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0003",
+      "text": "Verser une allocation pour la période de la rentrée scolaire octroyée aux enfants âgés entre 5\nà 18 ans et membres des ménages bénéficiaires des programmes PNAFN, AMG1 et AMG2\nainsi que ceux affiliés à la CNAM (environ 520,000 enfants) de 100 dinars par enfant. Ceci se\nLe programme, qui vient s'ajouter à l'aide déjà fournie par le ministère des Affaires Sociales,\ncontribuera de manière significative à atténuer les effets négatifs de la conjoncture économique, en\npermettant un investissement dans le développement du capital humain en Tunisie. En outre, l’appui\ntechnique complémentaire proposé contribuera à renforcer les capacités de réaction aux chocs du\nsystème national de protection sociale.",
+      "overlap_text": "Verser une allocation enfance mensuelle octroyés à tous les enfants âgés entre 0 à 18 ans et\nmembres des ménages bénéficiaires des programmes PNAFN, AMG1, AMG2 et sans\ncouverture (environ 450,000 enfants) de 30 dinars par mois.",
+      "length": 701,
+      "overlap_length": 227,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0004",
+      "text": "Parmi les résultats attendus de ce programme figure le résultat\nsuivant « le projet génère des données sur les coûts de faisabilité, l'efficacité et l'impact potentiel des\ninterventions multisectorielles ». La conduite d’enquêtes de panel téléphoniques (6 vagues)\npermettra de disposer de données objectives et fiables pour mesurer les progrès et les résultats du\nprogramme. Deux des six vagues, se pencheront en particulier sur l’impact de l’augmentation à 100DT\npar enfant par le gouvernement de l’allocation pour la rentrée scolaire en incluant des questions\nspécifiques à cet égard. L'accès à des informations fiables et adéquates est essentiel pour suivre, cibler et évaluer efficacement\nles interventions politiques du ministère.",
+      "overlap_text": "En outre, l’appui\ntechnique complémentaire proposé contribuera à renforcer les capacités de réaction aux chocs du\nsystème national de protection sociale.",
+      "length": 735,
+      "overlap_length": 153,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0005",
+      "text": "Ces informations sont également nécessaires pour orienter\nl'expansion verticale et horizontale des programmes sociaux, en particulier en temps de chocs. Les\nenquêtes téléphoniques ne nécessitent pas d'interaction en face à face et permettent une collecte de\ndonnées rapide et peu coûteuse auprès des individus, des ménages, des entreprises et des\ncommunautés. Les enquêtes téléphoniques sont donc une solution idéale pour une collecte de\ndonnées dans les situations de suivi régulier. Ces enquêtes offrent également la possibilité de modifier\nl'échantillonnage et/ou la conception des questionnaires en fonction de l'évolution des besoins\nd'information. Cet appel d’offre concerne les 6 vagues mais la mise en œuvre se déroulera en 2 phases et fera\nl’objet de deux contrats.",
+      "overlap_text": "Deux des six vagues, se pencheront en particulier sur l’impact de l’augmentation à 100DT\npar enfant par le gouvernement de l’allocation pour la rentrée scolaire en incluant des questions\nspécifiques à cet égard. L'accès à des informations fiables et adéquates est essentiel pour suivre, cibler et évaluer efficacement\nles interventions politiques du ministère.",
+      "length": 774,
+      "overlap_length": 360,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0006",
+      "text": "La première phase concernera les vagues 1 et 2, à réaliser en 2024, et la\ndeuxième phase concernera les 4 vagues restantes, à réaliser en 2025, sous condition de la qualité\ndes livrables des deux premières vagues et à la disponibilité des ressources financières. Objectifs\nL’UNICEF apportera son appui technique au ministère des affaires sociales (MAS) chargé de mettre en\nœuvre l’allocation enfant 0-18 ans et de l’allocation de la rentrée scolaire aux couches sociales les plus\nvulnérables en effectuant un suivi itératif des bénéficiaires. L'objectif principal de cette consultation\nest de mener au moins 6 vagues d’enquêtes téléphoniques auprès des ménages.",
+      "overlap_text": "Ces enquêtes offrent également la possibilité de modifier\nl'échantillonnage et/ou la conception des questionnaires en fonction de l'évolution des besoins\nd'information. Cet appel d’offre concerne les 6 vagues mais la mise en œuvre se déroulera en 2 phases et fera\nl’objet de deux contrats.",
+      "length": 661,
+      "overlap_length": 289,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0007",
+      "text": "Par conséquent, le\ncabinet de consultants travaillera en étroite collaboration avec l'équipe du MAS, en plus de l'équipe\nde l’UNICEF, tout au long du processus, en particulier la finalisation du questionnaire (en dialecte\ntunisien) et la réalisation de l'enquête. L'objectif du suivi itératif des bénéficiaires (IBM) est d’effectuer des enquêtes téléphoniques par panel\n(au moins 6 vagues) auprès des mêmes bénéficiaires.",
+      "overlap_text": "Objectifs\nL’UNICEF apportera son appui technique au ministère des affaires sociales (MAS) chargé de mettre en\nœuvre l’allocation enfant 0-18 ans et de l’allocation de la rentrée scolaire aux couches sociales les plus\nvulnérables en effectuant un suivi itératif des bénéficiaires. L'objectif principal de cette consultation\nest de mener au moins 6 vagues d’enquêtes téléphoniques auprès des ménages.",
+      "length": 421,
+      "overlap_length": 398,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0008",
+      "text": "Dans le cadre du programme, l'UNICEF se\nconcentrera sur le renforcement des capacités du ministère des Affaires Sociales à collecter, analyser\net rapporter les tendances de la couverture des enfants par les interventions de protection sociale, et\nà analyser les disparités et les iniquités liées aux garçons et aux filles et leur accès aux services sociaux\nde base, ainsi que l’impact spécifique sur les enfants en situation de handicap. Le programme prévoit\nde mener des enquêtes téléphoniques par panel trimestriel ainsi que des visites de supervision des\nbénéficiaires dans les zones accessibles afin de s'assurer que la mise en œuvre du programme est\nconforme aux normes établies.",
+      "overlap_text": "L'objectif du suivi itératif des bénéficiaires (IBM) est d’effectuer des enquêtes téléphoniques par panel\n(au moins 6 vagues) auprès des mêmes bénéficiaires.",
+      "length": 684,
+      "overlap_length": 157,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0009",
+      "text": "L'UNICEF s'engagera avec le MAS à assurer que la liste des bénéficiaires du Management Information\nSystem et du registre AMEN Social sont mises à jour. À partir de ces bases de données existantes,\nl'UNICEF et le MAS extrairont de manière aléatoire la liste des ménages à interroger pour l'enquête\npar panel. La mise en œuvre de l’enquête téléphonique par panel en 6 vagues permettra également\nde collecter les indicateurs du programme afin de s’assurer que les résultats attendus du projet\nmesurés par les indicateurs sélectionnés ont bien été atteints.",
+      "overlap_text": "Le programme prévoit\nde mener des enquêtes téléphoniques par panel trimestriel ainsi que des visites de supervision des\nbénéficiaires dans les zones accessibles afin de s'assurer que la mise en œuvre du programme est\nconforme aux normes établies.",
+      "length": 553,
+      "overlap_length": 246,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0010",
+      "text": "L'UNICEF veillera à ce que les efforts de\ncontrôle à distance couvrent un échantillon de taille appropriée pour les trois catégories de classes\nd’âge des enfants (0-6 ans, 6-12 ans, et 13-18 ans) et les quatre catégories de bénéficiaires (PNAFN,\nAMG1, AMG2 et Sans Couverture) ainsi qu’une représentativité des bénéficiaires dans tous les\ngouvernorats. La taille de l’échantillon devra permettre de désagréger les résultats par sexe de\nl’enfant, du chef de ménage, le lieu de résidence (urbain, péri-urbain et rural) et la situation de\nhandicap de l’enfant.",
+      "overlap_text": "La mise en œuvre de l’enquête téléphonique par panel en 6 vagues permettra également\nde collecter les indicateurs du programme afin de s’assurer que les résultats attendus du projet\nmesurés par les indicateurs sélectionnés ont bien été atteints.",
+      "length": 557,
+      "overlap_length": 245,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0011",
+      "text": "Le bureau d’études sélectionné devra proposer une méthodologie de\nstratification et d’échantillonnage permettant d’assurer la représentativité des résultats pour les trois\nclasses d’âge et les 4 catégories principales (PNAFN et AMG1, AMG2 et Sans Couverture) de\nbénéficiaires de l’AMEN Social. Résultats spécifiques attendus du bureau de consulting et produits livrables\nLe travail consiste à mener l'enquête téléphonique auprès des ménages (entre 1.500 et 2.000\nménages) sur la base d'une liste fournie par le MAS et l’UNICEF. En moyenne, l'enquête devrait\nprendre environ 15 et 20 minutes par répondant. Livrables\nDélai\n\n1.",
+      "overlap_text": "La taille de l’échantillon devra permettre de désagréger les résultats par sexe de\nl’enfant, du chef de ménage, le lieu de résidence (urbain, péri-urbain et rural) et la situation de\nhandicap de l’enfant.",
+      "length": 625,
+      "overlap_length": 204,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0012",
+      "text": "Une méthodologie et préparation finalisée des 6 enquêtes et approuvée par les partenaires du\nprogramme\nL’échantillonnage : définir la taille de l’échantillon\npour chaque catégorie de ménage (enfants de 0-5\nans, 6-12 ans, enfant de 13-18 ans, PNAFN, AMG1,\nAMG2 et Sans Couverture) afin d’assurer la\nrobustesse des résultats de chaque vague de\nl’enquête de panel en prenant en compte\nl’attrition ;\nLa phase de préparation :\nSur la base de la liste des indicateurs du\nprogramme de transferts sociaux monétaires :\n1/ préparer les outils nécessaires à la conduite de\nl’enquête,\n2/rédiger les questionnaires en français et les\ntraduire en arabe dialectal, développer les\nmanuels de formation, pré-tester et assurer la\nmise en place des modules de saisie des données),\n3/ définir et présenter la méthodologi e de\ncontrôle de la qualité (y compris le système\nd'enregistrement audio)\n4/ soumettre les outils de l’enquête pour ‘Ethical\nclearance’.",
+      "overlap_text": "En moyenne, l'enquête devrait\nprendre environ 15 et 20 minutes par répondant. Livrables\nDélai\n\n1.",
+      "length": 937,
+      "overlap_length": 97,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0013",
+      "text": "Tous les outils et toutes les révisions nécessaires\ndevront être validés et approuvés par l'équipe de\nl’UNICEF et du MAS avant l'enquête\nUne\nnote\nconceptuelle\nprésentant : 1/la méthodologie\nd’échantillonnage,\n2/ la planification des six vagues\nd’enquête\n3/ le déroulement des six vagues\nd’enquête\ntéléphonique\napprouvée, y compris par le\ncomité éthique. 7 jours après\nsignature\ndu contrat\nModalité de paiement du premier résultat :\n20% du montant total de la consultation payé (Phase 1) après l’approbation par UNICEF\n\n2.",
+      "overlap_text": "",
+      "length": 521,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 13
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0014",
+      "text": "Six rapports trimestriels décrivant l’analyse des enquêtes\nRecrutement et formation : recruter et organiser\nl'équipe (y compris les enquêteurs) et prendre\ntoutes les dispositions logistiques (y compris le\nsystème téléphonique et la mise en place d'un\nsystème d'enregistrement audio) et les enquêtes\nqualitatives de terrain, en coordination avec\nl'équipe de l’UNICEF et du MAS. Phase de collecte des données via les enquêtes :\n➢ Assurer la collecte de données quantitatives et\nqualitatives : À l'aide des outils d'enquête,\nréaliser des entretiens pour recueillir des\ninformations auprès d'un échantillon de\nménages fourni par le MAS. Valider et nettoyer\nles données.",
+      "overlap_text": "Une\nnote\nconceptuelle\nprésentant : 1/la méthodologie\nd’échantillonnage,\n2/ la planification des six vagues\nd’enquête\n3/ le déroulement des six vagues\nd’enquête\ntéléphonique\napprouvée, y compris par le\ncomité éthique. 7 jours après\nsignature\ndu contrat\nModalité de paiement du premier résultat :\n20% du montant total de la consultation payé (Phase 1) après l’approbation par UNICEF\n\n2.",
+      "length": 665,
+      "overlap_length": 384,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0015",
+      "text": "Rapport sur l'état d'avancement\ndes\nenquêtes\n(couvrant\nles\nproblèmes\nrencontrés,\nles\nsolutions apportées, le taux de\nnon-réponse,\nles\npremières\ntendances\nles\nstatistiques\ndescriptives)\nSix\nrapports\ntrimestriels\nprésentant les résultats de chaque\nvague d’enquête et les évolutions\n2 semaines à\nla fin de la\npremière\nvague\nd’enquête\n\nLivrables\nDélai\n➢ Rendre compte périodiquement à l'équipe de\nl’UNICEF et du MAS des progrès réalisés dans la\ncollecte et la saisie des données\n➢ Nettoyer les données si nécessaire pour\nproduire\nles\ndonnées\nfinales\nles\nanalyses/tableaux descriptifs\n➢ Valider l’ensemble des données définitives aux\nformats STATA ainsi qu’un rapport descriptif\n(fichier de l’échantillon, liste des ménages\nd’origine avec résultats de la réponse/non\nréponse, nombre de tentatives de conta ct,\nfichiers d’enregistrement audio).",
+      "overlap_text": "Phase de collecte des données via les enquêtes :\n➢ Assurer la collecte de données quantitatives et\nqualitatives : À l'aide des outils d'enquête,\nréaliser des entretiens pour recueillir des\ninformations auprès d'un échantillon de\nménages fourni par le MAS. Valider et nettoyer\nles données.",
+      "length": 838,
+      "overlap_length": 288,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0016",
+      "text": "➢ Analyser les données et préparer le rapport\ndescriptif en français pour chaque vague. comparaison\ndes\nvagues\nprécédentes. - Les bases de données de chaque\nvague\n- Les fichiers « do.file » stata\npermettant\nrépliquer\nles\nrésultats\n- Une présentation PowerPoint\nprésentant les résultats clés de\nchaque vague. 2 semaines à\nfin\nchaque vague\nModalité de paiement du deuxième résultat :\n10% du montant total de la consultation payé après chaque rapport d’enquête et son approbation par\nUNICEF (20% en phase 1 pour 2 enquêtes et 40% en phase 2 pour 4 enquêtes)\n\n3.",
+      "overlap_text": "",
+      "length": 558,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 16
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0017",
+      "text": "Un rapport final avec une analyse globale y compris les leçons et recommandations\n➢ Analyse des évolutions entre la première\net la cinquieme vague (pour\nl’augmentation de l’allocation « rentrée\nscolaire »)\n➢ Analyse des évolutions entre la première\net la sixième vague (pour la mise en place\nde l’allocation « enfant »)\n➢ Synthèse et résultats finaux\nUn rapport final présentant les\névolutions entre la première vague\net la sixième vague\nUn résumé synthétique du rapport\nfinal\n\nPrésentation Powerpoint de la\nsynthèse du rapport\nsemaines\naprès\nsoumission du\n2eme rapport\nsi une seule\nphase 1 ou\naprès\nsoumission du\n6eme rapport\npour la phase\nModalité de paiement du troisième résultat :\n20% du montant total de la consultation payé après la réception du rapport final synthétique et son\napprobation pa r UNICEF (20% en phase 1 ou 20% en phase 2)\nCet appel d’offre concerne les 6 vagues mais la mise en œuvre se déroulera en 2 phases et fera\nl’objet de deux contrats.",
+      "overlap_text": "Modalité de paiement du deuxième résultat :\n10% du montant total de la consultation payé après chaque rapport d’enquête et son approbation par\nUNICEF (20% en phase 1 pour 2 enquêtes et 40% en phase 2 pour 4 enquêtes)\n\n3.",
+      "length": 965,
+      "overlap_length": 220,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0018",
+      "text": "La première phase concernera les vagues 1 et 2 à réaliser en 2024 et la\ndeuxième phase concernera les 4 vagues à réaliser en 2025 sous condition de la qualité des livrables\ndes deux premières vagues et à la disponibilité des ressources financières. Conditions particulières\n- Le cabinet de consulting partagera toutes les données collectées avec le MAS et l’UNICEF. - Le cabinet ne peut pas partager ou utiliser les données des bénéficiaires (y compris les numéros de\ntéléphone) à d'autres fins à l'avenir et toute utilisation doit être convenue avec le MAS et l’UNICEF. La\nréférence devra être faite aux directives officielles de l’UNICEF sur l'acquisition des données.",
+      "overlap_text": "",
+      "length": 670,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 18
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0019",
+      "text": "- Le bureau en charge des enquêtes devra assurer que l’autorisation déontologique et éthique a été\nfournie pour garantir la conduite des enquêtes dans les normes de la sécurité de l’information des\nsujets au cours et après l’opération. Lieu et durée\nLa consultation se déroulera sur une période de 18 mois. Le cabinet recruté travaillera à distance. Le\nsoumissionnaire prendra en charge les déplacements nécessaires internes en Tunisie pour la\nréalisation de cette étude. Les frais d'hébergement, de repas, communication, et dépenses résiduelles\nhttp://icsc.un.org). L’assurance pour les voyages et les coûts y relatifs sont à la charge du\nsoumissionnaire. Tous ces frais doivent être pris en compte dans l’offre financière du soumissionnaire. structures ciblées pour faciliter la réalisation de l’étude. Chronologie\nCette enquête débutera pendant la dernière semaine du mois d’octobre.",
+      "overlap_text": "- Le cabinet ne peut pas partager ou utiliser les données des bénéficiaires (y compris les numéros de\ntéléphone) à d'autres fins à l'avenir et toute utilisation doit être convenue avec le MAS et l’UNICEF. La\nréférence devra être faite aux directives officielles de l’UNICEF sur l'acquisition des données.",
+      "length": 886,
+      "overlap_length": 304,
+      "sentence_count": 9,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0020",
+      "text": "1er mois : Note conceptuelle, calendrier et autorisation déontologique et éthique\n1er mois : Méthodologie de l’échantillonnage et finalisation des outils d'enquête quantitative\net des outils de formation des enquêteurs\n2e mois : Vague 1 + Rapport vague 1 incluant une analyse de la situation des familles et des\nenfants\n5e mois : Vague 2 + rapport vague 2 incluant une analyse de l’évolution vis-vis de la vague\nprécédente\n8e mois : Vague 3 + rapport vague 3 incluant une analyse de l’évolution vis-vis des vagues\nprécédentes\n11e mois : Vague 4 + rapport vague 4 incluant une analyse de l’évolution vis-vis des vagues\nprécédentes\n14e mois : Vague 5 + rapport vague 5 incluant une analyse de l’évolution vis-vis des vagues\nprécédentes\n17e mois : Vague 6 + rapport vague 6 incluant une analyse de l’évo lution vis-vis des vagues\nprécédentes.",
+      "overlap_text": "Chronologie\nCette enquête débutera pendant la dernière semaine du mois d’octobre.",
+      "length": 839,
+      "overlap_length": 81,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0021",
+      "text": "18e mois : Rapport final présentant l’évolution des indicateurs entre V1 et V5 pour\nl’augmentation de l’allocation pour la rentrée scolaire et entre V1 et V6 pour l’augmentation\ndu taux de couverture des enfants par l’allocation enfant 0-18 ans. Qualifications requises\nLes cabinets intéressés par cette offre de consultation devront satisfaire le critère d’éligibilité suivant :\nÊtre un cabinet de consulting ayant une existence légale en Tunisie et en règle avec les services de\ndouanes et impôts de la Tunisie (critère d’éligibilité).",
+      "overlap_text": "",
+      "length": 537,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 21
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0022",
+      "text": "Les cabinets éligibles devront répondre aux\ncritères de compétences techniques ci-après :\nAvoir une bonne connaissance de la conduite des enquêtes en Tunisie et notamment une\nexpérience en matière d’échantillonnage, d’analyse des données et des traitements\nstatistiques. Avoir une expérience de travail avec les organisations internationales à but non lucratif,\ntravaillant dans le domaine du développement en général et du développement social en\nparticulier.",
+      "overlap_text": "Qualifications requises\nLes cabinets intéressés par cette offre de consultation devront satisfaire le critère d’éligibilité suivant :\nÊtre un cabinet de consulting ayant une existence légale en Tunisie et en règle avec les services de\ndouanes et impôts de la Tunisie (critère d’éligibilité).",
+      "length": 460,
+      "overlap_length": 291,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 22
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0023",
+      "text": "Le cabinet doit proposer une équipe d’experts menés par un « Team leader » comprenant les profils\nsuivants :\nNiveau d’éducation :\nNiveau universitaire en statistiques et sciences sociales (économie, statistique, développement,\nsociologie)\n\nCompétences et experiences\nUn minimum de 5 ans d'expérience dans la conduite de travaux des statistiques et d’enquêtes\nménages dont au moins 2 années en Tunisie ;\nSolides compétences en méthodologies d’échantillonnage et de traitements statistiques ;\nInfrastructures et capacités à sauvegarder des bases de données et assurer leur intégrité et\nconfidentialité ;\nSolides compétences et analyse des données statistiques (familiarité avec les logiciels de\ntraitement et d'analyse des données) ;\nBonne connaissance de l’environnement du secteur des affaires social es et des programmes\nde protection sociale en Tunisie ;\nExpérience en analyse des données et rédaction de rapport d’enquête.",
+      "overlap_text": "Avoir une expérience de travail avec les organisations internationales à but non lucratif,\ntravaillant dans le domaine du développement en général et du développement social en\nparticulier.",
+      "length": 925,
+      "overlap_length": 189,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 23
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0024",
+      "text": "Autres compétences :\nExcellentes aptitudes en communication et relations interpersonnelles ;\nExcellentes communications orales et écrites en français et en arabe tunisien avec une bonne\nconnaissance de l’anglais ;\nConnaissance et expérience antérieure de travail dans le pays et / ou dans la région hautement\nsouhaitable ;\nAptitude démontrée à travailler dans un environnement multiculturel et à établir des relations\nharmonieuses et efficaces tant à l'intérieur qu'à l'extérieur de l'organisation, plus\nspécifiquement avec les ministères techniques et bureaux nationaux de statistique ;\nAptitude démontrée à diriger, à gérer et à superviser.",
+      "overlap_text": "",
+      "length": 642,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 24
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0025",
+      "text": "Processus et méthode d’évaluation des candidats\nLes cabinets intéressés par cette offre de consultation sont invités à soumettre une proposition\ntechnique et une proposition financière à l’UNICEF suivant le canal de soumission indiqué dans le\nDossier d’appel d’Offre (DaO) et ce dans le délai de soumission impartis par le DaO.",
+      "overlap_text": "Aptitude démontrée à travailler dans un environnement multiculturel et à établir des relations\nharmonieuses et efficaces tant à l'intérieur qu'à l'extérieur de l'organisation, plus\nspécifiquement avec les ministères techniques et bureaux nationaux de statistique ;\nAptitude démontrée à diriger, à gérer et à superviser.",
+      "length": 327,
+      "overlap_length": 319,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 25
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0026",
+      "text": "La proposition\ntechnique devra contenir\nTout document administratif justifiant l’existence légale du cabinet et sa régularité vis-à-vis\nde l’administration fiscale en Tunisie,\nUne brève présentation du cabinet et une note de compréhension de la mission assortie d’une\nproposition de méthodologie et chronogramme pour la mission,\nLe ou les CVs des experts proposés pour la mission en indiquant clairement le team lead,\nDes références de travaux antérieurs en matière de réalisation ou suivi des enquêtes de même\nnature. Les dossiers de candidature seront évalués sur la base des critères de qualification et compétences cidessus. Seuls les cabinets jugés techniquement qualifiés verront leurs propositions financières\nouvertes pour examen. Les propositions financières devront donc être soumises dans une enveloppe\ndistincte de l’enveloppe de la proposition technique et les deux (02) enveloppes constituant le dossier\nde soumission du cabinet. Le soumissionnaire offrant le meilleur rapport qualité prix sera retenu(e).",
+      "overlap_text": "Processus et méthode d’évaluation des candidats\nLes cabinets intéressés par cette offre de consultation sont invités à soumettre une proposition\ntechnique et une proposition financière à l’UNICEF suivant le canal de soumission indiqué dans le\nDossier d’appel d’Offre (DaO) et ce dans le délai de soumission impartis par le DaO.",
+      "length": 1019,
+      "overlap_length": 327,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 26
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0027",
+      "text": "Grille d’évaluation technique\n50 points\n1 référence\n..................................................................................... 10 pts\n2 références ..................................................................................... 15 pts\n3 références et plus .......................................................................... 20 pts\nExpérience de la société dans le travail avec les organisations internationales à but\nnon lucratif\n1 référence\n..................................................................................... 5 pts\n2 références ..................................................................................... 7 pts\n3 références et plus ......................................................................... 10 pts\n\nProfil du team leader\nMaster en sci",
+      "overlap_text": "Les propositions financières devront donc être soumises dans une enveloppe\ndistincte de l’enveloppe de la proposition technique et les deux (02) enveloppes constituant le dossier\nde soumission du cabinet. Le soumissionnaire offrant le meilleur rapport qualité prix sera retenu(e).",
+      "length": 800,
+      "overlap_length": 280,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 27
+    },
+    {
+      "id": "TdR-Enquetepanel-2024-Publication_chunk_0028",
+      "text": "ences sociales……………………………………….....................……….. 5 pts\nPHD ............................................................................................................ 10 pts\n\nProfil d’au moins un des analystes\nMaster en statistiques ou économétrie .................................................. 5 pts\nPHD .......................................................................................................... 10 pts\nL’offre technique comptera pour 70 % de la note. L’offre financière comptera pour 30 % de la note. Seules les offres techniques qui auront atteint la note minimale de 70 points passeront à l’évaluation\nfinancière. Le contrat sera attribué à la société qui aura obtenu le score cumulé le plus élevé. SUPERVISION\nLa supervision de cette consultation sera effectuée par le Social Policy Manager de l’UNICEF en Tunisie\nqui sera responsable de la validation des livrables en concertation avec le reste de l’équipe des\npartenaires qui seront impliqués dans ces travaux d’étude. L'unité des approvisionnements de\nl’UNICEF restera le point de contact pour toutes les questions administratives, financières et\ncommerciales, y compris les amendements éventuels de contrat. APPROBATION\nPréparé par\nRevu par\nValidé par\nApprouvé par\nNom\nRemy Pigois\nMadeleine Diop\nSilas Rapold\nMichel Le Pechoux\nTitre\nSocial Policy Manager Représentante\nAdjointe Operations\nReprésentant\nAdjoint Programme\nReprésentant",
+      "overlap_text": "Profil du team leader\nMaster en sci",
+      "length": 1418,
+      "overlap_length": 35,
+      "sentence_count": 7,
+      "has_overlap": true,
+      "order": 28
+    }
+  ]
+}

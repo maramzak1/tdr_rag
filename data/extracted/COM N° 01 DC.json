@@ -1,0 +1,46 @@
+{
+  "filename": "COM N° 01 DC.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\COM N° 01 DC.pdf",
+  "num_pages": 2,
+  "language": "fr",
+  "ocr_used": true,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.5,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "REPUBLIQUE DU CAMEROUN REPUBLIC OF CAMEROON\nPaix - Travail - Patrie Peace - Work - Fatherland\nseceonee COOPERATION CAMEROUN — BANQUE MONDIALE MINISTRY OF ECONOMY\nMINISTERE DE L'ECONOMIE, DE LA CAMEROON WORLDBANK COOPERATION PLANNING AND\nPLANIFICATION soonge it P gE Pp 6 i\" REGIONAL DEVELOPMENT\nET DE L'AMENAGEMENT DU TERRITOIRE Pers) as -_\n; _ — a SECRETARIAT GENERAL\nSECRETARIAT GENERAL aneeeee\nPROJET D’AMELIORATION DE L'EFFICACITE DE LA DEPENSE PUBLIQUE ET DU SYSTEME STATISTIQUE\nSTRENGTHENING PUBLIC SECTOR EFFECTIVENESS AND STATISTICAL CAPACITY PROJECT\nUNITE TECHNIQUE. D’APPUI A LA COORDINATION (UTAC)\nCOMMUNIQUE N°0@@iC/MINEPAT/SG/PEPS/SPM/2022 du ‘ PORTANT\nPUBLICATION DES RESULTATS RELATIFS D’UN CONSULTANT POUR L’ELABORATION\nD’UN GUIDE METHODOLOGIQUE DE PROGRAMMATION BUDGETAIRE (MANUELS DE\nCADRAGE BUDGETAIRE ET DE PROGRAMMATION DES DEPENSES A MOYEN TERME)\nAU NIVEAU DES COLLECTIVITES TERRITORIALES DECENTRALISEES\nFinancement : Crédit IDA N° 61 40-CM .\nLe Coordonnateur Technique communique :\nLes candidats ayants manifesté leur intérét pour le recrutement d’un consultant pour lélaboration d’un guide méthodologique de programmation budgétaire (Manuels de cadrage budgétaire et de programmation des dépenses 4 moyen terme) au niveau des Collectivités Territoriales\nDécentralisées sont informés que |’analyse des manifestes a abouti aux résultats ci-apreés :\nNote/100| Rang | Conclusion | _—__— Observations\n‘ ii) Le Cabinet a une bonne expérience en\nGestion des finances publiques et en\nProgrammation financiére et élaboration des\nCDMT (it) Les experts du cabinet ont le\ndipl6me requis pour la mission. (iti) Le Chef\nde mission a une bonne expérience en\nGRECO SARL matiére préparation et programmation\nbudgétaire. Il a en effet suivi des formations\n(237) 651 95 06 25 a IlENAP du Canada sui l'élaboration du er see budget programme et élaboration du manuel\nidea@ideaconsult.c 86 I Qualié opérationnel des CTD, ainsi que sur la om.tn budgétisation axée sur les résultats. (iv) Le\nChef de mission est enseignant au\nProgramme Supérieur de Spécialisation en\nFinances Publiques, et dispense entre autres\nles cours sur la politique budgétaire et\n_. financement des CTD en Master 2, option\nfinance locale. (v) L’expert en _ finance\npublique locale a une expérience de 13 ans dans l'accompagnement des administrations",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 5,
+        "double_space": 0,
+        "total": 5
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "oe Dc ET a SO EES es Tt rR A Tea Eos me Te Baan iter OO a Oe Pe nd PA eee\nVai ;\na lélaboration des CDMT, il a par ailleurs\nparticipé a I'élaboration du diagnostic\nstratégique et du plan d’accompagnement a\nl'appropriation de la réforme des finances\npubliques par les EP et les CTD.\n(i) Le Cabinet n’a pas une grande expérience\nen planification. (ii) L’expert en finance\nC ONSUL TING AND publique locale n’a pas l'expérience requise\n‘ CONTRACTOR lifié sur les réformes du Cameroun en matiére\nTél : (237) 69989 Qualifie d'élaboration des CDMT\n40 69 -\nTDR CONSULTING i) Le Cabinet n'a pas une bonne expérience\nSARL en Gestion des finances publiques, en\n(237) 650 392 876 / ame | Programmation financiére et élaboration des\n2 Qualifié | CDMT, et en planification\n656 233 727 ex\nCabinet.tdr.consultin\ng@gmail.com ;\nESO SERVICE i) Le Cabinet n’a pas une bonne expérience\nen planification. (if) Le Cabinet n'a pas\n(237) 697 74 31 83/ d’expérience avec les Collectivités\n64 Non Territoriales Décentralisées. (iii) Le Chef de\n679 84 94 28 Qualifié | mission I'élaboration des CDMT n’a pas lexpérience requise en matiére de ouethy@gmail.com planification et de mise en ceuvre des.\nréformes de finances publiques\nConformément 4 la méthode de sélection retenue, le cabinet classé premier est invité 4 prendre attache\navec le Service des Marchés du PEPS pour la suite de la procédure.\nPar ailleurs, le cabinet classé deuxiéme (2éme) pourrait étre contacté au cas oti la procédure s’avérait étre\ninfructueuse avec le consultant arrivé en téte.\nLe présent communiqué sera enregistré et publié partout ot! besoin sera. J |\n) UN\n‘ y]\nan Ip ‘ -\nOES\n° Soe Red a se",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 2,
+        "double_space": 0,
+        "total": 2
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 7,
+    "double_space": 0,
+    "total": 7
+  },
+  "title": "Les candidats ayants manifesté leur intérét pour le recrutement d’un consultant pour lélaboration d’un guide méthodologique de programmation budgétair"
+}

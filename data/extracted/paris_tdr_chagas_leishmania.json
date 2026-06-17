@@ -1,0 +1,222 @@
+{
+  "filename": "paris_tdr_chagas_leishmania.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\paris_tdr_chagas_leishmania.pdf",
+  "num_pages": 18,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": -3.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Les tests de diagnos,c rapide\nMaladie de Chagas et leishmaniose\nLuc Paris\nService de Parasitologie‐Mycologie\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Distribu,on mondiale des cas d’infec,on à\nTrypanosoma cruzi basée sur les es,ma,ons oﬃcielles\net l’existence d’une transmission vectorielle 2006–2009\n28/05/2014\nTDR Chagas & Leishmaniose LPa\nSource: World Health Organization 2010. First WHO report on neglected tropical diseases 2010: working to overcome the global impact of neglected\ntropical diseases. WHO/HTM/NTD/2010.1 (ISBN 978 92 4 1564090).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "EsEmaEon du nombre de migrants\ninfectés par Trypanosoma cruzi vivants\ndans les pays hors zone d’endémie\n28/05/2014\nTDR Chagas & Leishmaniose LPa\nSource : Rassi et al, The Lancet, Volume 375, Issue 9723, 23 avril 2010",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "DiagnosEc sérologique de la maladie de Chagas\n• RecommandaEons OMS de 2002\n– 2 techniques sérologiques de principe diﬀérent\n– Ou 2 Elisa, 1 avec Ag recombinant, 1 Ag naEf\n• Pas de technique de référence pour ce diagnosEc\n• RésoluEon WHA*63.20 de mai 2010 rappelle le besoin de TDR pour la détecEon du Chagas en et hors zone d’endémie.\n*World health Assembly\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 3,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "TDR Chagas\nÉtude MSF/OMS\n28/05/2014\nTDR Chagas & Leishmaniose LPa\n474 échantillons + 4 contrôles de qualité\n424 sérums et 50 plasmas\nEn zone d’endémie :\nArgentine, Brésil (2 sites), Colombie, Costa Rica & Mexique\nHors zone d’endémie :\nEspagne, France, Japon, USA (2sites).\nÉvalua,on : sensibilité, spéciﬁcité, ergonomie\nCompara=ve evalua=on of 11 commercialized Rapid Diagnos=c Tests for detec=ng Trypanosoma cruzi an=bodies in serum banks in endemic\nand non‐endemic areas. Sánchez C CL, Albajar‐Viñas P, Wilkins PP, Nieto J, Leiby DA, Paris L, Scollo K, Flórez C, Guzmán‐Bracho C, Luqueg A,\nCalvo N, Tadokoro K, Saez‐Alquezar A, Palma PP, MarEn M M, Flevaud L.\nJ Clin Microbiol. 2014 May 7. [Epub ahead of print],",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "TDR Chagas\nÉtude MSF/OMS\nTDR chagas\nfabricant\nOnSite \nChagas \nRapid test‐CasseNe ®\nCTK Biotech (USA)\nSang total,\nsérum, plasma\nchromatographie\nWL check‐Chagas\nWiener Lab\n(ArgenEne)\nSang total,\nsérum, plasma\nchromatographie\nInstantest Chagas\nSilanes (Mexique)\nSérum,\nplasma\nchromatographie\nTrypanosoma \ndetect\nDips,ck Test ®\nInbios InternaEonal\nInc.(USA)\nSang total,\nsérum\nchromatographie\nChagas QuickTest\nCypress (Belgique)\nSang total,\nsérum\nchromatographie\nChagas Stat‐Pak®\nChembio (USA)\nSang total,\nsérum, plasma\nchromatographie\nImmu‐Sure  Chagas\nMillennium Biotech\n(USA)\nSang total,\nsérum, plasma\nchromatographie\nSD‐Bioline Chagas\nStandard diagnosEc\n(Corée)\nSang total,\nsérum, plasma\nchromatographie\nSimple Chagas WB\nOperon (Espagne)\nSang total,\nsérum, plasma\nchromatographie\nSerodia‐Chagas®\nFujirebio (Japon)\nSérum,\nplasma\nAgglutination\nPas vrai TDR\nDélai de lecture ≥ 60 minutes\nConservation : 2°C-8°C,\nInmunoComb® II\nOrgenics (Israel)\nSérum,\nplasma\nImmuno-enzymologie\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "TDR Chagas\nÉtude MSF/OMS\nTDR chagas\nfabricant\nRésultats sur sérum\nRésultats sur plasma\nsensibilité\nspécificité\nsensibilité\nspécificité\nOnSite  Chagas  Ab  Rapid\ntest‐CasseNe ®\nCTK Biotech (USA)\nWL check‐Chagas\nWiener Lab (ArgenEna)\nInstantest Chagas\nSilanes (Mexico)\nTrypanosoma detect\nDips,ck Test ®\nInbios InternaEonal\nInc.(USA)\nChagas QuickTest\nCypress (Belgique)\nChagas Stat‐Pak®\nChembio (USA)\nImmu‐Sure  Chagas\nMillennium Biotech\n(USA)\nSD‐Bioline Chagas\nStandard diagnosEc\n(Corée)\nSimple Chagas WB\nOperon (Spain)\nSerodia‐Chagas®\nFujirebio/Japan\nInmunoComb® II\nOrgenics (Israel)\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "• Clarté de la noEce\n• Ergonomie\n• Sensibilité/spéciﬁcité\n• Pas de diﬀérence signiﬁcaEves\nperformance/zone géographique\n28/05/2014\nTDR Chagas & Leishmaniose LPa\nTDR Chagas\nÉtude MSF/OMS",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "TDR Chagas\nÉtude MSF/OMS\nTDR chagas\nfabricant\nOnSite  Chagas  Ab  Rapid\ntest‐CasseNe ®\nCTK Biotech (USA)\nWL check‐Chagas\nWiener Lab (ArgenEna)\nInstantest Chagas\nSilanes (Mexico)\nTrypanosoma \ndetect\nDips,ck Test ®\nInbios InternaEonal\nInc.(USA)\nChagas QuickTest\nCypress (Belgique)\nChagas Stat‐Pak®\nChembio (USA)\nImmu‐Sure  Chagas\nMillennium Biotech\n(USA)\nSD‐Bioline Chagas\nStandard diagnosEc\n(Corée)\nSimple Chagas WB\nOperon (Spain)\n28/05/2014\nTDR Chagas & Leishmaniose LPa\n* Tests rapides uElisables pour le screening et la surveillance en et hors\nzone d’endémie ; nécessité de conﬁrmaEon par les méthodes classiques",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "TDR Chagas\nEtude monocentrique du simple Chagas WB (Operon) hors zone d’endémie\n•Sensibilité : 100% (contre 75% dans étude MSF/OMS)\n•Spécificité : 97,9% (contre 79% MSF/OMS)\n•Pas de réaction croisée leishmaniose viscérale\n•Faux positif dans 27,9% des cas de paludisme,\nSensitivity and Specificity of an Operon Immunochromatographic Test in Serum and Whole-Blood Samples for the Diagnosis\nofTrypanosoma cruzi Infection in Spain, an Area of Nonendemicity María Flores-Chavez,a Israel Cruz,a Javier Nieto,a Teresa\nGárate,a Miriam Navarro,b Ana Pérez-Ayala,b Rogelio López-Vélez,b and Carmen Cañavatea. CVI 2012 (19) 9 ,1353-59\nUtilisation du Chagas Stat-Pack sur sang du cordon en zone d’endémie\n•Sensibilité : 94,6% (87% MSF/OMS)\n•Spécificité : 99 % (95% MSF/OMS)\nUse of a rapid test on umbilical cord blood to screen for Trypanosoma cruzi infec=on in pregnant women in Argen=na, Bolivia,\nHonduras, and Mexico. Sosa‐Estani S1, Gamboa‐León MR, Del Cid‐Lemus J, Althabe F, Alger J, Almendares O, Caﬀerata ML,\nChippaux JP, Dumonteil E, Gibbons L, Padilla‐Raygoza N, Schneider D, Belizán JM, Buekens P; Working Group. Am J Trop Med Hyg.\n2008 Nov;79(5):755‐9.\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "TDR Chagas\n• Seule possibilité dans un environnement\nbiologique pauvre en zone d’endémie\n• Si possible conﬁrmer les résultats de façon\nconvenEonnelle pour les posiEfs\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "DiagnosEc de la maladie de\nChagas en France (hors Guyane)\n• ObligaEon légale de dépistage (1 méthode\nElisa) en transfusion depuis 2007 pour les\npaEents à risque.\n• Le diagnosEc doit reposer sur les\nrecommandaEons OMS de 2002 (2 méthodes)\n• Intérêt des TDR : situaEon d’urgence\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "Place d’un TDR Chagas\nen France métropolitaine\nAc,ons  correc,ves  et  préven,ves mises  en  œuvre  par  l’Agence  de  la biomédecine ….\nElaboraEon \nrecommandaEons\nopéraEonnelles  concernant  le  don  et\nl’uElisaEon  des  organes,  des  Essus  et des \ncellules \nvis‐à‐vis \nrisque\nd’infecEon  à  :  Trypanosoma  cruzi\n(maladie de Chagas)\n28/05/2014\nTDR Chagas & Leishmaniose LPa\nPour les receveurs le bilan peut largement être fait en‐pré‐greﬀe\nIntérêt des TDR pour le dépistage des donneurs à risque",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 3,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "TDR Leishmaniose\n28/05/2014\nTDR Chagas & Leishmaniose LPa\nRéac,f\nFabricant\nformat\nAn,gène\nCrystalKA\nSpan\nDiagnosEcs\nBandelere\nrKE16\nDiaMed‐ITLEISH\nBio‐Rad\nCassere\nrK39\nKalazar Detect\nInBios\nBandelere\nrK39\nSignal‐KA*\nSpan\nDiagnosEcs\nCassere\nrKE16\nOnSite Leishmania Ab rapid Test\nCTK Biotech\nbandelere\nrK39\n* Nécessité chaîne de froid\nTests disponibles et évalués",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "TDR leishmaniose\nles TDR basés sur la détecEon d’AC contre le rK39 sont suﬃsamment\nspéciﬁques pour être considérés comme diagnosEques si la déﬁniEon\nde cas suspect (au moins 2 semaines de ﬁèvre et splénomégalie) est respectée en zone endémique.\nEn Afrique de l’Est par contre, la sensibilité se situe au mieux entre 80\net 90% et un test négaEf ne permet pas d’exclure le diagnosEc\n•A meta‐analysis of the diagnos=c performance of the direct agglu=na=on test\nand rK39 dips=ck for visceral leishmaniasis. Chappuis F1, Rijal S, Soto A, Menten J,\nBoelaert M. BMJ. 2006 Oct 7;333(7571):723. Epub 2006 Aug 1.\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "TDR leishmaniose\nA Global Compara=ve Evalua=on of Commercial Immunochromatographic Rapid Diagnos=c Tests for\nVisceral Leishmaniasis. Jane Cunningham, Epco Hasker, Pradeep Das, Sayda El Saﬁ, Hiro Goto, Dinesh\nMondal, Margaret Mbuchi, Maowia Mukhtar, Ana Rabello, Suman Rijal, Shyam Sundar, Monique\nWasunna, Emily Adams, Joris Menten, Rosanna Peeling and Marleen Boelaert for the WHO/TDR Visceral\nLeishmaniasis Laboratory Networkb. CID 2012:55 (15 November) 1312‐1319\n28/05/2014\nTDR Chagas & Leishmaniose LPa\nRéac,f\nAfrique est\nBrésil\n SC Indien\nsens\nspé sens\nspé sens\nspé\nCrystalKA\nrKE16\n36,8%\n98%\n61,5%\n98,4%\n92,8%\n99,2%\nDiaMed‐ITLEISH\nrK39\n87,2%\n96,4%\n92%\n95,6%\n98,8%\n97,6%\nKalazar Detect\nrK39\n67,6%\n90,8%\n84,7%\n96,8%\n99,6%\n96%\nSignal‐KA\nrKE16\n73,2%\n96,4%\n79,2%\n98,8%\n100%\n100%\nOnSite Leishmania Ab rapid Test\nrK39\n99,6%\n96,8%",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 3,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "TDR leishmaniose\n• En zone d’endémie\n– TDR uElisables dans le sous‐conEnent indien\n– Sensibilité insuﬃsante en Afrique de l’Est et au\nBrésil\n• En France métropolitaine : pas vraiment\nd’intérêt, le diagnosEc sérologique étant\nlargement disponible.\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "Les tests de diagnos,c rapide\nMaladie de Chagas et leishmaniose\nExistent\nPas toujours marqués CE\nPeu distribués en France\nIndispensables en zone d’endémie\nTDR Chagas doivent être conﬁrmés par les méthodes\nclassiques\nTDR leishmaniose uElisables comme tests diagnosEques dans\nle sous‐conEnent indien mais pas ailleurs\nPeu d’intérêt en France métropolitaine sauf peut‐être TDR Chagas\npour les donneurs d’organes.\n28/05/2014\nTDR Chagas & Leishmaniose LPa",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 11,
+    "double_space": 0,
+    "total": 11
+  },
+  "title": "Source: World Health Organization 2010. First WHO report on neglected tropical diseases 2010: working to overcome the global impact of neglected"
+}

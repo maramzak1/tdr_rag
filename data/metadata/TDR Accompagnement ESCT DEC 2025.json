@@ -1,0 +1,32 @@
+{
+  "document_id": "TDR Accompagnement ESCT DEC 2025",
+  "intitule": "SCIENTIFIQUE",
+  "domaine": "éducation",
+  "bailleur": null,
+  "pays": [],
+  "region": [
+    "Afrique de l'Ouest",
+    "Maghreb"
+  ],
+  "profils": [
+    "chef de mission",
+    "coordinateur",
+    "ingénieur",
+    "auditeur"
+  ],
+  "competences": [
+    "sensibilisation",
+    "français",
+    "microsoft office",
+    "sig / cartographie"
+  ],
+  "objectif": "2015 et ISO 21001:2018, jusqu'à la phase de pré-certification.",
+  "livrables": [],
+  "duree": "15 jours",
+  "budget": null,
+  "date_limite": "15 janvier 2026",
+  "langue_document": "fr",
+  "filename": "TDR Accompagnement ESCT DEC 2025.pdf",
+  "num_pages": 25,
+  "_method": "rules_v6"
+}

@@ -1,0 +1,387 @@
+{
+  "filename": "9124759-User-Manual-TDR-AC-S-EU-20230621-FR.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\9124759-User-Manual-TDR-AC-S-EU-20230621-FR.pdf",
+  "num_pages": 33,
+  "language": "fr",
+  "ocr_used": true,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: user[\\s_-]?manual",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "TDR s auto-clean \n9124759/ 2306 \n\nMANUEL UTILISATEUR – Version de l'UE \n\nTDR 5 s AC \nTDR 7 s AC / TDR 7+7 s AC \nTDR 8 s AC / TDR 8+8 s AC \n\nAVERTISSEMENT \nLisez toutes les instructions avant d'utiliser la machine.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "TDR s auto-clean \n2 / 33 \n\nOriginal \nL'original des instructions de ce manuel a été rédigé en anglais. Les versions dans d'autres langues \nde ce manuel sont des traductions des instructions d'origine. \n\nCONSERVEZ CE MANUEL UTILISATEUR POUR UTILISATION FUTURE ! \n\n© 2023 Fri-Jado B.V., Oud Gastel, Pays-Bas \n\nPour la durée et les conditions de la garantie, nous vous conseillons de contacter votre fournisseur. \nEn outre, nous vous référons aux Conditions générales de vente et de livraison disponibles sur simple \ndemande. \nLe fabricant décline toute responsabilité pour les dommages ou blessures causés par le non-respect \nde ces réglementations ou des règles d’attention habituelle et relatives aux actions, à l'exploitation, à \nla maintenance ou aux réparations, même si elles ne sont pas décrites explicitement dans ce manuel. \nIl est possible que votre unité diffère, dans les détails, de celle décrite dans ce manuel, en raison de \nnotre engagement constant envers l’amélioration. De ce fait, les instructions fournies servent \nsimplement de ligne directrice pour l'installation, l'emploi, la maintenance et la réparation de l’unité à \nlaquelle se réfère ce manuel. Ce manuel a été composé avec l’attention la plus extrême. Le fabricant \nne peut, cependant, pas être tenu pour responsable des erreurs de ce manuel ni pour leurs \nconséquences. L’utilisateur reçoit un exemplaire de ce manuel pour son propre usage. Par ailleurs, \ntous les droits sont réservés et ce manuel ne saurait être reproduit ou rendu public, en tout ou partie, \nde quelque manière que ce soit. \n\nModifications: \nEn cas de modifications sans autorisation de l’unité, toute responsabilité du fabricant est nulle et non \navenue.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "TDR s auto-clean \n3 / 33 \n\nTABLE DES MATIÈRES \n\nINTRODUCTION .............................................................................................................. 5 \n1.1 \nGénéralités ....................................................................................................................... 5 \n1.2 \nIdentification de l'unité ...................................................................................................... 5 \n1.3 \nPictogrammes et symboles \n............................................................................................... 5 \n1.4 \nInstructions de sécurité ..................................................................................................... 6 \n1.4.1 \nGénéralités .................................................................................................................. 6 \n1.4.2 \nDéplacement ............................................................................................................... 7 \n1.5 \nHygiène ............................................................................................................................ 7 \n1.6 \nEntretien et assistance technique ..................................................................................... 7 \n1.7 \nRangement ....................................................................................................................... 7 \n1.8 \nMise au rebut \n.................................................................................................................... 7 \nDESCRIPTION DE L'UNITE \n............................................................................................. 8 \n2.1 \nDescription technique ....................................................................................................... 8 \n2.2 \nUtilisation prévue .............................................................................................................. 8 \n2.3 \nAccessoires ...................................................................................................................... 8 \nINSTALLATION ET PREMIÈRE UTILISATION ............................................................... 9 \n3.1 \nDéballage de l'unité .......................................................................................................... 9 \n3.2 \nInstallation et positionnement \n.......................................................................................... 10 \n3.3 \nPremière utilisation ......................................................................................................... 11 \n3.3.1 \nOdeur métallique ....................................................................................................... 11 \nFONCTIONNEMENT ET UTILISATION ......................................................................... 12 \n4.1 \nPanneau de commande \n.................................................................................................. 12 \n4.2 \nMise en marche de l'unité ............................................................................................... 13 \n4.3 \nChargement de l'unité \n..................................................................................................... 13 \n4.3.1 \nChargement de l'unité avec des fourches à viande \n.................................................... 13 \n4.3.2 \nChargement de rôtissoire avec broches en V (accessoire) ........................................ 14 \n4.3.3 \nChargement de l'unité avec des paniers à viande (accessoire) \n.................................. 15 \n4.3.4 \nChargement de rôtissoire avec deux types d'accessoires différents .......................... 15 \n4.4 \nDurée de grill .................................................................................................................. 16 \n4.5 \nDéchargement des produits \n............................................................................................ 16 \n4.5.1 \nRetrait des fourches à viande .................................................................................... 16 \n4.5.2 \nRetrait de broche en V (accessoire) \n........................................................................... 16 \n4.5.3 \nRetrait des paniers à viande (accessoires) ................................................................ 17 \n4.6 \nVider le récipient à graisse / le tiroir ................................................................................ 17 \n4.7 \nArrêt de l'unité \n................................................................................................................. 17 \nFONCTIONNEMENT \n...................................................................................................... 18 \n5.1 \nDébut d'un programme ................................................................................................... 18 \n5.2 \nHeure de départ différée (en option) ............................................................................... 18 \n5.3 \nPréchauffage .................................................................................................................. 19",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "TDR s auto-clean \n4 / 33 \n5.4 \nPendant la cuisson ......................................................................................................... 19 \n5.5 \nAjout d'une durée additionnelle au programme actif \n........................................................ 20 \n5.6 \nInterruption d'un programme \n........................................................................................... 20 \n5.7 \nRéinitialisation du signal d'alarme ................................................................................... 20 \n5.8 \nMise hors tension \n............................................................................................................ 20 \nSETTINGS \n...................................................................................................................... 21 \n6.1 \nGénéralités ..................................................................................................................... 21 \n6.2 \nPrésentation des paramètres .......................................................................................... 21 \n6.3 \nMenu Service \n.................................................................................................................. 21 \nPROGRAM \n..................................................................................................................... 22 \n7.1 \nGénéralités ..................................................................................................................... 22 \n7.2 \nAjout de programmes \n...................................................................................................... 22 \n7.3 \nModification de programmes \n........................................................................................... 22 \n7.4 \nSuppression de programmes .......................................................................................... 24 \nNETTOYAGE ET MAINTENANCE \n................................................................................. 25 \n8.1 \nProgramme de maintenance \n........................................................................................... 25 \n8.2 \nNettoyage quotidien \n........................................................................................................ 25 \n8.3 \nNettoyage hebdomadaire \n................................................................................................ 27 \n8.4 \nNettoyage manuel supplémentaire.................................................................................. 27 \nDYSFONCTIONNEMENTS ET ENTRETIEN \n.................................................................. 28 \n9.1 \nRemplacement le cordon d’alimentation ......................................................................... 28 \n10. \nSPÉCIFICATIONS TECHNIQUES \n.................................................................................. 29",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "TDR s auto-clean \n5 / 33 \nINTRODUCTION \n1.1 \nGénéralités \nCe manuel est destiné à l'utilisateur de TDR s AC (Turbo Deli Rotisserie avec fonction de nettoyage). \nIl décrit les fonctions et commandes tout en fournissant des instructions assurant l'usage le plus \nefficient en toute sécurité afin de garantir une durée de vie prolongée pour l'unité. \n\nTous les pictogrammes, symboles et dessins de ce manuel concernent le TDR s AC (EU) modèles. \n\n1.2 \nIdentification de l'unité \nLa plaque d'identification se trouve à l'extérieur de la machine et comprend les données suivantes : \nNom du fournisseur ou du fabricant \nModèle \nNuméro de série \nAnnée de construction \nTension \nFréquence \nConsommation électrique \n1.3 \nPictogrammes et symboles \nDans ce manuel, les pictogrammes et symboles suivants sont utilisés : \n\nAVERTISSEMENT \nDes blessures et des dégâts graves de l’unité sont possibles si les instructions ne sont \npas respectées avec soin. \n\nAVERTISSEMENT \nTension électrique dangereuse. \n\nAVERTISSEMENT \nRisque de blessures du fait des surfaces chaudes. \n\nSuggestions et recommandations simplifiant les actions indiquées. \n\nSymbole de recyclage. \n\nSens de visualisation du symbole.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "TDR s auto-clean \n6 / 33 \n1.4 \nInstructions de sécurité \n\nAVERTISSEMENT \nL'extérieur de l'unité peut être très chaud. \n\nAVERTISSEMENT \nLa charge maximum au sommet de l'unité ne doit jamais dépasser 50 kg. \n\nAVERTISSEMENT \nRisque déchaussée glissante: Les déversements peuvent rendre les surfaces \nglissantes, nettoyer rapidement. \n\nAVERTISSEMENT \nVoir les instructions d'installation pour les exigences de mise à la terre. \n\nAVERTISSEMENT \nUtilisez toujours les freins des deux roues avant: \n\n1.4.1 \nGénéralités \nL'utilisateur de l'unité est pleinement responsable du respect des règles et réglementations de sécurité \nen vigueur. \nL’unité peut être utilisée uniquement par des personnes qualifiées et agréées. Quiconque travaille \nsur ou avec cette unité doit être familiarisé avec le contenu de ce manuel et respecter avec soin toutes \nles consignes et instructions. Ne modifiez jamais l’ordre des actions à effectuer. L’encadrement doit \nformer le personnel en fonction de ce manuel et respecter toutes les instructions et réglementations. \n\nLes pictogrammes, autocollants, avertissements et instructions apposés sur l’unité font partie des \ndispositifs de sécurité. Ils ne doivent jamais être recouverts ou retirés et doivent demeurer clairement \nvisibles pendant tout le cycle de vie de l'unité. \nRemplacez ou réparez immédiatement les pictogrammes, avertissements et instructions \nendommagés ou illisibles. \n\nPour éviter tout court-circuit, ne nettoyez jamais l'unité avec un jet d'eau. Pour les instructions \nde nettoyage, voir la section 8. \nDurant le processus de grill, l'unité peut être très chaude. \nLorsque la porte est ouverte, le rotor s'arrête et le chauffage est mis hors tension. \nNettoyez l'unité tous les jours après utilisation afin d'assurer un fonctionnement correct et \nd'éviter les départs de feu (surchauffe). \nUnités empilées : ne traitez pas d'aliments (par exemple, griller) dans une unité pendant le \nnettoyage automatique de l'autre unité. \nLe récipient collecteur graisse doit être vidé régulièrement pour éviter tout débordement. \nCet appareil électrodomestique peut être utilise par des enfants de plus de 8 ans et par des \npersonnes inexpérimentées ou dont les capacités physiques, sensorielles ou mentales sont \nréduites, à condition que celles-ci soient sous surveillance ou aient reçu les instructions \nd’utilisation de l’appareil en toute sécurité, dans la compréhension des risques encourus. \nLes enfants ne doivent pas jouer avec l’appareil électrodomestique. \nLe nettoyage et l’entretien ne doivent pas être effectués par des enfants sans surveillance.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "TDR s auto-clean \n7 / 33 \n1.4.2 \nDéplacement \nPour déplacer l'unité: \nAvant de déplacer l'unité, mettez tout d'abord hors tension en débranchant la fiche de la prise \nmurale puis videz le tiroir à graisse. Ensuite, laissez l'unité refroidir au moins dix minutes. \nDébrancher l'alimentation en eau et le drain. \nUnités empilées (7+7 ou 8+8): retirez le bac de récupération des graisses. \nL'unité comporte des roulettes qui ne sont pas adaptées au passage des rebords et obstacles \nde plus de 10 MM. \nPour déplacer l'unité, poussez toujours au centre de l'unité. Jamais en haut. Jamais en bas. \nAssurez-vous que les roulettes bougent librement et ne touchent jamais le câble d'alimentation. \n\n1.5 \nHygiène \nLa qualité du produit frais dépend toujours de l'hygiène. Spécialement pour les produits grillés. Face \nau risque de contamination par les salmonelles – spécialement pour les produits volaillers – vous \ndevez vous assurer que les produits grillés ne sont jamais mélangés avec des produits crus. De \nmême, tout contact entre les produits grillés et des mains voire des outils ayant été en contact avec \nla chair de poulet crue doit être évité en toutes circonstances. \nLes mains voire les outils ayant été en contact avec la chair de poulet crue doivent être nettoyés \nscrupuleusement. \n1.6 \nEntretien et assistance technique \nLes schémas électriques de votre unité sont inclus. En cas de dysfonctionnement, contactez votre \nfournisseur/agent d’entretien. Assurez-vous de disposer des informations suivantes : \nModèle. \nNuméro de série. \n\nCes données se trouvent sur la plaque d'identification. \n1.7 \nRangement \nSi l'unité n'est pas utilisée, temporairement, et doit être rangée, respectez les instructions suivantes : \nNettoyez soigneusement l'unité. \nEmballez l'unité pour la protéger de la poussière. \nRangez l'unité dans un endroit sec et sans condensation. \n1.8 \nMise au rebut \n\nMettez la machine au rebut, débarrassée de tous ses composants ou lubrifiants en toute \nsécurité conformément avec l'ensemble des impératifs locaux et nationaux relatifs à la \nsécurité et l'environnement.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "TDR s auto-clean \n8 / 33 \nDESCRIPTION DE L'UNITE \n2.1 \nDescription technique \nL'unité emploie une combinaison chaleur par convection et par rayonnement infrarouge direct. Le \nrotor est mené par un moteur sans maintenance doté d'une boîte d'engrenages. Le ventilateur répartit \nuniformément la chaleur. Les panneaux de verre bénéficient d'un revêtement reflétant la chaleur pour \nla conserver à l'intérieur du grill. \n\nLe plaquage de l'unité est en acier inox. Les pièces de contact produit sont en inox AISI 304. Le \ncordon d'alimentation bénéficie d'une fiche au format UE. \n\nLes commandes intelligentes maintiennent la température dans l'unité au niveau réglé par l'opérateur. \nDurant tout le processus, l'intérieur de l'unité est éclairé par des lampes halogènes. Les commandes \nintelligentes offrent une capacité de stockage de nombreux programmes différents. Chaque \nprogramme comprend une phase de préchauffage avec des phases additionnelles pour lesquelles la \ndurée de cuisson et la température sont réglables. Les communications via USB / WIFI (optionnel) \nsimplifient la lecture, la modification et la création de programmes avec un PC. Pour ce faire, FriJado propose un logiciel spécial. \n\nL'appareil dispose d'un programme de nettoyage automatisé qui nettoie l'unité. \n\n2.2 \nUtilisation prévue \nLe TDR s AC a été conçu pour griller les viandes et un semi auto-fonction de nettoyage. Tout autre \nusage ne correspond pas à une utilisation prévue. \nLe fabricant décline toute responsabilité pour des dégâts ou blessures résultant du non-respect (strict) \ndes instructions et consignes de sécurité de ce manuel ou de la non-observation des règles de \nprudence lors de l’installation, de l’utilisation, de la maintenance ou des réparations liées à cette unité \net à ses accessoires. \n\nUtilisez l'unité uniquement dans un état technique parfait. \n2.3 \nAccessoires \n\nVotre unité contient les accessoires standard suivants: \n\nFourches à viande. \nManuel utilisateur. \n\nPour les accessoires en option, contactez customer.service@frijado.com.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "TDR s auto-clean \n9 / 33 \nINSTALLATION ET PREMIÈRE UTILISATION \n\nTous les matériaux d'emballage utilisées pour cette unité peuvent être recyclés. \n\nAprès le déballage, contrôlez l'état de l'unité. En cas de dégâts, rangez l'emballage et contactez le \ntransporteur dans les 15 jours ouvrables après la réception des marchandises. \n3.1 \nDéballage de l'unité \n\n(Unité unique montrée) \n\nDéballez l'appareil comme indiqué sur les instructions de déballage sur l'emballage. \nRetirez tous les autres matériaux d’emballage de l’unité. \nRetirez le film protecteur des pièces métalliques. \nRetirez les accessoires standard.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "TDR s auto-clean \n10 / 33 \n3.2 \nInstallation et positionnement \n\nAVERTISSEMENT \nRisque de choc électrique. Instructions de mise à la terre: connectez l'appareil \nuniquement à un courant alternatif fourni par une prise murale mise à la terre, avec \nune tension secteur conforme aux informations indiquées sur la plaque signalétique de \nl'appareil. \nIl est de la responsabilité du consommateur de s'assurer que l'installation électrique \nest conforme aux codes et aux réglementations de câblage nationaux et locaux en \nvigueur. \nN'utilisez pas de prise multiple ou de rallonge. Cela peut entraîner un incendie, un \nchoc électrique ou d'autres blessures. \nLe non-respect de ces instructions peut entraîner la mort ou des blessures graves \n\nAVERTISSEMENT \nInstallez l'équipement à l’intérieur sur une surface plane et horizontale. Un plan incliné \ntemporellement d'un maximum de 5 ° est autorisé. \n\nPositionnement : \nL'utilisateur doit disposer d'une liberté de mouvement suffisante pour utiliser correctement \nl'unité. \nLa température ambiante doit être entre 10 et 30°C. \nUtilisez des outils de levage et de transport adaptés pour déplacer l'unité. \nEmployez un niveau à bulle pour placer l'unité à plat et bien de niveau sur une surface solide. \nAttention au poids de l'unité ! \nPrévoyez un dégagement d'au moins 250 mm entre les côtés et les autres unités voire les \nparois. \nL'espace entre l'unité et sa surface de positionnement doit être dégagé pour assurer une \nventilation correcte du compartiment électrique. \nAssurez un dégagement d'au moins 500 mm au-dessus de l'unité. Placer l'appareil sous une \nhotte est nécessaire. \nSi l'unité comporte des roulettes, le sol doit être plan et de niveau. \nLes produits dans l’unité doivent être clairement visibles. \nMaintenez les enfants à l'écart du côté utilisation de l'unité. \nInstallation : \nFixez l'unité à la structure du bâtiment en utilisant le support d'ancrage, se référer au manuel \nd'installation. \nUne connexion d'eau avec une vanne aérée dotée d'un raccord de ¾ po, avec un débit continu \nminimum de 15 litres par minute, doit être disponible à proximité de l'unité. La pression de l'eau \ndoit être entre 200 et 500 kPa (2 et 5 bars), de préférence au moins 300kPa (3 bar). Voir le \nmanuel d'installation.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "TDR s auto-clean \n11 / 33 \nUtilisez les tuyaux fournis avec la machine. \nUne purge ouverte d'un diamètre d'au moins 40 mm doit être disponible à proximité de l'unité. \nL'appareil dispose d'une prise secteur et doit être connecté à une prise murale avec une tension \nsecteur appropriée. La prise murale doit être montée par un électricien certifié. \n3.3 \nPremière utilisation \nPour la première utilisation de l'unité, nettoyez soigneusement l'intérieur avec un savon mousseux et \nchauffez l'unité, voir la section 3.3.1. Après la mise en décoloration de la four / grill zone peut se \nproduire. \n\n➊ \n\n➋ \n\n➌ \n\n➍ \n\n➎ \n\n3.3.1 \nOdeur métallique \nPour éliminer les odeurs de métal et d'huile apparaissant après la première utilisation, chauffez \nl'unité à la température maximum (220°C) pendant au moins 1/2 heure. \n\n1. Appuyez sur l'écran de contrôle et allumez l'appareil. \n2. Appuyez \n pour afficher le menu. \n3. Créez un nouveau programme comportant UNE étape de la température maximale et une \ndurée d'au moins 30 minutes (voir section 7). \n4. Sélectionnez le nouveau programme et appuyez \n pour démarrer (voir section 5). \n5. Laissez l'unité exécuter le programme intégral. \n\nL'unité est maintenant prête à l'emploi.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "TDR s auto-clean \n12 / 33 \nFONCTIONNEMENT ET UTILISATION \n4.1 \nPanneau de commande \n\nFonctions principales: \n ON / OFF (marche / arrêt) \n Recettes \n Écran tactile fouet / net (pendant le compte à rebours) \n Nettoyer la rôtissoire \n Page d’accueil \n La langue \n Fonction d'aide \n\nAppuyez ou glissez pour sélectionner une fonction ou activer un écran supplémentaire \n\n Reculer (lorsque montré dans le coin supérieur gauche)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "TDR s auto-clean \n13 / 33 \n4.2 \nMise en marche de l'unité \n\n4.3 \nChargement de l'unité \nUne fois la porte ouverte, appuyez sur le bouton du rotor \n pour activer le rotor. Le chargement et \nle déchargement des produits sont ainsi facilités. \n\nPendant le chargement de l'unité, assurez-vous que le rotor est chargé uniformément afin de répartir \nla masse des produits régulièrement sur le rotor pour le maintenir équilibré. Ne laissez pas de \nfourches à viande, paniers à viande, supports pour poulet, etc. vides dans le processus de grill. \n\n4.3.1 \nChargement de l'unité avec des fourches à viande \n\nL'unité comporte un jeu de fourches à viande. \n\nLes poulets entiers non détaillés doivent toujours être grillés avec les fourches à viande. \nDe la sorte, leur graisse naturelle va baigner les autres poulets, leur offrant un aspect \ncuit parfaitement allégé. \nVoir la vidéo You-Tube : “Fri-Jado instruction for binding and loading chicken”. \n\nPour préparer du poulet ou une autre volaille, vous pouvez travailler comme suit. \n\nTraversez les blancs d’une pointe de la fourche à viande au niveau des ailes. Insérez \nl'autre pointe au niveau des pilons. N'oubliez pas d'inclure les ailes. \nLaissez de l'espace entre les produits pour assurer une exposition et un doré uniformes.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "TDR s auto-clean \n14 / 33 \nPlacez les fourches à viande sur les disques de rotor de sorte que, durant le grill, les \nblancs de poulet soient face à l'opérateur. \nPlacez les pointes des fourches à viande dans les orifices appropriés des disques de rotor. \n\nL'autre extrémité des fourches à viande doit être positionnée dans les orifices \ncorrespondants dans le disque de rotor opposé. \nPour insérer les fourches à viande restantes dans l'unité, procédez comme suit : \n• Mettez l'unité en marche avec le bouton on/off. \n• Avec la porte ouverte, utilisez le bouton de rotor afin de déplacer le rotor pour insérer \nfacilement la fourche à viande suivante. \n• Maintenez le bouton de rotor enfoncé pour que le rotor atteigne la position voulue. \nRépétez ces phases pour charger tous les produits. \n\n4.3.2 \nChargement de rôtissoire avec broches en V (accessoire) \n\nSi vous utilisez des broches en V, procédez comme suit : \nPlacez la brochette dans le petit orifice extérieur sur la plaque d'extrémité du rotor à gauche (en \nfaisant face au four). L'arrière de la broche en V doit être dirigé vers vous. \n\nPlacez l'autre bout de la brochette dans les petits orifices correspondants sur la plaque \nd'extrémité du rotor à droite (en faisant face au four). \nAssurez-vous que la broche est de niveau. Si la broche n'est pas de niveau, assurez-vous \nd'avoir utilisé les orifices corrects sur les plaques d'extrémité de rotor.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "TDR s auto-clean \n15 / 33 \n4.3.3 \nChargement de l'unité avec des paniers à viande (accessoire) \n\nSi vous utilisez des paniers à viande, procédez comme suit : \nAvec le TDR 5, vous devez placer les extrémités des paniers à viande dans les orifices adaptés \ndes disques de rotor. \nAvec les TDR 7 et TDR 8, vous devez fixer les paniers à viande avec les goupilles adaptées. \n\nPendant le chargement de l'unité avec des paniers à viande, assurez-vous que le rotor est \nchargé uniformément afin que la masse des produits se répartisse régulièrement sur le rotor \npour le maintenir équilibré. \nDe même, assurez-vous qu'aucun morceau de viande ne dépasse des paniers. \n\n4.3.4 \nChargement de rôtissoire avec deux types d'accessoires différents \n\nAVERTISSEMENT \nAprès le chargement du rotor, effectuez au moins UNE rotation complète et vérifiez si \nle rotor tourne librement sans obstructions. \n\nSi vous souhaitez charger l'unité avec deux accessoires différents simultanément, remplissez toujours \nle rotor avec UN accessoire en moins que la quantité maximum autorisée. Assurez-vous que les \naccessoires du même type sont placés consécutivement.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "TDR s auto-clean \n16 / 33 \n4.4 \nDurée de grill \nLa durée de grill dépend de plusieurs facteurs : \nLa température ambiante et le courant d'air à proximité directe de l'unité. \nLa température du grill. \nLa température initiale du produit. \nLe type de viande (grasse ou maigre - avec ou sans additifs). \nLa masse et la forme du produit. \nLa quantité totale de viande à griller pendant un cycle de grill. \nLe résultat final attendu. \n\nEpices \nL’utilisation adéquate d’épices ou de marinades donne un goût caractéristique à chaque \nplat. L’utilisation adéquate de celles-ci a une influence importante sur le résultat définitif. \nLes directives pour l’assaisonner sont: \n• Utilisez de préférence les épices spéciales pour le poulet et la viande de votre \nfournisseur Fri-Jado Grill. Il y a des mixes d’épices spéciaux pour la volaille, \nl’agneau, la viande de porc, la viande grande, le gibier et le poisson. \n• Epicez les produits à griller quand ils sont secs. \n• Epicez les produits au maximum 90 minutes avant le grillage afin de prévenir que \nles épices enlèvent trop de liquide de la viande. \n• N’ajoutez pas d’huile ou de graisse pendant le grillage. \n• Epicez du poulet aussi bien du côté intérieur que du côté extérieur. \n\n4.5 \nDéchargement des produits \n\nAVERTISSEMENT \nAprès le grill, l'intérieur de l'unité et les panneaux de verre sont très chauds. \nUtilisez toujours de gants de cuisine pour retirer les fourches à viande ou autres \naccessoires. \n\n4.5.1 \nRetrait des fourches à viande \nPour retirer les fourches à viande, procédez de préférence comme suit : \n\nTenez la fourche à viande fermement. \nLevez légèrement l'extrémité avec les poignées et \ndéplacez la fourche à viande en direction de ses pointes. \nVous libérez ainsi la fourche à viande. \nRetirez l'autre extrémité de la fourche à viande et sortezla de l'unité. \nRetirez les produits de la fourche à viande. \n\nVoir la vidéo You-Tube : “Fri-Jado instruction for unloading chicken from a rotisserie”. \n\n4.5.2 \nRetrait de broche en V (accessoire) \nPour retirer la broche en V, vous pouvez appliquer le même principe que celui décrit en section 4.5.1.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "TDR s auto-clean \n17 / 33 \n4.5.3 \nRetrait des paniers à viande (accessoires) \nPour retirer les paniers à viande, procédez de préférence comme suit: \nLevez légèrement les deux extrémités du panier à viande. \nPlacez le panier à viande soit vers le côté gauche ou la main droite de l'appareil. Cette \naction déverrouille une extrémité du panier à viande. \nAmenez l'un des deux côtés vers votre corps et retirez le panier de l'unité. \nSelon le nombre de produits préparés, vous pouvez avoir à vider les paniers avant de pouvoir les \nretirer. \n4.6 \nVider le récipient à graisse / le tiroir \n\nAVERTISSEMENT \nVérifiez le récipient de graisse / le tiroir après chaque cuisson et videz-le déjà environ \nà moitié pour éviter de déborder. \n\nAVERTISSEMENT \nJuste après la cuisson, la graisse est chaude. Laissez la graisse refroidir ou faites \nextrêmement attention et portez des gants isolants voire des moufles de sécurité. \n\nUnités : \n\nOuvrez la porte sous le cadre. \nRetirez le contenant de graisse. \nReposer le récipient (vide). \nFermez la porte. \n\nUnités empilées : \n\nRetirez le tiroir à graisse.. \nVidez le tiroir. \nReplacez le tiroir (vide). \n\n4.7 \nArrêt de l'unité",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "TDR s auto-clean \n18 / 33 \nFONCTIONNEMENT \n5.1 \nDébut d'un programme \n1. Appuyez \n2. Sélectionnez le programme requis. La durée totale du \nprogramme est affichée en minutes à côté de son nom. \n3. Appuyez \n\n5.2 \nHeure de départ différée (en option) \nLorsque la fonction Départ différé est active (dans le menu du \ngestionnaire), une heure de départ différée peut être définie. \n1. Appuyez sur l'icône de départ différé \n2. Réglez l'heure de début souhaitée \n3. Appuyez \n4. Sélectionnez le programme requis. \n5. Appuyez \n6. Vérifiez l'heure de début. Pour confirmer, appuyez sur \nContinuer. \n7. Vérifier : Changer le bac à graisse. Appuyez sur Continuer \nlors de l'exécution. \n8. Le délai de démarrage est défini, le programme démarre \nautomatiquement à l'heure définie.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "TDR s auto-clean \n19 / 33 \n5.3 \nPréchauffage \nLorsque la fonction de préchauffage est activée (dans le menu \ndu gestionnaire), l’appareil démarrera cette fonction après la \nsélection d’un programme. \nL'écran affichera la température réelle (en haut). \nTapez sur la case de température pour voir la température de \npréchauffage réglée (environ 5 s). \n\nLorsque la température définie est atteinte, l'écran affiche: \n“Preheat done. Waiting for oven to be loaded” (Préchauffer \nterminé. Le four peut être chargé) et un son est activé. \n\nChargez la rôtissoire et appuyez sur \n\n5.4 \nPendant la cuisson \n\nAVERTISSEMENT \nL'ouverture de la porte pendant un programme de grillage ou un programme de \nnettoyage provoque l'arrêt de l'appareil et un avertissement est affiché. \nL'unité continue lorsque la porte est fermée et \n pressée. \n\nDurant la cuisson, l'écran affiche un graphique avec les \nindications suivantes: \ntrajectoire prévue (ligne de temps bleu foncé). \ntrajectoire traitée (ligne temporelle bleu clair). \nétapes du programme (bande blanche). \net la température de consigne (en haut). \nAu centre du graphique, le nom du programme, la fonction \nactuelle et la durée restante sont affichés. \nEn bas de l'écran, les étapes du processus sont indiquées. \n\nL'écran affichera la température réglée (en haut). \nAppuyez sur la case de température pour voir la température \nréelle (environ 5 s). \n\nLorsque la « correction de cuisson » est activée, le temps \nrestant est automatiquement ajusté.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 20,
+      "text": "TDR s auto-clean \n20 / 33 \n5.5 \nAjout d'une durée additionnelle au programme actif \nPendant le processus, du temps supplémentaire peut être \najouté (lorsque activé dans le menu responsable), en suivant \nles étapes suivantes: \n\n1. Appuyez \n2. Définir la durée additionnelle. \n3. Sélectionnez \n pour enregistrer le réglage. \n\nL'écran affiche maintenant la durée additionnelle qui sera \najoutée à la dernière phase de cuisson. L'écran affiche toujours \nla durée totale additionnelle. \n\n5.6 \nInterruption d'un programme \nInterruption temporaire : \nAppuyez \nAppuyez \n pour reprendre le programme. \n\nInterruption définitive : \nAppuyez \n et appuyez sur Annuler le reçu. \n\n5.7 \nRéinitialisation du signal d'alarme \nSi un signal d'alarme a été réglé, il retentit. Appuyez \n sur pour revenir au menu principal. \n\n5.8 \nMise hors tension \nSi aucun programme n'est actif et aucun bouton n'est touché pendant 60 minutes, l'unité s'arrête \nautomatiquement. \n\nCette option peut être désactivée ou réglée par un ingénieur d'entretien.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 21,
+      "text": "TDR s auto-clean \n21 / 33 \nSETTINGS \n6.1 \nGénéralités \nLes réglages de l’unité sont modifiables via le panneau de commande. \nTrois types de réglages sont proposés : \nInformation \nResponsable \nService \n\nSélectionnez \n pour accéder au menu de réglage. \nLes sections Responsable et Service sont protégées par mot de passe. \nAppuyez \n pour revenir d'un niveau. \n6.2 \nPrésentation des paramètres \n\nRéglage \nFonction et valeurs \nMod. Code secret \n0000 – 9999 \nRéglage du code pin d'accès au menu Réglages. Ce code \npin sert aussi à accéder au menu Program. \nCommutateur éclairage \n• Allumé – éteint \nTempérature unité \n• °C – °F \nVolume de l'unité \n• Litre - Gal \nHeure UTC \n• Réglage de l'heure actuelle \nDate UTC \n• Réglage de la date actuelle \nDécalage horaire \n• -/- 12 – +/+ 12 \nFormat heure \n• 24h – AM/PM \nformat date \n• J/M/A – M/J/A \nRecette de départ différé \n• Allumé – éteint \nAlarme \n• oui– non \nPermis mod. Menus \n• non – oui \nDemander le poids \n• non – oui \nMode préchauffage \n• non – 1x – continue \nTemper. préchauffage \n• 20 – 150°C \n(Réglage usine à 150°C) \nFonction eco \n• non – oui \nParamètres audio \n• 1 – 11 \nFacteur audio \n• 1 – 100 \nTest audio \n\nSound set \n• Marimba - Bell - Beeper \nBip de clavier \n• Éteint allumé \nCapacité du filtre \n• 50 – 30000, ou \"0\" pour infini \nFiltre à tartre \nCapacité restante du filtre à chaux \nFiltre à tartre remplacé \n• oui – non \nTemps nettoy écran \n• 10 – 60 sec \nStore Number \n\npréparation de référence \n\nMenus -> USB \n\nMenus <- USB \n\nI+ Menus<-USB \n\nAdd recipes<-USB \n\n6.3 \nMenu Service \nLe menu Service contient les réglages de langue et de sécurité de l'unité. Il est uniquement accessible \nau fournisseur ou à un technicien d'entretien.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 22,
+      "text": "TDR s auto-clean \n22 / 33 \nPROGRAM \n7.1 \nGénéralités \n\nEntrez dans le menu de recette \n\n7.2 \nAjout de programmes \n1. Sélectionnez \n2. Entrez le nom du programme. \n3. Entrez l'étape de préchauffage (ou laissée vide). \n4. Ajoutez \ndes \nétapes \ncuisson \n(balayez \nl'étape \nsupplémentaire au bas de l'écran vers le haut). \n5. Une fois terminé, appuyez sur \n\nRemarque: le nom de l'étape peut être modifié (appuyez \ndessus). \n\n7.3 \nModification de programmes \n1. Sélectionnez la recette à modifier Appuyez sur OK. \n2. Sélectionnez \n3. Apportez les modifications requises. \n4. Une fois terminé, appuyez sur",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 23,
+      "text": "* fri-jado TDR s auto-clean\nEU 23 / 33",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 24,
+      "text": "TDR s auto-clean \n24 / 33 \n7.4 \nSuppression de programmes \n\nUne suppression de programme ne peut pas être annulée. \n\n1. Sélectionnez la recette à supprimer. \n2. Sélectionnez \n3. Sélectionnez \n4. Sélectionnez “YES” (Oui).",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 25,
+      "text": "TDR s auto-clean \n25 / 33 \nNETTOYAGE ET MAINTENANCE \n\nAVERTISSEMENT \nL'appareil doit être déconnecté de l'alimentation pendant le nettoyage ou l'entretien et \nlors du remplacement des pièces. \nN'utilisez pas de matériaux agressifs ou abrasifs. Ils endommagent la surface ce qui \nrend plus difficile l'élimination de la saleté. \nNettoyez soigneusement l'intérieur, les parties mobiles et les accessoires avec un \nproduit nettoyant et de l'eau avant d'utiliser l'unité. Suivez les instructions de nettoyage \nindiquées dans ce chapitre. \nTraitez la surface extérieure de la vitre intérieure avec un produit nettoyant doux afin \nde protéger la couche de réflexion. \nLe nettoyage ne doit pas être retardé au-delà de 8 heures de service. \nPortez des gants en caoutchouc lors du nettoyage. \nUnités superposées : ne traitez pas d'aliments (par exemple, des grillades) pendant le \nnettoyage automatique de l'autre unité. \n\nAVERTISSEMENT \nN'utilisez jamais un jet d'eau pour le nettoyage. L'eau peut s'infiltrer dans l'unité via ses \norifices de ventilation. \n\nLa fonctionnalité de détartrage dépend du réglage du service: contactez votre \nrevendeur pour plus d'informations. \n8.1 \nProgramme de maintenance \nÉlément \nAction \nFréquence \nIntérieur \nNettoyez. Voir la section 8.2. \nQuotidienne \nExtérieur \nUtilisez un produit nettoyant en spray pour acier inox afin \nd'éliminer les tâches et restaurer le brillant, voir la section 8.3. \nHebdomadaire \nIntérieur \nNettoyage manuel supplémentaire, voir la section 8.4. \nMensuel \nIntérieur \nMaintenance professionnelle: contactez votre revendeur. \nAnnuel \n\nPour des questions d'hygiène et d'optimisation de l'état avec votre unité, nous vous \nconseillons de respecter un programme fixe de nettoyage quotidien. \n8.2 \nNettoyage quotidien \n\nAVERTISSEMENT \nRefroidissez l'appareil avant de démarrer le programme de nettoyage. \n\nAVERTISSEMENT \nLes accessoires doivent être retirés de l'appareil pendant le programme de nettoyage. \nLe rotor lui-même est censé rester dans l'unité. \n\nAVERTISSEMENT \nEn ouvrant la porte pendant un programme de nettoyage, l'appareil s'arrête et passe à \nl'état de défaut. L'unité continuera lorsque la porte est fermée. \n\nEn fonction des températures sur lesquelles vous opérez, la pollution s'accumulera à temps en raison \nde la combustion des particules de graisse sur les parois de la rôtisserie. \nCette accumulation se produit également lorsque vous utilisez de la farce ou des marinades dans \nvotre produit.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 26,
+      "text": "TDR s auto-clean \n26 / 33 \nRefroidissez d'abord l'unité! \n\nPrenez une cartouche de nettoyage ProteClean1. \n\nOuvrez la porte de la rôtisserie \nOuvrez le bouchon de la bouteille. \n\nNe frappez pas le sceau! \n\nPlacez la cartouche à l'envers dans le porte-cartouche. \nFermez la porte. \n\nAppuyez \nSélectionnez le programme de nettoyage: Daily Clean. \nAppuyez « continue » (Continuer). \n\nL'appareil commence à nettoyer. L'écran affiche l'état du \nprogramme. \n\nUne fois terminé, retirez la cartouche. Jetez la cartouche. \nLe porte-cartouche peut rester. \n10. Retirez les plaques déflectrices et les filtres et nettoyezles manuellement. \n11. Ouvrez le filtre de vidange et nettoyez-le avec une \nbrosse. Poussez-le complètement à travers le drain. \n12. Inspectez la rôtissoire. Éliminez les taches ou les restes \ndans la rôtissoire avec un chiffon. \n13. Remplacez les filtres et les plaques déflectrices nettoyés. \n\nL'appareil est maintenant prêt à être utilisé. \n\nAVERTISSEMENT \nSi la cartouche n'est pas retirée avant d'utiliser la rôtissoire, le plastique fond et \nprovoque des risques de fumée et de contamination. \n\nContactez votre fournisseur pour les cartouches de nettoyage Fri-Jado appropriés. \nDes produits de nettoyage Fri-Jado In Between Clean et Fri-Jado RotiShine Descale \nsont également disponibles. Veuillez contacter Fri-Jado pour plus d'informations. \n\n1 ProteClean clause de non-responsabilité : Dans certains cas, une libération rapide de la deuxième étape du \nproduit peut provoquer des taches noires sur l'acier inoxydable. Il n'y a pas de quoi s'inquiéter. Un programme \nde détartrage avec RotiShine aidera à réduire ces taches.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 27,
+      "text": "TDR s auto-clean \n27 / 33 \n8.3 \nNettoyage hebdomadaire \n\nAVERTISSEMENT \nLe panneau de commande ne peut être nettoyé qu'avec un chiffon humide. \n\nL'extérieur: \nNettoyez l'extérieur avec un agent de nettoyage ou de l'eau chaude combiné avec un agent \nde nettoyage approprié. \nSéchez soigneusement l'extérieur à l'aide d'un chiffon sec. \n\n8.4 \nNettoyage manuel supplémentaire \n\nL'appareil peut être nettoyé au mieux peu de temps après son utilisation, lorsqu'il est \nencore tiède. Les résidus de grillage et la graisse peuvent être facilement éliminés dans \ncet état. \nLe meilleur nettoyage peut être obtenu en utilisant un nettoyant spécial pour four ou gril. \nLa porte a une serrure magnétique. Vérifiez régulièrement les surfaces entre la porte et \nle gril et nettoyez si nécessaire pour éviter les fuites d'air. \n\nDes portes en verre: \nOuvrez les portes vitrées extérieures \nDéverrouillez les portes vitrées intérieures (elles sont verrouillées magnétiquement aux portes \nextérieures). \nNettoyez les vitres avec un produit de nettoyage ou de l'eau chaude combiné avec un produit \nde nettoyage approprié. \nSéchez soigneusement les portes à l'aide d'un chiffon sec. \nSi possible, laissez les portes vitrées ouvertes la nuit. \n\nFiltre à air: \nRetirez le filtre à air dans le plafond de l'unité. \nNettoyez le filtre à air manuellement. \nRemettez le filtre à air en place. Assurez-vous qu'il est correctement verrouillé!",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 28,
+      "text": "TDR s auto-clean \n28 / 33 \nDYSFONCTIONNEMENTS ET ENTRETIEN \n\nAvant de contacter votre fournisseur /revendeur en cas de dysfonctionnement, vous pouvez contrôler \nvous-même quelques points : \n\nL’alimentation électrique fonctionne-t-elle correctement? Contrôlez les fusibles et l'interrupteur \ndifférentiel. \nL'horloge de minuterie est-elle bien réglée? \n\nÉlément \nDysfonctionnement \nAction possible \nCommande \nLe programme ne démarre pas \n• Vérifiez la fermeture correcte des \ndeux portes. \nNettoyage \nFuites d'eau durant le nettoyage \n• Porte mal fermée. \nNettoyage \nFour sale après le cycle de \nnettoyage \n• Détergent insuffisant. Vérifiez \nl'alimentation. \n• Aucune alimentation en eau. Vérifiez. \n• Purge polluée. Nettoyez. \n• Vanne de purge fonctionnant mal. \nVérifiez. \nLampe \nNe s'allume pas \n• Défaut, remplacer. \nFour \nLe produit n'est pas cuit \nrégulièrement \n• Essayez une température de cuisson \ninférieure. \n• Contrôlez les fusibles ou l'interrupteur \ndifférentiel. \nFour \nLe four ne chauffe pas \n• Ouvrez et fermez la porte. \n• Contrôlez les fusibles ou l'interrupteur \ndifférentiel sur le tableau électrique. \nCordon \nd’alimentation \nEndommagé \n• Remplacement, voir la section 9.1. \n\n9.1 \nRemplacement le cordon d’alimentation \n\nAVERTISSEMENT \nTension électrique dangereuse. \n\nLorsque le cordon d’alimentation est endommagé, celui-ci doit être remplacé par le fabricant, un de \nses agents de service ou un technicien spécialisé afin de prévenir tout risque.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 29,
+      "text": "TDR s auto-clean \n29 / 33 \n10. \nSPÉCIFICATIONS TECHNIQUES \n\nAVERTISSEMENT \nConsultez la plaque d'identification pour connaître les spécifications correctes de l'unité. \nLes données électriques peuvent varier selon le pays. \n\nModel \nTDR 5 AC \nTDR 8 AC \nTDR 8+8 AC \nDimensions \n\nLargeur \n885 mm \n1050 mm \n1050 mm \nProfondeur \n760 mm \n915 mm \n915 mm \nHauteur \n1735 mm \n1795 mm \n2135 mm \nPoids \n\nBrut \n250 kg \n300 kg \n480 kg \nNet \n180 kg \n250 kg \n430 kg \nTempérature ambiante maximum \n35 °C \n35 °C \n35 °C \nPression acoustique \n< 70 dB(A) \n< 70 dB(A) \n< 70 dB(A) \nInstallation électrique \n\nTension \n3N~ 400/230 V \n3N~ 400/230 V \n3N~ 400/230 V \nFréquence \n50/60 Hz \n50/60 Hz \n50/60 Hz \nPuissance à fournir \n6.6 kW \n13.6 kW \n27.2 kW \nCourant nominal maxi. \n10 A \n21 A \n41 A \nFiche 2 \nCEE-form 16 A \nCEE-form 32 A \nCEE-form 63 A \nLongueur d’cordon environ. \n2,20 m \n2,20 m \n2,20 m \nConnexion à l'eau, Aéré \n¾ pouce \n¾ pouce \n¾ pouce \nEau, pression \n200 – 500 kPa \n200 – 500 kPa \n200 – 500 kPa \nDrainage, Connexion ouverte \nMin. 40 mm \nMin. 40 mm \nMin. 40 mm \n\n2 En fonction du pays",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 30,
+      "text": "300°\n'* fri-jado TDR s auto-clean\nRemarques.\nEU 30 / 33",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 31,
+      "text": "300°\n'* fri-jado TDR s auto-clean\nRemarques.\nEU 31/33",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 32,
+      "text": "300°\n'* fri-jado TDR s auto-clean\nRemarques.\nEU 32 / 33",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 33,
+      "text": "TDR s auto-clean \n33 / 33 \n\nFri-Jado B.V. \nBlauwhekken 2 \n4751 XD Oud Gastel \nThe Netherlands \nTel: +31 (0) 76 50 85 400 \n\nFri-Jado Inc. \n1401 Davey Road, Suite 100 \nWoodridge IL 60517 \nUSA \nTel: +1-630-633-7950 \nwww.frijado.com",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 3,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 3
+  },
+  "title": "de ces réglementations ou des règles d’attention habituelle et relatives aux actions, à l'exploitation, à"
+}

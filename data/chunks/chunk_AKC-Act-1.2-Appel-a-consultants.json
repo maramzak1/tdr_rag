@@ -1,0 +1,79 @@
+{
+  "source_file": "AKC-Act-1.2-Appel-a-consultants.json",
+  "chunk_count": 7,
+  "total_chars": 4621,
+  "overlap_chars": 1682,
+  "avg_overlap_pct": 36.39904782514608,
+  "chunks": [
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0000",
+      "text": "[Préambule]\nAppel à consultants\n[L’association]\nCréée en octobre 2015 en tant que club universitaire et légalement enregistrée en 2019, Youtheon\nest une organisation non gouvernementale dirigée par des jeunes qui vise à inspirer les jeunes à atteindre leurs plein potentiel et jouer un rôle constructif dans la société. La mission première de\nl’association Youtheon est de contribuer à la création d'une société inclusive, qui sera en mesure de développer et de faire grandir un cadre de vie durable. En particulier, notre préoccupation majeure se réfère au défi de l'éducation dans quatre dimensions : (1) Démocratie et participation active (2)\nInclusion technologique, ainsi que (3) éducation environnementale et (4) développement du leadership pour l'emploi.",
+      "overlap_text": "",
+      "length": 761,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0001",
+      "text": "Également, l’association Youtheon est un membre actif qui contribue de manière constructive à la Fédération de la Jeunesse Euro-MED. Elle dispose d'un réseau étendu de partenaires en Europe, ainsi que d'un label Qualité pour l'envoi de volontaires dans le cadre du\nCorps Européen de Solidarité. [Contexte du projet]\nLe projet « Vers une dynamique locale de Redevabilité » est cofinancé par l’union européenne et il est mis en œuvre par l’organisation I WATCH et qui a pour objectif d’assurer la redevabilité et le contrôle citoyen des politiques publiques dans les nouvelles communes tout en impliquant les personnes vulnérables.",
+      "overlap_text": "En particulier, notre préoccupation majeure se réfère au défi de l'éducation dans quatre dimensions : (1) Démocratie et participation active (2)\nInclusion technologique, ainsi que (3) éducation environnementale et (4) développement du leadership pour l'emploi.",
+      "length": 629,
+      "overlap_length": 260,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0002",
+      "text": "Le projet est mis en œuvre à travers des projets portés par les associations\npartenaires actives dans les zones des municipalités “nouvellement-créées” dans les 5 régions :\nJendouba, Gafsa, Kasserine, Kébili et Tataouine. Dans ce cadre, l'association Youtheon en tant\npartenaire local, dans le gouvernorat de Jendouba et précisément dans la municipalité d’El\nKhemaria- Ain drahem le projet Khemir Citizenship Academy. [Cadre de la formation]\nDans le cadre du programme de renforcement des capacités des jeunes participants, l’association\nYoutheon cherche à recruter un(des) formateur(s) pour assurer des sessions de formation autour des thématiques suivantes :\nTechniques des recherches et communication (2 jours),\nLeadership (2 jours).",
+      "overlap_text": "Corps Européen de Solidarité. [Contexte du projet]\nLe projet « Vers une dynamique locale de Redevabilité » est cofinancé par l’union européenne et il est mis en œuvre par l’organisation I WATCH et qui a pour objectif d’assurer la redevabilité et le contrôle citoyen des politiques publiques dans les nouvelles communes tout en impliquant les personnes vulnérables.",
+      "length": 736,
+      "overlap_length": 364,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0003",
+      "text": "[Les profils / Qualités des candidats souhaités]\nEn vue de réaliser cette mission, le(s) formateur(s) devra répondre aux qualifications suivantes :\nAvoir un minimum 2 ans d’expérience dans les thématiques mentionnées ;\nExpérience confirmée en animation de formation sur la thématique proposées basée sur les techniques interactives.",
+      "overlap_text": "Khemaria- Ain drahem le projet Khemir Citizenship Academy. [Cadre de la formation]\nDans le cadre du programme de renforcement des capacités des jeunes participants, l’association\nYoutheon cherche à recruter un(des) formateur(s) pour assurer des sessions de formation autour des thématiques suivantes :\nTechniques des recherches et communication (2 jours),\nLeadership (2 jours).",
+      "length": 332,
+      "overlap_length": 377,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0004",
+      "text": "Bonne connaissance du contexte Tunisien en matière de la code des collectivités locales;\nBonne maîtrise des techniques de formation de communication et capacité d’animer des groupes ;\nجمعية\nاألثر\nالمستدام\nللشبابAssociation Youtheon\nالمقر\nاإلجتماعي:\n16نهج\nاإلمام\nسحنون8100جندوبة\nJort N°54, 2019R01324APSF1 du 14 Mai 2019 I Matricule Fiscale: 1662060BNP000 I Téléphone : 52 721 067\n/www.youtheon.org\n[Taches de(s) formateurs(s)]\nLe(s) formateur(s) aura à accomplir les tâches suivantes :\nConcevoir le programme et le contenu du module de formation détaillé pour chaque journée. Animer la(les) session(s) de formation pour un groupe de 20 personnes en se basant sur une méthodologie fondée sur une démarche participative. Produire un rapport sur le déroulement de la formation.",
+      "overlap_text": "[Les profils / Qualités des candidats souhaités]\nEn vue de réaliser cette mission, le(s) formateur(s) devra répondre aux qualifications suivantes :\nAvoir un minimum 2 ans d’expérience dans les thématiques mentionnées ;\nExpérience confirmée en animation de formation sur la thématique proposées basée sur les techniques interactives.",
+      "length": 774,
+      "overlap_length": 332,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0005",
+      "text": "Le rapport doit contenir un résumé du déroulement des séances avec l’évaluation des connaissances acquises par les participants\ncontenant les différents points discutés, les conclusions les plus importantes. Inclure un outil d’évaluation de la formation avant et après la formation\nTravailler en collaboration avec l’équipe de projet\n[Détails sur le contrat]\nDurée de travail : Selon le thématique (les durées sont mentionnées à [Cadre de formation])\nLieu de travail : gouvernorat de Jendouba (Ain Drahem)\nType de contrat : Contrat de consulting. Période prévisionnel de formation : 25 Nov - 10 Déc 2022\nNoté Bien : Le formateur (trice) prendra en charge les frais de l’hébergement et du transport.",
+      "overlap_text": "Animer la(les) session(s) de formation pour un groupe de 20 personnes en se basant sur une méthodologie fondée sur une démarche participative. Produire un rapport sur le déroulement de la formation.",
+      "length": 698,
+      "overlap_length": 198,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "AKC-Act-1.2-Appel-a-consultants_chunk_0006",
+      "text": "[Contrôle et suivi]\nLa supervision et la validation du travail seront assurées par l’association Youtheon qui procédera au paiement final de la mission sur la base des documents finalisés et validés. [Livrables]\nNote méthodologique et programme de la formation\nSupport de formation\nRapport de formation et fiches d’évaluation avant et après la formation\n[Soumission]\nLes candidat(e)s qualifié(e)s sont invité(e)s à soumissionner en envoyant leurs CVs accompagnés\nNovembre 2022. جمعية\nاألثر\nالمستدام\nللشبابAssociation Youtheon\nالمقر\nاإلجتماعي:\n16نهج\nاإلمام\nسحنون8100جندوبة\nJort N°54, 2019R01324APSF1 du 14 Mai 2019 I Matricule Fiscale: 1662060BNP000 I Téléphone : 52 721 067\n/www.youtheon.org",
+      "overlap_text": "Période prévisionnel de formation : 25 Nov - 10 Déc 2022\nNoté Bien : Le formateur (trice) prendra en charge les frais de l’hébergement et du transport.",
+      "length": 691,
+      "overlap_length": 151,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 6
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "document_id": "recrutement-consultant-mali_act",
+  "intitule": "Termes de référence (TdR) pour",
+  "domaine": "numérique",
+  "bailleur": "Unicef",
+  "pays": [
+    "Mali",
+    "Niger",
+    "Mauritanie"
+  ],
+  "region": [
+    "Afrique de l'Ouest"
+  ],
+  "profils": [
+    "consultant",
+    "spécialiste"
+  ],
+  "competences": [
+    "collecte de données",
+    "sensibilisation",
+    "français",
+    "anglais",
+    "microsoft office",
+    "statistiques"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "4 semaines",
+  "budget": null,
+  "date_limite": "31 OCTOBRE 2021",
+  "langue_document": "fr",
+  "filename": "recrutement-consultant-mali_act.pdf",
+  "num_pages": 16,
+  "_method": "rules_v6"
+}

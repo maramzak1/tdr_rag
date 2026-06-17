@@ -1,0 +1,90 @@
+{
+  "filename": "TDR-d.o.o.-2024-EN.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TDR-d.o.o.-2024-EN.pdf",
+  "num_pages": 6,
+  "language": "en",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Name and registered office of a single subsidiary \nundertaking which has published the report on income \ntax information of an undertaking that is not governed \nby the law of a Member State\nTDR d.o.o.\nObala Vladimira Nazora 1\n52210 Rovinj\nRepublic of Croatia\nName of the ultimate parent of the group / of the \nstandalone undertaking\nBritish American Tobacco p.l.c\nCountry where the ultimate parent has its registered \noffice\nUnited Kingdom\nFinancial Year – start date\n2024-01-01\nFinancial Year – end date\n2024-12-31\nReporting currency\nGBP\nIs the information in the report based on reporting \ninstructions used for tax purposes, pursuant to Section \nIII, Parts B and C, of Annex III to Council Directive \n2011/16/EU as implemented in the national law?\nYes\nREPORT ON CORPORATE INCOME TAX INFORMATION\nfor the year ending 31 December 2024\nBritish American Tobacco Group\nSection 1 – General information",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Tax jurisdiction\nCountry code\nRevenues\nProfit (loss) before \nincome tax\nIncome tax paid – on \ncash basis\nIncome tax accrued – \ncurrent year\nAccumulated \nearnings\nNumber of employees\nAustria\n 93,318,777 4,527,030 598,337 1,150,189 3,429,384 31 \nBelgium\n 95,942,093 8,005,823 4,635,611 3,134,552 - 3,318,559 90 \nBulgaria\n 111,443,891 4,505,563 407,407 - - 27,325,640 110 \nCroatia\n 238,921,706 20,949,394 80,036 2,361,486 20,669,071 1,304 \nCyprus\n 120,913 33,442 - - - 1,770,978 - \nCzechia\n 189,329,263 7,827,961 2,241,195 3,548,260 - 4,576,540 255 \nDenmark\n 241,850,169 41,655,592 26,382,430 17,918,632 1,210,753,834 158 \nEstonia\n 1,533,978 - 133,819 - 27,592 - 2,689,527 2 \nEswatini\n 7,804 - 125,692 - - - 161,188 - \nFiji\n 60,301,567 36,806,688 9,341,110 9,259,349 26,367,674 151 \nFinland\n 30,040,121 464,071 - - - 2,798,252 12 \nFrance\n 246,331,592 7,996,191 3,462,055 2,382,843 9,941,568 227 \nGermany\n 1,349,928,067 221,316,384 67,242,900 54,948,558 471,661,728 758 \nGreece\n 78,877,526 1,646,882 1,288,377 837,432 3,786,319 97 \nHungary\n 190,660,952 37,595,091 3,225,821 3,988,708 76,586,068 1,007 \nIreland\n 32,641,135 6,966,332 980,498 1,595,965 61,627,532 22 \nItaly\n 620,804,726 105,917,292 8,778,535 16,224,330 541,926,457 570 \nLatvia\n 3,681,425 - 433,781 7,603 28,944 - 4,886,561 5 \nLithuania\n 5,409,804 - 48,415 \n - 16,929 - 362,310 6 \nLuxembourg\n 57,840,211 3,978,495 - 417,206 90,643 1,173,240 - \nMalaysia\n 263,717,849 47,546,514 11,904,146 13,231,204 99,432,211 1,322 \nMalta\n 18,707,592 1,443,917 176,787 470,197 2,632,235 11 \nNetherlands (the)\n 193,906,383 20,709,144 6,406,120 13,235,307 2,801,459,612 90 \nNorway\n 191,572,313 68,721,712 18,963,696 14,993,051 54,288,855 37 \nPanama\n 44,753,325 6,366,177 86,717 90,064 48,697,484 3 \nPoland\n 612,671,678 58,230,928 9,913,225 6,823,905 - 48,232,899 3,288 \nPortugal\n - - 21,723 \n - - 60,134 - \nRomania\n 994,117,596 - 321,523,806 12,012,628 13,097,417 - 331,928,723 3,319 \nSamoa\n 17,027,512 9,847,724 2,640,650 2,674,650 3,780,567 37 \nSlovakia\n 35,478,784 4,659,874 520,285 - - - \nSpain\n 238,041,768 1,009,803 3,534,995 2,569,496 10,020,327 259 \nSweden\n 344,093,507 89,563,858 10,825,845 18,198,531 140,333,158 342 \nTrinidad and Tobago\n 77,175,119 32,235,514 9,289,877 9,823,531 49,114,036 217 \nTurkey\n 808,939,877 136,393,468 24,347,277 21,555,756 168,406,314 1,357 \nViet Nam\n 323,849,639 57,206,809 10,617,535 9,264,491 54,572,959 260 \n 51,233,928,690 3,596,905,356 1,592,407,576 2,273,674,980 130,914,160,111 33,307 \nSection 2 – Overview of information on a country-by-country basis\nAll other tax jurisdictions (aggregated basis)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "Member State or tax \njurisdiction\nCountry code\nName of each entity undertaking in the Member State or tax jurisdiction\nBrief description of the nature of activities in the Member State or tax \njurisdiction\nAustria\nBritish American Tobacco (Austria) GmbH\nSales, Marketing or Distribution / Administrative, Management or Support \nServices\nBelgium\nBritish American Tobacco Belgium NV\nHolding or Managing Intellectual Property / Sales, Marketing or Distribution\nBulgaria\nBritish American Tobacco Trading EOOD\nSales, Marketing or Distribution\nCroatia\nBAT HRVATSKA doo\nCroatia\nHrvatski Duhani d.d.\nCroatia\niNovine d.d.\nCroatia\nTDR d.o.o\nCyprus\nBAT (Cyprus) Limited\nCyprus\nRothmans (Middle East) Limited\nCzechia\nBritish American Tobacco (Czech Republic) sro\nSales, Marketing or Distribution / Administrative, Management or Support \nServices\nDenmark\nBritish American Tobacco Denmark A/S (House of Prince AS)\nDenmark\nPrecis (1789) Denmark A/S\nEstonia\nBritish American Tobacco Estonia AS\nAdministrative, Management or Support Services\nEswatini\nBritish American Tobacco Swaziland (Pty) Ltd\nSales, Marketing or Distribution\nFiji\nCentral Manufacturing Company Pte Limited\nFiji\nRothmans of Pall Mall (Fiji) Pte Limited\nFinland\nBritish American Tobacco Finland Oy\nSales, Marketing or Distribution\nFrance\nBritish American Tobacco France SAS\nFrance\nCarreras France SAS\nGermany\nBATIG Gesellschaft fur Beteiligungen mbH\nGermany\nBritish American Tobacco (Industrie) GmbH\nGermany\nBritish-American Tobacco (Germany) GmbH\nGermany\nQuantus GmbH\nGreece\nBritish American Tobacco Hellas SA\nSales, Marketing or Distribution\nHungary\nBAT Pécsi Dohánygyár Korlátolt Felelosségu Társaság\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution / Holding shares or other equity instruments\nIreland\nCarroll Group Distributors Limited\nIreland\nPJ Carroll & Company Ltd\nIreland\nRothmans of Pall Mall (Ireland) Ltd\nItaly\nBAT Trieste S.p.A.\nItaly\nBritish American Tobacco Italia SPA\nSection 3 – List of entities and activities\nManufacturing or Production / Sales, Marketing or Distribution / Holding \nshares or other equity instruments\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution / Administrative, Management or Support \nServices / Internal Group Finance / Dormant\nSales, Marketing or Distribution / Holding shares or other equity instruments\nHolding or Managing Intellectual Property / Sales, Marketing or Distribution / \nHolding shares or other equity instruments\nSales, Marketing or Distribution / Holding shares or other equity instruments\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution / Administrative, Management or Support \nServices / Holding shares or other equity instruments\nSales, Marketing or Distribution / Holding shares or other equity instruments \n/ Dormant\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "Member State or tax \njurisdiction\nCountry code\nName of each entity undertaking in the Member State or tax jurisdiction\nBrief description of the nature of activities in the Member State or tax \njurisdiction\nLatvia\nBritish American Tobacco Latvia SIA\nAdministrative, Management or Support Services\nLithuania\nUAB British American Tobacco Lietuva\nAdministrative, Management or Support Services\nLuxembourg\nBritish American Tobacco Belgium NV - Belgium PE\nLuxembourg\nBritish American Tobacco Brands (Switzerland) Limited\nMalaysia\nBAT ASPAC Service Centre Sdn Bhd\nMalaysia\nBritish American Tobacco (Malaysia) Berhad\nMalaysia\nBritish American Tobacco GSD (Kuala Lumpur) Sdn Bhd\nMalaysia\nBritish American Tobacco Malaysia Foundation\nMalaysia\nCommercial Marketers and Distributors Sdn Bhd\nMalaysia\nTobacco Importers & Manufacturers Sdn Bhd\nMalta\nBritish American Tobacco (Malta) Limited\nMalta\nCentral Cigarette Company Limited\nMalta\nRothmans Of Pall Mall (Malta) Limited\nNetherlands (the)\nAruba Properties BV\nNetherlands (the)\nB.A.T. Nederland B.V.\nNetherlands (the)\nB.A.T. Netherlands Finance BV\nNetherlands (the)\nBritish American Tobacco European Operations Centre BV\nNetherlands (the)\nBritish American Tobacco Exports BV\nNetherlands (the)\nBritish American Tobacco Holdings (Australia) BV\nNetherlands (the)\nBritish American Tobacco Holdings (Malaysia) BV\nNetherlands (the)\nBritish American Tobacco Holdings (South Africa) BV\nNetherlands (the)\nBritish American Tobacco Holdings (The Netherlands) BV\nNetherlands (the)\nBritish American Tobacco Holdings (Venezuela) BV\nNetherlands (the)\nBritish American Tobacco Holdings (Vietnam) BV\nNetherlands (the)\nBritish American Tobacco International (Holdings) BV\nNetherlands (the)\nMolensteegh Invest BV\nNetherlands (the)\nPrecis (1790) BV\nNetherlands (the)\nRothmans Far East BV\nNetherlands (the)\nRothmans International Holdings BV\nNetherlands (the)\nRothmans Tobacco Investments BV\nNetherlands (the)\nRothmans UK Holdings BV\nNorway\nBritish American Tobacco Norway AS\nSales, Marketing or Distribution\nPanama\nBAT Caribbean SA\nPanama\nBritish American Tobacco Central America SA\nPanama\nBritish American Tobacco Panama S.A.\nPanama\nTabacalera Istmena SA\nSales, Marketing or Distribution / Holding shares or other equity instruments \n/ Dormant\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution / Administrative, Management or Support \nServices / Holding shares or other equity instruments / Other\nSales, Marketing or Distribution / Dormant\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution / Administrative, Management or Support \nServices / Internal Group Finance / Holding shares or other equity \ninstruments / Dormant / Other\nSales, Marketing or Distribution / Administrative, Management or Support \nServices",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "Member State or tax \njurisdiction\nCountry code\nName of each entity undertaking in the Member State or tax jurisdiction\nBrief description of the nature of activities in the Member State or tax \njurisdiction\nPoland\nBAT DBS Poland sp. Z.o.o.\nPoland\nBritish American Tobacco Polska SA\nPoland\nBritish American Tobacco Polska Trading Sp Z.o.o\nPoland\nChic Sp.z o.o.\nPoland\neSmoking Institute Sp.z o.o.\nPoland\neSmoking Liquids Sp.z o.o.\nPoland\nNicoventures Poland sp. Zoo\nPortugal\nBritish American Tobacco Espana SA - Spain PE\nPortugal\nCOTAPO Empreendimentos Commerciais e Industriais S.A.\nPortugal\nSociedade Unificada de Tabacos Limitada\nRomania\nBRITISH AMERICAN GBS RECRUITMENT S.R.L.\nRomania\nBritish American Shared Services (Europe) SRL\nRomania\nBritish American Tobacco (Romania) Investments SRL\nRomania\nBritish American Tobacco (Romania) Trading SRL\nSamoa\nBritish American Tobacco Company (Samoa) Limited\nManufacturing or Production / Sales, Marketing or Distribution\nSlovakia\nBAT (Czech Republic)s.r.o - Slovak PE\nSales, Marketing or Distribution\nSpain\nBritish American Tobacco Espana SA\nSales, Marketing or Distribution\nSweden\nBritish American Tobacco Sweden AB\nSweden\nFiedler & Lundgren AB\nSweden\nNiconovum AB\nTrinidad and Tobago\nThe West Indian Tobacco Company Limited\nManufacturing or Production / Sales, Marketing or Distribution\nTurkey\nBritish American Tobacco Exports BV - Netherlands PE\nTurkey\nBritish American Tobacco Tutun Mamulleri Sanayi ve Ticaret AS\nVietnam\nBAT Vietnam Limited - United Kingdom PE\nVietnam\nBranch of Vina - BAT Joint Venture Company Limited at HCMC\nVietnam\nBritish American Tobacco -Vinataba (JV)\nVietnam\nEast Asia Area Services Company Limited\nVietnam\nVina - BAT Joint Venture Company Limited\nResearch and Development / Holding or Managing Intellectual Property / \nManufacturing or Production / Sales, Marketing or Distribution\nManufacturing or Production / Sales, Marketing or Distribution\nManufacturing or Production / Sales, Marketing or Distribution / \nAdministrative, Management or Support Services / Dormant\nHolding or Managing Intellectual Property / Manufacturing or Production / \nSales, Marketing or Distribution / Administrative, Management or Support \nServices / Holding shares or other equity instruments / Dormant / Other\nSales, Marketing or Distribution / Holding shares or other equity instruments \n/ Dormant\nManufacturing or Production / Sales, Marketing or Distribution / \nAdministrative, Management or Support Services",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "Section 4 – Omitted information\nInformation omitted (if any) for this financial year:\nNot the case\nInformation omitted in previous financial years, which is disclosed in this financial year (if any):\nNot the case",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "tax information of an undertaking that is not governed"
+}

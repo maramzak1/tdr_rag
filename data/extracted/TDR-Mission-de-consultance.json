@@ -1,0 +1,68 @@
+{
+  "filename": "TDR-Mission-de-consultance.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TDR-Mission-de-consultance.pdf",
+  "num_pages": 4,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": true,
+  "tdr_classification": {
+    "is_tdr": true,
+    "confidence": 0.6,
+    "score": 3.5,
+    "reason": "TdR possible",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Date 27.01.2023\nTDR - Mission de consultance\nÉvaluation de la plateforme technique pour la surveillance des maladies et la gestion des urgences.\nNom du projet : EOC - RDC : renforcer la capacité de la République Démocratique du Congo à gérer\nla polio, la malaria et les autres menaces de maladies.\nDescription des tâches : évaluation de l’infrastructure technique existante pour la surveillance\nintégrée des maladies.\nLocalisation du consultant : au moins 50% du temps de la mission à Kinshasa, RDC.\nPériode de la mission : 3 semaines temps plein avec un démarrage le plus tôt possible (courant du mois de février).\nContact : mjlambert@bluesquarehub.com",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 3,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "1. Contexte\nMalgré les investissements importants des bailleurs dans la réponse aux urgences en République\nDémocratique du Congo, le pays manque de capacités pour répondre efficacement aux nombreuses urgences de santé publiques auxquelles il fait face (ex : Ebola, COVID-19, choléra, etc).\nLa réponse aux urgences est souvent en retard à cause, entre autres, d’un système de surveillance\ndes maladies fragmenté et lent et d’un manque de coordination entre tous les acteurs\n(gouvernement, ONGs, etc) impliqués dans la réponse.\nDe plus, la République Démocratique du Congo est en pleine réforme de l’organisation de son système de santé avec la création de 5 établissements publics en lien avec le plan stratégique\nnational de la couverture santé universelle adopté le 7 décembre 2021 par le Conseil National de la couverture\nsanté\nuniverselle.\nL’Institut\nNational\nSanté\nPublique\n(INSP)\nest un\ndes établissements mis en place par cette réforme et il a pour objectif de “mettre à la disposition des programmes, de la société civile et des décideurs, l’information, les compétences et un cadre de riposte performant dans le but d’assurer efficacement la prévention, la détection et la riposte contre\nles épidémies et autres urgences sanitaires” (décret No 22-16).\nGrâce à un financement de la fondation Bill & Melinda Gates, l’intervention de PATH et Bluesquare\nvise à appuyer le Ministère de la Santé de la RDC et plus particulièrement l’INSP dans le renforcement de la préparation, la détection et la riposte aux épidémies et urgences sanitaires. Un pilier de ce projet est la construction d’une plateforme de surveillance ou ‘intelligence platform’\nayant pour but de renforcer la surveillance et la réponse par une utilisation accrue de multiples\nsources de données (liste linéaire du choléra, données EpiInfo, données de laboratoires, données\nde vaccinations, etc) et de la modélisation. Il sera alors nécessaire de consolider les outils\nnumériques existants pour faciliter la prise de décision stratégique et opérationnelle.\n2. Scope of work, responsabilité et description du travail\nd’analyse demandé\nObjectif principal:\nÉvaluer et qualifier la plateforme technique actuelle (OpenHexa et Tableau) en tant que plateforme\nd’analyse et d’intégration des données pour le ministère de la santé et ses partenaires en matière\nde surveillance et de gestion des urgences.\nObjectifs spécifiques:\nIdentifier les besoins des différents utilisateurs de la plateforme pour la prise de décision\nen vue de la gestion des urgences de santé publique avec un focus sur 2 maladies :\nrougeole et choléra.\nHive5, Rue des Francs 79, 1040 Brussels, Belgium\nhello@bluesquarehub.com · www.bluesquarehub.com\nVAT: BE0501535431",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 9,
+        "double_space": 0,
+        "total": 9
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "Cartographier les flux de données et les outils technologiques utilisés (infrastructure\ntechnique) pour la surveillance et la réponse aux urgences pour la malaria et le choléra.\nÉvaluer les capacités de l’infrastructure technique actuelle : OpenHexa et Tableau à répondre à ces besoins.\nIdentifier les améliorations pour la plateforme et faire des recommandations pour garantir\nson utilisation dans le futur.\nLiverables:\nLes livrables attendus pour cette mission de consultance sont :\nUne cartographie des besoins d’utilisation de données en vue de la surveillance et de la réponse aux urgences avec un focus sur le choléra et la malaria. Cette cartographie doit\nspécifier les enjeux et les uses cases de l’utilisation des données.\nUn rapport d’évaluation de la faisabilité d’utiliser le stack technique actuel (OpenHexa et\nTableau) comme Intelligence Plateform (revue des capacités techniques et lien avec les besoins identifiés).\nUne liste de recommandations pour la plateforme à mettre en place.\nMéthodologie:\nLa méthode proposée reposera sur :\nDes entretiens avec les différents utilisateurs du système actuel afin d’identifier les usages\net les limites des outils existants.\nObservation au poste de travail des utilisateurs du système.\nDes entretiens avec les acteurs impliqués dans la réponse aux urgences mais n’utilisant pas la plateforme susmentionnée.\nLa participation à des forums de prises de décision sur la réponse aux urgences (supposés\nutiliser la plateforme).\nUne analyse des documents de référence, de la plateforme et des tableaux de bord\nexistants ainsi que des outils de collecte et d’analyse de données.\n3. Expériences préalables et qualifications\nFormation\nLe consultant doit disposer des qualifications suivantes :\nÊtre professionnel de la santé (Bac+5) avec une maîtrise en santé publique, en statistiques\nou en épidémiologie.\nAvoir au moins 5 ans d’expérience dans le suivi et l’évaluation des programmes de santé.\nAvoir une expérience prouvée dans l’analyse de données de santé et leur traitement\nstatistique.\nAvoir une connaissance du système de santé congolais et des réformes en cours.\nHive5, Rue des Francs 79, 1040 Brussels, Belgium\nhello@bluesquarehub.com · www.bluesquarehub.com\nVAT: BE0501535431",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 4,
+        "double_space": 0,
+        "total": 4
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "Avoir une bonne maîtrise de l’informatique et une bonne capacité d’analyse.\nAvoir une excellente capacité d’écriture et de communication.\nCompétences techniques\nLe consultant doit présenter les compétences techniques suivants :\nAvoir une maîtrise des logiciels et outils utilisés en RDC : DHIS2, EpiInfo, EWars.\nAvoir une maîtrise des logiciels de gestion de données de base : Excel, SQL, etc.\nAvoir une expérience de mise en place d’outils de gestion et tableaux de bords (Tableau,\nPowerBI, Superset, …) est un atout.\nDisposer de compétences dans la gestion de données géospatiales est un atout (QGIS,\nArcGIS).\nLangues\nLe consultant doit maîtriser le français à l’oral et à l’écrit ainsi que l’anglais écrit. Une connaissance\ndes langues locales congolaises (ex : Lingala) est un atout.\nHive5, Rue des Francs 79, 1040 Brussels, Belgium\nhello@bluesquarehub.com · www.bluesquarehub.com\nVAT: BE0501535431",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 16,
+    "double_space": 0,
+    "total": 16
+  },
+  "title": "De plus, la République Démocratique du Congo est en pleine réforme de l’organisation de son système de santé avec la création de 5 établissements publ"
+}

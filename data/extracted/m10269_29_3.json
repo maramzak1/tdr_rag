@@ -1,0 +1,35 @@
+{
+  "filename": "m10269_29_3.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\m10269_29_3.pdf",
+  "num_pages": 1,
+  "language": "en",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Commission européenne, DG COMP MERGER REGISTRY, 1049 Bruxelles, BELGIQUE \nEuropese Commissie, DG COMP MERGER REGISTRY, 1049 Brussel, BELGIË \n\nTel: +32 229-91111. Fax: +32 229-64301. E-mail: COMP-MERGER-REGISTRY@ec.europa.eu. \nDisclaimer : \n\nThe Competition DG makes the information provided by the notifying parties in section 1.2 of Form CO \navailable to the public in order to increase transparency. This information has been prepared by the notifying \nparties under their sole responsibility, and its content in no way prejudges the view the Commission may take of \nthe planned operation. Nor can the Commission be held responsible for any incorrect or misleading information \ncontained therein. \n\nM.10269 TDR CAPITAL / ARROW GLOBAL \n\nSECTION 1.2 \n\nDescription of the concentration \n\nThe notified transaction concerns an acquisition by funds managed by TDR Capital LLP (“TDR \nCapital”) of the entire issued, and to be issued, ordinary share capital of Arrow Global Group plc \n(“Arrow Global”) (the “Transaction”). \n\nAs a result of the Transaction, funds managed by TDR Capital will acquire sole control of Arrow \nGlobal within the meaning of Article 3(1)(b) of the EU Merger Regulation. \n\nTDR Capital, headquartered in London, UK, is a private equity firm founded in 2002. It has \ninvested in a variety of sectors including in motor fuels retail, gyms and health clubs, conveyor \ncar washes, vacant property services, UK social housing refurbishment services, modular \nconstruction, pubs and restaurants, logistic pallet return, coastal transport, life insurance and UK \nretirement income products. \n\nArrow Global is a public limited company listed on the London Stock Exchange and \nheadquartered in Manchester, United Kingdom. Arrow Global is an investor and asset manager in \nthe non-performing and non-core assets sector. Arrow Global targets three core asset classes, \ncomprising unsecured and secured non-performing, and performing portfolio investments across \nthe consumer, SME, mortgage, real estate, master servicing / securitization / credit bureau and \nfund management niches. Arrow Global operates a number of investment and servicing brands, \nthrough which it provides investment opportunities for institutional funds and deleveraging \nsolutions for banks.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "parties under their sole responsibility, and its content in no way prejudges the view the Commission may take of"
+}

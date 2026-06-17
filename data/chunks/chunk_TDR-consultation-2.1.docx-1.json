@@ -1,0 +1,219 @@
+{
+  "source_file": "TDR-consultation-2.1.docx-1.json",
+  "chunk_count": 21,
+  "total_chars": 14018,
+  "overlap_chars": 4660,
+  "avg_overlap_pct": 33.24297332001712,
+  "chunks": [
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0000",
+      "text": "[Préambule]\nProjet: Ensemble pour l’enfance. Koulouna min Ajl Atoufoula\nTermes de référence\npour le recrutement d’un.e consultant.e pour l’élaboration d’un manuel de lignes\ndirectrices nationales pour la prise en charge des enfants abandonnés et à risque\nd’abandon et mère célibataires et d’une carte de services sociaux et publics de protection\nde ces cibles\nTitre de la consultation\nConsultant.e expert.e dans la protection\nde l’enfance au Maroc\nOrganisme\nAssociation Amis des Enfants- Ai.Bi. Maroc\nLieu d’affectation\nRabat\n\n1. Organisme : Ai.Bi. Maroc\nAmis Des Enfants - Ai.Bi. Maroc est une association qui travaille au Maroc depuis 1994 avec\ndes projets de coopération au développement au profit des enfants privés de soutien familial\net qui sont accueillis dans des Maisons d’Enfants.",
+      "overlap_text": "",
+      "length": 790,
+      "overlap_length": 0,
+      "sentence_count": 6,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0001",
+      "text": "Beaucoup d’entre eux ont dépassé l’âge de la majorité, d’autres sont en situation de handicap et il est très difficile de trouver une famille\nqui puisse prendre soin d’eux. A partir de l’année 2006 Ai.Bi. Maroc a acheminé son projet de parrainage à distance au\nMaroc, qui est toujours en cours, en partenariat avec plusieurs associations qui gèrent des centres d’accueil pour enfants sans soutien familial. En parallèle, Ai.Bi.",
+      "overlap_text": "Maroc\nAmis Des Enfants - Ai.Bi. Maroc est une association qui travaille au Maroc depuis 1994 avec\ndes projets de coopération au développement au profit des enfants privés de soutien familial\net qui sont accueillis dans des Maisons d’Enfants.",
+      "length": 427,
+      "overlap_length": 241,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0002",
+      "text": "Maroc mène des projets ayant pour but commun la protection et promotion des droits des enfants, déclinés en actions différentes et destinés à plusieurs\ncibles, à savoir : les enfants sans protection familiale pour les accompagner dans leur\nparcours d’abandon, de vie à l’intérieur du centre et de réinsertion familiale, sociale et professionnelle ; les familles en situation de vulnérabilité et les mères cheffes de famille\nmonoparentale afin de prévenir l’abandon de leurs enfants, ainsi que les enfants en contact\navec la loi pour réparer aux conséquences de l’abandon et les accompagner vers une réintégration familiale et socioprofessionnelle.",
+      "overlap_text": "Maroc a acheminé son projet de parrainage à distance au\nMaroc, qui est toujours en cours, en partenariat avec plusieurs associations qui gèrent des centres d’accueil pour enfants sans soutien familial. En parallèle, Ai.Bi.",
+      "length": 647,
+      "overlap_length": 222,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0003",
+      "text": "Maroc poursuit des actions de plaidoyer en tant que membre de différents\ncollectifs et réseaux associatifs de promotion et protection des droits des enfants,\nnotamment : le Collectif Kafala Maroc (depuis 2011), le Collectif pour le Droit de l’Enfant à une Protection Familiale (depuis 2013) et la Plateforme CDE – Convention des Droits de\nl’Enfant - Maroc (dont elle détient officiellement le Secrétariat et ce dès son lancement\nofficiel en Octobre 2017). Ces collectifs ont l’objectif commun de plaider pour l’amélioration\ndes politiques de protection de l’enfance, notamment la Politique Publique Intégrée de\nProtection de l’Enfance au Maroc – PPIPEM, dans le respect des principes énoncés dans la\nConvention des Droits de l’Enfant (CDE).",
+      "overlap_text": "",
+      "length": 740,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 3
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0004",
+      "text": "Contexte\nL’Etat marocain a réalisé des progrès importants dans le domaine de la protection de l'enfant\ndepuis la signature et la ratification de la Convention Internationale relative aux Droits de\nl'Enfant et ses Protocoles facultatifs. Dans ce sens, le Royaume a mené des réformes\naudacieuses et a entamé le processus d’harmonisation de sa législation nationale avec les lois internationales. Pour être au niveau de ses obligations devant la communauté\ninternationale, le Maroc n'a pas tardé à élaborer des stratégies et une politique publique\nconjointement avec les OSC (la PPIPEM – Politique Publique Intégrée de Protection de\nl’Enfance au Maroc) ainsi qu’à assurer la participation significative des enfants.",
+      "overlap_text": "Ces collectifs ont l’objectif commun de plaider pour l’amélioration\ndes politiques de protection de l’enfance, notamment la Politique Publique Intégrée de\nProtection de l’Enfance au Maroc – PPIPEM, dans le respect des principes énoncés dans la\nConvention des Droits de l’Enfant (CDE).",
+      "length": 712,
+      "overlap_length": 284,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0005",
+      "text": "Toutefois, le phénomène de l’abandon des enfants reste aujourd’hui encore très répandu. Selon les données plus récentes collectées par l’UNICEF Maroc, on estime encore 100.000\nenfants et jeunes abandonnés sur le territoire national et vivant dans des institutions qui ne garantissent\npas une\nprise en charge adéquate et intégrée selon les standards\ninternationaux. Ceci peut être expliqué par l’absence de procédures standardisées organisant\nla prise en charge des enfants et leur accompagnement dans les EPS ainsi que les services\nexistant de protection des enfants abandonnés, ceux à risque d’abandon et des mères\ncélibataires.",
+      "overlap_text": "Pour être au niveau de ses obligations devant la communauté\ninternationale, le Maroc n'a pas tardé à élaborer des stratégies et une politique publique\nconjointement avec les OSC (la PPIPEM – Politique Publique Intégrée de Protection de\nl’Enfance au Maroc) ainsi qu’à assurer la participation significative des enfants.",
+      "length": 629,
+      "overlap_length": 318,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0006",
+      "text": "Dans ce contexte, il s’avère nécessaire d’intervenir à travers la création d’outils définissant la prise en charge des enfants institutionnalisés, mais aussi l’identification d’alternatives à\nl’institutionnalisation, et la formulation de lignes directrices garantissant une meilleure\nprotection des cibles cités dans les paragraphes précédents. Non seulement, il est aussi\nles informations dont nécessitent ces cibles, afin de rendre plus simple et disponible l’accès à\nl’information à grande échelle. Projet : Ensemble Pour l’Enfance « Koulouna min ajl atoufoula »\nLe projet a l’objectif général de contribuer à une meilleure protection et assistance des enfants abandonnés et à risque d'abandon au Maroc.",
+      "overlap_text": "Ceci peut être expliqué par l’absence de procédures standardisées organisant\nla prise en charge des enfants et leur accompagnement dans les EPS ainsi que les services\nexistant de protection des enfants abandonnés, ceux à risque d’abandon et des mères\ncélibataires.",
+      "length": 706,
+      "overlap_length": 264,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0007",
+      "text": "Ce projet vise plus spécifiquement à soutenir les  services des EPS et des services sociaux publics dédiés à la protection des enfants abandonnés et à la  prévention de l’abandon des enfants dans les régions Fès -\nMeknès et de l’Orientale, et de consolider les capacités des OSC dans ces régions du Maroc\nafin de les impliquer ultérieurement dans la protection de  l’enfance et la prévention de\nl’abandon avec un focus sur les OSC gestionnaires des EPS.",
+      "overlap_text": "Non seulement, il est aussi\nles informations dont nécessitent ces cibles, afin de rendre plus simple et disponible l’accès à\nl’information à grande échelle. Projet : Ensemble Pour l’Enfance « Koulouna min ajl atoufoula »\nLe projet a l’objectif général de contribuer à une meilleure protection et assistance des enfants abandonnés et à risque d'abandon au Maroc.",
+      "length": 453,
+      "overlap_length": 361,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0008",
+      "text": "Finalement Koulouna min ajli\natoufoula a pour objectif de promouvoir la coordination entre acteurs étatiques et non étatiques engagés dans la protection de l’enfance et la prévention de l’abandon dans les régions Fès - Meknès et de l’Orientale, et de renforcer le plaidoyer national et international\nsur la protection des enfants abandonnées et la prévention de l’abandon au Maroc. Cette action est menée par Ai.Bi. Maroc avec la collaboration de ses partenaires l’association\nPionniers du Changement du Développement et la Culture à Oujda, Fondation Rita Zniber à\nMeknès, grâce au cofinancement de l’Union Européenne.",
+      "overlap_text": "Meknès et de l’Orientale, et de consolider les capacités des OSC dans ces régions du Maroc\nafin de les impliquer ultérieurement dans la protection de  l’enfance et la prévention de\nl’abandon avec un focus sur les OSC gestionnaires des EPS.",
+      "length": 618,
+      "overlap_length": 239,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0009",
+      "text": "Objectifs de la consultation\nLa réalisation des lignes directrices nationales pour la prise en charge des enfants\nabandonnés et à risque d’abandon et des mères célibataires s’inscrit dans le cadre du projet\n« Ensemble pour l’enfance. Koulouna min Ajl Atoufoula », mené par Ai.Bi. Maroc en partenariat avec Pionniers du Changement du Développement et la Culture et la Fondation\nRita Zniber, grâce au cofinancement de l’Union Européenne. Afin de doter les associations gérant des centres de protection de l’enfance, ainsi que les\nOrganisations de la Société Civile engagées dans la protection de l’enfance au Maroc, d’un instrument commun pour l’amélioration de la prise en charge des enfants abandonnés et à risque d’abandon, ainsi que les mères célibataires, cette consultation vise à :\n1.",
+      "overlap_text": "Cette action est menée par Ai.Bi. Maroc avec la collaboration de ses partenaires l’association\nPionniers du Changement du Développement et la Culture à Oujda, Fondation Rita Zniber à\nMeknès, grâce au cofinancement de l’Union Européenne.",
+      "length": 789,
+      "overlap_length": 236,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0010",
+      "text": "Réaliser un manuel contenant: a) l’analyse du contexte marocain sur l’abandon des enfants et la stigmatisation des mères célibataires ; b) un mapping des services\nsociaux et publics existants au niveau national dédiés à la protection des enfants\nabandonnés, des enfants à risque d’abandon ainsi que des mères célibataires ; c) les lignes directrices destinées aux associations qui gèrent des centres de protection de\nl’enfance ainsi que des OSC œuvrant dans ce domaine, sur la base des standards\ninternationaux concernant la protection des enfants et des femmes vulnérables. Élaborer une carte des services sociaux et publics dédiés à la protection des enfants\nabandonnés, des enfants à risque d’abandon et des mères célibataires.",
+      "overlap_text": "Afin de doter les associations gérant des centres de protection de l’enfance, ainsi que les\nOrganisations de la Société Civile engagées dans la protection de l’enfance au Maroc, d’un instrument commun pour l’amélioration de la prise en charge des enfants abandonnés et à risque d’abandon, ainsi que les mères célibataires, cette consultation vise à :\n1.",
+      "length": 730,
+      "overlap_length": 353,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0011",
+      "text": "Réaliser une formation visant le développement de compétences techniques sur la protection de l’enfance et de la prévention de l’abandon qui tient en considération les standards internationaux, les bonnes pratiques et le contenu des lignes directrices,\ndestinée aux OSC membres de la Plateforme CDE Maroc.",
+      "overlap_text": "Élaborer une carte des services sociaux et publics dédiés à la protection des enfants\nabandonnés, des enfants à risque d’abandon et des mères célibataires.",
+      "length": 305,
+      "overlap_length": 155,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0012",
+      "text": "Mission du/de la consultant.e\nEn ce qui concerne l’élaboration du manuel des lignes directrices, le/la consultant.e, sous la direction de l’équipe du projet, est appelé.e à :\nÉlaborer une note technique pour la réalisation des lignes directrices (objectifs\nspécifiques, méthodologie de réalisation, chronogramme de la mission), en français ;\nLa proposition d’une structure du document final des lignes directrices, qui devra\ninclure l’analyse du contexte marocain sur l’abandon des enfants et la stigmatisation\ndes mères célibataires ; un focus sur la gestion des centres de protection de l’enfance\ntels que les EPS ainsi qu’une recherche d’alternatives à l’institutionnalisation ; un mapping des services sociaux et publiques dédiés à la protection des enfants\nabandonnés, à risque d’abandon et des mères célibataires, en français ;\nLa rédaction du manuel des lignes directrices provisoire en français ;\nLa rédaction du manuel des lignes directrices définitif en français et en arabe.",
+      "overlap_text": "Réaliser une formation visant le développement de compétences techniques sur la protection de l’enfance et de la prévention de l’abandon qui tient en considération les standards internationaux, les bonnes pratiques et le contenu des lignes directrices,\ndestinée aux OSC membres de la Plateforme CDE Maroc.",
+      "length": 985,
+      "overlap_length": 305,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0013",
+      "text": "En ce qui concerne la réalisation de la carte des services sociaux et publics dédiés à la protection des enfants abandonnés, des enfants à risque d’abandon et des mères\ncélibataires, le/la consultant.e, sous la direction de l’équipe de projet est appelé.e à :\nÉlaborer une note technique pour la réalisation de la carte des services concernant\nles villes déterminées par l’équipe de projet (objectifs spécifiques, méthodologie de réalisation, chronogramme de la mission), en français\nLa détermination de la méthodologie de collecte des informations, en français\nLa proposition de la structure de la carte des services, en français\nL’élaboration de la carte des services, en français et en arabe\nEn ce qui concerne la formation des formateurs pour les OSC membre de la Plateforme CDE\nMaroc, le/la cons",
+      "overlap_text": "",
+      "length": 800,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 13
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0014",
+      "text": "ultant.e, sous la direction de l’équipe de projet est appelé.e à :\nÉlaborer la note méthodologique, et le contenu de la formation (qui devra porter sur\nl’acquisition de compétences techniques sur la protection de l’enfance et la prévention de l’abandon à travers l’analyse des standards internationaux ainsi que la présentation du manuel des lignes directrices, ainsi que sur les techniques\nd’animation d’atelier), en français\nAnimer la session de formation\nElaborer le rapport final de formation, en français\n\n6.",
+      "overlap_text": "La détermination de la méthodologie de collecte des informations, en français\nLa proposition de la structure de la carte des services, en français\nL’élaboration de la carte des services, en français et en arabe\nEn ce qui concerne la formation des formateurs pour les OSC membre de la Plateforme CDE\nMaroc, le/la cons",
+      "length": 513,
+      "overlap_length": 316,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0015",
+      "text": "Livrables\nLe/la consultant.e est appelé.e à livrer les documents suivants :\nPour le manuel des lignes directrices :\nLa note technique pour la réalisation des lignes directrices (objectifs spécifiques,\nméthodologie de réalisation, chronogramme de la mission), à remettre au préalable\nen français ;\nLa proposition d’une structure du document final des lignes directrices, qui devra\ninclure l’analyse du contexte marocain sur l’abandon des enfants et la stigmatisation\ndes mères célibataires ; un focus sur la gestion des centres de protection de l’enfance\ntels que les EPS ainsi qu’une recherche d’alternatives à l’institutionnalisation ; un mapping des services sociaux et publiques dédiés à la protection des enfants\nabandonnés, à risque d’abandon et des mères célibataires, après validation de la no",
+      "overlap_text": "Animer la session de formation\nElaborer le rapport final de formation, en français\n\n6.",
+      "length": 800,
+      "overlap_length": 86,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0016",
+      "text": "te\nméthodologique, en français\nLe manuel des lignes directrices provisoire en français\nLe manuel des lignes directrices final en français et en arabe après validation de la version provisoire\nPour la carte des services :\nLa note technique pour la réalisation de la carte des services concernant les villes\ndéterminées\npar l’équipe de projet (objectifs spécifiques, méthodologie de réalisation, chronogramme de la mission), à soumettre au préalable en français ;\nLa détermination de la méthodologie de collecte des informations pour la réalisation\nde la carte des services, après validation de la note méthodologique en français ;\nLa proposition de la structure de la carte des services, en français ;\nL’élaboration de la carte des services, en français et en arabe.",
+      "overlap_text": "contexte marocain sur l’abandon des enfants et la stigmatisation\ndes mères célibataires ; un focus sur la gestion des centres de protection de l’enfance\ntels que les EPS ainsi qu’une recherche d’alternatives à l’institutionnalisation ; un mapping des services sociaux et publiques dédiés à la protection des enfants\nabandonnés, à risque d’abandon et des mères célibataires, après validation de la no",
+      "length": 765,
+      "overlap_length": 399,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0017",
+      "text": "Pour la formation des OSC membres de la PCDE :\nLa note méthodologique de la formation, en français\nLe contenu de la formation, en français\nLe rapport final de formation, en français. Durée de la consultation\nLa consultation s’étalera sur 7 mois à partir de la date de signature du contrat et ayant pour\ndate limite le 15 Mai 2022.",
+      "overlap_text": "La détermination de la méthodologie de collecte des informations pour la réalisation\nde la carte des services, après validation de la note méthodologique en français ;\nLa proposition de la structure de la carte des services, en français ;\nL’élaboration de la carte des services, en français et en arabe.",
+      "length": 330,
+      "overlap_length": 303,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0018",
+      "text": "Profil de la consultant.e\nLe.a candidat.e doit justifier de :\nUn diplôme universitaire en relation avec le sujet de l’élaboration du manuel des lignes directrices (droit, sciences sociales, droits humains, etc)\nUne expérience professionnelle d’au moins 5 ans en matière d’élaboration de documents similaires, tant en terme de lignes directrices que de carte de services ;\nUne connaissance solide des instruments internationaux régissant la protection des\nDroits de l’Enfant, notamment ceux ratifiés par le Maroc\nUne connaissance solide du domaine de l’enfance au Maroc\nAvoir une expérience dans des projets du domaine sociale et/ou coopération\ninternationale serait un atout\nUne excellente capacité rédactionnelle et de synthèse\nUne excellente capacité d’analyse\nAvoir une expérience en animation de formations\nSouplesse et aptitude à être réactif aux demandes et recommandations du demandeur\nUne maîtrise de l’arabe et du français à l’oral et à l’écrit\n\n9. Honoraires\nLe montant total de la prestation doit inclure le montant global du coût de l’assistance\ntechnique en TTC comprenant les honoraires de la consultante, les déplacements, les coûts\nde logement et de restauration du consultant(e) si besoin.",
+      "overlap_text": "Pour la formation des OSC membres de la PCDE :\nLa note méthodologique de la formation, en français\nLe contenu de la formation, en français\nLe rapport final de formation, en français. Durée de la consultation\nLa consultation s’étalera sur 7 mois à partir de la date de signature du contrat et ayant pour\ndate limite le 15 Mai 2022.",
+      "length": 1206,
+      "overlap_length": 330,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0019",
+      "text": "Eléments constitutifs du dossier de candidature\n- Le CV de l’intéressé.e, et ses références accompagnées des attestations de travail et/ou de formations correspondantes et d’une lettre de motivation ;\n- L’offre technique présentant les objectifs de la prestation, méthodologie de réalisation, le chronogramme pour chaque partie constituant l’objet de cette consultation …\n- Une description financière détaillée sur la prestation, prix unitaire, prix total de la prestation (TTC);\n- Un dossier administratif du consultant(e) ou bureau de consulting comprenant entre autres\nune note de présentation des compétences et des références de la structure candidate, le numéro d’Identification Fiscale.",
+      "overlap_text": "Honoraires\nLe montant total de la prestation doit inclure le montant global du coût de l’assistance\ntechnique en TTC comprenant les honoraires de la consultante, les déplacements, les coûts\nde logement et de restauration du consultant(e) si besoin.",
+      "length": 693,
+      "overlap_length": 248,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "TDR-consultation-2.1.docx-1_chunk_0020",
+      "text": "Dépôt des dossiers de candidature\nLes dossiers\nde candidature\nsont\nà envoyer\nsuivant :\n«Consultation Lignes directrices_Carte des services_2.1» . Date limite d’envoi des candidatures : le vendredi 19 Novembre 2021 à 00h00 Heure Maroc\nPour toute autre information complémentaire veuillez contacter :\nAi.Bi. Maroc souscrit au principe de l’équité, de la diversité et de l’inclusion.",
+      "overlap_text": "",
+      "length": 380,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 20
+    }
+  ]
+}

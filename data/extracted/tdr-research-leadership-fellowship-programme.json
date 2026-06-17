@@ -1,0 +1,79 @@
+{
+  "filename": "tdr-research-leadership-fellowship-programme.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\tdr-research-leadership-fellowship-programme.pdf",
+  "num_pages": 5,
+  "language": "en",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": -3.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "V&v& \n- 1 - \n\nCall for applications \nTDR Clinical Research Leadership fellowship programme \nDeadline for applications: 19 February 2024 at 17:00 (CET) \n\nSummary \nTDR, the Special Programme for Research and Training in Tropical Diseases, is a global programme of \nscientific collaboration that helps facilitate, support and influence efforts to combat diseases of poverty. \nIt is co-sponsored by the United Nations Children’s Fund (UNICEF), the United Nations Development \nProgramme (UNDP), the World Bank and the World Health Organization (WHO). \n\nThe Clinical Research Leadership (CRL) fellowship programme, launched by TDR in 2023, is based on four \npillars: \nPillar 1: Improved clinical research skills obtained through flexible placement of fellows at Training \nPartner Organizations (TPOs). \nPillar 2: Strong clinical research leadership skills acquired through customized learning, coaching and \nleadership experience at the home institution, geared to each fellow’s needs and interests. \nPillar 3: Enhanced gender equity promoted through active measures to ensure fair participation of \nwomen and men and people who do not fit into these binary gender identities. \nPillar 4: Strengthened institutional capacity by maximizing the fellow’s contribution on re-entry. \n\nThis new fellowship programme will maximize the value of the clinical research skills obtained through the \nplacement at a TPO by focusing on research leadership, with fellows using their clinical research skills, in \nconjunction with competencies and capabilities to effectively communicate with, and support, members \nof a multidisciplinary team. Every effort will be made to support the participation of women, notably in \nbuilding on learnings from former fellows and institutional development plan will enable the fellows to \nmaximize their contribution to strengthening their institution on re-entry and develop and manage a \nresearch team to undertake a research study. Fellowships are anticipated to greatly contribute to the \nadvancement of top and promising researchers, enhancing their impact on the improvement of research \ninstitutions in low- and middle-income countries (LMICs), including the facilitation of peer training. \n\nIn the first selection round which took place in 2023, 20 fellows (6 men, 14 women) were selected for \nplacement at thirteen TPOs. \n\nWe invite applicants interested in a CRL fellowship programme to carefully read the eligibility criteria for \nTDR’s call for applications and apply to the second round of applications. \n\nTDR will fund fellows employed by academic and research institutions in any low- and middle-income \ncountry across the globe (not limited to those in sub-Saharan Africa) to be placed in pharmaceutical \ncompanies, product development partnerships (PDPs) and academic-affiliated research organizations, in \nAfrica, America, Asia, Europe and Latin America, to train and develop new research skills on infectious \ndiseases.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Call for applications \n\n- 2 - \nSuccessful applicants are placed from 6 to 12 months in TPOs and receive a reintegration plan for 12 \nmonths at their home institutions. Fellowship duration will be based on the proposed targeted training \noffered by each TPO. \n\nBackground \nResearchers and clinical trial staff from low- and middle-income countries (LMICs), who are involved in \nclinical research projects, have limited opportunities to acquire experience and develop skills for \nconducting clinical trials outside of an academic or public-sector setting. As a result, few researchers and \nclinical trial staff from LMICs assume leadership roles in clinical research on infectious diseases of poverty. \n\nThe TDR CRL fellowship programme is supported by the Bill & Melinda Gates Foundation and the \nInternational Federation of Pharmaceutical Manufacturers & Associations (IFPMA). It offers targeted \ntraining in research and development in TPOs (pharmaceutical companies, PDPs, and research \norganizations) to develop highly skilled personnel from disease endemic LMICs, to enhance competencies \nin clinical research and clinical trials for drugs, vaccines, and diagnostics on a broad range of poverty-related \ninfectious diseases, emerging infectious diseases, pandemic preparedness, antimicrobial resistance and \nNeglected Tropical Diseases (NTDs)1. \n\nScope \nThe purpose of the CRL fellowship programme is to provide funding support to researchers and clinical trial \nstaff from LMICs to acquire essential leadership skills in clinical research through placements in TPOs. The \nscheme targets mid-career clinical researchers or clinical trial staff who are employed by a legal entity in an \nLMIC where they are currently conducting clinical research activities in the scope of TDR and in a broad \nrange of poverty-related infectious diseases, emerging infectious diseases, pandemic preparedness, \nantimicrobial resistance and Neglected Tropical Diseases (NTDs)2. \n\nTDR will fund selected fellows to be placed in TPOsto train and develop new research skills linked to target \ninfectious diseases. \nFellows can only be funded once under this grant scheme. Grants awarded are not transferrable from one \nindividual to another. The fellowship duration is 6-12 months based on the proposed targeted training \noffered by each TPO, followed by a reintegration period of up to twelve months in their home institution. \nFellows must be committed to returning to their home institution for a minimum of two years after \ncompletion of the fellowship. Fellows should be able to demonstrate how the experience gained during \nthe training programme will be applied upon return to their home organization. \n\nExpected impact \nThe CRL fellowship programme aims to develop additional human resources that will increase the amount \nof high-quality research and development of required interventions against poverty-related infectious \ndiseases, emerging infectious diseases, pandemic preparedness, antimicrobial resistance, HIV/AIDS, \ntuberculosis, malaria, and NTDs in LMICs. Fellowships are expected to add significantly to the development \nof the best and most promising researchers and maximize their contribution to improving the function of \nresearch institutions in LMICs, including the training of their peers. The programme will strengthen \ncollaboration between research institutions, clinical researchers and staff, pharmaceutical companies, and \nPDPs. The programme will also contribute to the achievement of Sustainable Development Goal 3: “Ensure \nhealthy lives and promote well-being for all at all ages”. \n\n1 For the purpose of this call, neglected tropical diseases include dengue/severe dengue; rabies; Chagas disease; Human African \ntrypanosomiasis (sleeping sickness); leishmaniasis; cysticercosis/taeniasis; dracunculiasis (guinea-worm disease); echinococcosis; \nfoodborne trematodiases; lymphatic filariasis; onchocerciasis (river blindness); schistosomiasis; soil-transmitted helminthiases; \nBuruli ulcer; leprosy (Hansen disease); trachoma; yaws",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "Call for applications \n\n- 3 - \nPlacements \nTPOs may offer placements in the following areas: design and conduct of clinical trials, including \noperational planning, management and evaluation; clinical development of vaccines, including associated \nepidemiological studies; assessment of drug development programmes; diagnostics; biostatistics; data \nmanagement and pharmacovigilance. \n\nTPOs that have agreed to participate in this programme are listed below: \n\nHost training partner organizations \nCity, country \nNumber \nof places \nBioNTech SE \nMainz, Germany \nDrugs for Neglected Diseases initiative (DNDi) \nGeneva, Switzerland \nEuropean Vaccine Institute (EVI) \nHeidelberg, Germany \nFIOCRUZ – Fundação Oswaldo Cruz & \nDrugs for Neglected Diseases initiative (DNDi), Latin America \nRio de Janeiro, Brazil \nGadjah Mada University (Indonesia) & \nMurdoch Children’s Research Institute & the University of \nMelbourne (Australia) \nYogyakarta, Indonesia \nMelbourne, Australia \n\nGSK Biologicals \nWavre, Belgium \nInfectious Diseases Data Observatory (IDDO) \nOxford, UK \nThe International Severe Acute Respiratory and emerging \nInfection Consortium (ISARIC) \nOxford, UK \nInternational Vaccine Institute (IVI) \nSeoul, South Korea \nISGlobal, Barcelona Institute for Global Health and University \nof Barcelona \nBarcelona, Spain \nLuxembourg Institute of Health Competence Center for \nMethodology and Statistics, & Clinical and Epidemiological \nInvestigation Center \nLuxembourg, Luxembourg \nMedicines for Malaria Venture \nGeneva, Switzerland \nNovartis \nBasel, Switzerland, \nNew Jersey, USA \nOtsuka Novel Products GmbH (ONPG) \nMunich, Germany \nSwiss Tropical and Public Health Institute (Swiss TPH) \nBasel, Switzerland \nUniversity of Cape Town \nCape Town, South Africa \nUgandan Virus Research Institute (UVRI)-International & \nAIDS Vaccine Initiative (IAVI), HIV Vaccine Program \nEntebbe, Uganda ",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "Call for applications \n\n- 4 - \nEligibility \nIn order to be considered eligible for the call, the applicant should: \nbe a national of, and resident in, an LMIC. \nbe a postgraduate (MSc or PhD) or MD; MSc pharma graduate, with proof of experience of clinical \nresearch activities in the scope of TDR. \nhave obtained their first degree within 15 years of submission of the application. \nhave been a researcher or clinical staff member employed for the last 24 months in an institution \nwith a registered legal entity in an LMIC conducting clinical research activities in poverty-related \ninfectious diseases, emerging infection diseases, pandemic preparedness, antimicrobial resistance \nand NTDs. \n\nApplication procedure \nPlease complete the registration process at the WHO survey site provided below. This registration will \ngrant you access to the online application form with your email address. \n\nhttps://extranet.who.int/dataformv3/index.php/219662?lang=en \n\nUpon registration, you will receive an individual link for both completing and partially saving the \napplication form. Detailed instructions on how to fill out the application form can be found HERE. \n\nIf you encounter any issues during the registration process, please feel free to contact Mr. Daniel Hollies \n(holliesd@who.int). \n\nDeadline for submission of applications \nApplications must be submitted by 19 February 2024, 17:00 (CET). \n\nSelection process \nThe process includes the following steps: \nApplications submitted before the deadline undergo an initial screening by the TDR secretariat, \nbased on the eligibility criteria . \nEligible applications will be forwarded to participating TPOs. \nTPOs select up to five shortlisted candidates for interview. \nInterviews are held between the home institution, the candidate and the TPO, in the presence of \nTDR. \nTPOs rank candidates based on the interview. \nThe final matching process of candidates and TPOs is conducted by TDR. \nOnce the matching process is complete, home institutions, fellows and TPOs are informed of the \nfinal match, following which contractual arrangements begin. \n\nFinancial provisions \nEach grant covers one economy class return ticket (home – TPO – home); a monthly stipend based on the \nlocation of the placement; health insurance and support to present at the relevant international \nconference during the fellowship, and access to an alumni network.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "Call for applications \n\n- 5 - \n\nA break at six months can be offered to allow the fellows to go back to their home institution to present \nto their peers the acquired training and the scientific progress made so far. \n\nThe grant also includes provisional funds for reintegration, conditional upon the approval of a progress \nreport and reintegration plan. \n\nGender \nTDR is committed to Equality, Diversity and Inclusivity in science. Researchers are encouraged to apply \nirrespective of gender identity, sexual orientation, ethnicity, religious, cultural and social backgrounds, or \n(dis)ability status. \n\nWe encourage women to apply to this CRL fellowship programme. Currently Dr Brenda Okech who is TDR \nformer fellow is accepting fellows for this call at the Ugandan Virus Research Institute (UVRI)-International \n& AIDS Vaccine Initiative (IAVI), HIV Vaccine Program. A flexible placement can be arranged for candidates \nwith young families, including a mix of remote and on-site training at the home institution with intensive \nand well-structured mentoring. The duration of remote and on-site placement will depend on the needs \nof the home institution, the TPO, and the fellow. \n\nStories from previous women CRDF fellows are available at the following links: \n\nImproving women’s lives in Nigeria, Dr Atinuke Olaleye \nIncreasing access to needed treatments in Kenya, Dr Clara Agutu \nBreaking a glass ceiling in South Africa, Dr Phumla Sinxadi \nReducing the toll of neglected tropical diseases like malaria and dengue, Dr Lyda Osorio \nUnited Republic of Tanzania, Dr Brenda Okech \n\nAdditional information \nFor questions related to this funding scheme, please contact Dr Mahnaz Vahedi (vahedim@who.int).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 1,
+    "total": 1
+  },
+  "title": "scientific collaboration that helps facilitate, support and influence efforts to combat diseases of poverty."
+}

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --ey-yellow: #FFE600;
+  --ey-yellow-hover: #F0D800;
+  --ey-dark: #1A1A24;
+  --ey-charcoal: #2E2E38;
+  --ey-mid: #3D3D4E;
+  --ey-border: #4A4A5E;
+  --ey-text-primary: #F0F0F5;
+  --ey-text-secondary: #9B9BB0;
+  --ey-text-muted: #6B6B82;
+  --ey-surface: #23232F;
+  --ey-surface-raised: #2A2A38;
+  --ey-green: #2DD4BF;
+  --ey-red: #FF6B6B;
+  --ey-blue: #60A5FA;
+  --radius: 2px;
+  --radius-md: 4px;
+  --font-main: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--ey-dark);
+  color: var(--ey-text-primary);
+  font-family: var(--font-main);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--ey-dark); }
+::-webkit-scrollbar-thumb { background: var(--ey-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ey-text-muted); }
+
+button { cursor: pointer; border: none; font-family: inherit; }
+input, select, textarea { font-family: inherit; }
+a { color: inherit; text-decoration: none; }

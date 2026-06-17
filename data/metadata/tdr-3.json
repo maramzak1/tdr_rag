@@ -1,0 +1,29 @@
+{
+  "document_id": "tdr-3",
+  "intitule": "Termes de Référence (TdRs) pour la sélection d’un panel",
+  "domaine": "environnement",
+  "bailleur": "Union Européenne",
+  "pays": [
+    "Tunisie"
+  ],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "ingénieur",
+    "évaluateur",
+    "juriste"
+  ],
+  "competences": [
+    "français"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": null,
+  "budget": null,
+  "date_limite": "11 Novembre 2024",
+  "langue_document": "fr",
+  "filename": "tdr-3.pdf",
+  "num_pages": 8,
+  "_method": "rules_v6"
+}

@@ -1,0 +1,289 @@
+{
+  "source_file": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025.json",
+  "chunk_count": 28,
+  "total_chars": 19180,
+  "overlap_chars": 6278,
+  "avg_overlap_pct": 32.732012513034405,
+  "chunks": [
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0000",
+      "text": "RÉPUBLIQUE TUNISIENNE\nMinistère de l'Enseignement Supérieur et de la Recherche Scientifique\nUniversité de Tunis\nFaculté des Sciences Humaines et Sociales de Tunis\nProjet de Modernisation de l’Enseignement Supérieur en soutien à\nl’Employabilité des jeunes diplômés (PromESsE)\nTermes de référence :\nRecrutement d’un bureau d’études\npour la mise en place d’un SMQ/SMOE selon les normes\ndans la démarche de certification\n\n1. CONTEXTE DE L’ACTION\nLe Ministère de l’Enseignement Supérieur et de la Recherche Scientifique (MESRS) met en\nœuvre un Projet de Modernisation de l’Enseignement Supérieur en soutien à l’Employabilité\ndes jeunes diplômés (PromESsE) financé en partie par la Banque Internationale pour la\nReconstruction et le Développement (Accord de prêt n° 8590TN). Le MESRS a engagé un\nProgramme d’Appui à la Qualité pour soutenir le Développement de la Gestion Stratégique\ndes Etablissements d’Enseignement Supérieur (PAQ-DGSE).",
+      "overlap_text": "",
+      "length": 933,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0001",
+      "text": "Dans le cadre de son PAQ-DGSE, le Projet V.I.V.R.E au 9 (Projet pour la Valorisation de\nl’Innovation, de la Vie universitaire, de la Redevabilité et de l’Employabilité au 9 avril), la\nFaculté des Sciences Humaines et Sociales de Tunis (FSHST) invite par la présente les\nbureaux intéressés à manifester leur intérêt pour assister le Comité pour la Qualité (CpQ) de\nla FSHST à mettre en place un système de management de la Qualité (SMQ) pour les\norganismes d'éducation/formation (SMOE), la mise en place du SMQ/SMOE permettre à\nl’institution de définir un cadre favorable à sa certification internationale selon les normes ISO\nLes bureaux intéressés par la réalisation des services décrits dans les présents termes de\nréférences téléchargeables sur le site de la FSHST (http://www.fshst.rnu.tn/), doiv",
+      "overlap_text": "Le MESRS a engagé un\nProgramme d’Appui à la Qualité pour soutenir le Développement de la Gestion Stratégique\ndes Etablissements d’Enseignement Supérieur (PAQ-DGSE).",
+      "length": 800,
+      "overlap_length": 164,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0002",
+      "text": "ent fournir\nles informations pertinentes montrant qu’ils sont qualifiés pour exécuter les prestations\ndemandées et particulièrement :\nUne lettre de candidature, dûment datée et signée, au nom de Monsieur le Doyen\nde la Faculté des Sciences humaines et Sociales de Tunis ;\nToute information indiquant que le candidat atteste de l’expérience et des\ncompétences nécessaires et qu’il est qualifié pour exécuter lesdits services selon\nle modèle de CV joint aux termes de références (maximum 6 pages).",
+      "overlap_text": "Les bureaux intéressés par la réalisation des services décrits dans les présents termes de\nréférences téléchargeables sur le site de la FSHST (http://www.fshst.rnu.tn/), doiv",
+      "length": 495,
+      "overlap_length": 174,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0003",
+      "text": "Les candidats intéressés peuvent obtenir de plus amples informations au sujet des termes de\nréférence en adressant leur demande par écrit au coordinateur du PAQ-DGSE de la FSHST,\net ce, dans un délai ne dépassant pas 10 jours avant la date limite de dépôt des\nmanifestations d’intérêt. Les manifestations d’intérêts doivent parvenir par voie de poste, ou être déposées\ndirectement au bureau d’ordre central de la Faculté des Sciences humaines et Sociales de\nmention suivante :\n« Ne pas ouvrir, manifestation d’intérêt pour le Projet PAQ-DGSE\nMise en place d’un SMQ/SMOE pour la FSHST »\nToute candidature parvenant après la date-limite susmentionnée sera considérée comme\nnulle et non avenue.",
+      "overlap_text": "Une lettre de candidature, dûment datée et signée, au nom de Monsieur le Doyen\nde la Faculté des Sciences humaines et Sociales de Tunis ;\nToute information indiquant que le candidat atteste de l’expérience et des\ncompétences nécessaires et qu’il est qualifié pour exécuter lesdits services selon\nle modèle de CV joint aux termes de références (maximum 6 pages).",
+      "length": 691,
+      "overlap_length": 361,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0004",
+      "text": "L’objectif Global de la Mission\nDans le cadre du domaine stratégique A1 : « Gestion et Gouvernance », l’activité vise à\nsoutenir les membres du Comité pour la Qualité (CpQ) de la FSHST dans la conceptualisation\net la mise en place d’un SMQ/SMOE. Les Objectifs Spécifiques de la Mission\nOS1 : Accompagnement du personnel de la FSHST dans l'implémentation du système de\nmanagement de la Qualité (SMQ) et du système de management pour les organismes\nd'éducation/formation (SMOE) et la préparation à la certification. OS2 : Amélioration des compétences des membres du comité d’accréditation.",
+      "overlap_text": "Mise en place d’un SMQ/SMOE pour la FSHST »\nToute candidature parvenant après la date-limite susmentionnée sera considérée comme\nnulle et non avenue.",
+      "length": 587,
+      "overlap_length": 149,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0005",
+      "text": "CARACTÉRISTIQUES DU SOUMISSIONNAIRE\nLe soumissionnaire doit se présenter comme étant une entité à statut juridique reconnu dans\nle domaine de la formation continue ou professionnelle et de l'assistance et accompagnement\ndes organisations. Le soumissionnaire doit présenter une équipe d'experts avec un chef de file qui sera\nresponsable de la gestion du projet en collaboration avec le comité de pilotage PAQ-DGSE. ETENDUE DES SERVICES DU SOUMISSIONNAIRE\nCette mission consiste à assister et accompagner la FSHST à mettre en place un système de\nmanagement de la Qualité (SMQ) et un système de management pour les organismes\nd'éducation/formation (SMOE).",
+      "overlap_text": "Les Objectifs Spécifiques de la Mission\nOS1 : Accompagnement du personnel de la FSHST dans l'implémentation du système de\nmanagement de la Qualité (SMQ) et du système de management pour les organismes\nd'éducation/formation (SMOE) et la préparation à la certification. OS2 : Amélioration des compétences des membres du comité d’accréditation.",
+      "length": 652,
+      "overlap_length": 341,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0006",
+      "text": "La mission se déroule selon les phases suivantes :\nPhase 1 : Diagnostic et plan d'action\nPhase 2 : Conception et formalisation du système\nPhase 3 : Mise en œuvre, audit interne et améliorations\nPhase 4 : Audit à blanc et actions correctives\nPhase 5 : Préparation à la démarche de certification\nLe démarrage d'une phase ne peut être initié qu'après l'achèvement de la phase précédente. L'achèvement d'une phase est marqué par l'approbation de la FSHST des livrables exigés\ndans chaque phase. Phase 1 : Diagnostic et plan d'action\n\n1.",
+      "overlap_text": "ETENDUE DES SERVICES DU SOUMISSIONNAIRE\nCette mission consiste à assister et accompagner la FSHST à mettre en place un système de\nmanagement de la Qualité (SMQ) et un système de management pour les organismes\nd'éducation/formation (SMOE).",
+      "length": 532,
+      "overlap_length": 238,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0007",
+      "text": "Visite initiale et prise de contact\nUne journée de prise de contact entre le soumissionnaire, le comité de pilotage et les\nreprésentants du personnel de la FSHST sera organisée, durant laquelle le Chef de file du\nbureau de consulting et de formation doit :\n- Présenter l'équipe intervenante dans le cadre de la mission de mise en place du système de\nmanagement de la qualité de la FSHST. - Présenter la méthodologie à suivre pour l'accompagnement et l'assistance de toute la\nmission. - Présenter le programme de formation à dispenser au comité de pilotage et aux structures de\nla FSHST.",
+      "overlap_text": "L'achèvement d'une phase est marqué par l'approbation de la FSHST des livrables exigés\ndans chaque phase. Phase 1 : Diagnostic et plan d'action\n\n1.",
+      "length": 586,
+      "overlap_length": 147,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0008",
+      "text": "Le soumissionnaire doit fournir à la FSHST pour approbation après une semaine au maximum :\n- Le plan d'audit initial (diagnostic) de la FSHST\n- La composition de l'équipe intervenante, la méthodologie de l'audit initial, la liste des\ndocuments à préparer par la FSHST. Audit initial\nLe soumissionnaire est appelé à réaliser un audit initial qui englobe toutes les activités de la\nFSHST par rapport aux exigences des deux normes ISO 9001 :2015, ISO 21001:2018 et des\nexigences légales et réglementaires. - Conduire une visite de diagnostic afin de prendre connaissances des infrastructures et des\ndispositions appliquées. - Examiner, analyser et évaluer l'organisation existante par rapport aux exigences de la norme\ninternationale.",
+      "overlap_text": "- Présenter la méthodologie à suivre pour l'accompagnement et l'assistance de toute la\nmission. - Présenter le programme de formation à dispenser au comité de pilotage et aux structures de\nla FSHST.",
+      "length": 731,
+      "overlap_length": 198,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0009",
+      "text": "- Consigner les écarts, émettre des recommandations et établir un plan d'actions relatif aux\ndifférentes phases du projet. - Préparer un plan de communication. - Définir un cadre favorable à la certification internationale de l’établissement\n- Sélectionner les certifications internationales les plus porteuses en la matière (SMQ – ISO\nL'audit initial de la FSHST doit être effectué par le Chef de file ou d'un expert du domaine\naudité. Livrable\nÉlaborer un plan d'actions global du projet \"Mission d'assistance, accompagnement et\nrenforcement des capacités du personnel de la FSHST à l'implémentation d'un système de\nManagement (SMQ/SMSI) conformément aux exigences des normes ISO 9001:2015 et ISO\n21001:2018 en tenant compte des éléments de sortie de l'audit initial.",
+      "overlap_text": "- Conduire une visite de diagnostic afin de prendre connaissances des infrastructures et des\ndispositions appliquées. - Examiner, analyser et évaluer l'organisation existante par rapport aux exigences de la norme\ninternationale.",
+      "length": 769,
+      "overlap_length": 228,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0010",
+      "text": "Phase 2 : Conception et formalisation du système\nCette phase comprend les étapes suivantes :\nEtape 1 : Lancement du projet de mise en place du SMQ/SMOE et constitution de\nl’équipe projet de la FSHST\nEtape 2 : Identification du contexte de la FSHST et définition du domaine d’application\ndu SMQ/SMOE\nEtape 3 : Management des ressources Humaines\nEtape 4 : Planification des objectifs du système de management de la Qualité (SMQ) et\npour les organismes d'éducation/formation (SMOE)\nEtape 5 : Formalisation du SMQ/SMOE\nEtape 6 : Suivi de la mise en œuvre du SMQ/SMOE\n\nLivrables :\n- L'analyse du contexte interne et externe ainsi que les besoins et attentes des parties\nintéressées.",
+      "overlap_text": "Livrable\nÉlaborer un plan d'actions global du projet \"Mission d'assistance, accompagnement et\nrenforcement des capacités du personnel de la FSHST à l'implémentation d'un système de\nManagement (SMQ/SMSI) conformément aux exigences des normes ISO 9001:2015 et ISO\n21001:2018 en tenant compte des éléments de sortie de l'audit initial.",
+      "length": 677,
+      "overlap_length": 332,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0011",
+      "text": "- La planification des objectifs et l'établissement de la politique qualité afin d’améliorer la\nperformance et l'efficacité du système administratif. - Un plan d'action face aux risques et opportunités. - La cartographie des processus du système management qualité et leurs interactions. - Les informations documentées nécessaires pour le bon fonctionnement des processus\nstratégiques et opérationnelles de la FSHST.",
+      "overlap_text": "Etape 3 : Management des ressources Humaines\nEtape 4 : Planification des objectifs du système de management de la Qualité (SMQ) et\npour les organismes d'éducation/formation (SMOE)\nEtape 5 : Formalisation du SMQ/SMOE\nEtape 6 : Suivi de la mise en œuvre du SMQ/SMOE\n\nLivrables :\n- L'analyse du contexte interne et externe ainsi que les besoins et attentes des parties\nintéressées.",
+      "length": 416,
+      "overlap_length": 378,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0012",
+      "text": "- Les dispositions relatives à la mise en œuvre efficace du système de management pour les\norganismes d'éducation/formation notamment : l'évaluation des compétences, l'évaluation des\nprestataires externes, le suivi des non-conformités et la maîtrise des actions correctives, etc.\n- Toute autre information documentée exigée par les normes ISO 9001 : 2015 et IS0 21001 :\n2018 et au fonctionnement efficace du SMQ/SMOE. Phase 3 : Mise en œuvre, audit interne et améliorations\nCette phase consiste à réaliser deux audits qualité internes. Ces derniers doivent toucher\nl’ensemble du périmètre de certification du SMQ/SMOE de la FSHST. La planification des dates des audits internes doit être coordonnée avec les représentants de\nla FSHST.",
+      "overlap_text": "- La cartographie des processus du système management qualité et leurs interactions. - Les informations documentées nécessaires pour le bon fonctionnement des processus\nstratégiques et opérationnelles de la FSHST.",
+      "length": 734,
+      "overlap_length": 213,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0013",
+      "text": "Le soumissionnaire doit fournir à la FSHST pour approbation, deux semaines au minimum\navant chaque audit qualité interne le plan d’audit contenant la composition de l’équipe\nintervenante, le planning d’intervention, la méthodologie de l’audit, le domaine à auditer, etc. À la suite de la réalisation de l'audit interne, le soumissionnaire doit procéder avec les pilotes\nde processus au traitement des non-conformités d'audit. La mise en œuvre des actions correctives sera effectuée par les groupes de travail avec\nl’assistance et l’accompagnement des experts du soumissionnaire.",
+      "overlap_text": "Ces derniers doivent toucher\nl’ensemble du périmètre de certification du SMQ/SMOE de la FSHST. La planification des dates des audits internes doit être coordonnée avec les représentants de\nla FSHST.",
+      "length": 578,
+      "overlap_length": 198,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0014",
+      "text": "Durant cette phase, le chef\nde file doit assister et accompagner le personnel de la FSHST à développer les éléments\nd'entrées de la revue de direction ainsi réalisée et l'animation de la première revue de\ndirection du SMQ/SMOE. Il assure aussi le suivi des éléments de sorties de la revue de\ndirection\n\nLivrables :\n● Deux rapports d’audit renfermant les écarts et les dysfonctionnements constatés ainsi que\nles recommandations d’amélioration et les actions correctives à mettre en œuvre. ● Un plan d'action de suivi des non-conformités issues des audits internes. ● Fourniture des éléments des d’entrées pour la revue de direction du SMQ/SMOE.",
+      "overlap_text": "À la suite de la réalisation de l'audit interne, le soumissionnaire doit procéder avec les pilotes\nde processus au traitement des non-conformités d'audit. La mise en œuvre des actions correctives sera effectuée par les groupes de travail avec\nl’assistance et l’accompagnement des experts du soumissionnaire.",
+      "length": 643,
+      "overlap_length": 307,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0015",
+      "text": "Phase 4 : Audit à blanc et actions correctives\nPour s’assurer la conformité du SMQ/SMOE par rapport aux exigences de la norme ISO 9001\n: 2015 et 21001 : 2018 et pour préparer les pilotes des processus au déroulement de l’audit de\ncertification, le soumissionnaire doit désigner un auditeur tierce partie pour assurer l'audit à\nblanc du SMQ/SMOE de la FSHST. Un expert du bureau de soumissionnaire est tenu à assister les pilotes de processus à la\nclôture des non-conformités issues de l'audit à blanc par la mise en œuvre des actions\ncorrectives nécessaires. L’audit à blanc doit toucher l’ensemble du périmètre de certification, et doit être supervisé par\nle chef de file accompagné, éventuellement, par le(s) expert(s) désigné(s).",
+      "overlap_text": "● Un plan d'action de suivi des non-conformités issues des audits internes. ● Fourniture des éléments des d’entrées pour la revue de direction du SMQ/SMOE.",
+      "length": 732,
+      "overlap_length": 155,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0016",
+      "text": "Le soumissionnaire doit assurer l'intégration des auditeurs internes en formation de la FSHST\nlors de la mission d'audit à blanc du SMQ/SMOE afin d'assurer la confirmation de leurs\nqualifications comme auditeur interne du SMQ/SMOE. Livrables :\nLe soumissionnaire doit fournir à la FSHST pour approbation, deux semaines au minimum\navant l’audit à blanc (y compris l’équipe d’auditeurs internes de la FSHST), un document\nrenfermant le plan d’audit à blanc :\n• La composition de l’équipe d'audit,\n• Le planning d’intervention,\n• La méthodologie de l’audit,\n• Le domaine à auditer,\n• La liste des documents de travail nécessaires pour effectuer la mission d’audit, etc.",
+      "overlap_text": "Un expert du bureau de soumissionnaire est tenu à assister les pilotes de processus à la\nclôture des non-conformités issues de l'audit à blanc par la mise en œuvre des actions\ncorrectives nécessaires. L’audit à blanc doit toucher l’ensemble du périmètre de certification, et doit être supervisé par\nle chef de file accompagné, éventuellement, par le(s) expert(s) désigné(s).",
+      "length": 665,
+      "overlap_length": 374,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0017",
+      "text": "Phase 5 : Préparation à la démarche de certification\nLe soumissionnaire est amené à :\nPlanifier et préparer la Revue de Direction\nAssister l’équipe projet de la FSHST à mettre en œuvre les actions correctives suite\naux audits internes, à l’audit à blanc. Préparer les TDR pour la sélection d’un organisme de certification (ISO 9001 /ISO\nAssister l’équipe de la FSHST à mettre en œuvre les actions correctives éventuelles\nsuite à l’audit de certification jusqu’à la levée des non-conformités. La préparation d’un plan de formation sur les référentiels et la méthodologie\nd’évaluation de la conformité des programmes d’étude dans les parcours à accrédités.",
+      "overlap_text": "",
+      "length": 654,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 17
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0018",
+      "text": "Livrables :\nLes livrables, rédigés en langue française, doivent être fournis selon la forme jugée\nsatisfaisante par le comité technique du projet et visés par le chef du projet. Rapport de Revue de direction conforme aux normes\n\nSélection d’un organisme de certification\nFiche d’actions correctives (éventuellement) validées par l’organisme de certification. Les plans de formation ;\n\n5. PÉRIODE, DURÉE ET LIEU D'EXÉCUTION DE LA MISSION\nLa formation des enseignants et les différentes missions seront dispensées dans nos propres\nlocaux de la FSHST. Les missions se dérouleront durant une période ne dépassant pas une année, ou pendant\ntoute autre période fixée ultérieurement par la FSHST après concertation avec l’organisme\nconcerné. La date de démarrage des missions sera fixée par la FSHST lors de la négociation du contrat.",
+      "overlap_text": "Préparer les TDR pour la sélection d’un organisme de certification (ISO 9001 /ISO\nAssister l’équipe de la FSHST à mettre en œuvre les actions correctives éventuelles\nsuite à l’audit de certification jusqu’à la levée des non-conformités. La préparation d’un plan de formation sur les référentiels et la méthodologie\nd’évaluation de la conformité des programmes d’étude dans les parcours à accrédités.",
+      "length": 827,
+      "overlap_length": 399,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0019",
+      "text": "QUALIFICATIONS ET COMPÉTENCES\nPeuvent participer à cette consultation les bureaux d’études qui ont les qualifications\nsuivantes:\nAvoir au moins un expert qui doit répondre aux critères suivants :\n▪ Être titulaire au moins d’un diplôme de niveau Bac+5 ;\n▪ Avoir des certificats prouvant ses expertises en management de la qualité ;\n▪ Avoir au moins trois expériences réussies d’accompagnement et certification réussie en ISO\n9001:2015 ;\n▪ Avoir au moins une expérience réussie d’accompagnement et certification en ISO\n▪ Avoir une expérience pertinente d’accompagnement de la mise en place de SMQ (ou de\nSMOE) avec certification réussie dans le secteur de l’enseignement supérieur et de la\nrecherche scientifique ;\n▪ Avoir des qualifications et des références solides dans des activités similaires à ce lles objet\nde la présente mission.",
+      "overlap_text": "La date de démarrage des missions sera fixée par la FSHST lors de la négociation du contrat.",
+      "length": 835,
+      "overlap_length": 92,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0020",
+      "text": "MÉTHODE DE SELECTION\nLes bureaux d'études intéressés par la réalisation des services décrits dans les termes de\nréférences, doivent se présenter comme étant une entité à statut juridique reconnu dans le\ndomaine concerné. Les soumissionnaires doivent présenter les experts qui auront la charge d'assurer les\nnommer un chef de file qui sera le vis-à-vis de l'organisme avec les responsables du projet\nPAQ-DGSE de la FSHST. que mentionnée dans les directives de la Banque Mondiale (Passation des marchés dans le\ncadre du Financement de Projets d'Investissement) version juillet 2016, section VII\nparagraphes de 7.8 à 7.10.",
+      "overlap_text": "",
+      "length": 619,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 20
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0021",
+      "text": "Une commission de sélection (CS) des candidatures établira un classement des candidatures\nselon les critères suivants :\n\nCritères de sélection\nPoints\nExpérience générale du ou des experts\nCarrière professionnelle\npertinente pour la mission\nExpérience professionnelle à\ncaractère académique\nLes références en missions similaires\nLes références en missions similaires\ndans des établissements\nd’enseignement supérieur\n\nQualifications et\ncompétences du ou des\nexperts\nDiplômes des intervenants\nCertification\nAttestations pertinentes avec la\nmission\nConformité du plan de travail et de\nla méthode proposée par rapport\naux termes de référence\n\nMéthodologie et plan de travail\nNote obtenue\n…… / 100\nUn Procès-verbal de classement des bureaux d’études est rédigé au terme de la sélection\npar la CS qui établi ra une liste restreinte pour la négociation du contrat.",
+      "overlap_text": "Les soumissionnaires doivent présenter les experts qui auront la charge d'assurer les\nnommer un chef de file qui sera le vis-à-vis de l'organisme avec les responsables du projet\nPAQ-DGSE de la FSHST. que mentionnée dans les directives de la Banque Mondiale (Passation des marchés dans le\ncadre du Financement de Projets d'Investissement) version juillet 2016, section VII\nparagraphes de 7.8 à 7.10.",
+      "length": 856,
+      "overlap_length": 398,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0022",
+      "text": "Un score minimal de\n70/100 est requis pour être éligible. Le bureau qui capitalise le score le plus élevé sera invité à soumettre une proposition\ntechnique et financière détaillée puis à négocier le marché. En cas d'accord suite aux\nnégociations, le bureau sera désigné attributaire de la mission et appelé à signer le contrat. La FSHST s'attend à ce que le bureau assure des séquences de travail d'une qualité\nirréprochable, conformément aux meilleures pratiques professionnelles dans le domaine. Un coordinateur veillera, tout au long de l'exécution de la mission, aux mesures à mettre en\nœuvre par le ou les experts du bureau sélectionné pour assurer la qualité requise tant au\nplan des prestations que des livrables à fournir à la FSHST.",
+      "overlap_text": "",
+      "length": 741,
+      "overlap_length": 0,
+      "sentence_count": 5,
+      "has_overlap": false,
+      "order": 22
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0023",
+      "text": "NÉGOCIATION\nAvant l’attribution définitive du contrat, celui-ci sera négocié avec le bureau d’étude\nsélectionné. Les négociations portent essentiellement sur :\nLes conditions techniques de mise en œuvre de la mission, notamment le\ncalendrier détaillé de déroulement ;\n\nL’approche méthodologique ;\nLe contenu des livrables ;\nL’offre financière.",
+      "overlap_text": "Un coordinateur veillera, tout au long de l'exécution de la mission, aux mesures à mettre en\nœuvre par le ou les experts du bureau sélectionné pour assurer la qualité requise tant au\nplan des prestations que des livrables à fournir à la FSHST.",
+      "length": 343,
+      "overlap_length": 243,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 23
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0024",
+      "text": "CONFLITS D’INTÉRÊT\nLes bureaux en conflits d’intérêt, c'est-à-dire qui auraient un intérêt quelconque direct ou\nindirect au projet ou qui sont en relation personnelle ou professionnelle avec la Banque\nMondiale ou le MESRS, doivent déclarer leurs conflits d’intérêt au moment de la\ntransmission de la lettre de candidature pour la mission ; en particulier, tout fonctionnaire\nexerçant une fonction administrative doit présenter les autorisations nécessaires pour\nassurer la mission. CONFIDENTIALITÉ\nLe bureau retenu pour la présente mission doit respecter une stricte confidentialité vis-à-vis des tiers, pour toute information relative à la mission ou collectée à son occasion. Tout\nmanquement à cette clause entraîne l’interruption immédiate de la mission.",
+      "overlap_text": "NÉGOCIATION\nAvant l’attribution définitive du contrat, celui-ci sera négocié avec le bureau d’étude\nsélectionné. Les négociations portent essentiellement sur :\nLes conditions techniques de mise en œuvre de la mission, notamment le\ncalendrier détaillé de déroulement ;\n\nL’approche méthodologique ;\nLe contenu des livrables ;\nL’offre financière.",
+      "length": 757,
+      "overlap_length": 343,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 24
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0025",
+      "text": "La\nconfidentialité reste de règle et sans limitation après la fin de la mission. 11- PIECES CONSTITUTIVES DE LA MANIFESTATION D’INTÉRÊT\nUne lettre de candidature au nom du Doyen de la Faculté des Sciences humaines et\nSociales de Tunis ;\nLes Curriculums Vitae, selon le modèle joint en annexe des présents termes de\nréférence, incluant toute information indiquant que l'équipe du soumissionnaire atteste\nde l'expérience et des compétences nécessaires et qu'elle est qualifiée pour exécuter\nles prestations demandées ;\nUne copie des pièces justificatives (i) des diplômes, (ii) des expériences, et (iii) des\nqualifications de chaque expert en rapport avec la nature de la mission ;\nLa méthodologie et le plan de travail de la réalisation de la mission. Les manifestations d'intérêts doivent parvenir à par voie postale ou être déposées\ndirectement au bureau d’ordres au plus tard le 12/05/2025 à 12H00 heures locales (Le\ncachet du bureau d’ordre de la FSHST faisant foi).",
+      "overlap_text": "CONFIDENTIALITÉ\nLe bureau retenu pour la présente mission doit respecter une stricte confidentialité vis-à-vis des tiers, pour toute information relative à la mission ou collectée à son occasion. Tout\nmanquement à cette clause entraîne l’interruption immédiate de la mission.",
+      "length": 969,
+      "overlap_length": 275,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 25
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0026",
+      "text": "PAQ DGSE - FSHST\nModèle de CV\nNom et prénom de l’expert:\nDate de naissance :\nNationalité :\nNiveau d’études :\nInstitution (Dates : début – fin)\nDiplôme(s) obtenu(s)/Discipline/Spécialité\n\nCompétences clés :\nAffiliation à des associations/groupements professionnels :\nAutres formations\nPays où l’expert a travaillé :\nLangues : (bon, moyen, passable)\nLangue\nParlé\nÉcrit\nExpérience professionnelle :\nDepuis -\nJusqu’à\nEmployeur\nPoste\n\nCompétences spécifiques de l’intervenant exigées dans le cadre de leur mission\n expérience similaire dans des projets de développement (financés par des bailleurs\nde fonds internationaux).",
+      "overlap_text": "Les manifestations d'intérêts doivent parvenir à par voie postale ou être déposées\ndirectement au bureau d’ordres au plus tard le 12/05/2025 à 12H00 heures locales (Le\ncachet du bureau d’ordre de la FSHST faisant foi).",
+      "length": 619,
+      "overlap_length": 218,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 26
+    },
+    {
+      "id": "TDR-ISO-9001-21001-certification-FSHST-17-mai-2025_chunk_0027",
+      "text": " expérience générale relevant d’un des domaines clés du PAQ-DGSE (à préciser)\n Expérience générale dans la gestion de projets (y compris fiduciaire)\n expérience similaire dans des projets relevant du domaine de l’éducation tertiaire\n(universitaire). Détail\ndes\ncompétences\nspécifiques à\nla mission\nExpérience de l’expert qui illustre le mieux sa compétence pour\nla mission1 :\nNom du projet:\nAnnée :\nLieu :\nClient:\nPoste :\n\nActivités :\nNom du projet:\nAnnée :\nLieu :\nClient :\nPoste :\n\nActivités :\nAnnée :\nLieu :\nClient :\nPoste :\nDescriptif de la formation :\nNom du projet :\nAnnée :\nLieu :\nClient :\nPoste :\n\nSCIENCES HUMAINES ET SOCIALES DE TUNIS\nTUNIS, LE 21/05/2025\n1 Rajouter autant de ligne (pour une compétence donnée) que nécessaire.",
+      "overlap_text": "Autres formations\nPays où l’expert a travaillé :\nLangues : (bon, moyen, passable)\nLangue\nParlé\nÉcrit\nExpérience professionnelle :\nDepuis -\nJusqu’à\nEmployeur\nPoste\n\nCompétences spécifiques de l’intervenant exigées dans le cadre de leur mission\n expérience similaire dans des projets de développement (financés par des bailleurs\nde fonds internationaux).",
+      "length": 739,
+      "overlap_length": 353,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 27
+    }
+  ]
+}

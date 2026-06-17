@@ -1,0 +1,1399 @@
+{
+  "source_file": "COVIDstreamlinedprocurementConsultingservicesFRENCH.json",
+  "chunk_count": 139,
+  "total_chars": 95758,
+  "overlap_chars": 28938,
+  "avg_overlap_pct": 30.21992940537605,
+  "chunks": [
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0000",
+      "text": "[Préambule]\nDemande de Propositions\nServices de Consultants\nBasé sur la Qualification du Consultant ou méthodes\nd’Entente Directe\nPour la Passation de Contrats dans le cas des Opérations\nd’Intervention d’Urgence COVID-19\nMAI 2020\nCe document est protégé par le droit d'auteur. Ce document ne peut être utilisé et reproduit qu'à des fins non-commerciales. Aucune utilisation\ncommerciale, y compris, sans que cette liste soit limitative, la revente, l’exigence de paiement pour\nnon officielles basées sur ce document n'est autorisée.",
+      "overlap_text": "",
+      "length": 531,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0001",
+      "text": "Avant-Propos\nCe document simplifié est destiné à être utilisé pour demander des propositions et conclure un\nContrat avec une firme de consultant sélectionnée dans le cadre : (i) sélection basée sur la\nQualification du Consultant ; ou (ii) de méthodes de sélection par Entente directe dans le cadre\ndes opérations d’intervention d’urgence COVID-19. Reconnaissant les caractéristiques de la passation de Contrats dans le cadre des opérations\nd’intervention d’urgence, ce document simplifié de passation de Contrats comporte des\ncaractéristiques qui devraient permettre son utilisation pour des montants de Contrats,\ncomme convenu avec la Banque, qui dépassent les seuils normaux pour la sélection fondée\nsur la Qualification du Consultant.",
+      "overlap_text": "Ce document ne peut être utilisé et reproduit qu'à des fins non-commerciales. Aucune utilisation\ncommerciale, y compris, sans que cette liste soit limitative, la revente, l’exigence de paiement pour\nnon officielles basées sur ce document n'est autorisée.",
+      "length": 737,
+      "overlap_length": 254,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0002",
+      "text": "Pour toutes questions relatives à ce DTDP, ou pour obtenir des informations sur la passation\nChief Procurement Officer\nDépartement des normes, passation des marchés, et gestion financière (OPSPF)\nThe World Bank\n\n1818 H Street, NW\nhttp://www.worldbank.org\nDemande de Propositions\nServices de Consultants\nPassation de Contrat pour:\n[Insérer l’identification des services de Consultants]\nDP No [à compléter]\nIntitulé des services de consultants [à compléter]\nClient : [insérer le nom de l’Agence d’Exécution]\nPays : [à compléter]\nNom du projet : [à compléter]\nDate d’envoi : [Date de l’envoi de la DP aux consultants de la liste restreinte]\n\nTABLE DES MATIÈRES\nInvitation à soumettre une proposition\n\nANNEXE 3: Conditions du Contrat et Formulaires de Contrat\nInvitation à soumettre une proposition\nInvit",
+      "overlap_text": "Reconnaissant les caractéristiques de la passation de Contrats dans le cadre des opérations\nd’intervention d’urgence, ce document simplifié de passation de Contrats comporte des\ncaractéristiques qui devraient permettre son utilisation pour des montants de Contrats,\ncomme convenu avec la Banque, qui dépassent les seuils normaux pour la sélection fondée\nsur la Qualification du Consultant.",
+      "length": 800,
+      "overlap_length": 389,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0003",
+      "text": "ation à soumettre une proposition\nRef No : ---------------------------------------\nDate : -----------------------------------------\nMadame/Monsieur,\nLe [Insérer : Nom de l’Emprunteur] (ci-après dénommé l’ « Emprunteur ») [le cas échéant :\na reçu ou a sollicité un financement de la Banque Internationale pour la Reconstruction et le\nDéveloppement (BIRD) ou l’Association Internationale de Développement (AID)] (la\n« Banque ») et a l’intention d’utiliser une partie de ces fonds pour les paiements au titre du\nContrat pour [insérer : Nom du Projet].",
+      "overlap_text": "Intitulé des services de consultants [à compléter]\nClient : [insérer le nom de l’Agence d’Exécution]\nPays : [à compléter]\nNom du projet : [à compléter]\nDate d’envoi : [Date de l’envoi de la DP aux consultants de la liste restreinte]\n\nTABLE DES MATIÈRES\nInvitation à soumettre une proposition\n\nANNEXE 3: Conditions du Contrat et Formulaires de Contrat\nInvitation à soumettre une proposition\nInvit",
+      "length": 548,
+      "overlap_length": 395,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0004",
+      "text": "Le [insérer : Nom du Client] sollicite votre proposition en vue de la fourniture des services de\nconsultants ci-après (désignés par « les Services ») : [insérer : l’intitulé de la mission]. Pour\nde plus amples renseignements sur les services en question, veuillez consulter les Termes de\nRéférence en Annexe 1. Validité de la Proposition\nLa validité de votre Proposition ne devra pas être pour moins de [insérer le nombre de jours]\nà compter de la date de la soumission de la Proposition. Proposition\nLa Proposition Technique et Financière devra être préparée en utilisant les formulaires fournis\nen Annexe 2.",
+      "overlap_text": "Le [Insérer : Nom de l’Emprunteur] (ci-après dénommé l’ « Emprunteur ») [le cas échéant :\na reçu ou a sollicité un financement de la Banque Internationale pour la Reconstruction et le\nDéveloppement (BIRD) ou l’Association Internationale de Développement (AID)] (la\n« Banque ») et a l’intention d’utiliser une partie de ces fonds pour les paiements au titre du\nContrat pour [insérer : Nom du Projet].",
+      "length": 609,
+      "overlap_length": 399,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0005",
+      "text": "[Si le Client a obtenu une exonération des taxes applicables au Contrat, insérer « Le Client a\nobtenu une exonération du paiement par le Consultant de ---- [insérer la description des\ntaxes par exemple la TVA, ou les impôts indirectes, etc.] dans le pays du Client en vertu de\n[insérer la source officielle émettrice de l’exonération]. S’il n’y a pas d’exonération dans le pays du Client, insérer ce qui suit :\n« Les informations sur les obligations du Consultant en matière de taxes peuvent être\nobtenues [insérer la source officielle appropriée]. La Proposition Financière ne sera pas ajustée pour l’inflation internationale et locale durant\nl’exécution du Contrat.",
+      "overlap_text": "Validité de la Proposition\nLa validité de votre Proposition ne devra pas être pour moins de [insérer le nombre de jours]\nà compter de la date de la soumission de la Proposition. Proposition\nLa Proposition Technique et Financière devra être préparée en utilisant les formulaires fournis\nen Annexe 2.",
+      "length": 667,
+      "overlap_length": 298,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0006",
+      "text": "Vous pouvez proposer un prix dans une monnaie librement convertible de votre choix en plus\nde la monnaie du pays du Client (pour les coûts locaux le cas échéant). Invitation à soumettre une proposition\nClarifications\nToute demande de clarifications relative à cette invitation peut être adressée par écrit à\n\nSoumission des Propositions\na. Vous estes invité à soumettre votre Proposition dans [nombre de jours ; qui peut être le\nmême jour, si, compte tenu de l’urgence, les négociations pour conclure un Contrat ont\ncommencé] en utilisant les formulaires joints à l’Annexe 2 et [insérer la méthode la plus\nrapide applicable comme par exemple à travers un système e-procurement].",
+      "overlap_text": "S’il n’y a pas d’exonération dans le pays du Client, insérer ce qui suit :\n« Les informations sur les obligations du Consultant en matière de taxes peuvent être\nobtenues [insérer la source officielle appropriée]. La Proposition Financière ne sera pas ajustée pour l’inflation internationale et locale durant\nl’exécution du Contrat.",
+      "length": 678,
+      "overlap_length": 331,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 6
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0007",
+      "text": "Attention : [insérer le nom complet de la personne, si applicable]\nEvaluation de la Proposition Technique\nLa proposition technique sera évaluée en évaluant l’adéquation des éléments suivants :\n• la qualité de la méthodologie proposée et le plan de travail pour répondre au mandat; et\nLes qualifications et les compétences des experts clés pour le Mandat [incluent les postes clés à évaluer\n• [ajouter d’autres critères pertinents, le cas échéant]\n\nÉvaluation de la proposition financière\nLa proposition financière doit être évaluée pour examiner que le consultant a évalué\nadéquatement la proposition technique. Négociations contractuelles et attribution de contrats\nL’attribution du Contrat sera assujettie à la conclusion satisfaisante des négociations.",
+      "overlap_text": "Vous estes invité à soumettre votre Proposition dans [nombre de jours ; qui peut être le\nmême jour, si, compte tenu de l’urgence, les négociations pour conclure un Contrat ont\ncommencé] en utilisant les formulaires joints à l’Annexe 2 et [insérer la méthode la plus\nrapide applicable comme par exemple à travers un système e-procurement].",
+      "length": 755,
+      "overlap_length": 338,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0008",
+      "text": "[tenant\ncompte des circonstances, toute négociation pourra être virtuelle]\nLe Client publiera un avis d’attribution du Contrat sur son site Web en libre accès, s’il est\ndisponible, ou dans un journal de circulation nationale ou de l’UNDB en ligne, dans les quinze\n(15) jours suivant l’attribution du Contrat ou dès que possible par la suite. Les renseignements\ncomprendront le nom du consultant retenu, le prix du Contrat, la durée du Contrat et le résumé\nde sa portée. Début des services :\nOn s’attend à ce que les Services commencent le :_______ [insérer jour, mois et année]\nà :_______ [insérer le lieu le cas échéant] .",
+      "overlap_text": "Négociations contractuelles et attribution de contrats\nL’attribution du Contrat sera assujettie à la conclusion satisfaisante des négociations.",
+      "length": 623,
+      "overlap_length": 143,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0009",
+      "text": "Conflit d’intérêts\nLe consultant est tenu de fournir des conseils professionnels, objectifs et impartiaux, en tout\ntemps en soutenant les intérêts primordiaux du Client, en évitant strictement les conflits avec\nInvitation à soumettre une proposition\nd’autres mandats ou ses propres intérêts corporatifs, et en agissant sans aucune considération\npour les travaux futurs. Le consultant a l’obligation de divulguer au Client toute situation de conflit réel ou potentiel\nqui a une incidence sur sa capacité de servir le meilleur intérêt de son Client. Le défaut de\nde son Contrat et/ou des sanctions par la Banque.",
+      "overlap_text": "Les renseignements\ncomprendront le nom du consultant retenu, le prix du Contrat, la durée du Contrat et le résumé\nde sa portée. Début des services :\nOn s’attend à ce que les Services commencent le :_______ [insérer jour, mois et année]\nà :_______ [insérer le lieu le cas échéant] .",
+      "length": 610,
+      "overlap_length": 281,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0010",
+      "text": "Fraud et corruption\nLa Banque exige le respect des lignes directrices de la Banque en matière de lutte contre la\nénoncées dans le Cadre de sanctions du WBG, comme le prévoit l’Annexe 1 aux Conditions\ndu Contrat. Dans le cadre de cette politique, le Consultant doit autoriser et amener ses agents (lorsqu’ils\nsont déclarés ou non), les sous-traitants, les fournisseurs de services, les fournisseurs et le\npersonnel, à permettre à la Banque d’inspecter tous les comptes, dossiers et autres documents\nrelatifs à tout processus de liste restreinte, à toute soumission de propositions et à la\nperformance du Contrat (en cas d’attribution) et à les faire vérifier par les auditeurs désignés\npar la Banque. Au nom du Client :\nSignature:\nNom:\nTitre/position:\nPièces jointes:\n\n2. Objectif (s) du Mandat\n3.",
+      "overlap_text": "Le consultant a l’obligation de divulguer au Client toute situation de conflit réel ou potentiel\nqui a une incidence sur sa capacité de servir le meilleur intérêt de son Client. Le défaut de\nde son Contrat et/ou des sanctions par la Banque.",
+      "length": 796,
+      "overlap_length": 240,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0011",
+      "text": "Portée des services, des tâches (composants) et des livrables attendus\n3.1 ______________________\n3.2_______________________\n3.3 [préciser toutes les exigences environnementales et sociales applicables à inclure\ndans la portée des services]\n\n4. Les exigences en matière de composition et de qualification des équipes pour les experts clés\n[spécifier; parmi les experts clés, comprennent, selon les besoins, Environnementaux et/ou\nSociaux (p. ex. sur l’Hygiène, la Sécurité, l’Exploitation et les Abus Sexuels ).]",
+      "overlap_text": "Au nom du Client :\nSignature:\nNom:\nTitre/position:\nPièces jointes:\n\n2. Objectif (s) du Mandat\n3.",
+      "length": 512,
+      "overlap_length": 96,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0012",
+      "text": "Exigences de déclaration et calendrier pour les livrables\n[Au minimum, énumérer ce qui suit:\na) format, fréquence et contenu des rapports;\nb) nombre de copies et exigences en matière de soumission électronique ;\nc) dates de soumission;\n[Inclure les exigences périodiques et immédiates en matière de rapports sur les aspects\nenvironnementaux et sociaux, selon la nature de l’affectation et les risques\nenvironnementaux et sociaux évalués]\n\n6.",
+      "overlap_text": "Les exigences en matière de composition et de qualification des équipes pour les experts clés\n[spécifier; parmi les experts clés, comprennent, selon les besoins, Environnementaux et/ou\nSociaux (p. ex. sur l’Hygiène, la Sécurité, l’Exploitation et les Abus Sexuels ).]",
+      "length": 441,
+      "overlap_length": 267,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0013",
+      "text": "Contribution du Client et Personnel de Contrepartie\na) Services, installations et biens qui seront mis à la disposition du Consultant par le Client;\nb) Le personnel de contrepartie professionnel et de soutien qui sera affecté par le Client à\nl’équipe du Consultant : ----------------------------------[liste le cas échéant]\n\nANNEXE 2 : Formulaire de Soumission de Proposition\n[Lieu, Date]\nMadame/Monsieur,\nNous, soussignés, avons l’honneur de vous proposer nos services pour [Insérer le titre\ndes services de consultants] conformément à votre Invitation de propositions en date du\n[Insérer date] et à notre Proposition. Nous vous soumettons par la présente notre Proposition,\nqui comprend cette Proposition technique et une Proposition financière.",
+      "overlap_text": "",
+      "length": 747,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 13
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0014",
+      "text": "[Si le Consultant est un groupement, insérer ce qui suit : Nous soumettons notre\nde chaque partenaire, et identifier le chef de file]. Nous joignons copie [insérer : « de la lettre\nd’intention de former un groupement » ou, si un groupement a déjà été formé, « de l’accord\nde groupement »] signé par chacun des partenaires du groupement, y compris les détails de la\nstructure probable et la confirmation de la responsabilité conjointe et solidaire des partenaires\nde ce groupement.",
+      "overlap_text": "Nous vous soumettons par la présente notre Proposition,\nqui comprend cette Proposition technique et une Proposition financière.",
+      "length": 480,
+      "overlap_length": 127,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 14
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0015",
+      "text": "Si la Proposition du Consultant contient des sous-traitants, insérer ce qui suit : Nous\nsoumettons notre Proposition comprenant les sous-traitants suivants : [Insérer la liste\nNous déclarons que :\n(a) Tous les renseignements et déclarations figurant dans la Proposition sont\nvéridiques et nous acceptons que toute erreur d’interprétation ou fausse\ndéclaration contenue dans ladite Proposition soit susceptible de conduire à notre\ndisqualification par le Client et/ou une sanction par la Banque. (b) Notre Proposition demeurera valide et nous liera jusqu’`[insérer le jour, mois et\nannée]. (c) Nous ne nous trouvons pas en situation de conflit d’intérêt. (d) Nous confirmons et reconnaissons notre obligation de satisfaire à la pratique de\nla Banque concernant la Fraude et Corruption.",
+      "overlap_text": "Nous joignons copie [insérer : « de la lettre\nd’intention de former un groupement » ou, si un groupement a déjà été formé, « de l’accord\nde groupement »] signé par chacun des partenaires du groupement, y compris les détails de la\nstructure probable et la confirmation de la responsabilité conjointe et solidaire des partenaires\nde ce groupement.",
+      "length": 784,
+      "overlap_length": 345,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0016",
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition\n(e) ni notre entreprise, ni nos sous-traitants, fournisseurs ou prestataires de services\npour toute partie du Contrat, ne faisons l’objet et ne sommes pas sous le contrôle\nd’une entité ou d’une personne faisant l’objet de suspension temporaire ou\nd’exclusion prononcée par une entreprise du Groupe de la Banque mondiale ou\nd’exclusion imposée en vertu de l’Accord Mutuel d’Exclusion entre la Banque\nmondiale et les autres banques de développement.",
+      "overlap_text": "(c) Nous ne nous trouvons pas en situation de conflit d’intérêt. (d) Nous confirmons et reconnaissons notre obligation de satisfaire à la pratique de\nla Banque concernant la Fraude et Corruption.",
+      "length": 499,
+      "overlap_length": 195,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0017",
+      "text": "En outre nous ne sommes pas\ninéligibles au titre de la législation, ou d’une autre réglementation officielle du\npays de l’Acheteur, ou en application d’une décision prise par le Conseil de\nsécurité des Nations Unies ;\n(f)\nNous nous engageons à négocier un Contrat sur la base des personnels-clés\nproposés. (g) Notre Proposition a pour nous force exécutoire, sous réserve de modifications\nrésultant des négociations du Contrat.",
+      "overlap_text": "fournisseurs ou prestataires de services\npour toute partie du Contrat, ne faisons l’objet et ne sommes pas sous le contrôle\nd’une entité ou d’une personne faisant l’objet de suspension temporaire ou\nd’exclusion prononcée par une entreprise du Groupe de la Banque mondiale ou\nd’exclusion imposée en vertu de l’Accord Mutuel d’Exclusion entre la Banque\nmondiale et les autres banques de développement.",
+      "length": 426,
+      "overlap_length": 399,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0018",
+      "text": "Les commissions et les pourboires versés ou à verser par nous à un agent ou à tout tiers relatif\nà la préparation ou à la soumission de cette Proposition et à l’exécution du Contrat, payées si\nnous sommes attributaires du Contrat, sont énumérées ci-dessous:\nMontant et Monnaie\n\nObjectif de la Commission\n« Si aucun paiement n’est effectué ou promis, ajouter la déclaration suivante : « Aucune\ncommission ou pourboire n’a été ou ne doit être versé par nous à des agents ou à un tiers relatif\nà cette proposition et à l’exécution du Contrat. »\nSi notre Proposition est acceptée et le Contrat signé, nous nous engageons à commencer les\nServices au titre du Mandat au plus tard à la date de commencement indiquée dans l’Invitation\nà fournir une Proposition. Nous reconnaissons que le Client n’est tenu d’accepter une quelconque des Propositions qu’il\naura reçues. Veuillez agréer, Mesdames/Messieurs, l’assurance de notre considération distinguée.",
+      "overlap_text": "(g) Notre Proposition a pour nous force exécutoire, sous réserve de modifications\nrésultant des négociations du Contrat.",
+      "length": 943,
+      "overlap_length": 120,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0019",
+      "text": "Signature du représentant habilité du Consultant : ________________________________\nNom complet du signataire : _________________________________________________\nTitre du signataire : ________________________________________________________\nNom du Consultant (nom de l’entreprise ou du groupement) : _______________________\nEn capacité de : ___________________________________________________________\n\nANNEXE 2 : Formulaire des Soumission de Proposition\n[Pour un groupement, tous les partenaires doivent signer ou seulement le chef de file, auquel\ncas le pouvoir habilitant le signataire à signer au nom de tous les partenaires doit être joint]\nPièces Jointes :\n1. Description de l’Approche, Méthodologie et Plan de Travail pour accomplir le\n\n2. Calendrier de travail et plan des livrables\n3.",
+      "overlap_text": "Nous reconnaissons que le Client n’est tenu d’accepter une quelconque des Propositions qu’il\naura reçues. Veuillez agréer, Mesdames/Messieurs, l’assurance de notre considération distinguée.",
+      "length": 792,
+      "overlap_length": 189,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 19
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0020",
+      "text": "Composition de l’équipe, fonction et contributions des experts clé\n\nANNEXE 2 : Formulaire des Soumission de Proposition\nDescription de l’Approche, Méthodologie et Plan de Travail pour\naccomplir le Mandat\n[Structure suggérée de votre Proposition technique]\na. Approche technique, Méthodologie, et Organisation de l’équipe du Consultant. S’il vous\nde Référence (TDR), l’approche technique, et la méthodologie que vous adopteriez pour la\nmise en œuvre des tâches pour livrer les résultats attendus ; le degré de détail de ces\nrésultats ; et décrire la structure et la composition de votre équipe. Vous estes invité à ne\npas répéter ou copier les TDR. b. Plan de travail et Personnel.",
+      "overlap_text": "Description de l’Approche, Méthodologie et Plan de Travail pour accomplir le\n\n2. Calendrier de travail et plan des livrables\n3.",
+      "length": 680,
+      "overlap_length": 127,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0021",
+      "text": "Veuillez décrire le plan de mise en œuvre des principales\nactivités/tâches du Mandat, de leur contenu et de leur durée, des phases et\ninterdépendances, des jalons (y compris les approbations provisoires par le Client) et des\ndates de livraison provisoires des rapports. Le plan de travail proposé devrait être conforme\nà l’approche technique et à la méthodologie, en montrant la compréhension des TDR et la\ncapacité de les traduire en un plan de travail et un calendrier de travail réalisables montrant\nles tâches assignées pour chaque expert. Une liste des documents finaux (y compris les\nrapports) à livrer en tant que produit final devrait être incluse ici. Le plan de travail devrait\nêtre conforme au Formulaire de Calendrier de Travail.",
+      "overlap_text": "Vous estes invité à ne\npas répéter ou copier les TDR. b. Plan de travail et Personnel.",
+      "length": 741,
+      "overlap_length": 86,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0022",
+      "text": "Commentaires (sur les TDR et sur le personnel et les installations de contrepartie)\nVos suggestions doivent être concises et au point, et incorporées dans votre Proposition. Veuillez également inclure des commentaires, le cas échéant, sur le personnel et les\ninstallations de contrepartie qui seront fournis par le Client. Par exemple, le soutien\nadministratif, les bureaux, les transports locaux, l’équipement, les données, les rapports sur\nle contexte, etc.\n\nLivrables 1 (L-..)\nMois\nTOTAL\nL-1 [par ex.",
+      "overlap_text": "Une liste des documents finaux (y compris les\nrapports) à livrer en tant que produit final devrait être incluse ici. Le plan de travail devrait\nêtre conforme au Formulaire de Calendrier de Travail.",
+      "length": 503,
+      "overlap_length": 197,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 22
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0023",
+      "text": "Livrable #1 : Rapport A\n1) collecte de données\n2) rédaction du rapport\n3) rapport préliminaire\n4) finalisation suite aux commentaires\n5) fourniture du rapport final au\nClient]\nL-2 [par ex., Livrable #2 :...............]\nFournir la liste des livrables en indiquant le détail des activités y conduisant, ainsi que les autres actions, tels que les approbations à obtenir du Client. Pour\nles missions comportant des étapes successives, indiquer les activités, la fourniture de rapports et les actions requises pour chacune des étapes, séparément. La durée des activités sera indiquée sous la forme d’un diagramme à barres. Insérer une légende, si nécessaire à la compréhension du diagramme.",
+      "overlap_text": "Veuillez également inclure des commentaires, le cas échéant, sur le personnel et les\ninstallations de contrepartie qui seront fournis par le Client. Par exemple, le soutien\nadministratif, les bureaux, les transports locaux, l’équipement, les données, les rapports sur\nle contexte, etc.\n\nLivrables 1 (L-..)\nMois\nTOTAL\nL-1 [par ex.",
+      "length": 686,
+      "overlap_length": 329,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 23
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0024",
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition\nCOMPOSITION DE L’EQUIPE, ACTIVITES INDIVIDUELLES ET CONTRIBUTION DU PERSONNEL CLE\nNom\nContribution du personnel (en personne/mois) pour chacun des livrables (dont la\nliste figure en TECH-5)\nTemps de contribution total\n(en mois)\nPosition\n\nL-3\nL-... Siège\nTerrain\nTotal\nPersonnel clé\nPC-1 [par ex. Abbbb]\n[Chef de\nmission]\n[Siège]\n[2 mois]\n[1.0]\n[1.0]\n[Terrain] [0.5 m]\n[2.5]\n[0]\n\nPC-3\nSous-total\nAutres personnels\n\nAP-1\n[Siège]\n[Terrain]\n\nAP-2\nSous-total\nTotal\n1 Pour le personnel clé, la contribution doit être indiquée pour chacun des postes tels qu’identifiés dans les données particulières IC21.1. 2 Le décompte en mois est effectué à compter du commencement de la mission ou de la mobilisation.",
+      "overlap_text": "La durée des activités sera indiquée sous la forme d’un diagramme à barres. Insérer une légende, si nécessaire à la compréhension du diagramme.",
+      "length": 750,
+      "overlap_length": 143,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 24
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0025",
+      "text": "Un (1) mois équivaut à vingt-deux (22) jours travaillés\n(facturables). Un jour travaillé (facturable) ne pourra pas être inférieur à huit (8) heures travaillées (facturables). 3 « Siège » se réfère au travail effectué au bureau dans le pays de résidence de l’expert. « Terrain » se réfère au travail effectué dans le pays du Client ou un\nautre pays différent du pays de résidence de l’expert. Contribution à temps complet\nContribution à temps partiel\n\nCURRICULUM VITAE (CV)\nTitre du Poste et No.",
+      "overlap_text": "PC-3\nSous-total\nAutres personnels\n\nAP-1\n[Siège]\n[Terrain]\n\nAP-2\nSous-total\nTotal\n1 Pour le personnel clé, la contribution doit être indiquée pour chacun des postes tels qu’identifiés dans les données particulières IC21.1. 2 Le décompte en mois est effectué à compter du commencement de la mission ou de la mobilisation.",
+      "length": 495,
+      "overlap_length": 319,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 25
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0026",
+      "text": "PC 1 - Chef d’équipe]\nNom de l’expert :\n[Insérer le nom complet]\nDate de naissance :\n[jour/mois/année]\nNationalité/Pays de résidence\nEtudes : [Résumer les études universitaires et autres études spécialisées suivies, en indiquant le nom\nde l’école ou université, les années d’étude et les diplômes obtenus]\nExpérience professionnelle pertinente à la mission : [Dresser la liste des emplois exercés depuis\nla fin des études, dans un ordre chronologique inverse, en commençant par le poste actuel ; pour\nchacun, indiquer les dates, le nom de l’employeur, le titre professionnel de l’employé et le lieu de\ntravail ; pour les emplois des dix dernières années, préciser en outre le type de travail effectué et\nfournir, le cas échéant, les noms des clients à titre de références. Les emplois tenus qui sont sans\nrapport avec la mission peuvent être omis.] Période\nNom de l’employeur, titre\nprofessionnel/poste tenu. Renseignements sur contact\npour références\nPays\n\nSommaire des activités\nréalisées, en rapport avec\nla présente mission\n[par ex. Mai\n2020-présent]\n[par ex.",
+      "overlap_text": "« Terrain » se réfère au travail effectué dans le pays du Client ou un\nautre pays différent du pays de résidence de l’expert. Contribution à temps complet\nContribution à temps partiel\n\nCURRICULUM VITAE (CV)\nTitre du Poste et No.",
+      "length": 1063,
+      "overlap_length": 228,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 26
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0027",
+      "text": "Ministère de ……,\nconseiller/consultant pour…\nPour obtenir références :\nTél…………/courriel…… ;\nM. Bbbbbb, Directeur]\nAffiliation à des associations professionnelles et publications réalisées : ________________\nLangues pratiquées (indiquer uniquement les langues dans lesquelles vous pouvez\ntravailler) :\n\nTâches spécifiques incombant à l’expert\nparmi les tâches à réaliser par l’équipe\nd’experts du Consultant :\nRéférence à des travaux ou missions\nantérieures illustrant la capacité de\nl’expert à réaliser les tâches qui lui seront\nattribuées\n\nANNEXE 2 : Formulaire des Soumission de Proposition\nRenseignements pour contacter l’expert :\n(courriel\nCertification :\nJe soussigné, certifie que le présent CV me décrit de manière correcte, ainsi que mes qualifications\net mon expérience professionnelle ; je m’engage à être disponible pour réaliser la mission lorsque\ncela sera nécessaire, au cas où le contrat serait attribué. Toute fausse déclaration ou renseignement\nfourni incorrectement dans le présent CV pourra justifier ma disqualification ou mon renvoi par le\nClient, et/ou des sanctions par la Banque.",
+      "overlap_text": "Renseignements sur contact\npour références\nPays\n\nSommaire des activités\nréalisées, en rapport avec\nla présente mission\n[par ex. Mai\n2020-présent]\n[par ex.",
+      "length": 1103,
+      "overlap_length": 154,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 27
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0028",
+      "text": "[jour/mois/année]\nNom de l’expert\nSignature\nDate\n[jour/mois/année]\nNom du représentant autorisé du Consultant\nSignature\nDate\n(la même personne qui est signataire\nde la Proposition)\n\nRESUME DES PRIX\nItem\nPrix\n[Supprimer toute\ncolonne non utilisée]\n[Insérer Monnaie\nétrangère si utilisée]\n[Insérer Monnaie\nnationale,\nsi utilisée\nPrix de la proposition financière incluant\n(1) Rémunération\n(2) Autres coûts [Remboursables]\nPrix total de la proposition financière :\n[devrait refléter le montant dans le\nFormulaire FIN-1]\nImpôts indirects dans le pays du Client estimés – à examiner et finaliser lors de\nnégociation du Contrat (en cas d’attribution)\n(i)\n[insérer type de taxe, par ex. TVA ou taxe de transaction]\n(ii)\n[par ex.",
+      "overlap_text": "Toute fausse déclaration ou renseignement\nfourni incorrectement dans le présent CV pourra justifier ma disqualification ou mon renvoi par le\nClient, et/ou des sanctions par la Banque.",
+      "length": 721,
+      "overlap_length": 183,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 28
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0029",
+      "text": "Impôt sur le revenu des\nexperts non -résidents]\n(iii)\n[insérer type de taxe]\nTotal estimé des impôts indirects dans le\npays du Client :\n\nSOUS-DETAIL DE LA REMUNERATION\nLorsqu’il est utilisé pour un contrat à rémunération forfaitaire, ce formulaire sera utilisé pour indiquer la base de calcul du prix du\ncontrat, pour le calcul des impôts et taxes lors de la négociation du contrat et, le cas échéant, pour établir le prix à payer au Consultant\npour des prestations supplémentaires à la demande du Client. Ce formulaire ne sera pas utilisé pour effectuer les paiements pour le\ncontrat à rémunération forfaitaire. Rémunération\nNo. TECH-6)\nRémunération\nExpert-mois\nContribution\ntotale en\nExpert/Mois\n(cf. TECH-6)\n[Monnaie # 1-cf. FIN-2]\n[Monnaie # 2-cf. FIN-2]\n[Monnaie# 3-cf.",
+      "overlap_text": "TVA ou taxe de transaction]\n(ii)\n[par ex.",
+      "length": 774,
+      "overlap_length": 41,
+      "sentence_count": 7,
+      "has_overlap": true,
+      "order": 29
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0030",
+      "text": "FIN-2]\n[Monnaie\nnationale cf. FIN-2]\nPersonnel clé\n\nPC-1\n[Siège]\n[Terrain]\n\nPC-2\nAutres personnels\n\nAP-1\n[Siège]\n\nAP-2\n[Terrain]\nCoûts totaux\n\nAnnexe A - Négociations financières -Décomposition des taux de\nrémunération\n\n1. Examen des taux de rémunération\n1.1 La rémunération du personnel comprend les salaires, les charges sociales, les frais\ngénéraux, la marge bénéficiaire, et toute prime ou indemnité versée pour affectation hors\nsiège ou bureau à domicile. Un formulaire indiquant la ventilation des éléments de la\nrémunération est joint. 1.2 Dans le cas où la DP demande la remise d’une proposition technique seulement, le\nformulaire est utilisé par le Consultant pour préparer les négociations du contrat.",
+      "overlap_text": "FIN-2]\n[Monnaie # 2-cf. FIN-2]\n[Monnaie# 3-cf.",
+      "length": 711,
+      "overlap_length": 46,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 30
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0031",
+      "text": "Dans le\ncas où la DP demande aussi la remise de la proposition financière, le formulaire doit être\nrempli et joint au Formulaire FIN-3. Les formulaires convenus lors des négociations,\nindiquant la ventilation convenue, font partie du contrat négocié et doivent être inclus dans\nles Annexes D ou C. 1.3 Lors des négociations, le Consultant doit être disposé à divulguer les états financiers vérifiés\ndes trois derniers exercices, à justifier ses taux, et à accepter que les taux qu’il propose ainsi\nque d'autres aspects financiers fassent l’objet d’un examen approfondi. Le Client,\ndépositaire de fonds publics, doit les dépenser avec prudence. 1.4 Le détail des taux est examiné ci-après. (i)\nle salaire est le salaire brut régulier versé à un employé au siège du Consultant.",
+      "overlap_text": "Un formulaire indiquant la ventilation des éléments de la\nrémunération est joint. 1.2 Dans le cas où la DP demande la remise d’une proposition technique seulement, le\nformulaire est utilisé par le Consultant pour préparer les négociations du contrat.",
+      "length": 775,
+      "overlap_length": 250,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 31
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0032",
+      "text": "Il\nn’inclut aucune prime d’affectation hors siège ou autre (sauf si celles-ci sont\ncomprises en vertu de la législation ou d’une réglementation officielle). (ii)\nLes primes sont en principe réglées sur les bénéfices réalisés. Le Client ne\nsouhaitant pas effectuer de double paiement, les primes accordées au personnel ne\nfont pas partie du « salaire » et doivent être indiquées séparément. Si la\nde ses frais généraux est basé sur le total de ses recettes, primes comprises, ces\npourcentages doivent être ajustés à la baisse de manière proportionnelle. Si la\nlégislation nationale stipule le paiement d’un treizième mois, il n’y a pas lieu\nd’ajuster à la baisse l’élément bénéfice.",
+      "overlap_text": "1.4 Le détail des taux est examiné ci-après. (i)\nle salaire est le salaire brut régulier versé à un employé au siège du Consultant.",
+      "length": 681,
+      "overlap_length": 131,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 32
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0033",
+      "text": "Toute éventuelle discussion portant sur les\nprimes devra s’appuyer sur les documents comptables audités, qui seront\nconsidérés comme confidentiels. (iii) Les charges sociales sont les charges que représentent pour le Consultant les\nprestations non monétaires qu’il accorde à ses employés et comprennent, inter\nalia : les cotisations de retraite, d’assurance maladie et d’assurance vie, ainsi que\ncongés annuels et congés de maladie à la charge du Consultant. À cet égard, le coût\ndes congés pour fête légale ne fait pas partie des charges sociales acceptables, pas\nplus que celui des congés pris pendant une mission si aucun personnel de\nremplacement n’est fourni. (iv) Coût des congés.",
+      "overlap_text": "Si la\nde ses frais généraux est basé sur le total de ses recettes, primes comprises, ces\npourcentages doivent être ajustés à la baisse de manière proportionnelle. Si la\nlégislation nationale stipule le paiement d’un treizième mois, il n’y a pas lieu\nd’ajuster à la baisse l’élément bénéfice.",
+      "length": 686,
+      "overlap_length": 291,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 33
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0034",
+      "text": "Les règles de calcul du coût du nombre total de jours de congés\nannuels en pourcentage du salaire de base sont normalement les suivantes :\n\nANNEXE 2 : Formulaire des Soumission de Proposition\nCoût des congés en pourcentage du salaire=\n[365\ncongé\njours\nw étant les week-ends, fl les jours fériés légaux, a les congés annuels et m les\ncongés de maladie\nIl importe de souligner que les congés peuvent être considérés comme une charge\nsociale uniquement s’ils ne sont pas facturés au Client. (v)\nLes frais généraux sont les charges d’exploitation du Consultant qui ne sont pas\ndirectement liées à l’accomplissement de la mission et ne sont pas remboursées\ncomme un poste de coût distinct au titre du Contrat.",
+      "overlap_text": "À cet égard, le coût\ndes congés pour fête légale ne fait pas partie des charges sociales acceptables, pas\nplus que celui des congés pris pendant une mission si aucun personnel de\nremplacement n’est fourni. (iv) Coût des congés.",
+      "length": 704,
+      "overlap_length": 227,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 34
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0035",
+      "text": "Il s’agit habituellement des\ndépenses du siège (temps de travail non facturable, temps de travail des cadres qui\nadministrent le projet, loyer, personnel d’appui, frais de recherche, formation du\npersonnel, frais commerciaux, etc.), du coût du personnel qui n’est pas affecté\nactuellement à des activités génératrices de revenu, des impôts sur l’entreprise et\ndes charges de promotion de l’entreprise. Durant les négociations, les états\nfinanciers vérifiés, certifiés par un auditeur indépendant et justifiant les frais\ngénéraux des trois derniers exercices, doivent être disponibles aux fins d’examen,\nainsi que des listes détaillées des éléments constitutifs de ces frais généraux et du\npourcentage du salaire de base que représente chacun d’entre eux.",
+      "overlap_text": "(v)\nLes frais généraux sont les charges d’exploitation du Consultant qui ne sont pas\ndirectement liées à l’accomplissement de la mission et ne sont pas remboursées\ncomme un poste de coût distinct au titre du Contrat.",
+      "length": 754,
+      "overlap_length": 216,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 35
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0036",
+      "text": "Le Client\nn’accepte pas de payer une marge supplémentaire pour charges sociales, frais\ngénéraux, et autres frais afférents au personnel qui n’est pas employé à titre\npermanent par le Consultant. Dans ce cas, le Consultant peut prétendre seulement\nau paiement des frais administratifs et commissions sur les sommes qu’il facture\nmensuellement pour le personnel sous-traitant. (vi) La marge bénéficiaire est normalement calculée sur la somme des salaires, charges\nsociales et frais généraux. Si d’éventuelles primes périodiques sont indiquées, il y\naura en principe une réduction correspondante de l’élément bénéfice. Les frais de\ndéplacement et autres frais remboursables ne peuvent être inclus dans la base de\ncalcul du bénéfice.",
+      "overlap_text": "Durant les négociations, les états\nfinanciers vérifiés, certifiés par un auditeur indépendant et justifiant les frais\ngénéraux des trois derniers exercices, doivent être disponibles aux fins d’examen,\nainsi que des listes détaillées des éléments constitutifs de ces frais généraux et du\npourcentage du salaire de base que représente chacun d’entre eux.",
+      "length": 729,
+      "overlap_length": 352,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 36
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0037",
+      "text": "(vii) Indemnité, prime d’affectation hors siège ou indemnités de subsistance : Certains\nconsultants versent des indemnités d’expatriation à leur personnel affecté hors\nsiège ou bureau-domicile. Ces indemnités sont calculées en pourcentage du salaire\net ne peuvent donner lieu à des frais généraux ou bénéfice. Si la législation\napplicable les frappe de charges sociales, le montant correspondant figure sous la\nrubrique charges sociales, le montant net de l’indemnité étant indiqué séparément. Les taux communément appliqués par le PNUD dans le pays considéré peuvent\nservir de référence pour l’établissement des indemnités de subsistance.",
+      "overlap_text": "Si d’éventuelles primes périodiques sont indiquées, il y\naura en principe une réduction correspondante de l’élément bénéfice. Les frais de\ndéplacement et autres frais remboursables ne peuvent être inclus dans la base de\ncalcul du bénéfice.",
+      "length": 639,
+      "overlap_length": 239,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 37
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0038",
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition\nFormulaire Type\nConsultant :\nPays :\nMission :\nDate :\nDéclaration relative aux Coûts et Charges du Consultant\nNous confirmons par la présente que :\n(a)\nles frais de base indiqués dans le tableau ci-joint proviennent des bulletins de paie de\nl'entreprise et reflètent les taux actuels des experts énumérés.",
+      "overlap_text": "Si la législation\napplicable les frappe de charges sociales, le montant correspondant figure sous la\nrubrique charges sociales, le montant net de l’indemnité étant indiqué séparément. Les taux communément appliqués par le PNUD dans le pays considéré peuvent\nservir de référence pour l’établissement des indemnités de subsistance.",
+      "length": 356,
+      "overlap_length": 329,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 38
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0039",
+      "text": "Ces taux n'ont pas subi\nd’augmentation autre que la majoration annuelle normale selon la politique appliquée\npar l’entreprise à son personnel ;\n(b)\nles copies conformes des derniers bulletins de paie des experts listés sont joints;\n(c)\nles frais de mission en dehors du siège indiqués ci-dessous sont ceux que l’entreprise a\naccepté de payer pour cette mission aux experts mentionnés ;\n(d)\nles pondérations énumérées dans le tableau ci-joint pour les charges sociales et les frais\npar les états financiers de l'entreprise, et\n(e)\nces pondérations relatives aux charges sociales et aux frais généraux ne comprennent\npas les primes ou tout autre type de rémunération.",
+      "overlap_text": "ANNEXE 2 : Formulaire des Soumission de Proposition\nFormulaire Type\nConsultant :\nPays :\nMission :\nDate :\nDéclaration relative aux Coûts et Charges du Consultant\nNous confirmons par la présente que :\n(a)\nles frais de base indiqués dans le tableau ci-joint proviennent des bulletins de paie de\nl'entreprise et reflètent les taux actuels des experts énumérés.",
+      "length": 665,
+      "overlap_length": 356,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 39
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0040",
+      "text": "[Nom du Consultant]\n(Signature du Représentant Habilité)\nDate\nNom :\nTitre :\n\nANNEXE 2 : Formulaire des Soumission de Proposition\nDéclaration des coûts et des charges du Consultant\n(Formulaire Type I)\n(Libellé en [indiquer la monnaie*])\nPersonnel\nNom\nPoste\nSalaire de base\npar mois/jour/\nheure ouvrable\nCharges\nSociales 1\nFrais\ngénéraux 1\nSous-total\nMarge\nbénéficiaire\n(profit) 2\nIndemnités\nde mission en\ndehors du\nbureau 1\nTaux fixe\nproposé par\nmois/jour/heure\nouvrable\nTaux fixe proposé\npar mois/jour/\nheure ouvrable 1\nBureau\nPays du Client\n* Si plus d'une monnaie est utilisée, utilisez-le(s) tableau(x) supplémentaire (s) pour chaque devise\n\nANNEXE 2 : Formulaire des Soumission de Proposition\nDECOMPOSITION DES AUTRES DEPENSES [REMBOURSABLES]\nLorsqu’il est utilisé pour un contrat à rémunération forfaitaire, les renseignements fournis seront\nutilisés pour indiquer la base de calcul du prix du contrat, le calcul des impôts et taxes lors de la\nnégociation du contrat et, le cas échéant, pour établir le prix à payer au Consultant pour des\nprestations supplémentaires à la demande du Client.",
+      "overlap_text": "",
+      "length": 1095,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 40
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0041",
+      "text": "Ce formulaire ne sera pas utilisé pour effectuer\nles paiements pour le contrat à rémunération forfaitaire. Type de dépenses\nRemboursable\nUnité\nCoût\nunitaire\nQuantité\n[Monnaie\nétrangère]\n[Monnaie\nnationale si\nutilisée]\n[ex Per diem **]\n[Jour]\n[ex voyages internationaux]\n[Billet]\n[ex transport de/vers\naéroport]\n[Voyage]\n[ex Coût de communication\nentre [Insérer lieu] et [Insérer\nlieu]]\n[ex reprographie de rapports]\n[ex location de bureaux]\n[formation du personnel du\nClient – si prévu dans les TdR]\nCoût total\nLégende : Le « per diem » est payé pour chaque nuit que le personnel doit passer en dehors de\nson lieu de résidence habituel pour les besoins du Contrat. Le Client peut imposer un montant\nmaximal.",
+      "overlap_text": "",
+      "length": 707,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 41
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0042",
+      "text": "ANNEXE 3: Conditions du Contrat et Formulaires de\nContrat\n\nCONDITIONS DU CONTRAT ET FORMULAIRES DU MARCHE\nTable des Matières\n\nII. Conditions du Contrat\nDispositions générales\nDéfinitions............................................................................................. Informations Spécifiques sur le Contrat ...............................................\nAutorité du Chef de File ....................................................................... Représentants autorisés\nNorme de Performance ......................................................................... Confidentialité....................................................................................... Fraude et Corruption .............................................................................",
+      "overlap_text": "Le Client peut imposer un montant\nmaximal.",
+      "length": 785,
+      "overlap_length": 42,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 42
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0043",
+      "text": "Modifications ou variantes\nResponsabilité du Consultant\nAssurance à la charge du Consultant .................................................... Droit de propriété du Client eu égard aux rapports et Documents .......\nEquipements, Véhicules et Matériaux ..................................................\nTravail Forcé\nTravail des Enfants ...............................................................................\nNon-discrimination et Egalité des Chances ..........................................\nObligations en matière d’Hygiène et de Sécurité ................................\nForce Majeure ....................................................................................... Suspension ............................................................................................",
+      "overlap_text": "Confidentialité....................................................................................... Fraude et Corruption .............................................................................",
+      "length": 789,
+      "overlap_length": 201,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 43
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0044",
+      "text": "Résiliation .............................................................................................\nB. EXPERTS DU CONSULTANT ET SOUS_TRAITANTS\nRemplacement de Personnel-clé ........................................................... Retrait de personnel ou de sous-traitant et Approbation pour des\npersonnels-clé additionnels\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nC. OBLIGATIONS DU CLIENT .............................................................................. Assistance et Exonérations ................................................................... Accès au site du Projet\nModification du Droit applicable concernant les impôts et taxes\nServices, Installations et Propriétés du Client.......................................",
+      "overlap_text": "Non-discrimination et Egalité des Chances ..........................................\nObligations en matière d’Hygiène et de Sécurité ................................\nForce Majeure ....................................................................................... Suspension ............................................................................................",
+      "length": 765,
+      "overlap_length": 371,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 44
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0045",
+      "text": "Personnel de Contrepartie .....................................................................\nD. EQUITE ET BONNE FOI ................................................................................... Bonne foi\nE. REGLEMENT DES DIFFERENDS..................................................................... Règlement amiable................................................................................ Règlement des différends\n\nANNEXE B – EXPERTS CLES ................................................................................ ANNEXE C – SOUS-DETAIL DU MONTANT DU CONTRAT .......................... ANNEXE C – ESTIMATION DU MONTANT DE LA REMUNERATION ....... ANNEXE C – ESTIMATION DES DEPENSES REMBOURSABLES ................",
+      "overlap_text": "Assistance et Exonérations ................................................................... Accès au site du Projet\nModification du Droit applicable concernant les impôts et taxes\nServices, Installations et Propriétés du Client.......................................",
+      "length": 736,
+      "overlap_length": 269,
+      "sentence_count": 7,
+      "has_overlap": true,
+      "order": 45
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0046",
+      "text": "ANNEXE D - FORMULAIRE DE GARANTIE DE REMBOURSEMENT DE\nL’AVANCE ................................................................................................................. CONTRAT DE CONSULTANTS POUR PRESTATIONS DE SERVICES\nNom du Projet __________________________________\n[Prêt/Crédit/Don] No.______________________________\n\nIntitulé de la Mission : ____________________________\nContrat No.",
+      "overlap_text": "ANNEXE C – ESTIMATION DU MONTANT DE LA REMUNERATION ....... ANNEXE C – ESTIMATION DES DEPENSES REMBOURSABLES ................",
+      "length": 396,
+      "overlap_length": 125,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 46
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0047",
+      "text": "_____________________________________\nEntre\n[Nom du Client]\n[Nom du Consultant]\nDate : __________________________________\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nModèle de Contrat\nINSERER LE TYPE DE CONTRAT SOIT « REMUNERATION FORFAITAIRE »OU « AU\n\nTEMPS PASSE\n(Le texte proposé entre crochets [ ] est optionnel ; toutes ces notes doivent être supprimées dans le\ntexte final)\nLe présent CONTRAT (intitulé ci-après le « Contrat ») est passé le [jour] jour du [mois] de\n[année], entre, d’une part, [nom du Client] (ci-après appelé le « Client ») et, d’autre part, [nom\ndes Consultants] (ci-après appelé le « Consultant »).",
+      "overlap_text": "ANNEXE D - FORMULAIRE DE GARANTIE DE REMBOURSEMENT DE\nL’AVANCE ................................................................................................................. CONTRAT DE CONSULTANTS POUR PRESTATIONS DE SERVICES\nNom du Projet __________________________________\n[Prêt/Crédit/Don] No.______________________________\n\nIntitulé de la Mission : ____________________________\nContrat No.",
+      "length": 640,
+      "overlap_length": 396,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 47
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0048",
+      "text": "[Si le Consultant est constitué de plusieurs entités, le texte ci-dessus doit être modifié en partie\ncomme suit : « … (ci-après appelé le « Client ») et, d’autre part, un groupement constitué des\nsociétés suivantes, dont chacune d’entre elles sera conjointement et solidairement responsable à\nl’égard du Client pour l’exécution de toutes les obligations contractuelles, à savoir : [nom du\nmembre du groupement] et [nom du membre du membre du groupement] (ci-après appelés le\n« Consultant »).",
+      "overlap_text": "TEMPS PASSE\n(Le texte proposé entre crochets [ ] est optionnel ; toutes ces notes doivent être supprimées dans le\ntexte final)\nLe présent CONTRAT (intitulé ci-après le « Contrat ») est passé le [jour] jour du [mois] de\n[année], entre, d’une part, [nom du Client] (ci-après appelé le « Client ») et, d’autre part, [nom\ndes Consultants] (ci-après appelé le « Consultant »).",
+      "length": 491,
+      "overlap_length": 371,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 48
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0049",
+      "text": "»]\n\nATTENDU QUE\n(a)\nque définies dans le présent Contrat (ci-après intitulées les « Services ») ;\n(b)\nle Consultant, ayant démontré au Client qu’il a l’expertise professionnelle, le Personnel\net les ressources techniques requises, a convenu d’exécuter les Services conformément\naux termes et conditions arrêtés au présent Contrat ;\n(c)\nle Client a reçu [ou a sollicité] un [prêt/crédit/don] de [insérer comme approprié « la\nBanque internationale pour la Reconstruction et le Développement (BIRD) ou\nl’Association internationale de Développement (AID) en vue de contribuer au\nfinancement du coût du Projet et des Prestations et se propose d’utiliser une partie de\nce [prêt/crédit/don] pour régler les paiements autorisés dans le cadre du présent\nContrat, étant entendu : (i) que les paiements effectué",
+      "overlap_text": "",
+      "length": 800,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 49
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0050",
+      "text": "s par la Banque ne seront\neffectués qu’à la demande du Client et sur approbation de la Banque, (ii) que ces\npaiements seront soumis à tous égards aux termes et conditions de l’Accord de\n[prêt/crédit/don] ; ledit accord de financement interdit tout retrait du compte de prêt\ndestiné au paiement de toute personne physique ou morale, ou de toute importation de\nfournitures lorsque, ledit paiement, ou ladite importation, tombe sous le coup d’une\ninterdiction prononcée par le Conseil de Sécurité de l’Organisation des Nations Unies,\nau titre du Chapitre VII de la Charte des Nations Unies, et (iii) qu’aucune Partie autre\nque le Client ne peut se prévaloir des dispositions de l’Accord de [prêt/crédit/don], ni\nprétend détenir une créance sur les fonds provenant du [prêt/crédit/don].",
+      "overlap_text": "Banque internationale pour la Reconstruction et le Développement (BIRD) ou\nl’Association internationale de Développement (AID) en vue de contribuer au\nfinancement du coût du Projet et des Prestations et se propose d’utiliser une partie de\nce [prêt/crédit/don] pour régler les paiements autorisés dans le cadre du présent\nContrat, étant entendu : (i) que les paiements effectué",
+      "length": 782,
+      "overlap_length": 376,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 50
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0051",
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nEN CONSÉQUENCE, les Parties ont convenu ce qui suit :\nLes documents suivants ci-joints sont considérés partie intégrante du présent Contrat :\n(a)\nles Conditions du Contrat (y compris l’Annexe 1 – Fraude et Corruption)\n(b) les Annexes\n\nAnnexe B : Personnel clé\nAnnexe C : [Pour les contrats `rémunération forfaitaire, insérer : « Le sous-détail\ndes prix du contrat ; Pour les contrats à rémunératopn basée sur le Temps passé,\ninsérer « Co6ut estimé de la rémunération ; et le Coût estimé des Dépenses\nRemboursables]\n\nAnnexe D : Formulaires de garantie bancaire pour le remboursement de l’avance\nEn cas de différence entre les documents ci-avant, l’ordre de priorité ci-après prévaudra pour\nleur interprétation : les Conditions, y compris l’An nexe 1, l’Annexe A, l’Annexe B, l’Annexe\nC et l’Annexe D.",
+      "overlap_text": "",
+      "length": 858,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 51
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0052",
+      "text": "Toute référence audit Contrat s’entendra comme incluant, lorsque le\ncontexte le permettra, la référence aux Annexes. Les droits et obligations réciproques du Client et du Consultant sont ceux figurant au\nContrat ; en particulier :\n(a)\nle Consultant fournira les Services conformément aux conditions du Contrat ; et\n(b)\nle Client effectuera les paiements au Consultant conformément aux dispositions du\nContrat. EN FOI DE QUOI, les Parties au Contrat ont fait signer le Contrat en leurs noms respectif le jour\net l’an ci-dessus :\n[Pour faciliter la passation du marché d’urgence, si acceptable par le Client et le Consultant, la\nsignature électronique de l’accord de contrat par l’utilisation de « DocuSign » est\nrecommandée.]",
+      "overlap_text": "",
+      "length": 724,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 52
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0053",
+      "text": "Pour [le Client] et en son nom\n[Représentant autorisé – nom, titre et signature]\nPour [le Consultant] et en son nom\n[Représentant autorisé – nom, titre et signature]\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n[Pour le cas d’un Groupement, soittous les membres du Groupement doit apparaître comme\nsignataire ou seul le Chef de file signera, auquel cas le pouvoir l’habilitant à signer au nom de\ntous les partenaires doit être joint.] Pour et au nom de chacun des Partenaires du Consultant [insérer le Nom du Groupement]\n[Nom du Chef de file]\n[Représentant autorisé au nom des partenaires du Groupement]\n[Ajouter des emplacements de signature pour chacun des partenaires, si tous sont signataires]\n\nII. Conditions du Contrat\nA. DISPOSITIONS GENERALES\n\n1. Définitions\n1.1.",
+      "overlap_text": "EN FOI DE QUOI, les Parties au Contrat ont fait signer le Contrat en leurs noms respectif le jour\net l’an ci-dessus :\n[Pour faciliter la passation du marché d’urgence, si acceptable par le Client et le Consultant, la\nsignature électronique de l’accord de contrat par l’utilisation de « DocuSign » est\nrecommandée.]",
+      "length": 786,
+      "overlap_length": 314,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 53
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0054",
+      "text": "A moins que le contexte ne le requière différemment, chaque\nfois qu’ils sont utilisés dans le Contrat, les termes ci-après ont\nla signification indiquée :\n(a) « Droit applicable » désigne les lois et autres textes ayant\nforce de loi indiqué dans la Clause 2.1 des CC, au fur et à\nmesure de leur publication et de leur mise en vigueur. (b) La « Banque » désigne la Banque Internationale pour la\nReconstruction et le Développement (BIRD) ou\nl’Association Internationale de Développement (AID). (c) « L’Emprunteur » désigne le gouvernement, l’agence\ngouvernementale ou toute autre entité ayant signé l’accord\nde financement avec la Banque. (d) « CC » signifie les Conditions du Contrat.",
+      "overlap_text": "DISPOSITIONS GENERALES\n\n1. Définitions\n1.1.",
+      "length": 683,
+      "overlap_length": 43,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 54
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0055",
+      "text": "(e) Le « Client » désigne l’agence d’exécution avec laquelle\nle Consultant sélectionné signe le Contrat de prestations\nde services. (f) « Le Personnel du Client » désigne le personnel, la main\nd’œuvre et autres employés (le cas échéant) du Client\nengagé à remplir les obligations du Consultant dans le\ncadre du Contrat ; et tout autre personnel identifié comme\nétant le Personnel du Client, suivant notification du Client\nau Consultant. (g) Le « Consultant » désigne la personne morale ou l’entité\nlégale qui peut fournir ou qui fournit les prestations au\nClient en vertu du contrat signé. (h) Le « Contrat » désigne l’accord signé par le Client et le\nConsultant et tous les documents annexés énumérés au\nparagraphe 1 du Formulaire de Contrat.",
+      "overlap_text": "(c) « L’Emprunteur » désigne le gouvernement, l’agence\ngouvernementale ou toute autre entité ayant signé l’accord\nde financement avec la Banque. (d) « CC » signifie les Conditions du Contrat.",
+      "length": 743,
+      "overlap_length": 191,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 55
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0056",
+      "text": "(i) « Jour » désigne une journée calendaire, sauf si stipulé\nautrement. (j) « Date d’entrée en vigueur » désigne la date à laquelle le\nContrat entrera en vigueur, conformément à la Clause 2.1\ndu CC. (k) « Experts » désigne collectivement le personnel-clé ou\ntout autre personnel du Consultant, des sous-traitants ou\ndes partenaires de groupement assignés par le Consultant\npour la réalisation des services ou une partie de ceux-ci\ndans le cadre du contrat. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n(l) « Monnaie étrangère » : toute monnaie autre que celle du\npays du Client. (m) « Gouvernement » : le Gouvernement du pays du Client.",
+      "overlap_text": "(g) Le « Consultant » désigne la personne morale ou l’entité\nlégale qui peut fournir ou qui fournit les prestations au\nClient en vertu du contrat signé. (h) Le « Contrat » désigne l’accord signé par le Client et le\nConsultant et tous les documents annexés énumérés au\nparagraphe 1 du Formulaire de Contrat.",
+      "length": 650,
+      "overlap_length": 306,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 56
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0057",
+      "text": "(n) « Groupement » désigne une association de deux\nConsultants ou plus disposant, ou non, d’une personnalité\njuridique distincte de celle des partenaires le constituant,\ndans lequel un des partenaires dispose de l’autorité afin de\nmener les affaires au nom et pour le compte de tous les\npartenaires du groupement, et dont les partenaires sont\nconjointement\nsolidairement\nresponsables\nl’exécution du Contrat vis-à-vis du Client. (o) « Personnel-clé » désigne un expert fourni par le\nConsultant, dont les qualifications professionnelles, le\nsavoir-faire, les connaissances et l’expérience sont\nessentielles à la réalisation des Services dans le cadre du\nContrat, et dont le CV a été pris en compte pour\nl’évaluation technique de la Proposition du Consultant.",
+      "overlap_text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n(l) « Monnaie étrangère » : toute monnaie autre que celle du\npays du Client. (m) « Gouvernement » : le Gouvernement du pays du Client.",
+      "length": 756,
+      "overlap_length": 193,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 57
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0058",
+      "text": "(p) « Monnaie nationale » : la monnaie du pays du Client. (q) « Autre personnel » désigne un personnel fourni par le\nConsultant ou un sous-traitant, affecté à la réalisation des\nServices ou d’une partie des Services dans le cadre du\nContrat. (r) « Partie » : le Client ou le Consultant, selon le cas ; et,\n« Parties » : le Client et le Consultant. (s) « Services » : désigne les prestations devant être\neffectuées par le Consultant dans le cadre du Contrat,\ndécrits à l’Annexe A jointe. (t) « Sous-Traitant » : désigne toute personne physique ou\nmorale avec laquelle le Consultant passe un accord en vue\nde sous-traiter une partie des prestations, le Consultant\ndemeurant responsable vis-à-vis du Client tout au long de\nl’exécution du Contrat.",
+      "overlap_text": "(o) « Personnel-clé » désigne un expert fourni par le\nConsultant, dont les qualifications professionnelles, le\nsavoir-faire, les connaissances et l’expérience sont\nessentielles à la réalisation des Services dans le cadre du\nContrat, et dont le CV a été pris en compte pour\nl’évaluation technique de la Proposition du Consultant.",
+      "length": 743,
+      "overlap_length": 328,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 58
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0059",
+      "text": "(u) « Tiers » désigne toute personne ou entité autre que le\nGouvernement, le Client, le Consultant ou ses Sous-Traitants. Informations\nSpécifiques sur le\nContrat\n\n2.1. Général\n[Insérer l’une des deux options suivantes pour le point (a)]\n[ ] Option 1 – Contrat forfaitaire]\na) Prix du contrat [Modifier le cas échéant]\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nLe prix du contrat est le suivant :----------------- [insérer le\nmontant et la monnaie/ies le cas échéant] [indiquer «\ninclusif» ou «exclusif»] des impôts indirects locaux. Toute taxe locale indirecte payante à l’égard de ce contrat,\npour les Services fournis par le Consultant doit [insérer le\ncas échéant: \"être payé\" ou \"remboursé\" par le Client\n[insérer le cas échéant: \" pour \" ouau \" ] Consultant.",
+      "overlap_text": "(s) « Services » : désigne les prestations devant être\neffectuées par le Consultant dans le cadre du Contrat,\ndécrits à l’Annexe A jointe. (t) « Sous-Traitant » : désigne toute personne physique ou\nmorale avec laquelle le Consultant passe un accord en vue\nde sous-traiter une partie des prestations, le Consultant\ndemeurant responsable vis-à-vis du Client tout au long de\nl’exécution du Contrat.",
+      "length": 781,
+      "overlap_length": 395,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 59
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0060",
+      "text": "Le montant de ces taxes est ------------- [insérer le montant\nbase des estimations fournies par le Consultant]\n\nCalendrier des paiements [Modifier le cas échéant]\nLe calendrier des paiements est spécifié ci-dessous :\n• Une avance de démarrage de [insérer le % du prix du\ncontrat] dans [insérer le nombre de jours] après\nréception d’une garantie bancaire pour avance de\ndémarrage par le Client. L’avance de démarrage sera\nannulée par le Client en parts égales par rapport aux\nversements\nforfaitaires\n[Pour\nles\nopérations\nd’urgence COVID, l’avance de démarrage jusqu’à\n10% peut être effectués sans garantie bancaire\néquivalente].",
+      "overlap_text": "Toute taxe locale indirecte payante à l’égard de ce contrat,\npour les Services fournis par le Consultant doit [insérer le\ncas échéant: \"être payé\" ou \"remboursé\" par le Client\n[insérer le cas échéant: \" pour \" ouau \" ] Consultant.",
+      "length": 627,
+      "overlap_length": 230,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 60
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0061",
+      "text": "• [insérer le montant et la monnaie] dans [insérer le\nnombre de jours] suivant la réception du projet de\nrapport par le Client, acceptable pour le Client;\n• [insérer le montant et la monnaie] dans [insérer le\nnombre de jours] suivant la réception du rapport final\npar le Client, acceptable pour le Client. [Option 2- Contrats basés sur le Temps Passé]\n(a) Montant du plafond [Modifier le cas échéant]\nPour les services rendus conformément à l’annexe A, le\nClient doit verser au Consultant un montant qui ne doit\npas dépasser un plafond de [insérer le montant et la\nmonnaie/aies]. [indiquer: «inclusif» ou «exclusif»] des\nimpôts indirects locaux.",
+      "overlap_text": "L’avance de démarrage sera\nannulée par le Client en parts égales par rapport aux\nversements\nforfaitaires\n[Pour\nles\nopérations\nd’urgence COVID, l’avance de démarrage jusqu’à\n10% peut être effectués sans garantie bancaire\néquivalente].",
+      "length": 645,
+      "overlap_length": 233,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 61
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0062",
+      "text": "Toute taxe locale indirecte imposable à l’égard de ce\nContrat pour les services fournis par le Consultant doit\n[insérer le cas échéant: \"être payé\" ou \"remboursé\" par le\nclient [insérer le cas échéant: \" pour \" ou \" \"] le\nConsultant. Le montant de ces taxes est ------------- [insérer le\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nContrat sur la base des estimations fournies par le\nConsultant]\nPaiements [modifier le cas échéant]\n• Une avance de démarrage de [insérer le % du prix\ndu contrat] dans [insérer le nombre de jours] après\nréception d’une garantie bancaire pour avance de\ndémarrage par le Client.",
+      "overlap_text": "[Option 2- Contrats basés sur le Temps Passé]\n(a) Montant du plafond [Modifier le cas échéant]\nPour les services rendus conformément à l’annexe A, le\nClient doit verser au Consultant un montant qui ne doit\npas dépasser un plafond de [insérer le montant et la\nmonnaie/aies]. [indiquer: «inclusif» ou «exclusif»] des\nimpôts indirects locaux.",
+      "length": 624,
+      "overlap_length": 339,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 62
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0063",
+      "text": "L’avance de démarrage sera\nannulée par le Client en parts égales par rapport aux\nversements\nforfaitaires\n[Pour\nles\nopérations\nd’urgence COVID, l’avance de démarrage jusqu’à\n10% peut être effectués sans garantie bancaire\néquivalente]. ▪ Rémunération: Le client paiera le Consultant pour les\nservices rendus au/x taux [Sélectionnez l’option\nappropriée: \" par personne-mois \" ou « par jour » ou\n« par heure » effectivement passé par chaque expert\naprès la date du début ou d’autres dates comme les\nparties peuvent en avoir convenu, conformément aux\ntaux convenus et spécifiés à l’annexe C, dans [insérer\nle nombre de jours] après réception de factures\nsoutenues de manière satisfaisante.",
+      "overlap_text": "Le montant de ces taxes est ------------- [insérer le\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nContrat sur la base des estimations fournies par le\nConsultant]\nPaiements [modifier le cas échéant]\n• Une avance de démarrage de [insérer le % du prix\ndu contrat] dans [insérer le nombre de jours] après\nréception d’une garantie bancaire pour avance de\ndémarrage par le Client.",
+      "length": 684,
+      "overlap_length": 390,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 63
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0064",
+      "text": "▪ Remboursements: Le Client paie le Consultant pour\nles dépenses remboursables, dans un délai de [insérer\nle nombre de jours] après réception de factures\ndétaillés prises en charge de manière satisfaisante,\nqui doivent consister et être limitées à :\ni) les dépenses normales et coutumières pour les frais\nofficiels\nvoyage,\nd’hébergement,\nofficiels seront remboursés au coût d’un voyage\ninférieur à celui de la première classe et devront\nêtre autorisés par le client; et\n(ii) d’autres dépenses approuvées à l’avance par le\nClient.",
+      "overlap_text": "",
+      "length": 529,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 64
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0065",
+      "text": "(b) Retards de Paiements: Si le Client retarde les paiements\nau-delà de quinze (15) jours après la période spécifiée\ndans ces CC 2.1 (a), des intérêts seront versés au\nConsultant sur le montant des paiements faisant l’objet\nde retards au taux annuel de [insérer le taux]. (c) Les prix contractuels convenus ne seront pas ajustés en\nfonction de l’inflation étrangère et/ou locale pendant\nl’exécution du contrat. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n(d) Tous les paiements en vertu de ce contrat sont effectués\nsur les comptes du consultant. Les comptes sont les :\npour les devises étrangères : [insérer le compte]. pour la monnaie locale : [insérer le compte].",
+      "overlap_text": "",
+      "length": 681,
+      "overlap_length": 0,
+      "sentence_count": 5,
+      "has_overlap": false,
+      "order": 65
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0066",
+      "text": "(e) Loi applicable: [Indiquer : « pays du client », à moins\nqu’une autre loi ne s’applique]\n(f) La langue du contrat est la suivante : [insérer le nom de\nla langue]. (g) Date d’entrée en vigueur du contrat : [Insérer la date ou\nl’événement, p. ex. signature du contrat par les deux\nparties]\n(h) Confirmation par le Consultant de la disponibilité des\nexperts clés et du début des services : [insérer le nombre\nde jours après la date d’Entrée en Vigueur]\n(i) Expiration du contrat : [Insérer la période de temps par\nexemple six mois]\n(j) Les obligations de fourniture de rapports du Consultant\ndoivent être précisées à l’Annexe A. Tout avis donné par une Partie à l’autre en vertu du Contrat\nméthode la plus rapide disponible, comme le courrier\nélectronique avec preuve de réception.",
+      "overlap_text": "Les comptes sont les :\npour les devises étrangères : [insérer le compte]. pour la monnaie locale : [insérer le compte].",
+      "length": 781,
+      "overlap_length": 119,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 66
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0067",
+      "text": "[Attention]\n[titre/position]\n[département/unité de travail]\n[insérer le nom de l’agent autorisé à recevoir des avis]\n[titre/position]\n[département/unité de travail]\nLes informations spécifiques au Contrat pour les clauses de\nconditions de contrat (CC) sont énumérées ci-dessous:\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n2.3. CC 3 : Le Chef de File du Groupement est le suivante :\n[insérer le nom du Chef de File dans le cas d’un Groupement;\nautrement déclarer : « Non applicable »]\n2.4. CC 4 : Les représentants autorisés sont :\nPour le Client : [insérer le nom, le titre]\nPour le Consultant : [insérer le nom, le titre]\n\n2.5.",
+      "overlap_text": "Tout avis donné par une Partie à l’autre en vertu du Contrat\nméthode la plus rapide disponible, comme le courrier\nélectronique avec preuve de réception.",
+      "length": 645,
+      "overlap_length": 152,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 67
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0068",
+      "text": "CC 10 : [Indiquer : « Pas de dispositions supplémentaires »\nou insérer ce qui suit :\n(a) sauf en cas de négligence grave ou d’inconduite délibérée\nde la part du Consultant ou de la part de toute personne ou\nd’une entreprise agissant au nom du Consultant dans\nl’exécution des Services, le Consultant, en ce qui concerne\nles dommages causés par le Consultant aux biens du\nClient, ne doit pas être tenu responsable envers le Client :\n(i) pour toute perte ou dommage indirect ou conséquent;\n(ii) pour toute perte ou dommage direct qui dépasse\n[insérer un multiplicateur, par exemple : un, deux,\ntrois] fois la valeur totale du Contrat;\n(b) Cette limitation de la responsabilité ne doit pas :\n(i) affecter la responsabilité du Consultant, le cas\néchéant, pour les dommages causés à des tiers par le\nConsul tant ou toute personne ou entreprise agissant au\nnom du Consultant dans l’exécution des Services;\n(ii) être interprété comme fournissant au Consultant toute\nlimitation ou exclusion de toute responsabilité qui est\ninterdite par la loi applicable dans le pays du Client.\"]",
+      "overlap_text": "CC 3 : Le Chef de File du Groupement est le suivante :\n[insérer le nom du Chef de File dans le cas d’un Groupement;\nautrement déclarer : « Non applicable »]\n2.4. CC 4 : Les représentants autorisés sont :\nPour le Client : [insérer le nom, le titre]\nPour le Consultant : [insérer le nom, le titre]\n\n2.5.",
+      "length": 1071,
+      "overlap_length": 301,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 68
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0069",
+      "text": "CC 11: [Supprimer ce qui n’est pas applicable sauf (a)]\n(a) Assurance responsabilité professionnelle, avec une\ncouverture minimale de ---------------- [insérer le montant\net la monnaie qui ne devrait pas être inférieure au\nmontant plafond total du Contrat) ];\n(b) Assurance véhicule avec responsabilité à l’égard des tiers\npour les véhicules automobiles utilisés dans le pays du\nClient par le Consultant ou ses experts ou sous-traitants,\navec une couverture minimale de ------ [insérer le\nmontant et la monnaie ou indiquer \"conformément à la loi\napplicable dans le pays du Client\"];\n(c) L’assurance responsabilité civile à l’égard des tiers, avec\nune couverture minimale de ------- [insérer le montant et\nla monnaie ou indiquer \"conformément à la loi applicable\ndans le pays du Client\"];\n\nANNEXE 3 :",
+      "overlap_text": "",
+      "length": 799,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 69
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0070",
+      "text": "Conditions du Contrat et Formulaires de Contrat\n(d) La responsabilité de l’employeur et l’assurance\nindemnisation des travailleurs à l’égard des experts et des\nsous-consultants\nconformément\naux\ndispositions\npertinentes de la loi applicable dans le pays du client,\nsanté, accident, voyage ou autre, le cas échéant;\n(e) L’assurance contre la perte ou les dommages à : (i)\nl’équipement acheté en totalité ou en partie avec les fonds\nfournis en vertu du présent Contrat, (ii) les biens du\nConsultant utilisés dans l’exécution des Services, et (iii)\ntous les documents préparés par le consultant dans\nl’exécution des Services.]",
+      "overlap_text": "",
+      "length": 622,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 70
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0071",
+      "text": "CC 12.2: [S’il n’y a aucune restriction à l’utilisation future de\nces documents par l’une ou l’autre des parties, cette Clause\nCC 2.7 devrait être supprimé. Si les Parties souhaitent\nrestreindre cette utilisation, l’une ou l’autre des options\nsuivantes, ou toute autre option convenue par les Parties,\npourrait être utilisée :\n[Le consultant ne doit pas utiliser ces --- [insérer ce qui\ns’applique...... documents et logiciels ......] à des fins non liées\nau présent Contrat sans l’approbation écrite préalable du\nClient.] [OU]\n[Le Client ne doit pas utiliser ces ------------ [insérer ce qui\ns’applique... documents et logiciels......] à des fins non liées\nau présent contrat sans l’approbation écrite préalable du\nConsultant.]",
+      "overlap_text": "Consultant utilisés dans l’exécution des Services, et (iii)\ntous les documents préparés par le consultant dans\nl’exécution des Services.]",
+      "length": 728,
+      "overlap_length": 137,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 71
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0072",
+      "text": "[OU]\n[Aucune des parties ne doit utiliser ces ------ [insérer ce qui\ns’applique... documents et logiciels......] à des fins non liées au\nprésent Contrat sans l’approbation écrite préalable de l’autre\nPartie.] CC 24.1: [Listez ici toute aide à fournir par le Client, comme\nl’obtention de permis de travail, visas, autorisation par les\ndouanes, obtention de toute exemption de toute obligation de\ns’inscrire dans le pays, etc.] . CC 31 (a): Autorité de désignation d’un Arbitre unique\n[insérer le nom d’un organisme professionnel compétent]. Autorité du Chef de\nFile\n3.1.",
+      "overlap_text": "Client.] [OU]\n[Le Client ne doit pas utiliser ces ------------ [insérer ce qui\ns’applique... documents et logiciels......] à des fins non liées\nau présent contrat sans l’approbation écrite préalable du\nConsultant.]",
+      "length": 569,
+      "overlap_length": 214,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 72
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0073",
+      "text": "Au cas où le Consultant est un Groupement, les membres\n2.3 pour agir en leur noms dans l’exercice des droits du\nConsultant et les obligations à l’égard du Client dans le cadre\ndu Contrat, y compris et sans limitation de recevoir des\ninstructions et des paiements du Client. Représentants\nautorisés\n4.1. La prise de toute action exigée ou autorisée, et l’exécution par\nle Client ou le Consultant de tout document exigé ou autorisé\ndans le cadre du Contrat peut être pris ou exécuté par les\nreprésentants autorisés spécifiés dans la Clause CC 2.4. Norme de\nPerformance\n5.1.",
+      "overlap_text": "CC 31 (a): Autorité de désignation d’un Arbitre unique\n[insérer le nom d’un organisme professionnel compétent]. Autorité du Chef de\nFile\n3.1.",
+      "length": 571,
+      "overlap_length": 141,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 73
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0074",
+      "text": "Le consultant doit effectuer les Services et effectuer les\nServices avec toute la diligence raisonnable, l’efficacité et\nl’économie,\nconformément\naux\nnormes\npratiques\nprofessionnelles généralement acceptées, et observer les\npratiques de gestion saines et utiliser une technologie\nappropriée et un équipement, des machines, des matériaux et\ndes méthodes sûrs et efficaces. Le Consultant a une obligation et doit s’assurer que ses experts\net sous-traitants ont l’obligation de divulguer toute situation de\nconflit réel ou potentiel qui a une incidence sur leur capacité\nde servir le meilleur intérêt de son Client, ou qui peut\nraisonnablement être perçue comme ayant cet effet. Le défaut\nde divulguer ces situations peut entraîner la disqualification du\nConsultant ou la résiliation de son Contrat.",
+      "overlap_text": "La prise de toute action exigée ou autorisée, et l’exécution par\nle Client ou le Consultant de tout document exigé ou autorisé\ndans le cadre du Contrat peut être pris ou exécuté par les\nreprésentants autorisés spécifiés dans la Clause CC 2.4. Norme de\nPerformance\n5.1.",
+      "length": 796,
+      "overlap_length": 268,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 74
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0075",
+      "text": "Sauf avec le consentement écrit préalable du Client, le\nConsultant et les experts ne doivent à aucun moment\ncommuniquer avec une personne ou une entité des\nrenseignements confidentiels acquis au cours des Services. Le\nConsultant et les experts ne doivent également à aucun\nmoment rendent publics les recommandations formulées au\ncours ou à la suite des Services. Fraude et\nCorruption\n\n7.1. La Banque exige le respect de ses Directives Anti-Corruption\net de ses règles et procédures de sanctions applicables, établies\npar le Cadre des Sanctions du Groupe de la Banque mondiale,\na. Commissions et\nrétributions\n\n7.2.",
+      "overlap_text": "Le défaut\nde divulguer ces situations peut entraîner la disqualification du\nConsultant ou la résiliation de son Contrat.",
+      "length": 613,
+      "overlap_length": 120,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 75
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0076",
+      "text": "Le Client exige que le Consultant l’informe des commissions\net rétributions éventuellement payées ou devant être payées à\ndes agents en rapport avec la Proposition et l’exécution du\nContrat. Le Consultant doit au minimum indiquer le nom et\nmonnaie de paiement et le motif dudit paiement. Si le\nConsultant\nmanque\nl’obligation\nfournir\nles\nrenseignements ainsi exigés sur les commissions et\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nrétributions, le Client a le droit de résilier le Contrat et la\nBanque a le droit d’appliquer les sanctions prévues. Comptabilité,\nInspection et Audit\n8.1. Le Consultant doit tenir et faire tous les efforts raisonnables\npour amener ses sous-traitants à tenir des comptes et des\ndossiers exacts et systématiques à l’égard des Services et, sous\nla forme et les détails, afin d’identifier clairement les\nchangements pertinents de calendrier et coûts.",
+      "overlap_text": "La Banque exige le respect de ses Directives Anti-Corruption\net de ses règles et procédures de sanctions applicables, établies\npar le Cadre des Sanctions du Groupe de la Banque mondiale,\na. Commissions et\nrétributions\n\n7.2.",
+      "length": 895,
+      "overlap_length": 223,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 76
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0077",
+      "text": "Conformément au paragraphe 2.2 e. de la pièce de jointe 1 aux\nCC, le Consultant doit autoriser et doit amener ses agents\n(lorsqu’ils sont déclarés ou non), les sous-traitants, les\nfournisseurs de services, les fournisseurs et le personnel, à\npermettre, à la Banque et/ou aux personnes nommées par la\nBanque d’inspecter le site et/ou les comptes, dossiers et autres\ndocuments relatifs au processus de passation de marchés, à la\nsélection et/ou à l’exécution du contrat, et à faire vérifier ces\ncomptes, documents et autres documents par les auditeurs\nnommés par la Banque.",
+      "overlap_text": "Le Consultant doit tenir et faire tous les efforts raisonnables\npour amener ses sous-traitants à tenir des comptes et des\ndossiers exacts et systématiques à l’égard des Services et, sous\nla forme et les détails, afin d’identifier clairement les\nchangements pertinents de calendrier et coûts.",
+      "length": 571,
+      "overlap_length": 291,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 77
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0078",
+      "text": "L’attention du Consultant et de ses\nsous-traitants est attirée sur le CC 7.1 (Fraude et Corruption)\nqui prévoit, entre autres, que les actes visant à entraver\nsensiblement l’exercice des droits d’inspection et de\nvérification de la Banque constituent une pratique interdite\nassujettie à la résiliation de Contrat (ainsi qu’à une\ndétermination de l’inéligibilité en vertu des procédures de\nsanctions en vigueur de la Banque). Modifications ou\nvariantes\n\n9.1. Toute modification ou variante des termes et conditions du\nContrat, y compris toute modification ou variante de la portée\ndes Services, ne peut être apportée que par entente écrite entre\nles Parties. Toutefois, chaque Partie doit prendre en\nconsidération toutes propositions de modification ou de\nvariante faite par l’autre Partie.",
+      "overlap_text": "Banque d’inspecter le site et/ou les comptes, dossiers et autres\ndocuments relatifs au processus de passation de marchés, à la\nsélection et/ou à l’exécution du contrat, et à faire vérifier ces\ncomptes, documents et autres documents par les auditeurs\nnommés par la Banque.",
+      "length": 789,
+      "overlap_length": 271,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 78
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0079",
+      "text": "Pour les contrats forfaitaires, toute modification du prix du\nContrat ne peut être apportée que si les Parties ont convenu de\nl’’detendue de la révision des Services en vertu de Clause CC\n9.1 et ont modifié par écrit les Termes de Référence en Annexe\nA. Pour les contrats basés sur le temps passé, pour tout\npaiement supérieur aux plafonds spécifiés dans la Clause CC\n2.1, une modification du contrat est signée par les Parties se\nmodification. Responsabilité du\nConsultant\n10.1. Sous réserve de dispositions additionnelles, le cas échéant,\nénoncées ci-dessous, la responsabilité du Consultant en vertu\ndu présent Contrat est prévue par la loi applicable, sous réserve\ndes dispositions additionnelles spécifiées dans la Clause CC\n\n11. Assurance à la\ncharge du\nConsultant\n11.1.",
+      "overlap_text": "Toute modification ou variante des termes et conditions du\nContrat, y compris toute modification ou variante de la portée\ndes Services, ne peut être apportée que par entente écrite entre\nles Parties. Toutefois, chaque Partie doit prendre en\nconsidération toutes propositions de modification ou de\nvariante faite par l’autre Partie.",
+      "length": 776,
+      "overlap_length": 331,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 79
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0080",
+      "text": "Le Consultant : (i) doit prendre et maintenir, et doit faire en\nsorte que tout sous-traitants prennent et maintiennent, à ses\nfrais (ou aux frais des sous-traitants, selon le cas), mais sur\naux termes et conditions approuvées par le Client, une\nassurance contre les risques, et pour la couverture spécifiée à\nla Clause CC 2.6, et (ii) à la demande du Client, doit fournir\ndes éléments de preuve au Client montrant que cette assurance\na été prise et maintenue et que les primes actuelles ont donc été\nen place avant de commencer les Services. Droit de propriété\ndu Client eu égard\naux rapports et\nDocuments\n\n12.1.",
+      "overlap_text": "Sous réserve de dispositions additionnelles, le cas échéant,\nénoncées ci-dessous, la responsabilité du Consultant en vertu\ndu présent Contrat est prévue par la loi applicable, sous réserve\ndes dispositions additionnelles spécifiées dans la Clause CC\n\n11. Assurance à la\ncharge du\nConsultant\n11.1.",
+      "length": 612,
+      "overlap_length": 296,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 80
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0081",
+      "text": "Tous les rapports et les données et informations pertinentes\nautres documents et logiciels, les dossiers à l’appui ou le\nmatériel compilés ou préparés par le Consultant pour le client\nau cours de l’exécution des Services doivent être confidentiels\net devenir et rester la propriété absolue du Client. Le\nConsultant doit, au plus tard lors de la résiliation ou de\nl’expiration du présent Contrat, livrer tous ces documents au\nClient, ainsi qu’un inventaire détaillé de ceux-ci. Le\nConsultant peut conserver une copie de ces documents,\ndonnées et/ou logiciels, mais ne doit pas utiliser la même chose\nà des fins sans rapport avec le présent Contrat sans\nl’approbation écrite préalable du Client.",
+      "overlap_text": "Droit de propriété\ndu Client eu égard\naux rapports et\nDocuments\n\n12.1.",
+      "length": 693,
+      "overlap_length": 70,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 81
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0082",
+      "text": "Si des ententes de licence sont nécessaires ou appropriées entre\nle Consultant et des tiers aux fins de l’élaboration des plans,\ndessins, spécifications, conceptions, bases de données, autres\ndocuments et logiciels, le Consultant doit obtenir l’approbation\nécrite préalable du Client à ces ententes, et le Client a le droit,\nà sa discrétion, d’exiger la récupération des dépenses liées à\nl’élaboration du programme concerné. D’autres restrictions\nconcernant l’utilisation future de ces documents et logiciels, le\ncas échéant, sont spécifiées dans la Clause CC 2.7. Equipements,\nVéhicules et\nMatériaux\n13.1.",
+      "overlap_text": "Le\nConsultant doit, au plus tard lors de la résiliation ou de\nl’expiration du présent Contrat, livrer tous ces documents au\nClient, ainsi qu’un inventaire détaillé de ceux-ci. Le\nConsultant peut conserver une copie de ces documents,\ndonnées et/ou logiciels, mais ne doit pas utiliser la même chose\nà des fins sans rapport avec le présent Contrat sans\nl’approbation écrite préalable du Client.",
+      "length": 606,
+      "overlap_length": 392,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 82
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0083",
+      "text": "Les équipements, les véhicules et les matériaux mis à la\ndisposition du Consultant par le Client, ou achetés par le\nConsultant en totalité ou en partie avec les fonds fournis par le\nClient, doivent être la propriété du Client et doivent être\néquipements, véhicules et matériaux, le Consultant, sauf\nindication contraire par écrit du Client, doit les assurer aux\nfrais du Client pour un montant égal à sa pleine valeur de\nremplacement. Travail Forcé\n14.1. Le Consultant, y compris ses sous-traitants, ne doit pas\nemployer ou utiliser le travail forcé, ou des personnes ayant\nfait l’objet d’un trafic, conformément aux Clauses 14.2 et 14.3\ndes CC. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n14.2.",
+      "overlap_text": "D’autres restrictions\nconcernant l’utilisation future de ces documents et logiciels, le\ncas échéant, sont spécifiées dans la Clause CC 2.7. Equipements,\nVéhicules et\nMatériaux\n13.1.",
+      "length": 710,
+      "overlap_length": 181,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 83
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0084",
+      "text": "Le travail forcé consiste en tout travail ou service, non effectué\nvolontairement, qui est exigé d’une personne sous la menace\nde la force ou de la menace, et comprend tout type de travail\nforcé ou des arrangements similaires de contrat de travail. La traite des personnes est définie comme le recrutement, le\ntransport, le transfert, l’hébergement ou l’accueil de personnes\npar le moyen de la menace ou du recours à la force ou à\nd’autres formes de coercition, d’enlèvement, de fraude, de\ntromperie, d’abus de pouvoir ou de position de vulnérabilité,\nou de donner ou recevoir des paiements ou des avantages pour\nobtenir le consentement d’une personne ayant le contrôle sur\nune autre personne, aux fins de l’exploitation. Travail des Enfants\n15.1.",
+      "overlap_text": "Le Consultant, y compris ses sous-traitants, ne doit pas\nemployer ou utiliser le travail forcé, ou des personnes ayant\nfait l’objet d’un trafic, conformément aux Clauses 14.2 et 14.3\ndes CC. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n14.2.",
+      "length": 747,
+      "overlap_length": 255,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 84
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0085",
+      "text": "Le Consultant, y compris ses sous-traitants, ne doit pas\nemployer ou engager un enfant de moins de 14 ans sous réserve\nque la loi nationale précise un âge plus élevé (l’âge minimum). Le Consultant, y compris ses sous-traitants, ne doit pas\nemployer ou engager un enfant entre l’âge minimum et l’âge\nde 18 ans d’une manière qui est susceptible d’être dangereuse,\nou d’interférer avec l’éducation de l’enfant, ou d’être nocif\npour la santé de l’enfant ou son développement physique,\nmental, spirituel, moral ou social. Le travail considéré comme dangereux pour les enfants est un\ntravail qui, de par sa nature ou les circonstances dans\nlesquelles il est effectué, est susceptible de mettre en péril la\nsanté, la sécurité ou la moralité des enfants.",
+      "overlap_text": "Travail des Enfants\n15.1.",
+      "length": 746,
+      "overlap_length": 25,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 85
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0086",
+      "text": "Ces activités de\ntravail interdites aux enfants comprennent le travail suivant:\n(a) l’exposition à des abus physiques, psychologiques ou\nsexuels;\n(b) le travail sous terre, sous l’eau, en hauteur ou dans des\nespaces confinés;\n(c) le travail avec des machines, des matériels ou des outils\ndangereux, ou impliquant la manipulation ou le transport\nde charges lourdes;\n(d) le travail dans des environnements malsains exposant les\nenfants à des substances, des agents ou des processus\ndangereux, ou à des températures, du bruit ou des\nvibrations préjudiciables à la santé; ou\npendant de longues heures, pendant la nuit ou en\nconfinement dans les locaux de l’employeur.",
+      "overlap_text": "Le travail considéré comme dangereux pour les enfants est un\ntravail qui, de par sa nature ou les circonstances dans\nlesquelles il est effectué, est susceptible de mettre en péril la\nsanté, la sécurité ou la moralité des enfants.",
+      "length": 663,
+      "overlap_length": 229,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 86
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0087",
+      "text": "Non-discrimination\net Egalité des\nChances\nLe Consultant ne doit pas prendre de décisions relatives à\nl’emploi ou au traitement d’experts sur la base de\ncaractéristiques personnelles sans rapport avec les exigences\ninhérentes à l’emploi. Le Consultant doit baser l’emploi\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nd’experts sur le principe de l’égalité des chances et du\ntraitement équitable, et ne doit pas faire de discrimination en\nce qui concerne les aspects de la relation d’emploi. Obligations en\nmatière d’Hygiène\net de Sécurité\n17.1. 29.1 Le Consultant, y compris ses Sous-Traitants, doit\nsatisfaire toutes les règles en matière d’hygiène et de sécurité,\nles lois, directives, et tout autre exigence contenue en Annexe\n\n18. Force Majeure\na. Définition\n18.1.",
+      "overlap_text": "matériels ou des outils\ndangereux, ou impliquant la manipulation ou le transport\nde charges lourdes;\n(d) le travail dans des environnements malsains exposant les\nenfants à des substances, des agents ou des processus\ndangereux, ou à des températures, du bruit ou des\nvibrations préjudiciables à la santé; ou\npendant de longues heures, pendant la nuit ou en\nconfinement dans les locaux de l’employeur.",
+      "length": 782,
+      "overlap_length": 399,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 87
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0088",
+      "text": "Aux fins du Contrat, le terme “ force majeure » signifie tout\névénement hors du contrôle d’une Partie, qui n’est pas\nprévisible, qui est inévitable et qui rend impossible l’exécution\npar une Partie de ses obligations, ou qui rend cette exécution si\ndifficile qu’elle peut être considérée comme étant impossible\ncomprennent, mais ne sont pas limités à : guerres, émeutes,\ntroubles civils, tremblements de terre, incendies, explosions,\ntempêtes, inondations ou autres catastrophes naturelles,\ngrèves, ou autres actions revendicatives, confiscations, ou fait\ndu prince.",
+      "overlap_text": "Force Majeure\na. Définition\n18.1.",
+      "length": 566,
+      "overlap_length": 33,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 88
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0089",
+      "text": "Ne constituent pas des cas de force majeure : (i) les\névénements résultant d’une négligence ou d’une action\ndélibérée d’une des Parties ou d’un de ses Sous-Traitants,\nagents ou employés, (ii) les événements qu’une Partie agissant\navec diligence aurait été susceptible de prendre en\nconsidération au moment de la conclusion du Contrat et\nd’éviter ou de surmonter dans l’exécution de ses obligations\ncontractuelles. L'insuffisance de fonds et le défaut de paiement ne constituent\npas des cas de force majeure. b. Non-rupture de\nContrat\n\n18.4.",
+      "overlap_text": "",
+      "length": 540,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 89
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0090",
+      "text": "Le manquement de l’une des Parties à l’une quelconque de ses\nobligations contractuelles ne constitue pas une rupture de\nContrat, ou un manquement à ses obligations contractuelles, si\nprécautions et mesures raisonnables, pour lui permettre de\nremplir les termes et conditions du Contrat. Dispositions à\nprendre\n18.5. Une Partie faisant face à un cas de force majeure doit continuer\nde s’acquitter, dans toute la mesure du possible, de ses\nobligations en vertu de ce Contrat et doit prendre toutes les\ndispositions raisonnables pour minimiser les conséquences de\nla force majeure. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n18.6.",
+      "overlap_text": "L'insuffisance de fonds et le défaut de paiement ne constituent\npas des cas de force majeure. b. Non-rupture de\nContrat\n\n18.4.",
+      "length": 643,
+      "overlap_length": 126,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 90
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0091",
+      "text": "Une Partie affectée par un cas de force majeure doit en avertir\nl’autre Partie dans les plus brefs délais et en tout état de cause\nau plus tard quatorze (14) jours après l’apparition de\nl’événement ; apporter la preuve de l’existence et de la cause\nde cet événement ; et de la même façon notifier dans les plus\nbrefs délais à l’autre Partie le retour à des conditions normales. Tout délai accordé à une Partie pour l’exécution de ses\nobligations contractuelles sera prorogé d’une durée égale à la\npériode pendant laquelle cette Partie aura été mise dans\nl’incapacité d’exécuter ses obligations par suite d’un cas de\nforce majeure.",
+      "overlap_text": "Une Partie faisant face à un cas de force majeure doit continuer\nde s’acquitter, dans toute la mesure du possible, de ses\nobligations en vertu de ce Contrat et doit prendre toutes les\ndispositions raisonnables pour minimiser les conséquences de\nla force majeure. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n18.6.",
+      "length": 630,
+      "overlap_length": 327,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 91
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0092",
+      "text": "Pendant la période où il est dans l’incapacité d’exécuter les\nServices à la suite d’un cas de force majeure, le Consultant, sur\ninstructions du Client, doit\n(a) cesser ses activités et démobiliser, auquel cas il sera\nremboursé des coûts raisonnables et nécessaires encourus\net de ceux afférents à la reprise des Services si le Client le\nlui demande, ou\n(b) continuer l’exécution des Services autant que faire se\npeut, auquel cas, le Consultant continuera d’être rémunéré\nconformément aux termes du Contrat ; il sera également\nremboursé dans une limite raisonnable pour les frais\nadditionnels nécessaires qu’il aurait encourus.",
+      "overlap_text": "Tout délai accordé à une Partie pour l’exécution de ses\nobligations contractuelles sera prorogé d’une durée égale à la\npériode pendant laquelle cette Partie aura été mise dans\nl’incapacité d’exécuter ses obligations par suite d’un cas de\nforce majeure.",
+      "length": 626,
+      "overlap_length": 252,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 92
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0093",
+      "text": "En cas de désaccord entre les Parties quant à l’existence ou à la\ngravité d’un cas de force majeure, le différend sera tranché\nconformément aux dispositions des Clauses 30 et 31 des CC. Le Client a le droit de suspendre les paiements au Consultant\nen lui envoyant une lettre de notification de suspension si le\nConsultant manque de s’acquitter de ses obligations\ncontractuelles, y compris la fourniture des Services. Cette\nlettre de notification de suspension (i) précisera la nature du\nmanquement et (ii) demandera au consultant d’expliquer la\nraison du manquement et de chercher à y remédier dans une\npériode ne dépassant pas trente (30) jours après la réception\npar le Consultant de la notification de suspension. Résiliation\n20.1. Le Contrat peut être résilié par l’une quelconque des parties\ndans les conditions ci-après :\na. Par le Client\n\n20.1.1.",
+      "overlap_text": "des coûts raisonnables et nécessaires encourus\net de ceux afférents à la reprise des Services si le Client le\nlui demande, ou\n(b) continuer l’exécution des Services autant que faire se\npeut, auquel cas, le Consultant continuera d’être rémunéré\nconformément aux termes du Contrat ; il sera également\nremboursé dans une limite raisonnable pour les frais\nadditionnels nécessaires qu’il aurait encourus.",
+      "length": 853,
+      "overlap_length": 399,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 93
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0094",
+      "text": "Le Client a le droit de résilier le Contrat à la suite de l’un\nquelconque des événements indiqués aux paragraphes (a) à (f)\npréavis par notification écrite d’un minimum de trente (30)\njours au Consultant dans le cas des événements visés sous (a)\nà (d), de soixante (60) jours dans le cas des événements visés\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nsous (e) et de cinq (5) jours dans le cas des événements visés\nsous (f) :\n(a) si le Consultant ne remédie pas à un manquement à ses\nobligations\ncontractuelles,\nsuivant\nnotification\nsuspension conforme aux dispositions de la Clause 19 des\nCC ;\n(b) si le Consultant (ou, si le Consultant est constitué par\nplusieurs entités juridiques, l’un des partenaires) fait\nfaillite ou entre en règlement judiciaire, en liquidation ou\nredressem",
+      "overlap_text": "Le Contrat peut être résilié par l’une quelconque des parties\ndans les conditions ci-après :\na. Par le Client\n\n20.1.1.",
+      "length": 800,
+      "overlap_length": 118,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 94
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0095",
+      "text": "ent judiciaire, que ce soit volontairement ou\nnon ;\n(c) si le Consultant ne se conforme pas à la décision finale\nprise à la suite d’une procédure d’arbitrage engagée\nconformément aux dispositions de la Clause 31 des CC;\n(d) si, suite à un cas de force majeure, le Consultant est dans\nl’incapacité d’exécuter une partie substantielle des\nServices pendant une période supérieure à soixante (60)\njours ;\n(e) si le Client, de sa propre initiative et pour quelque raison que\nce soit, décide de résilier le Contrat ;\n(f) si le Consultant manque à son obligation de confirmer la\ndisponibilité du personnel-clé comme exigé à la Clause 2.1\ndes CC.",
+      "overlap_text": "CC ;\n(b) si le Consultant (ou, si le Consultant est constitué par\nplusieurs entités juridiques, l’un des partenaires) fait\nfaillite ou entre en règlement judiciaire, en liquidation ou\nredressem",
+      "length": 638,
+      "overlap_length": 193,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 95
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0096",
+      "text": "En outre, si le Client établit que le Consultant s’est livré à la\ncorruption ou à des manœuvres frauduleuses, collusoires,\ncoercitives ou obstructives lors de l’obtention ou lors de\nl’exécution du Contrat, le Client a le droit de résilier le Contrat\naprès notification écrite de quatorze (14) jours au Consultant. b. Par le Consultant\n20.1.3.",
+      "overlap_text": "Services pendant une période supérieure à soixante (60)\njours ;\n(e) si le Client, de sa propre initiative et pour quelque raison que\nce soit, décide de résilier le Contrat ;\n(f) si le Consultant manque à son obligation de confirmer la\ndisponibilité du personnel-clé comme exigé à la Clause 2.1\ndes CC.",
+      "length": 342,
+      "overlap_length": 301,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 96
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0097",
+      "text": "Le Consultant a le droit de résilier le Contrat, par notification\nécrite effectuée dans un délai qui ne saurait être inférieur à\ntrente (30) jours suivant l’apparition de l’un des cas décrits\naux paragraphes (a) à (d) ci-après :\n(a) si le Client ne règle pas, dans les quarante-cinq (45) jours\nsuivant réception de la notification écrite du Consultant\nd’un retard de paiement, les sommes qui sont dues au\nConsultant, conformément aux dispositions du Contrat, et\nnon\nsujettes\ncontestation\nconformément\naux\ndispositions de la Clause 2.1 des CC;\n(b) si, à la suite d’un cas de force majeure, le Consultant se\ntrouve\ndans\nl’incapacité\nd’exécuter\nune\npartie\nsubstantielle des Services pendant une période d’au moins\nsoixante (60) jours ;\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n(c) si",
+      "overlap_text": "En outre, si le Client établit que le Consultant s’est livré à la\ncorruption ou à des manœuvres frauduleuses, collusoires,\ncoercitives ou obstructives lors de l’obtention ou lors de\nl’exécution du Contrat, le Client a le droit de résilier le Contrat\naprès notification écrite de quatorze (14) jours au Consultant. b. Par le Consultant\n20.1.3.",
+      "length": 799,
+      "overlap_length": 342,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 97
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0098",
+      "text": "le Client ne se conforme pas à la décision finale prise\nsuite à une procédure d’arbitrage conduite conformément\naux dispositions de la Clause 31 des CC; ou\n(d) si le Client a manqué à ses obligations contractuelles et\nn’y a pas remédié dans un délai de quarante-cinq (45)\njours (ou tout délai additionnel que le Consultant aurait\naccepté par écrit) après réception de la notification faite\npar le Consultant de ce manquement.",
+      "overlap_text": "Consultant, conformément aux dispositions du Contrat, et\nnon\nsujettes\ncontestation\nconformément\naux\ndispositions de la Clause 2.1 des CC;\n(b) si, à la suite d’un cas de force majeure, le Consultant se\ntrouve\ndans\nl’incapacité\nd’exécuter\nune\npartie\nsubstantielle des Services pendant une période d’au moins\nsoixante (60) jours ;\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n(c) si",
+      "length": 425,
+      "overlap_length": 394,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 98
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0099",
+      "text": "Cessation des\ndroits et\nobligations\n\n20.1.4. Tous droits et obligations contractuelles des Parties cesseront\nà la résiliation du Contrat conformément aux dispositions de\nla Clause 20 des CC, ou à l’achèvement du Contrat\nconformément aux dispositions de la Clause 2.1 des CC, à\nl’exception (i) des droits et obligations qui pourraient\ndemeurer à la date de résiliation ou d’achèvement du Contrat,\n(ii) de l’obligation de réserve définie dans la Clause 6 des\nCC, (iii) de l’obligation qu’a le Consultant d’autoriser\nl’inspection, la copie et la vérification des comptes et\nécritures, conformément à la Clause 8 des CC et de coopérer\net assister toute inspection ou investigation, et (iv) des droits\nqu’une Partie pourrait conserver conformément aux\ndispositions du Droit applicable.",
+      "overlap_text": "",
+      "length": 780,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 99
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0100",
+      "text": "Cessation des\nServices\n\n20.1.5. Sur résiliation du Contrat par notification de l’une des Parties\nà l’autre conformément aux dispositions des Clauses 20a ou\n20b des CC, le Consultant devra, dès l’envoi ou la réception\nde cette notification, prendre les mesures permettant de\nconclure au mieux les Services et tenter de restreindre dans\ntoute la mesure du possible les dépenses correspondantes. En\nce qui concerne les documents préparés par le Consultant, et\nles équipements et autres contributions du Client, le\nConsultant procédera comme indiqué aux Clauses 12 et 13\ndes CC.",
+      "overlap_text": "CC, (iii) de l’obligation qu’a le Consultant d’autoriser\nl’inspection, la copie et la vérification des comptes et\nécritures, conformément à la Clause 8 des CC et de coopérer\net assister toute inspection ou investigation, et (iv) des droits\nqu’une Partie pourrait conserver conformément aux\ndispositions du Droit applicable.",
+      "length": 574,
+      "overlap_length": 323,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 100
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0101",
+      "text": "Paiement à la suite\nde la résiliation\nSuite à la résiliation du Contrat, le Client réglera au\nConsultant les sommes suivantes :\n(a) le paiement des Services qui auront été effectués de\nmanière satisfaisante jusqu’à la date de résiliation ; et\n(b) dans les cas de résiliation définis dans les paragraphes (d)\nà (e) de la Clause 20.1.1, le remboursement dans une\nlimite raisonnable des dépenses résultant de la conclusion\nrapide et en bon ordre du Contrat, ainsi que des dépenses\nde rapatriement du personnel du Consultant. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nB. EXPERTS DU CONSULTANT ET SOUS_TRAITANTS\n\n21. Description du\npersonnel-clé,\nHoraires de\nTravail, Heures\nSupplémentaires,\netc.\n21.1. Les titres, les descriptions de postes, les qualifications\nminimales et la durée estimative d’engagement nécessaire à\nl’exécution des Services pour les membres clé du Personnelclé du Consultant sont décrits dans l’Annexe B.\n21.2.",
+      "overlap_text": "En\nce qui concerne les documents préparés par le Consultant, et\nles équipements et autres contributions du Client, le\nConsultant procédera comme indiqué aux Clauses 12 et 13\ndes CC.",
+      "length": 944,
+      "overlap_length": 181,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 101
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0102",
+      "text": "[ajouter ce qui suit dans le cas de contrat au Temps Passé,\nautrement supprimer]\nLes horaires de travail et congés des Experts sont indiqués en\n\nAnnexe B. Pour prendre en compte le temps de voyage vers/à\npartir du pays du Client, les Experts livrant les Services dans\nle pays du Client seront réputés avoir commencé ou fini le\ntravail pour accomplir les Services dans un nombre de jours\nspécifiés à l’Annexe B.\nLes Experts ne seront pas autorisés à être payés pour les heures\nsupplémentaires ni à être payé pour des congés de maladie ou\ndes vacances et la rémunération du Consultant sera réputé\ncouvrir ces rubriques.",
+      "overlap_text": "Les titres, les descriptions de postes, les qualifications\nminimales et la durée estimative d’engagement nécessaire à\nl’exécution des Services pour les membres clé du Personnelclé du Consultant sont décrits dans l’Annexe B.\n21.2.",
+      "length": 617,
+      "overlap_length": 229,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 102
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0103",
+      "text": "Toutes vacances prises par les Experts devront être sujettes à\nune approbation du Consultant qui s’assurera que cette absence\nn’entraînera pas de retard dans les progrès et ou l’impact de la\nsupervision des Services. Remplacement de\nPersonnel-clé\n22.1. Sauf dans le cas où le Client donne son accord par écrit, aucun\nchangement ne sera apporté au Personnel-clé. Nonobstant ce qui précède, le remplacement de Personnel-clé\ndurant l’exécution du Contrat ne pourra être envisagé qu’après\ndemande écrite formulée par le Consultant et pour des raisons\nindépendantes de la volonté du Consultant, notamment décès ou\nremplacement, le Consultant fournira une personne de\nqualification égale ou supérieure, au même taux de rémunération.",
+      "overlap_text": "Les Experts ne seront pas autorisés à être payés pour les heures\nsupplémentaires ni à être payé pour des congés de maladie ou\ndes vacances et la rémunération du Consultant sera réputé\ncouvrir ces rubriques.",
+      "length": 726,
+      "overlap_length": 206,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 103
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0104",
+      "text": "Retrait de\npersonnel ou de\nsous-traitant et\nApprobation pour\ndes personnels-clé\nadditionnels\n23.1. Le Consultant doit avoir un code de conduite pour les Experts. Le Consultant doit prendre toutes les mesures nécessaires pour\ns’assurer que chaque Expert est mis au courant du code de\nconduite, y compris les comportements spécifiques qui sont\nconséquences de ces comportements interdits.",
+      "overlap_text": "Nonobstant ce qui précède, le remplacement de Personnel-clé\ndurant l’exécution du Contrat ne pourra être envisagé qu’après\ndemande écrite formulée par le Consultant et pour des raisons\nindépendantes de la volonté du Consultant, notamment décès ou\nremplacement, le Consultant fournira une personne de\nqualification égale ou supérieure, au même taux de rémunération.",
+      "length": 386,
+      "overlap_length": 364,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 104
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0105",
+      "text": "Si le Client découvre qu’un des membres du Personnel ou\nsous-traitant :\n(a) persiste dans toute inconduite ou manque de soins;\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\n(b) s’acquitte de tâches de manière incompétente ou\nnégligente;\n(c) ne se conforme à aucune disposition du Contrat;\n(d) sur la base d’éléments de preuve raisonnables, est\ndéterminé à s’être livré à la fraude et à la corruption\npendant l’exécution des Services;\n(e) s’engage dans le Harcèlement Sexuel, ce qui signifie des\navances sexuelles importunes, des demandes de faveurs\nsexuelles, et d’autres comportements verbaux ou\nphysiques de nature sexuelle avec d’autres experts, ou le\npersonnel du Client ;\n(f) s’engage dans l’Exploitation Sexuelle, ce qui signifie tout\nabus réel ou tenté de position de vulnérabili",
+      "overlap_text": "Le Consultant doit avoir un code de conduite pour les Experts. Le Consultant doit prendre toutes les mesures nécessaires pour\ns’assurer que chaque Expert est mis au courant du code de\nconduite, y compris les comportements spécifiques qui sont\nconséquences de ces comportements interdits.",
+      "length": 800,
+      "overlap_length": 287,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 105
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0106",
+      "text": "té, de pouvoir\ndifférentiel ou de confiance, à des fins sexuelles, y\ncompris, sans s’y limiter, en profitant financièrement,\nsocialement ou politiquement de l’exploitation sexuelle\nd’un autre;\n(g) s’engage dans l’Abus Sexuel, c’est-à-dire l’intrusion\nphysique réelle ou menacée de nature sexuelle, que ce soit\npar la force ou dans des conditions inégales ou\ncoercitives; ou\n(h) s’engage dans toute forme d’activité sexuelle avec des\npersonnes de moins de 18 ans, sauf en cas de mariage\npréexistant\nle Consultant doit, à la demande écrite du Client, fournir un\nremplacement.",
+      "overlap_text": "",
+      "length": 573,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 106
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0107",
+      "text": "Si le Client estime qu’un des membres du Personnel clé, autre\npersonnel ou sous-traitant n’a pas la compétence nécessaire ou\nse révèle incapable de remplir ses fonctions, le Client a le droit\nde demander son remplacement, en spécifiant les motifs. Tout remplacement de personnel ou sous-traitant doit être\neffectué par un remplaçant dont les qualifications et\nl’expérience sont au moins équivalentes à celles du personnel\nremplacé, et qui doit être acceptable au Client. Le Consultant doit assumer tous les coûts découlant de ou\naccessoires à toute suppression et/ou remplacement de ces\nExperts.",
+      "overlap_text": "",
+      "length": 595,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 107
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0108",
+      "text": "[Supprimer dans le cas d’un Contrat Forfaitaire]\nApprobation d’experts supplémentaires\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nSi pendant l’exécution du Contrat, d’autres Experts clés sont\ntenus d’exécuter les services, le Consultant doit soumettre au\nClient pour examen et approbation une copie de leurs\ncurriculum vitae (CV). Le taux de rémunération payable à ces Experts doit être basé\nsur les taux pour la position des autres Experts qui requièrent\ndes qualifications et expérience similaire. OBLIGATIONS DU CLIENT\n\n24. Assistance et\nExonérations\n\n24.1. Le Client fera son possible pour assister le Consultant selon les\nspécifications de la Clause 2.8 des CC. Accès au site du\nProjet\n25.1.",
+      "overlap_text": "Tout remplacement de personnel ou sous-traitant doit être\neffectué par un remplaçant dont les qualifications et\nl’expérience sont au moins équivalentes à celles du personnel\nremplacé, et qui doit être acceptable au Client. Le Consultant doit assumer tous les coûts découlant de ou\naccessoires à toute suppression et/ou remplacement de ces\nExperts.",
+      "length": 713,
+      "overlap_length": 347,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 108
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0109",
+      "text": "Le Client garantit au Consultant l’accès libre, gratuit et sans\nentrave aux sites dont l’accès est nécessaire pour l’exécution\ndes Services. Le Client sera responsable pour tout dommage\naux sites ou aux biens, qui peuvent en résulter, et indemnisera\ndommages, à moins qu’ils ne résultent d’un manquement ou\nde la négligence du Consultant, Sous-Traitants ou leur\nPersonnel. Modification du\nDroit applicable\nconcernant les\nimpôts et taxes\n26.1.",
+      "overlap_text": "Le Client fera son possible pour assister le Consultant selon les\nspécifications de la Clause 2.8 des CC. Accès au site du\nProjet\n25.1.",
+      "length": 442,
+      "overlap_length": 135,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 109
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0110",
+      "text": "Si, après la date de signature du Contrat, le Droit applicable\naux impôts et taxes dans le pays du Client est modifié, et qu’il\nen résulte une augmentation ou une diminution des coûts à la\ncharge du Consultant au titre de l’exécution des Services, la\nrémunération et les dépenses remboursables payables au\nConsultant augmenteront ou diminueront en conséquence par\naccord entre les Parties, et les ajustements correspondant\nseront appliqués en conséquence au montant du Contrat. Services,\nInstallations et\nPropriétés du\nClient\n\n27.1.",
+      "overlap_text": "Le Client sera responsable pour tout dommage\naux sites ou aux biens, qui peuvent en résulter, et indemnisera\ndommages, à moins qu’ils ne résultent d’un manquement ou\nde la négligence du Consultant, Sous-Traitants ou leur\nPersonnel. Modification du\nDroit applicable\nconcernant les\nimpôts et taxes\n26.1.",
+      "length": 532,
+      "overlap_length": 301,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 110
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0111",
+      "text": "Le Client mettra gratuitement à la disposition de Consultant et\ndu Personnel, aux fins de l’exécution des Services, les services,\ninstallations et propriétés indiqués dans les Termes de\nRéférence en Annexe A, aux dates et selon les modalités\nfigurant à ladite Annexe. Personnel de\nContrepartie\n\n28.1. Le Client mettra gratuitement à la disposition du Consultant\nles personnels de contrepartie cadre et d’appui, qui seront\nsélectionnés par le Client assisté du Consultant, si cela est\nmentionné à l’Annexe A. Le personnel de contrepartie cadre et d’appui, à l’exclusion du\npersonnel de liaison du Client, travaillera sous la direction\nexclusive du Consultant.",
+      "overlap_text": "Services,\nInstallations et\nPropriétés du\nClient\n\n27.1.",
+      "length": 658,
+      "overlap_length": 54,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 111
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0112",
+      "text": "Le Client ne pourra pas refuser de\nremplacer un membre du Personnel de contrepartie qui manque\nde d’exécuter sa t6ache d’une façon satisfaisante. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nD. EQUITE ET BONNE FOI\n\n29.1. Les Parties s’engagent à agir de bonne foi vis-à-vis de leurs\ndroits contractuels réciproques et à prendre toute mesure\npossible pour assurer la réalisation des objectifs du Contrat. E. REGLEMENT DES DIFFERENDS\n\n30.1. Les Parties feront de leur mieux pour régler à l’amiable les\ndifférends qui pourraient survenir de l’exécution du Contrat,\npar consultation mutuelle.",
+      "overlap_text": "Le Client mettra gratuitement à la disposition du Consultant\nles personnels de contrepartie cadre et d’appui, qui seront\nsélectionnés par le Client assisté du Consultant, si cela est\nmentionné à l’Annexe A. Le personnel de contrepartie cadre et d’appui, à l’exclusion du\npersonnel de liaison du Client, travaillera sous la direction\nexclusive du Consultant.",
+      "length": 602,
+      "overlap_length": 357,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 112
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0113",
+      "text": "Dans le cas où une des Parties fait objection à une action ou\ndéfaut d’action de l’autre Partie, la première peut notifier par\nécrit à la seconde les motifs du différend, en fournissant tous\ndétails nécessaires. La Partie qui se voit ainsi notifier le\ndifférend examinera celui-ci et répondra par écrit dans les\nquatorze (14) jours à date de la réception de la notification. Si\nelle ne répond pas dans les quatorze (14) jours, ou si le\ndifférend ne peut être résolu dans les quatorze (14) jours\nsuivant la réponse, la Clause CC 31 s’appliquera. Règlement des\ndifférends\n\n31.1. Tout différend qui pourrait survenir entre les parties en raison\ndes dispositions contractuelles et qui ne pourrait être réglé à\nl’amiable sera soumis par l’une ou l’autre des parties à un\narbitrage.",
+      "overlap_text": "E. REGLEMENT DES DIFFERENDS\n\n30.1. Les Parties feront de leur mieux pour régler à l’amiable les\ndifférends qui pourraient survenir de l’exécution du Contrat,\npar consultation mutuelle.",
+      "length": 776,
+      "overlap_length": 184,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 113
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0114",
+      "text": "[(a) doit être conservé dans le cas d’un Contrat avec un Consultant\nétranger et (b) doit être retenu dans le cas d’un Contrat avec un\nConsultant qui est un national du pays du client.] (a) Si les Parties ne parviennent pas à s’entendre sur la\nnomination d’un arbitre unique dans les trente (30) jours\nsuivant la réception par l’autre partie de la proposition\nà l’origine de la procédure, l’une ou l’autre partie peut\ndemander à l’autorité de nomination spécifiée dans la\nClause CC 2.9 de nommer un arbitre unique. Règles de procédure. Sauf indication contraire en\nl’espèce, les procédures d’arbitrage doivent être menées\nconformément aux règles de procédure pour l’arbitrage\nde la Commission du Droit du Commerce International\n(UNCITRAL) des Nations Unies en vigueur à la date du\nprésent Contrat.",
+      "overlap_text": "Règlement des\ndifférends\n\n31.1. Tout différend qui pourrait survenir entre les parties en raison\ndes dispositions contractuelles et qui ne pourrait être réglé à\nl’amiable sera soumis par l’une ou l’autre des parties à un\narbitrage.",
+      "length": 796,
+      "overlap_length": 231,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 114
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0115",
+      "text": "La décision de l’arbitre unique est définitive et exécutoire\net doit être exécutoire dans toute cour de compétence, et\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nles Parties renoncent par la présente à toute objection ou\nrevendication d’immunité à l’égard de cette exécution. (b) Dans le cas d’un différend entre le Client et un Consultant\nqui est ressortissant du pays du Client, le différend doit\nêtre renvoyé à l’arbitrage ou à l’arbitrage conformément\naux lois du pays du Client. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nII. Conditions du Contrat\n\nAnnexe 1\nFraude et corruption\n(Le texte de cette annexe ne doit pas être modifié)\n\n1.",
+      "overlap_text": "Règles de procédure. Sauf indication contraire en\nl’espèce, les procédures d’arbitrage doivent être menées\nconformément aux règles de procédure pour l’arbitrage\nde la Commission du Droit du Commerce International\n(UNCITRAL) des Nations Unies en vigueur à la date du\nprésent Contrat.",
+      "length": 672,
+      "overlap_length": 282,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 115
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0116",
+      "text": "Objet\n1.1 Les Directives Anti-Corruption de la Banque et la présente section sont applicables à la\npassation des marchés dans le cadre des Opérations de Financement de Projets\nd’Investissement par la Banque. Exigences\n2.1 La Banque exige, dans le cadre de la procédure de passation des marchés qu’elle finance, de\ndemander aux Emprunteurs (y compris les bénéficiaires de ses financements) ainsi qu’aux\nsoumissionnaires (candidats/proposants), fournisseurs, prestataires de services, entrepreneurs\net leurs agents (déclarés ou non), personnel, sous-traitants et fournisseurs d’observer, lors de\nla passation et de l’exécution de ces marchés, les règles d’éthique professionnelle les plus\nstrictes et de s’abstenir des pratiques de fraude et corruption.",
+      "overlap_text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nII. Conditions du Contrat\n\nAnnexe 1\nFraude et corruption\n(Le texte de cette annexe ne doit pas être modifié)\n\n1.",
+      "length": 751,
+      "overlap_length": 171,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 116
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0117",
+      "text": "2.2 En vertu de ce principe, la Banque\na. aux fins d’application de la présente disposition, définit comme suit les expressions\nsuivantes :\nest coupable de « corruption » quiconque offre, donne, sollicite ou accepte,\ndirectement ou indirectement, un quelconque avantage en vue d’influer indûment\nsur l’action d’une autre personne ou entité ;\nii. se livre à des « manœuvres frauduleuses » quiconque agit, ou dénature des faits,\ndélibérément ou par négligence grave, ou tente d’induire en erreur une personne ou\nune entité afin d’en retirer un avantage financier ou de toute autre nature, ou se\ndérober à une obligation ;\niii. se livrent à des « manœuvres collusoires » les personnes ou entités qui s’entendent\nafin d’atteindre un objectif illicite, notamment en influant indûment sur l’action\nd’autres personnes ou entités ;\niv.",
+      "overlap_text": "",
+      "length": 827,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 117
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0118",
+      "text": "se livre à des « manœuvres coercitives » quiconque nuit ou porte préjudice, ou menace\nde nuire ou de porter préjudice, directement ou indirectement, à une personne ou à ses\nbiens en vue d’en influer indûment les actions de cette personne ou entité ; et\net se livre à des « manœuvres obstructives »\n(a)\nquiconque détruit, falsifie, altère ou dissimule délibérément les preuves sur\nlesquelles se base une enquête de la Banque en matière de corruption ou\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nde manœuvres frauduleuses, coercitives ou collusives, ou fait de fausses\ndéclarations à ses enquêteurs destinées à entraver son enquête ; ou bien\nmenace, harcèle ou intimide quelqu’un aux fins de l’empêcher de faire part\nd’informations relatives à cette enquête, ou bien de poursuivre l’e",
+      "overlap_text": "",
+      "length": 800,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 118
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0119",
+      "text": "nquête ;\n(b)\ncelui qui entrave délibérément l’exercice par la Banque de son droit\nb. rejettera la proposition d’attribution du marché si elle établit que le soumissionnaire\nauquel il est recommandé d’attribuer le marché est coupable de corruption, directement\nou par l’intermédiaire d’un agent, ou s’est livré à des manœuvres frauduleuses,\ncollusoires, coercitives ou obstructives en vue de l’obtention de ce marché;\nc. outre les mesures coercitives définies dans l’Accord de Financement, pourra décider d’autres\nactions appropriées, y compris déclarer la passation du marché non-conforme si elle\ndétermine, à un moment quelconque, que les représentants de l’Emprunteur ou d’un\nbénéficiaire du financement s’est livré à la corruption ou à des manœuvres frauduleuses,\ncollusoires, coercitives ou obstr",
+      "overlap_text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nde manœuvres frauduleuses, coercitives ou collusives, ou fait de fausses\ndéclarations à ses enquêteurs destinées à entraver son enquête ; ou bien\nmenace, harcèle ou intimide quelqu’un aux fins de l’empêcher de faire part\nd’informations relatives à cette enquête, ou bien de poursuivre l’e",
+      "length": 800,
+      "overlap_length": 347,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 119
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0120",
+      "text": "uctives pendant la procédure de passation du marché ou\nl’exécution du marché sans que l’Emprunteur ait pris, en temps voulu et à la satisfaction de la\nBanque, les mesures nécessaires pour remédier à cette situation , y compris en manquant à\nson devoir d’informer la Banque lorsqu’il a eu connaissance desdites pratiques ;\nd. sanctionnera une entreprise ou un individu, dans le cadre des Directives Anti-Corruption\nde la Banque et conformément aux règles et procédures de sanctions applicables du\nGroupe de la Banque, y compris en déclarant publiquement l’exclusion de l’entreprise ou\nde l’individu pour une période indéfinie ou déterminée (i) de l’attribution d’un marché\nfinancé par la Banque ou de pouvoir en bénéficier financièrement ou de toute autre\nmanière1 (ii) de la participation2 comme sous",
+      "overlap_text": "",
+      "length": 800,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 120
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0121",
+      "text": "-traitant, consultant, fabricant ou fournisseur\nde biens ou prestataire de services désigné d’une entreprise par ailleurs éligible à\nl’attribution d’un marché financé par la Banque ; et (iii) du bénéfice du versement de fonds\némanant d’un prêt de la Banque ou de participer d’une autre manière à la préparation ou\nà la mise en œuvre d’un projet financé par la Banque.",
+      "overlap_text": "Groupe de la Banque, y compris en déclarant publiquement l’exclusion de l’entreprise ou\nde l’individu pour une période indéfinie ou déterminée (i) de l’attribution d’un marché\nfinancé par la Banque ou de pouvoir en bénéficier financièrement ou de toute autre\nmanière1 (ii) de la participation2 comme sous",
+      "length": 367,
+      "overlap_length": 304,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 121
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0122",
+      "text": "e. exigera que les dossiers d’appel d’offres et les marchés financés par la Banque contiennent\nune disposition requérant des soumissionnaires (candidats/proposants), consultants,\nfournisseurs et entrepreneurs, sous-traitants, prestataires de services, fournisseurs, agents,\nPour écarter tout doute, les effets d’une telle sanction sur la partie concernée concernent, de manière non exhaustive, (i) le\ndépôt de candidature à la pré-qualification, l’expression d’intérêt pour une mission de consultant, et la participation à un\nappel d’offres directement ou comme sous-traitant, consultant, fabricant ou fournisseur, ou prestataire dans le cadre d’un tel\ncontrat, et (ii) la conclusion d’un avenant ou un additif comportant une modification significative à un contrat existant.",
+      "overlap_text": "-traitant, consultant, fabricant ou fournisseur\nde biens ou prestataire de services désigné d’une entreprise par ailleurs éligible à\nl’attribution d’un marché financé par la Banque ; et (iii) du bénéfice du versement de fonds\némanant d’un prêt de la Banque ou de participer d’une autre manière à la préparation ou\nà la mise en œuvre d’un projet financé par la Banque.",
+      "length": 775,
+      "overlap_length": 367,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 122
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0123",
+      "text": "Un sous-traitant, consultant, fabricant ou fournisseur de biens ou services (différents intitulés sont utilisés en fonction de la\nformulation du dossier d’appel d’offres) désigné est une entreprise ou un individu qui (i) fait partie de la demande de pré\nqualification ou de l’offre du soumissionnaire compte tenu de l’expérience spécifique et essentielle et du savoir-faire qu’il\napporte afin de satisfaire aux conditions de qualification pour une offre déterminée ; ou (ii) a été désigné par l’Emprunteur.",
+      "overlap_text": "",
+      "length": 506,
+      "overlap_length": 0,
+      "sentence_count": 1,
+      "has_overlap": false,
+      "order": 123
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0124",
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\net leur personnel qu’ils autorisent la Banque à inspecter3 les documents et pièces\ncomptables et autres documents relatifs à la passation du marché , la sélection et à\nl’exécution du marché et à les soumettre pour vérification à des auditeurs désignés par la\nBanque. Les inspections menées dans ce cadre sont des vérifications sur pièces du fait de leur nature. Ils comprennent des activités de\nrecherche documentaire et factuelle entreprises par la Banque, ou des personnes désignées par elle, afin de vérifier des aspects\nspécifiques relevant d’une enquête ou d’un audit, tel que l’évaluation de la véracité d’une accusation éventuelle de Fraude et\nCorruption, par le moyen de dispositif approprié.",
+      "overlap_text": "",
+      "length": 759,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 124
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0125",
+      "text": "De telles activités peuvent inclure, sans limitation, d’avoir accès à des\ndocuments financiers d’une entreprise ou d’une personne et les examiner, faire des copies de ces documents selon les besoins,\nd’avoir accès à tous autres documents, données et renseignements (sous forme de documents imprimés ou en format\nélectronique) jugés pertinents aux fins de l’enquête ou de l’audit et les examiner, faire des copies de ces documents selon les\nbesoins, avoir des entretiens avec le personnel et toute autre personne, mener des inspections physiques et des visites de site,\net obtenir la vérification de renseignements par une tierce partie.",
+      "overlap_text": "Ils comprennent des activités de\nrecherche documentaire et factuelle entreprises par la Banque, ou des personnes désignées par elle, afin de vérifier des aspects\nspécifiques relevant d’une enquête ou d’un audit, tel que l’évaluation de la véracité d’une accusation éventuelle de Fraude et\nCorruption, par le moyen de dispositif approprié.",
+      "length": 636,
+      "overlap_length": 338,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 125
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0126",
+      "text": "ANNEXE A – TERMES DE REFERENCE\n[Cette annexe comprend les Termes de Référence définitive (TDR) élaborés par le Client et le\nConsultant au cours des négociations; les dates d’achèvement de diverses tâches; l’emplacement\nde l’exécution pour différentes tâches; les les exigences détaillées pour les rapports ; et la liste\ndes livrables contre lesquels les paiements au Consultant seront effectués (pour les contrats\nforfaitaires); les intrants du Client, y compris le personnel de contrepartie affecté par le Client\npour travailler avec l’équipe du Consultant; les tâches ou actions spécifiques qui nécessitent\nl’approbation préalable du Client. ANNEXE B – EXPERTS CLES\n[Insérer un tableau basé sur la proposition technique du Consultant et finalisé lors des\nnégociations du Contrat.",
+      "overlap_text": "",
+      "length": 781,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 126
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0127",
+      "text": "Joindre les CV (mis à jour et signés par les Experts clés respectifs)\ndémontrant les qualifications des experts clés.] [Pour les Contrats au Temps Passé - Spécifier les heures de travail pour les Experts clés :\nÉnumérer ici les heures de travail pour les experts clés ; temps de voyage à/à partir du pays du\nClient; droit, le cas échéant, aux congés payés ; jours fériés dans le pays du Client qui peuvent\naffecter le travail du Consultant; etc. En particulier: un mois équivaut à vingt-deux (22) jours de\ntravail (facturables). Une journée de travail (facturable) ne doit pas être inférieure à huit (8)\nheures de travail (facturable.]",
+      "overlap_text": "ANNEXE B – EXPERTS CLES\n[Insérer un tableau basé sur la proposition technique du Consultant et finalisé lors des\nnégociations du Contrat.",
+      "length": 635,
+      "overlap_length": 137,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 127
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0128",
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nRetenir soit l’Option 1 (pour les contrats forfaitaires) ou l’Option 2 (pour les contrats au\nTemps Passé)\n[Option 1 – Contrats forfaitaires\n\nANNEXE C – SOUS-DETAIL DU MONTANT DU CONTRAT\n[Insérer le tableau avec les prix unitaires pour arriver au sous-détail du montant forfaitaire. Le tableau sera basé sur pa Proposition du Consultant et refléter tous changements convenus\navec le Client durant les négociations du Contrat, le cas échéant.] [Option 2 – Contrats au Temps Passé\n\nANNEXE C – ESTIMATION DU MONTANT DE LA REMUNERATION\nTaux mensuels pour les Experts :\n[Insérer le tableau avec les taux de rémunération.",
+      "overlap_text": "En particulier: un mois équivaut à vingt-deux (22) jours de\ntravail (facturables). Une journée de travail (facturable) ne doit pas être inférieure à huit (8)\nheures de travail (facturable.]",
+      "length": 673,
+      "overlap_length": 189,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 128
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0129",
+      "text": "Le tableau sera basé sur la Proposition du\nConsultant et reflétera tous changements convenus au cours des négociations, le cas échéant.] Les taux de rémunération convenus sont indiqués dans le formulaire modèle I ci-joint. Ce\nformulaire doit être préparé sur la base de \"Les Présentations du Consultant concernant les Coûts\net les Frais\" soumises par le Consultant au Client avant les négociations du Contrat. Si le client constate que ces Présentation (soit par le biais d’inspections ou de vérifications en vertu\nde la clause CC 8.2 ou par d’autres moyens) sont matériellement incomplètes ou inexactes, le\nClient a le droit d’introduire des modifications appropriées dans les taux de rémunération affectés\npar ces Présentations matériellement incomplètes ou inexactes.",
+      "overlap_text": "Le tableau sera basé sur pa Proposition du Consultant et refléter tous changements convenus\navec le Client durant les négociations du Contrat, le cas échéant.] [Option 2 – Contrats au Temps Passé\n\nANNEXE C – ESTIMATION DU MONTANT DE LA REMUNERATION\nTaux mensuels pour les Experts :\n[Insérer le tableau avec les taux de rémunération.",
+      "length": 770,
+      "overlap_length": 332,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 129
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0130",
+      "text": "Toute modification de ce type est\nsoumise à un effet rétroactif et, au cas où la rémunération a déjà été versée par le Client avant une\nprochain paiement mensuel aux Consultants, ou (ii) s’il n’y a pas d’autres paiements à effectuer\npar le Client aux Consultants, les Consultants doivent rembourser au Client tout paiement\nexcédentaire dans les trente (30) jours suivant la réception d’une réclamation écrite du Client.",
+      "overlap_text": "Si le client constate que ces Présentation (soit par le biais d’inspections ou de vérifications en vertu\nde la clause CC 8.2 ou par d’autres moyens) sont matériellement incomplètes ou inexactes, le\nClient a le droit d’introduire des modifications appropriées dans les taux de rémunération affectés\npar ces Présentations matériellement incomplètes ou inexactes.",
+      "length": 419,
+      "overlap_length": 360,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 130
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0131",
+      "text": "Toute réclamation de ce type par le Client pour remboursement doit être faite dans les douze (12)\nmois civils après réception par le Client d’un rapport final et d’une déclaration finale approuvée\npar le Client\n\nSOUS-DETAIL DES TAUX FIXES DU CONTRAT DU CONSULTANT\nNous confirmons par la présente que nous avons accepté de payer aux Experts énumérés, qui seront impliqués dans l’exécution des\nServices, les honoraires de base et les allocations d’éloignement du siège social (le cas échéant) indiqués ci-dessous:\n(Exprimé en [insérer le nom de la monnaie]]*\nExperts\nNom\nPoste\nRémunération\nExpert-mois\nCharges\nSociales4\nFrais\nGénéraux5 Sous Total\nProfit6\nAllocations\nd’Eloignement du\nSiège\nTaux Fixe convenu par\nMois/Jour/Heure de\nTravail\nSiège\nTravail dans\nle pays du\nClient\nSignature\nDate\nNom et Titr e : ____________________________\n\n6 Exprimé en pourcentage de 4\n*Si plus d’une monnaie, ajouter un tableau\n\nANNEXE C – ESTIMATION DES DEPENSES REMBOURSABLES\n(S’APPLIQUE SEULEMENT POUR LES CONTRATS AU TEMPS PASSE ; SUPPRIMER POUR LES\nCONTRATS FORFAITAIRES)\n1.",
+      "overlap_text": "",
+      "length": 1059,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 131
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0132",
+      "text": "[Insérer le tableau avec les taux de dépenses remboursables. Le tableau est fondé sur la\nProposition du Consultant et reflète les changements convenus lors des négociations du\nContrat, le cas échéant. Toutes les dépenses remboursables doivent être remboursées au coût réel, sauf\nindication contraire dans cette annexe, et en aucun cas le remboursement ne sera effectué\nau-delà du montant du Contrat. ] ANNEXE D - FORMULAIRE DE GARANTIE DE REMBOURSEMENT DE L’AVANCE\n[CC 2.1]\n[Lettre à en-tête du Garant ou Code d’identification SWIFT]\nGarantie bancaire d’Avance de Démarrage\nla banque d’émission]\nBénéficiaire :\nDate : _____________________________________________ [insérer la date]\nGarantie de restitution d’avance no.",
+      "overlap_text": "",
+      "length": 718,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 132
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0133",
+      "text": ": __________________ [insérer référence]\nNous avons été informés que _______________________ [nom\nConsultant\ngroupement identique au nom du signataire du Contrat] (ci-après dénommé « le Consultant ») a\nconclu avec le Bénéficiaire le Contrat no. _____________ [numéro du contrat] en date du\n[insérer la date pour l’exécution ____________________ [nom du Contrat et description des\nServices] (ci-après dénommé « le Contrat »). De plus, nous comprenons qu’en vertu des conditions du Contrat, une avance au montant de\n__________________ [insérer la somme en lettres] _________________ [insérer la somme\nen chiffres] est versée contre une garantie de restitution d’avance.",
+      "overlap_text": "Garantie bancaire d’Avance de Démarrage\nla banque d’émission]\nBénéficiaire :\nDate : _____________________________________________ [insérer la date]\nGarantie de restitution d’avance no.",
+      "length": 667,
+      "overlap_length": 184,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 133
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0134",
+      "text": "A la demande du Consultant, nous nous engageons par la présente, sans réserve et irrévocablement,\nà vous payer à première demande, toutes sommes d’argent que vous pourriez réclamer dans la\nlimite de _____________________________ [insérer la somme en lettres] _______________\n[insérer la somme en chiffres].1 Votre demande en paiement doit comprendre, que ce soit dans la\ndemande elle-même ou dans un document séparé signé accompagnant ou identifiant la demande,\nla déclaration que le Consultant :\n(a)\nn’a pas remboursé l’avance dans les conditions spécifiées au Contrat, spécifiant le\nmontant non remboursé par le Consultant ; ou bien\n(b)\na utilisé l’avance à d’autres fins que les prestations faisant l’objet du Contrat.",
+      "overlap_text": "De plus, nous comprenons qu’en vertu des conditions du Contrat, une avance au montant de\n__________________ [insérer la somme en lettres] _________________ [insérer la somme\nen chiffres] est versée contre une garantie de restitution d’avance.",
+      "length": 721,
+      "overlap_length": 242,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 134
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0135",
+      "text": "Toute demande de paiement au titre de la présente garantie est conditionnelle à la réception par le\nConsultant de l’avance mentionnée plus haut dans son compte portant le numéro\nla banque]. Le Garant doit insérer le montant représentant le montant de l’avance soit dans la (ou les) monnaie (s)\nmentionnée(s) au Contrat pour le paiement de l’avance, soit dans toute autre monnaie librement convertible\nacceptable par le Client. ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nLe montant plafond de la présente garantie sera progressivement réduit par déduction des montants\nremboursés par le Consultant comme indiqué sur les décomptes certifiés ou des factures marquées\nde la mention « acquittée » par le Client qui nous seront présentés.",
+      "overlap_text": "en paiement doit comprendre, que ce soit dans la\ndemande elle-même ou dans un document séparé signé accompagnant ou identifiant la demande,\nla déclaration que le Consultant :\n(a)\nn’a pas remboursé l’avance dans les conditions spécifiées au Contrat, spécifiant le\nmontant non remboursé par le Consultant ; ou bien\n(b)\na utilisé l’avance à d’autres fins que les prestations faisant l’objet du Contrat.",
+      "length": 748,
+      "overlap_length": 399,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 135
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0136",
+      "text": "La présente garantie expire au\nplus tard à la première des dates suivantes : sur réception des décomptes certifiés par le Client ou\nde facture acquittée indiquant que le Consultant a remboursé la totalité de l’avance mentionnée\nplus haut, ou le _____________________________ [jour] jour de ________ [année].2 Toute\ndemande de paiement doit être reçue à cette date au plus tard. La présente garantie est régie par les Règles uniformes de la CCI relatives aux garanties sur\ndemande, (RUGD) Révision 2010, Publication CCI N° 758. [Signature]\n[Note : Le texte en italiques doit être retiré du document final ; il est fourni à titre indicatif en vue\nde faciliter la préparation]\nInsérer la date prévue pour l’achèvement du contrat.",
+      "overlap_text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nLe montant plafond de la présente garantie sera progressivement réduit par déduction des montants\nremboursés par le Consultant comme indiqué sur les décomptes certifiés ou des factures marquées\nde la mention « acquittée » par le Client qui nous seront présentés.",
+      "length": 726,
+      "overlap_length": 321,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 136
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0137",
+      "text": "Le Client doit prendre en compte le fait que, dans le cas de\nprorogation de la durée du Contrat, il devra demander au Garant de prolonger la durée de la présente garantie. Une telle demande doit être faite par écrit avant la date d’expiration mentionnée dans la garantie. Lorsqu’il\npréparera la garantie, le Client peut considérer ajouter ce qui suit à la fin de l’avant-dernier paragraphe : « Sur\ndemande écrite du Client formulée avant l’expiration de la présente garantie, le Garant prolongera la durée de\ncette garantie pour une période ne dépassant pas [six mois] [un an]. Une telle extension ne sera accordée qu’une\nfois.",
+      "overlap_text": "La présente garantie est régie par les Règles uniformes de la CCI relatives aux garanties sur\ndemande, (RUGD) Révision 2010, Publication CCI N° 758. [Signature]\n[Note : Le texte en italiques doit être retiré du document final ; il est fourni à titre indicatif en vue\nde faciliter la préparation]\nInsérer la date prévue pour l’achèvement du contrat.",
+      "length": 627,
+      "overlap_length": 348,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 137
+    },
+    {
+      "id": "COVIDstreamlinedprocurementConsultingservicesFRENCH_chunk_0138",
+      "text": "»\n\nANNEXE 3 : Conditions du Contrat et Formulaires de Contrat\nExemple de Lettre d’Invitation à Négocier\n[Utiliser le papier à en-tête du Client]\n[Date]\nObjet : Invitation pour les négociations du contrat No. En référence à l’invitation à fournir une proposition par nous, [insérer le numéro de référence et la date],\nvotre proposition [insérer le numéro de référence et la date] a été acceptée pour les négociations du\nContrat. Nous vous invitons à négocier un Contrat [Insérer les détails logistiques, les dates et temps pour\nles négociations (qui devraient être virtuelles à la lumière des circonstances COVID-19)]\nSignature autorisée :\nNom et Titre du Signataire:",
+      "overlap_text": "Lorsqu’il\npréparera la garantie, le Client peut considérer ajouter ce qui suit à la fin de l’avant-dernier paragraphe : « Sur\ndemande écrite du Client formulée avant l’expiration de la présente garantie, le Garant prolongera la durée de\ncette garantie pour une période ne dépassant pas [six mois] [un an]. Une telle extension ne sera accordée qu’une\nfois.",
+      "length": 666,
+      "overlap_length": 355,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 138
+    }
+  ]
+}

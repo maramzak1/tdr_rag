@@ -1,0 +1,135 @@
+version: "3.9"
+
+# ─── Réseau interne ──────────────────────────────────────────────────────────────
+networks:
+  rag_net:
+    driver: bridge
+
+# ─── Volumes persistants ─────────────────────────────────────────────────────────
+volumes:
+  chroma_data:
+    driver: local
+  ollama_data:
+    driver: local
+  model_cache:
+    driver: local
+
+# ─── Services ────────────────────────────────────────────────────────────────────
+services:
+
+  # ── Ollama (LLM Runtime) ────────────────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: rag_ollama
+    restart: unless-stopped
+    volumes:
+      - ollama_data:/root/.ollama
+    ports:
+      - "11434:11434"
+    networks:
+      - rag_net
+    # GPU support (décommenter si disponible)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # ── Ollama Model Puller (job one-shot) ──────────────────────────────────────────
+  ollama_pull:
+    image: ollama/ollama:latest
+    container_name: rag_ollama_pull
+    depends_on:
+      ollama:
+        condition: service_healthy
+    networks:
+      - rag_net
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: >
+      sh -c "
+        echo 'Téléchargement du modèle Qwen3...' &&
+        ollama pull qwen3:4b-instruct-2507-q4_K_M &&
+        echo 'Modèle prêt.'
+      "
+    restart: "no"
+
+  # ── Backend FastAPI (Agentic RAG) ───────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    container_name: rag_backend
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - LLM_MODEL=qwen3:4b-instruct-2507-q4_K_M
+      - EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+      - VECTOR_DB_PATH=/app/data/chroma_db
+      - CHUNKS_FILE=/app/data/_all_chunks.json
+      - CLASSIFICATION_FILE=/app/data/_classification_summary.json
+      - METADATA_CACHE_FILE=/app/data/_metadata_cache.json
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - LOG_FORMAT=json
+      - LOG_LEVEL=INFO
+      - CORS_ORIGINS=["http://localhost:3000","http://localhost:5173","http://frontend:3000"]
+    volumes:
+      - ./data:/app/data                    # données TdR + ChromaDB
+      - chroma_data:/app/data/chroma_db     # persistance ChromaDB
+      - model_cache:/root/.cache            # cache modèle HuggingFace
+    ports:
+      - "8000:8000"
+    networks:
+      - rag_net
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  # ── Ingestion Worker (job one-shot) ─────────────────────────────────────────────
+  ingestion:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    container_name: rag_ingestion
+    depends_on:
+      backend:
+        condition: service_healthy
+      ollama_pull:
+        condition: service_completed_successfully
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - LLM_MODEL=qwen3:4b-instruct-2507-q4_K_M
+      - EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+      - VECTOR_DB_PATH=/app/data/chroma_db
+      - CHUNKS_FILE=/app/data/_all_chunks.json
+      - CLASSIFICATION_FILE=/app/data/_classification_summary.json
+      - METADATA_CACHE_FILE=/app/data/_metadata_cache.json
+      - LOG_FORMAT=text
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./data:/app/data
+      - chroma_data:/app/data/chroma_db
+      - model_cache:/root/.cache
+    networks:
+      - rag_net
+    command: python scripts/ingest.py --log-level INFO
+    restart: "no"
+    profiles:
+      - ingestion   # lancé uniquement avec: docker compose --profile ingestion up

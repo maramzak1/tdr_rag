@@ -1,0 +1,35 @@
+{
+  "filename": "TDR-Appel-consultation-EAD-Peindre-DSSR.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TDR-Appel-consultation-EAD-Peindre-DSSR.pdf",
+  "num_pages": 1,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 1.0,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Association ATAC \nAdress : Rte République, Imm. \nEssalemi, ét.2, bur.5, Regueb. 9170 \nFax & Tél: +216 76 641 056 \nJORT: 2012Y00196APSF1 \n\n+216 76 641 056 \nhttps:/\n/atac.tn/ \ncontact@atac.tn \n\nTDR RECRUTEMENT D’UNE BOITE CONSULTATION POUR PRESTATAIRE DE SERVICE D’UNE INITIATIVE LOCALE \n\nLieu : \nSidi Bouzid et Kairouan, Tunisie \nType de contrat : \nPrestation de service \nLangues requises : \nArabe Français \nDate de commencement : \n01-12-2024 \nDurée du contrat initial \n08 mois \n\nContexte : \nLe présent appel à consultation s’inscrit dans le cadre de la mise en œuvre de l’initiative financé par OXFAM « #Espace Anti-Discrimination: \nPeindre DSSR » s’étalant sur 08 mois (01 Décembre 2024 - 31 Juillet 2025) et mis en œuvre par l’Association ATAC en partenariat avec \nEspace Anti-Discrimination et WLN. Il vise à mobiliser et sensibiliser la jeunesse de Sidi Bouzid aux droits et aux droits sexuels et \nreproductifs (DSSR) en utilisant l’art comme levier d’expression et de mobilisation communautaire. En collaboration avec des artistes \nlocaux et des organisations de la société civile, le projet crée et maintient un espace de participation active où les jeunes peuvent \ns’impliquer et s’exprimer aux enjeux des droits humains. Pour cette fin, l’ATAC compte recruter une boite de consulting pour réaliser les \nmissions citées ci-dessous. \nSERVICE & FACTURATION \n\nMission \nDates Prévues \nd’achèvement \nContenu \nLivrables \nMontant \nen TTC DT \n31/01/2025 \nConcevoir une identité visuelle distinctive fidèle à l’identité \nstratégique du projet et de l’espace \nIdentité visuelle \n2 000,000 \n31/01/2025 \nÉlaborer une stratégie de communication pour ancrer l’EAD \ncomme une plateforme d’échange sure et inclusive \nCharte graphique \n3 000,000 \n31/01/2025 \nCréer des supports de communication digitaux pour assurer la \nvisibilité et la reconnaissance de l’espace et du projet \nSupports de com. digitaux \n600,000 \n31/01/2025 \nCréer et imprimer des supports de communication \nSupports de com imprimés \n2 000,000 \n31/01/2025 \nAménagement de l’espace EAD \nEspace aménagé \n6 000,000 \n15/02/2025 \nFormation 01 : Techniques de vidéographie \nNote méthodologique \nTests pré et post évaluation \nOutils pédagogiques \nRapports de formations \nPrésentation Diapos \n1 250,000 \n15/02/2025 \nFormation 02 : Pratiques artistiques \n1 250,000 \n15/02/2025 \nFormation 03 : Animation de workshop \n1 250,000 \n15/02/2025 \nFormation 04 : Compétences d'interviews \n1 250,000 \n30/05/2025 \nAccompagnateur artistique - direction artistique du festival \nRapport accompagnement \n4 680,000 \n30/06/2025 \nAccompagnateur artistique - production artistique de clôture \nRapport accompagnement \n780,000 \n15/06/2025 \nDocumentation et capitalisation de l'expérience \nRapport capitalisation \n4 500,000 \n31/06/2025 \nDesign et impression de rapport de capitalisation \nLivret de capitalisation \n2 000,000 \n31/07/2025 \nMonitoring et évaluation du projet \nRapport d’évaluation \n6 000,000 \n\nPaiement : Le paiement se fera en cinq tranches sur la base des livrables et la certification d’une performance satisfaisante par le chargé \ndu suivi, et ce, après la validation des livrables par l’ATAC. \nDossier de soumission : Doit comprendre : CVS détaillant l’expérience professionnelle dans les domaines liés à la prestation demandée \net adressé à l’adresse-email suivante : contact@atac.tn \n\nL’ATAC valorise la diversité et souscrit au principe de l’égalité d’accès à l’emploi. Les femmes sont encouragées à postuler",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "CVS détaillant l’expérience professionnelle dans les domaines liés à la prestation demandée"
+}

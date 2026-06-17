@@ -1,0 +1,28 @@
+{
+  "document_id": "TDR-Consultant-peche-artisanale-durable",
+  "intitule": "Durée du contrat : Négociable en fonction du chronogramme proposé par le consultant. Environ 40",
+  "domaine": "environnement",
+  "bailleur": null,
+  "pays": [
+    "Congo",
+    "Guinée"
+  ],
+  "region": [],
+  "profils": [
+    "coordinateur",
+    "directeur de projet"
+  ],
+  "competences": [
+    "français",
+    "microsoft office"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "40 jours",
+  "budget": null,
+  "date_limite": null,
+  "langue_document": "fr",
+  "filename": "TDR-Consultant-peche-artisanale-durable.pdf",
+  "num_pages": 6,
+  "_method": "rules_v6"
+}

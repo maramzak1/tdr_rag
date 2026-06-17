@@ -1,0 +1,29 @@
+{
+  "document_id": "LC-SoW-appui-technique-aux-GIE",
+  "intitule": "Sélection d’une boite de consulting pour un appui technique à trois",
+  "domaine": "infrastructure",
+  "bailleur": "PAM",
+  "pays": [
+    "Tunisie"
+  ],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "chef de mission"
+  ],
+  "competences": [
+    "français",
+    "anglais",
+    "statistiques"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "84 jours",
+  "budget": null,
+  "date_limite": "31 Mai 2023",
+  "langue_document": "fr",
+  "filename": "LC-SoW-appui-technique-aux-GIE.pdf",
+  "num_pages": 4,
+  "_method": "rules_v6"
+}

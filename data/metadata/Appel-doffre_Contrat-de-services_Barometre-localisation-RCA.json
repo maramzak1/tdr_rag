@@ -1,0 +1,25 @@
+{
+  "document_id": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA",
+  "intitule": "1. Services et livrables attendus",
+  "domaine": "humanitaire",
+  "bailleur": null,
+  "pays": [],
+  "region": [],
+  "profils": [
+    "consultant"
+  ],
+  "competences": [
+    "collecte de données",
+    "facilitation",
+    "analyse financière"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "2 jours",
+  "budget": null,
+  "date_limite": null,
+  "langue_document": "fr",
+  "filename": "Appel-doffre_Contrat-de-services_Barometre-localisation-RCA.pdf",
+  "num_pages": 6,
+  "_method": "rules_v6"
+}

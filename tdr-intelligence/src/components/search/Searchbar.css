@@ -1,0 +1,44 @@
+.search-outer {
+  position: relative; border-radius: 16px; background: var(--card);
+  border: 1px solid rgba(255,230,0,0.15); transition: border-color 0.3s, box-shadow 0.3s;
+  animation: borderGlow 3s ease-in-out infinite;
+}
+.search-outer:focus-within {
+  border-color: rgba(255,230,0,0.5);
+  box-shadow: 0 0 0 4px rgba(255,230,0,0.08), 0 0 40px rgba(255,230,0,0.12);
+  animation: none;
+}
+.search-inner { display: flex; align-items: flex-start; gap: 12px; padding: 16px 20px; }
+.search-icon { color: var(--yellow); flex-shrink: 0; margin-top: 2px; }
+.search-textarea {
+  flex: 1; background: none; border: none; outline: none;
+  color: var(--white); font-size: 16px; font-family: 'Inter', sans-serif;
+  resize: none; line-height: 1.5; min-height: 28px; max-height: 120px;
+}
+.search-textarea::placeholder { color: var(--muted); }
+.search-btn {
+  flex-shrink: 0; background: var(--yellow); color: #000;
+  border: none; border-radius: 10px; padding: 10px 20px;
+  font-size: 14px; font-weight: 700; cursor: pointer;
+  transition: all 0.2s; display: flex; align-items: center; gap: 8px;
+  white-space: nowrap; align-self: flex-end;
+}
+.search-btn:hover { background: #FFF200; transform: translateY(-1px); box-shadow: 0 4px 20px rgba(255,230,0,0.3); }
+.search-btn:active { transform: translateY(0); }
+.search-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.search-btn-spinner {
+  width: 14px; height: 14px;
+  border: 2px solid rgba(0,0,0,0.3); border-top-color: #000;
+  border-radius: 50%; animation: spin 0.7s linear infinite; display: inline-block;
+}
+.search-hints {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  padding: 12px 20px 16px; border-top: 1px solid var(--border);
+}
+.search-hints-label { font-size: 11px; color: var(--muted); padding: 4px 0; letter-spacing: 0.5px; text-transform: uppercase; }
+.search-hint {
+  font-size: 12px; color: var(--muted); padding: 4px 12px;
+  background: rgba(255,255,255,0.04); border-radius: 20px;
+  cursor: pointer; transition: all 0.2s; border: 1px solid transparent;
+}
+.search-hint:hover { color: var(--yellow); border-color: rgba(255,230,0,0.2); background: var(--yellow-dim); }

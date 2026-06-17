@@ -1,0 +1,52 @@
+{
+  "document_id": "TdR Evaluation finale programme quinquenal DGD",
+  "intitule": "POUR L’EVALUATION FINALE",
+  "domaine": "élevage",
+  "bailleur": "DGD",
+  "pays": [
+    "RD Congo",
+    "Mali",
+    "Niger",
+    "Burkina Faso",
+    "Congo",
+    "Mauritanie",
+    "Bénin",
+    "Ouganda",
+    "Rwanda",
+    "Burundi",
+    "Belgique"
+  ],
+  "region": [
+    "Afrique de l'Ouest",
+    "Afrique Centrale",
+    "Grands Lacs",
+    "Belgique"
+  ],
+  "profils": [
+    "évaluateur",
+    "vétérinaire"
+  ],
+  "competences": [
+    "suivi-évaluation",
+    "gestion axée résultats",
+    "rédaction de rapports",
+    "évaluation de programme",
+    "sécurité alimentaire",
+    "santé animale",
+    "développement rural",
+    "sensibilisation",
+    "français",
+    "anglais",
+    "microsoft office",
+    "statistiques"
+  ],
+  "objectif": "reddition, l’ensemble des projets/pays doit faire l’objet de ladite",
+  "livrables": [],
+  "duree": "5 ans",
+  "budget": "13.872.899 €",
+  "date_limite": "11 septembre 2016",
+  "langue_document": "fr",
+  "filename": "TdR Evaluation finale programme quinquenal DGD.pdf",
+  "num_pages": 17,
+  "_method": "rules_v6"
+}

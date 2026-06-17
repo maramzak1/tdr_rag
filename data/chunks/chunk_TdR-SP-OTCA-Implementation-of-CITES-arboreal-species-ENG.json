@@ -1,0 +1,359 @@
+{
+  "source_file": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG.json",
+  "chunk_count": 35,
+  "total_chars": 22536,
+  "overlap_chars": 9290,
+  "avg_overlap_pct": 41.22293219737309,
+  "chunks": [
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0000",
+      "text": "[Préambule]\nREGIONAL PROJECT FOR THE MANAGEMENT, MONITORING AND CONTROL OF WILD\n\nFAUNA AND FLORA SPECIES THREATENED BY TRADE\nTerm of Reference\n\nIMPLEMENTATION OF CITES FOR TREE SPECIES IN THE AMAZON REGION\nwithin the framework of Component 3 of the Project:\nStrengthening of sustainable / sustainable management initiatives and\ntraceability mechanisms for Amazonian species. Position/function: Consultant for the Regional Project for the management,\nmonitoring and control of species of wild fauna and flora threatened by trade -\nFinancing agency: German Development Bank - KfW German Financial\nCooperation. Executing agency: Organization of the Amazon Cooperation Treaty.",
+      "overlap_text": "",
+      "length": 672,
+      "overlap_length": 0,
+      "sentence_count": 3,
+      "has_overlap": false,
+      "order": 0
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0001",
+      "text": "Bolivia, Brazil, Colombia, Ecuador, Guyana, Perú, Suriname, Venezuela\nBrasilia, DF – May/2021\nFinancial cooperation between Germany and ACTO through the German Development Bank - KfW\n\nTerms of reference for support to ACTO Member Countries\nin the implementation of CITES for tree species of the\nAmazon region. Background and Justification\nThe Amazon Cooperation Treaty Organization (ACTO), through its Permanent\nSecretariat (SP), has been executing the Regional Project for the management,\nmonitoring and control of wild fauna and flora species threatened by trade (Bioamazon\nProject), the which is part of a commitment between ACTO and the German Government,\nwith non-reimbursable financial cooperation funds channeled by German Development\nBank (KfW).",
+      "overlap_text": "Position/function: Consultant for the Regional Project for the management,\nmonitoring and control of species of wild fauna and flora threatened by trade -\nFinancing agency: German Development Bank - KfW German Financial\nCooperation. Executing agency: Organization of the Amazon Cooperation Treaty.",
+      "length": 753,
+      "overlap_length": 297,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 1
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0002",
+      "text": "The objective of the Bioamazon Project is to contribute to the conservation of Amazonian\nBiodiversity and especially of the species included in the Appendices of the Convention\non International Trade in Endangered Species of Wild Fauna and Flora (CITES), by\nincreasing the efficiency and effectiveness of the management, monitoring and control of\nspecies of wild fauna and flora threatened by trade in ACTO Member Countries. The project is implemented through 3 components: 1) National and regional information\nand knowledge management systems; 2) Strengthening and regional harmonization of\nnational mechanisms / systems / processes for the issuance of electronic permits and 3)\nStrengthening initiatives for sustainable / sustainable management and traceability\nmechanisms for Amazonian species.",
+      "overlap_text": "Secretariat (SP), has been executing the Regional Project for the management,\nmonitoring and control of wild fauna and flora species threatened by trade (Bioamazon\nProject), the which is part of a commitment between ACTO and the German Government,\nwith non-reimbursable financial cooperation funds channeled by German Development\nBank (KfW).",
+      "length": 797,
+      "overlap_length": 341,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 2
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0003",
+      "text": "On the other hand, CITES, based on the agreement reached between the governments\nof the parties, ensures that international trade in specimens of wild animals and plants\ndoes not constitute a threat to the survival of the species1. The international wildlife trade is estimated to be in the billions of dollars annually and\naffects hundreds of millions of animal and plant specimens. The trade is very diverse,\nfrom live animals and plants to a wide range of wildlife products derived from them, such\nas food products, leather goods from exotic animals, musical instruments made from\nwood, wood, souvenir items for tourists and medicines.",
+      "overlap_text": "The project is implemented through 3 components: 1) National and regional information\nand knowledge management systems; 2) Strengthening and regional harmonization of\nnational mechanisms / systems / processes for the issuance of electronic permits and 3)\nStrengthening initiatives for sustainable / sustainable management and traceability\nmechanisms for Amazonian species.",
+      "length": 638,
+      "overlap_length": 372,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 3
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0004",
+      "text": "The levels of exploitation of some\nanimals and plants are high and their trade, together with other factors, such as habitat\ndestruction, is capable of considerably reducing their populations and even putting some\nspecies on the verge of extinction. Many of the species in trade are not endangered, but\nthe existence of an agreement to ensure the sustainability of trade is essential in order to\npreserve these resources for generations to come1. Concerned that the long-term survival of commercially valuable tree species may be\nthreatened by overexploitation, the CITES Conference of the Parties agreed to list more\nthan 900 tree species in the CITES Appendices2.",
+      "overlap_text": "The trade is very diverse,\nfrom live animals and plants to a wide range of wildlife products derived from them, such\nas food products, leather goods from exotic animals, musical instruments made from\nwood, wood, souvenir items for tourists and medicines.",
+      "length": 665,
+      "overlap_length": 254,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 4
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0005",
+      "text": "Of the species listed in Appendix II of\nCITES, around 108 trees are distributed in the Neotropics3, of these, in the Amazon\nregion there are several genera of arboreal species, such as Swietenia, Cedrela, Aniba\nand Bulnesia, which correspond to species of high commercial value and therefore of\ninterest to the livelihoods of the population in ACTO Member Countries. Therefore, the Bioamazon Project requires hiring the consulting services of a CITES\nspecialist for timber species, particularly with experience in the implementation of CITES\nprocedures and provisions for tree species and knowledge of the processes that are\nimplemented at the regional level. in ACTO Member Countries, with the purpose of\n1 Taken from the CITES website (https://cites.org/esp/disc/what.php).",
+      "overlap_text": "Concerned that the long-term survival of commercially valuable tree species may be\nthreatened by overexploitation, the CITES Conference of the Parties agreed to list more\nthan 900 tree species in the CITES Appendices2.",
+      "length": 775,
+      "overlap_length": 218,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 5
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0006",
+      "text": "2 Taken from the website of the CITES Tree Species Program\n(https://cites.org/esp/prog/flora/trees/trees_project). 3 Biogeographic region composed of tropical areas of the Americas, from Mexico to Argentina (Morrone\n2017). monitoring and supporting the implementation of the activities identified within the\nframework of the base proposal for the Regional Action Plan, which was designed within\nthe framework of the consultancy also contracted by the Bioamazonía project, for training\nand support to ACTO Member Countries in the development of Non-Detriment Findings\n(NDF) and the inclusion of Cedrela spp. in Appendix II of CITES, under the regional\ncooperation process of ACTO Member Countries.",
+      "overlap_text": "",
+      "length": 696,
+      "overlap_length": 0,
+      "sentence_count": 4,
+      "has_overlap": false,
+      "order": 6
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0007",
+      "text": "Scope of work\nThe scope of this consultancy is to give continuity to the actions implemented in the\nprevious consultancy for “Training and support to ACTO Member Countries in the\ndevelopment of Non-Detriment Findings (NDF) and the inclusion of Cedrela spp. in\nAppendix II of CITES”, mainly through the validation, complementation and\nimplementation of the basic proposal of the Regional Action Plan, as well as in the\nformation and accompaniment of the Working Groups of specialists from the Member\nCountries of the ACTO in prioritized activities that contribute to the formulation of Non-Detriment Findings (NDF) and Legal Acquisition Reports (DAL).",
+      "overlap_text": "within the\nframework of the base proposal for the Regional Action Plan, which was designed within\nthe framework of the consultancy also contracted by the Bioamazonía project, for training\nand support to ACTO Member Countries in the development of Non-Detriment Findings\n(NDF) and the inclusion of Cedrela spp. in Appendix II of CITES, under the regional\ncooperation process of ACTO Member Countries.",
+      "length": 650,
+      "overlap_length": 399,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 7
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0008",
+      "text": "Additionally, work will be\ndone on the preparation of a portfolio of project profiles to facilitate the management of\nfinancial resources, and the participation of ACTO in CITES CoP19 to be held in 2022\nwill also be supported. General objective\nSupport ACTO Member Countries with the actions included in the Amazon Regional\nAction Plan for the implementation of CITES of tree species in the Amazon region. Specific objectives\nPrepare a diagnostic analysis on ACTO regional strategies that can be integrated\ninto CITES implementation actions for tree species in the Amazon region. Guide the formation of working groups of specialists from the Member Countries\nof ACTO and accompany the development of the activities prioritized by its\nmembers.",
+      "overlap_text": "Appendix II of CITES”, mainly through the validation, complementation and\nimplementation of the basic proposal of the Regional Action Plan, as well as in the\nformation and accompaniment of the Working Groups of specialists from the Member\nCountries of the ACTO in prioritized activities that contribute to the formulation of Non-Detriment Findings (NDF) and Legal Acquisition Reports (DAL).",
+      "length": 742,
+      "overlap_length": 390,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 8
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0009",
+      "text": "Validate, complement and implement the basic proposal of the Amazon regional\naction plan for the implementation of CITES directed at tree species. Prepare a portfolio of project profiles to strengthen the implementation and\nenhance the impact of the general objective of the CITES Amazon regional action\nplan directed at tree species. Support the preparation for ACTO participation in CITES CoP19 to be held in\n\n4. Activities\nFor the development of the consultancy, the consultant will carry out the activities in\nclose collaboration with the Executing Unit of the Bioamazon Project and the Executive\nDirectorate of the PS/ACTO and, as a minimum, must consider the following aspects\nand stages:\n\n4.1.",
+      "overlap_text": "Specific objectives\nPrepare a diagnostic analysis on ACTO regional strategies that can be integrated\ninto CITES implementation actions for tree species in the Amazon region. Guide the formation of working groups of specialists from the Member Countries\nof ACTO and accompany the development of the activities prioritized by its\nmembers.",
+      "length": 700,
+      "overlap_length": 336,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 9
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0010",
+      "text": "Preparation of a Work Plan\n• Prepare a Work Plan that must contain at least the methodological approach and\nthe schedule, specifying the activities, those responsible, the duration (required\ndeadlines) and necessary resources. • The consultant must previously validate the methodology of their work with the\nExecuting Unit of the Bioamazonía Project and with the Executive Directorate of\nthe PS/ACTO.",
+      "overlap_text": "Support the preparation for ACTO participation in CITES CoP19 to be held in\n\n4. Activities\nFor the development of the consultancy, the consultant will carry out the activities in\nclose collaboration with the Executing Unit of the Bioamazon Project and the Executive\nDirectorate of the PS/ACTO and, as a minimum, must consider the following aspects\nand stages:\n\n4.1.",
+      "length": 400,
+      "overlap_length": 365,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 10
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0011",
+      "text": "4.2 Preparation of a diagnostic document on the integration of ACTO regional\nstrategies into CITES implementation actions for tree species in the Amazon\nregion\nThe document will be prepared based on the review and analysis of ACTO's\nregional strategies; and the main programs, projects or initiatives / actions that\nare binding on the actions aimed at the implementation of CITES for tree species\nwill be identified. Once the diagnostic document has been approved by the PS/ACTO, its content\nwill be integrated into the process of preparing the CITES Amazon regional action\nplan for tree species.",
+      "overlap_text": "Preparation of a Work Plan\n• Prepare a Work Plan that must contain at least the methodological approach and\nthe schedule, specifying the activities, those responsible, the duration (required\ndeadlines) and necessary resources. • The consultant must previously validate the methodology of their work with the\nExecuting Unit of the Bioamazonía Project and with the Executive Directorate of\nthe PS/ACTO.",
+      "length": 596,
+      "overlap_length": 400,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 11
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0012",
+      "text": "Guide in the formation of working groups of specialists from ACTO Member\nCountries and support in the development of activities prioritized by its\nmembers\nIt will be supported by the conformation of the regional Governance Structure that,\nwithin the ACTO framework, encourages the participation of CITES Authorities\nand Forest Authorities of the PM. The objective of the governance structure will\nbe to lead the CITES implementation process for tree species in the Amazon\nregion. It will be supported by the formation of regional working groups, which will be\nmade up of academic specialists appointed by the ACTO MPs and specialists\nfrom other countries at the invitation of the members.",
+      "overlap_text": "Once the diagnostic document has been approved by the PS/ACTO, its content\nwill be integrated into the process of preparing the CITES Amazon regional action\nplan for tree species.",
+      "length": 688,
+      "overlap_length": 179,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 12
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0013",
+      "text": "The integration of the\nworking groups will be done considering what is contained in the base Action Plan\nproposal generated in Phase I. Validate, complement and implement the Amazon Regional Action Plan for the\nimplementation of CITES directed at tree species\nBased on the information compiled in the diagnostic document and the activities\ncarried out with the Governance Structure and the Working Groups, a process will\nbe developed for the validation and complementation of information, which may\ninclude consultation, discussion and/or training for forest technicians and\nspecialists of the CM-ACTOs for the generation of additional inputs, for the\nsubsequent implementation of the Amazon Regional Action Plan for the\nimplementation of CITES directed at the tree species listed in the Convention.",
+      "overlap_text": "The objective of the governance structure will\nbe to lead the CITES implementation process for tree species in the Amazon\nregion. It will be supported by the formation of regional working groups, which will be\nmade up of academic specialists appointed by the ACTO MPs and specialists\nfrom other countries at the invitation of the members.",
+      "length": 799,
+      "overlap_length": 338,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 13
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0014",
+      "text": "For\ntraining activities, preference should be given to using ACTO's Regional Platform\nfor the Exchange of Information and Knowledge (PRIC). Once the document has been approved by the PS/ACTO, it will be presented for\nsocialization in a virtual meeting that will have the participation of all interested\nparties of the PM of the ACTO and invited for consideration by the SP / ACTO.",
+      "overlap_text": "",
+      "length": 380,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 14
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0015",
+      "text": "Preparation of a portfolio of project profiles to strengthen the implementation\nand enhance the impact of the objectives of the CITES Amazon regional action\nplan directed at tree species\nIn order to facilitate the operation of the Amazon Regional Action Plan\napproved by the PS/ACTO and socialized with the stakeholders of the ACTO\nCMs, a portfolio of profiles will be carried out in coordination with the\nGovernance Structure and the Working Groups. projects whose purpose will\nbe to become a support tool for the management of financial resources from\ninternational cooperation.",
+      "overlap_text": "For\ntraining activities, preference should be given to using ACTO's Regional Platform\nfor the Exchange of Information and Knowledge (PRIC). Once the document has been approved by the PS/ACTO, it will be presented for\nsocialization in a virtual meeting that will have the participation of all interested\nparties of the PM of the ACTO and invited for consideration by the SP / ACTO.",
+      "length": 580,
+      "overlap_length": 380,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 15
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0016",
+      "text": "The consultant will prepare a base proposal for the portfolio of project profiles,\nwhich, after being approved by the PS/ACTO, will be presented and socialized\nin a virtual working meeting with the stakeholders of the ACTO CMs and\ninvited to attend. consideration of the PS/ACTO. After the socialization, the PS/ACTO will edit and prepare a document to be\nused as a management tool. Support for the preparation of the parallel event on the progress of the\nAmazonian countries in the implementation of CITES for tree species to be\norganized by ACTO at CITES CoP19 to be held in 2022\nSupport will be given to the efforts to prepare a parallel event in the\nframework of the next CITES CoP19 to be held in 2022.",
+      "overlap_text": "In order to facilitate the operation of the Amazon Regional Action Plan\napproved by the PS/ACTO and socialized with the stakeholders of the ACTO\nCMs, a portfolio of profiles will be carried out in coordination with the\nGovernance Structure and the Working Groups. projects whose purpose will\nbe to become a support tool for the management of financial resources from\ninternational cooperation.",
+      "length": 707,
+      "overlap_length": 393,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 16
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0017",
+      "text": "An information document will be prepared for CITES CoP19 on the activities\ncarried out by ACTO CMs for the implementation of CITES targeting tree\nspecies in the Amazon region. Within the framework of the development of the parallel event, the results\nobtained by the project will be presented and support will be provided for the\nconsideration of the PS/ACTO in the management activities with donors for\nthe financing of projects within the framework of the Amazon Regional Action\nPlan for the implementation of CITES targeting tree species.",
+      "overlap_text": "Support for the preparation of the parallel event on the progress of the\nAmazonian countries in the implementation of CITES for tree species to be\norganized by ACTO at CITES CoP19 to be held in 2022\nSupport will be given to the efforts to prepare a parallel event in the\nframework of the next CITES CoP19 to be held in 2022.",
+      "length": 541,
+      "overlap_length": 324,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 17
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0018",
+      "text": "Preparation of the final report\nThe Final Report must contain:\nAn executive summary of the diagnostic document containing information on\nthe main programs, projects or initiatives / actions that are binding on the\nactions aimed at the implementation of CITES for tree species. ii)\nAn executive summary of the Amazon Regional Action Plan for the\nimplementation of CITES aimed at tree species in the Amazon region,\nincluding the main actions to be implemented for each line of action. iii) An executive summary of the project portfolio, containing a synthesis of each\nproject profile. iv) A synthesis of the information document prepared for CITES CoP19 on the\nactivities carried out by ACTO CMs for the implementation of CITES directed\nat tree species in the Amazon region.",
+      "overlap_text": "Within the framework of the development of the parallel event, the results\nobtained by the project will be presented and support will be provided for the\nconsideration of the PS/ACTO in the management activities with donors for\nthe financing of projects within the framework of the Amazon Regional Action\nPlan for the implementation of CITES targeting tree species.",
+      "length": 772,
+      "overlap_length": 365,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 18
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0019",
+      "text": "Work Plan (10%):\nUp to 10 days after signing the contract, through prior analysis and approval of\nthe document, which will contain at least the following items: background,\njustification, methodological description, and schedule of activities, specifying:\nactivity / task; description, duration, start and end date, necessary resources. Diagnostic document on the integration of ACTO regional strategies\ninto CITES implementation actions for tree species in the Amazon region\n(15%):\nUp to 55 days after signing the contract, through prior analysis and approval of\nthe Report containing the diagnostic document.",
+      "overlap_text": "",
+      "length": 610,
+      "overlap_length": 0,
+      "sentence_count": 2,
+      "has_overlap": false,
+      "order": 19
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0020",
+      "text": "Report on the activities implemented to guide the formation of\nworking groups of specialists from the Member Countries of ACTO and\nsupport in the development of the activities prioritized by its members (15%):\nUp to 115 days after the contract is signed, through prior analysis and approval\nof the Report containing the information on the Governance Structure and the\nWorking Groups created within the framework of what is contained in the\nproposed Base Action Plan generated in the Phase I. Report on the activities of validation, complementation and\nimplementation of the Amazon Regional Action Plan for the implementation of\nCITES directed at tree species (20%):\nUp to 175 days after signing the contract, through prior analysis and approval of\nthe Plan by the PS/ACTO.",
+      "overlap_text": "Diagnostic document on the integration of ACTO regional strategies\ninto CITES implementation actions for tree species in the Amazon region\n(15%):\nUp to 55 days after signing the contract, through prior analysis and approval of\nthe Report containing the diagnostic document.",
+      "length": 772,
+      "overlap_length": 273,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 20
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0021",
+      "text": "Document containing a portfolio of project profiles to implement the\nCITES Amazon regional action plan directed at tree species (15%):\nUp to 235 days after signing the contract, through prior analysis and approval of\nthe PS/ACTO. Information document for CITES CoP19 on the activities carried out\nby ACTO MPs for the implementation of CITES targeting tree species in the\nAmazon region (15%):\nUp to 280 days after signing the contract, through prior analysis and approval of\nthe PS/ACTO.",
+      "overlap_text": "Report on the activities of validation, complementation and\nimplementation of the Amazon Regional Action Plan for the implementation of\nCITES directed at tree species (20%):\nUp to 175 days after signing the contract, through prior analysis and approval of\nthe Plan by the PS/ACTO.",
+      "length": 486,
+      "overlap_length": 280,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 21
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0022",
+      "text": "Final Report (20%):\nUp to 300 days after signing the contract, through prior analysis and approval of\nthe final Document containing:\nThe executive summary of the diagnostic document with information on the main\nprograms, projects or initiatives / actions that are binding on the actions aimed at the\nimplementation of CITES for tree species. The executive summary of the Amazon Regional Action Plan for the implementation of\nCITES directed at tree species, including the main actions to be implemented for each\nline of action. This summary should also be accompanied by a PowerPoint presentation. The executive summary of the project portfolio, containing a synthesis of each project\nprofile.",
+      "overlap_text": "Information document for CITES CoP19 on the activities carried out\nby ACTO MPs for the implementation of CITES targeting tree species in the\nAmazon region (15%):\nUp to 280 days after signing the contract, through prior analysis and approval of\nthe PS/ACTO.",
+      "length": 692,
+      "overlap_length": 256,
+      "sentence_count": 4,
+      "has_overlap": true,
+      "order": 22
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0023",
+      "text": "A synthesis of the information document prepared for CITES CoP19 on the activities\ncarried out by ACTO CMs for the implementation of CITES directed at the tree species\nof the Amazon region. Each report / product must be presented in Spanish in two (2) originals in physical (Arial\n11 font, printed) and magnetic / digital media accompanied by pertinent supporting\ndocumentation (documents and annexes with drawings and graphics, tables, jpg maps,\nphotos, interviews, contact lists, shapefiles, databases in Excel or others, etc.). Each report/product must contain at least the following document structure: 1-introduction; 2- Antecedent; 4- results; 5- conclusions/recommendations/proposals and\n6- Annexes, all adjusted to the descriptions of this ToR.",
+      "overlap_text": "This summary should also be accompanied by a PowerPoint presentation. The executive summary of the project portfolio, containing a synthesis of each project\nprofile.",
+      "length": 752,
+      "overlap_length": 165,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 23
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0024",
+      "text": "Deadlines for review, adjustments and approval\nThe EU-PS/ACTO will evaluate and approve the products and will have a maximum\nperiod of five (5) business days for review and comments. The adjustments and raising of observations, if they exist, will be made by the\nconsultancy within a maximum period of five (5) business days to present a new version\nwith the modifications. The reports must be approved by the PS/ACTO Bioamazon Project Executing Unit. Academic training\nGraduate in forestry engineering, agronomic engineering or biological sciences. With specialization or postgraduate studies in botany, ecology or biodiversity\nmanagement.",
+      "overlap_text": "Each report/product must contain at least the following document structure: 1-introduction; 2- Antecedent; 4- results; 5- conclusions/recommendations/proposals and\n6- Annexes, all adjusted to the descriptions of this ToR.",
+      "length": 640,
+      "overlap_length": 221,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 24
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0025",
+      "text": "Note: For the submission of candidacies, the profiles of the candidates will be accredited\nwith a simple copy of the title, certificates, certificates, contracts, orders or conformities\nor publications or any other documentation that reliably demonstrates academic training,\nexperience, training and / or training and National Registry of Suppliers (RNP). Later,\nduring the selection process, the PS/ACTO may require verification of the authenticity of\nany of the documents presented in plain copy. General experience\nHave at least seven (7) years of professional experience counted from the\ngraduation of the professional career and have developed services related to the\nimplementation of CITES regarding tree species.",
+      "overlap_text": "Academic training\nGraduate in forestry engineering, agronomic engineering or biological sciences. With specialization or postgraduate studies in botany, ecology or biodiversity\nmanagement.",
+      "length": 720,
+      "overlap_length": 188,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 25
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0026",
+      "text": "Specific experience\nExperience of at least three (3) years in work related to the development of non-detriment findings of CITES tree species. Have at least three (3) studies or publications on timber species within the\nframework of CITES provisions as author or co-author. The consultant should be available to start work immediately. Conditions and workplace\nThe consulting work will be carried out in the consultant's own facilities, using electronic\nmeans to carry out the work. The Bioamazonía Project Executing Unit will make available\nthe Zoom Platform service with the translation from Spanish x English x Spanish for\nRegional meetings.",
+      "overlap_text": "Later,\nduring the selection process, the PS/ACTO may require verification of the authenticity of\nany of the documents presented in plain copy. General experience\nHave at least seven (7) years of professional experience counted from the\ngraduation of the professional career and have developed services related to the\nimplementation of CITES regarding tree species.",
+      "length": 644,
+      "overlap_length": 364,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 26
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0027",
+      "text": "Supervision and Coordination\nThe consultant will be under the supervision of the Executing Unit of the Bioamazonía\nProject and the Executive Directorate of the PS/ACTO, who will make the technical\nobservations they consider necessary for the optimal execution of the consultancy. For monitoring, supervision and follow-up activities, the consultant must provide an\ninstance in the cloud with access to the Executing Unit of the Bioamazonía Project, of\nthe Executive Directorate of the PS/ACTO to execute the follow-up activities. Duration of the consultancy\nThe consultancy will have a duration of one hundred twenty days (10 months) calendar\nfrom the signing of the contract.",
+      "overlap_text": "Conditions and workplace\nThe consulting work will be carried out in the consultant's own facilities, using electronic\nmeans to carry out the work. The Bioamazonía Project Executing Unit will make available\nthe Zoom Platform service with the translation from Spanish x English x Spanish for\nRegional meetings.",
+      "length": 676,
+      "overlap_length": 308,
+      "sentence_count": 3,
+      "has_overlap": true,
+      "order": 27
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0028",
+      "text": "Value of the consultancy\nThe consultancy is for all value, it includes all direct and indirect costs related to fees,\nmobilization, as well as those supplies, equipment and everything necessary for its\nsuccessful implementation. The reference value of the contract may not exceed USD 35,000.00 (Thirty-five\nthousand US dollars). Presentation of the proposal\nAll documentation must be presented in A4 format, with index, numbered sheets,\npresenting at the end a final statement indicating the number of sheets that compose it. The proposal to be presented must follow the script in accordance with ANNEX I. Evaluation of proposals\nThe criteria and scores that will be considered in the evaluation of the proposals are\ndescribed in ANNEX II.",
+      "overlap_text": "For monitoring, supervision and follow-up activities, the consultant must provide an\ninstance in the cloud with access to the Executing Unit of the Bioamazonía Project, of\nthe Executive Directorate of the PS/ACTO to execute the follow-up activities. Duration of the consultancy\nThe consultancy will have a duration of one hundred twenty days (10 months) calendar\nfrom the signing of the contract.",
+      "length": 739,
+      "overlap_length": 396,
+      "sentence_count": 5,
+      "has_overlap": true,
+      "order": 28
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0029",
+      "text": "ANNEX I - ROUTE FOR THE PRESENTATION OF THE DOCUMENTATION\nItem\nDetailing\n\n1. Title\nName of the technical proposal\n\n2. Consultant's information\nConsultant's name\nAddress for correspondence:\nWeb page:\nRUC:\nIdentity:\nCellphone / WhatsApp:\nEmail:\n\n3. Experience of the Consultant\nPresentation of the professional experience of the\nconsultant, presenting in detail his experience in\nmatters related to the Term of Reference (maximum 5\npages). Current summary of services performed\naccording to Table 01. CV of the consultant\nPresent the Curriculum Vitae according to Table 02.",
+      "overlap_text": "The proposal to be presented must follow the script in accordance with ANNEX I. Evaluation of proposals\nThe criteria and scores that will be considered in the evaluation of the proposals are\ndescribed in ANNEX II.",
+      "length": 571,
+      "overlap_length": 213,
+      "sentence_count": 6,
+      "has_overlap": true,
+      "order": 29
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0030",
+      "text": "ANNEX II - CRITERIA FOR EVALUACIÓN\nThe candidate will be evaluated according to the training and professional experience\nrequired, according to the following criteria\n\nDESCRIPTION\nMAXIMUM\nSCORE\nCRITERION: VOCATIONAL TRAINING\nACADEMIC\nTRAINING\nGraduated in forestry engineering, agronomic engineering or\nbiological sciences.",
+      "overlap_text": "Current summary of services performed\naccording to Table 01. CV of the consultant\nPresent the Curriculum Vitae according to Table 02.",
+      "length": 323,
+      "overlap_length": 133,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 30
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0031",
+      "text": "(10 years = 15 points; over 10 years, 1 point per year will be\ncredited, up to a maximum of 5 points)\nWith specialization or postgraduate studies in botany, ecology\nor biodiversity management = 15 points\n(more than 5 years, 1 point will be credited per year, up to a\nmaximum of 5 points)\n\nL EXPERIENCE\nHave at least ten (10) years of professional experience counted\nfrom the graduation of the professional career and have\ndeveloped services related to the implementation of CITES\nregarding tree species\n(10 years = 15 points; over 10 years, 1 point per year will be\ncredited, up to a maximum of 5 points)\nExperience in work related to the development of non-detriment\nfindings of CITES tree species.",
+      "overlap_text": "ANNEX II - CRITERIA FOR EVALUACIÓN\nThe candidate will be evaluated according to the training and professional experience\nrequired, according to the following criteria\n\nDESCRIPTION\nMAXIMUM\nSCORE\nCRITERION: VOCATIONAL TRAINING\nACADEMIC\nTRAINING\nGraduated in forestry engineering, agronomic engineering or\nbiological sciences.",
+      "length": 699,
+      "overlap_length": 323,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 31
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0032",
+      "text": "(10 years = 15 points; over 10 years, 1 point per year will be\ncredited, up to a maximum of 5 points)\nHave at least three (3) studies or publications on timber species\nwithin the framework of CITES provisions as author or co-author\n(3 publications = 15 points; more than 3 publications will be\ncredited 1 point per publication, up to a maximum of 5 points\nThe candidate must send a copy or link of the publications\n\nMAXIMUM TOTAL SCORE\nThe candidate who obtains a score of less than 70 (seventy) points in the sum of the\narticles, will be disqualified.",
+      "overlap_text": "Have at least ten (10) years of professional experience counted\nfrom the graduation of the professional career and have\ndeveloped services related to the implementation of CITES\nregarding tree species\n(10 years = 15 points; over 10 years, 1 point per year will be\ncredited, up to a maximum of 5 points)\nExperience in work related to the development of non-detriment\nfindings of CITES tree species.",
+      "length": 552,
+      "overlap_length": 397,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 32
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0033",
+      "text": "10 | P á g i n a\n\nLIST OF SERVICES IN PROGRESS OR PERFORMED BY THE CONSULTANT\nORDEM\nNUMBER\n(1)\n\nCONTRACTING\nPARTY\n(Name and\ndirection)\n\nCERTIFICATE\n(2)\nBEGINING\n(Month/Year)\nEND\n(Month/Year)\nDATE:\nSIGNATURE OF THE CONSULTANT:\n(1) In chronological order of start dates; (2) Attach copies of the certifications provided by duly certified public or private legal entities,\nindicating in the column the serial number of the corresponding certification. 11 | P á g i n a\n\nTABLE 02\nPROFESSIONAL IDENTIFICATION, TRAINING AND EXPERIENC\nConsultant Name:\nIdentity number:\nSpecialization:\nDate of birth:\nNationality:\nDirection:\nINSTRUCTION (ONLY HIGHER LEVEL), COURSES, IMPROVEMENT, POST GRADUATION, ETC.",
+      "overlap_text": "The candidate must send a copy or link of the publications\n\nMAXIMUM TOTAL SCORE\nThe candidate who obtains a score of less than 70 (seventy) points in the sum of the\narticles, will be disqualified.",
+      "length": 693,
+      "overlap_length": 196,
+      "sentence_count": 2,
+      "has_overlap": true,
+      "order": 33
+    },
+    {
+      "id": "TdR-SP-OTCA-Implementation-of-CITES-arboreal-species-ENG_chunk_0034",
+      "text": "Discrimination\nEducational institution or entity\n\nDuration\nEnding year\n\nPROFESSIONAL EXPERIENCE\nIdentification of the services provided (Object / Nature;\nLocation; Extension; Quantitative)\nRole performed\nExecution Period\nContractor\nFinal client\nMonth/Year\nMonth/Year\nConsultant's Signature:\n(II) ACTO reserves the right to require, for verification purposes, original documents that support the information provided.",
+      "overlap_text": "TABLE 02\nPROFESSIONAL IDENTIFICATION, TRAINING AND EXPERIENC\nConsultant Name:\nIdentity number:\nSpecialization:\nDate of birth:\nNationality:\nDirection:\nINSTRUCTION (ONLY HIGHER LEVEL), COURSES, IMPROVEMENT, POST GRADUATION, ETC.",
+      "length": 416,
+      "overlap_length": 226,
+      "sentence_count": 1,
+      "has_overlap": true,
+      "order": 34
+    }
+  ]
+}

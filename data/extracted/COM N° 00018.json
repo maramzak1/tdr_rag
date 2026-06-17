@@ -1,0 +1,35 @@
+{
+  "filename": "COM N° 00018.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\COM N° 00018.pdf",
+  "num_pages": 1,
+  "language": "fr",
+  "ocr_used": true,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.85,
+    "score": 0.5,
+    "reason": "Aucun signal TdR fort (mots génériques seulement)",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "REPUBLIQUE DU CAMEROUN REPUBLIC OF CAMEROON\nPaix — Travail — Patrie Peace — Work — Fatherland\nMINISTERE DE L’ELEVAGE, DES PECHES MINISTRY OF LIVESTOCK, FISHERIES\nET DES INDUSTRIES ANIMALES AND ANIMAL INDUSTRIES\nSECRETARIAT GENERAL SECRETARIAT GENERAL\nDIRECTION DES AFFAIRES GENERALES en AFFAIRS\nconiUNiQue 3 U () 8 ICIMINEPIAISGIDAGI2022. du‘L_SUIN 2022\nqualifi “fit des consultants ou groupe de consultants suite 4 |'Appel & Manifestation d'Interét N°0009\n/AMI/MINEPIA/CPC/2022 DU 25 AVRIL 2022, relatif a la pré-qualification de consultants ou groupe de consultants pour\nla mise en place d'un programme de développement laitier.\n- ' Le Ministre de I’Elevage, des Péches et des Industries Animales communique :\nFe Décision nf ( 4 5 /DIMINEPIA/SG/DAG/2022 du | i JUIN N2es entreprises ci-apres\nntaté retenues pour la suite de la procédure de passation du marche :\nNote 100 | Rang |\nGroupement Ste OGIVE / TGV | 985 | te\nPLANET INTEGRATED CONSULTANTS 90,5 | me\nGlobal Study Maintenance and Construction F 90 | em\n; TDR CONSULTING Sarl [835 | deme\nLesdites entreprises sont invités a se présenter a la Direction des Affaires Générales dans un deélai\nmaximum de trois (03) jours 4 compter de la publication du present communiqué pour la suite de la procedure\nde passation du marché y afférent.\nA l'application de ce délai, le Ministre de I'Elevage, des Péches et des Industries Animales se reserve\nle droit de na pas considérer l'entreprise n‘ayant respecté les délais, sans qu’ y ait lieu a réclamation. I\n| Yaoundé, it | Sun we\nLe Ministre de |’Elevage, des Péches\net des industries Animales,\n: ———~MAITRE D?OUVRAGE\n<a ou CAME RE w\nSS 6 Of Came;, ay\nOSS 0 7 .\nie ny Kon NY: n,\nge aN \\E Ah =\n* PERE LA\n. ES % Ee ca |\nAmpliations : eG; SS\n- MINMAP Gibat FAS wo\n= ARMP J octeut TAIGA\n; - SOPECAM\n- Archives/Chronos.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "/AMI/MINEPIA/CPC/2022 DU 25 AVRIL 2022, relatif a la pré-qualification de consultants ou groupe de consultants pour"
+}

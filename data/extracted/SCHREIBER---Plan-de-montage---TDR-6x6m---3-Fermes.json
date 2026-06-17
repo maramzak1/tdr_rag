@@ -1,0 +1,46 @@
+{
+  "filename": "SCHREIBER---Plan-de-montage---TDR-6x6m---3-Fermes.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\SCHREIBER---Plan-de-montage---TDR-6x6m---3-Fermes.pdf",
+  "num_pages": 2,
+  "language": "de",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: plan[\\s_-]?de[\\s_-]?montage",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "N°1\n10x\nN°2\nN°3\nN°5\nN°6\nN°7\nN°8\nN°9\nN°10\nN°11\nN°12\nN°13\nN°4\n40x40 | L= 2m90 \n40x40 | L= 2m90 \n30x30 | L= 2m93\n30x30 | L= 3m07\n30x30 | L= 1m16\nFabricant de bâches & chapiteaux\nNOTICE DE MONTAGE\nHANDLEIDING\nASSEMBLY INSTRUCTIONS\nMONTAGEANLEITUNG\n\n6M x 6 \n3 FERMES - 3 BINDER - 3 GEBINTEN - 3 TRUSSES\n1. Assemble the roof frame ;\n2. Place the roof tarpaulin ;\n3. Lift the roof frame on one side and insert the legs ;\n4. Lift the other side of the roof frame and insert the legs ;\n5. Secure the braces, pillars, groundbars, poles with the connecting pins ;\n6. Attach the roof tarpaulin with the rubber loops and hang up the side \n tarpaulins.\n1. Das Dachgestell ineinanderstecken ;\n2. Die Dachplane über das Dachgestell ziehen ;\n3. Das Dachgestell an einer Seite anheben und die Pfosten\n in die Verbindungsstücke schieben ;\n4. Das Dachgestell an der anderen Seite anheben und \n die Pfosten in die Verbindungsstücke schieben ;\n5. Die Verstrebungen, Pfosten und Bodenstangen mit den \n Verbindungsstiften befestigen ;\n6. Die Dachplane mit den Gummischlaufen befestigen und die Seitenplanen\n einhängen.\n1. Assembler tous les éléments formant le toit ;\n2. Placer la bâche de toit ;\n3. Soulever un côté latéral de la tente et emboîter les pieds ;\n4. Soulever l’autre côté de la tente et emboîter les pieds ;\n5. Fixer les bras des pieds, palcer les mâts et assembler \n les barres de sol et avec les broches disponibles ;\n6. Tendre les élastiques de toit et accrocher les bâches de côté.\n1. Het dak frame in elkaar zetten ;\n2. Het dakzeil erover trekken ;\n3. Het dak frame op een lengte optillen en de poten \n in de hoeken inschuiven ;\n4. Het dak frame op de andere lengte optillen en de poten\n in de hoeken inschuiven ;\n5. De versterkingsbalken, poten en grondbalken met de spitten \n bevestigen ;\n6. Het dakzeil met de elastieken spannen en de zijkantzeilen\n ophangen.\nTENTE - TENT - ZELT - MARQUEE\nDroits réservés - Copyright © 2021\nCette ﬁche technique est la propriété de S.A. Schreiber.\nwww.schreiber.be\nChaussée de Liège, 52 - B-4710 - LONTZEN - BELGIUM",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Fabricant de bâches & chapiteaux\nNOTICE DE MONTAGE\nHANDLEIDING\nASSEMBLY INSTRUCTIONS\nMONTAGEANLEITUNG\n\nTENTE - TENT - ZELT - MARQUEE\nDroits réservés - Copyright © 2021\nCette ﬁche technique est la propriété de S.A. Schreiber.\nwww.schreiber.be\nChaussée de Liège, 52 - B-4710 - LONTZEN - BELGIUM",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "Fabricant de bâches & chapiteaux"
+}

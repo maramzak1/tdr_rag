@@ -1,0 +1,695 @@
+{
+  "filename": "COVIDstreamlinedprocurementConsultingservicesFRENCH.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\COVIDstreamlinedprocurementConsultingservicesFRENCH.pdf",
+  "num_pages": 61,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": true,
+  "tdr_classification": {
+    "is_tdr": true,
+    "confidence": 0.95,
+    "score": 10.0,
+    "reason": "Signaux TdR très forts",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Demande de Propositions \nServices de Consultants \n\nBasé sur la Qualification du Consultant ou méthodes \nd’Entente Directe \n\nPour la Passation de Contrats dans le cas des Opérations \nd’Intervention d’Urgence COVID-19 \n\nMAI 2020",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Ce document est protégé par le droit d'auteur. \nCe document ne peut être utilisé et reproduit qu'à des fins non-commerciales. Aucune utilisation \ncommerciale, y compris, sans que cette liste soit limitative, la revente, l’exigence de paiement pour \ny avoir accès, pour le redistribuer, ou pour effectuer des travaux dérivés tels que des traductions \nnon officielles basées sur ce document n'est autorisée.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "Avant-Propos \n\nCe document simplifié est destiné à être utilisé pour demander des propositions et conclure un \nContrat avec une firme de consultant sélectionnée dans le cadre : (i) sélection basée sur la \nQualification du Consultant ; ou (ii) de méthodes de sélection par Entente directe dans le cadre \ndes opérations d’intervention d’urgence COVID-19. \n\nReconnaissant les caractéristiques de la passation de Contrats dans le cadre des opérations \nd’intervention d’urgence, ce document simplifié de passation de Contrats comporte des \ncaractéristiques qui devraient permettre son utilisation pour des montants de Contrats, \ncomme convenu avec la Banque, qui dépassent les seuils normaux pour la sélection fondée \nsur la Qualification du Consultant. \nPour toutes questions relatives à ce DTDP, ou pour obtenir des informations sur la passation \ndes Contrats dans le cadre de projets financés par la Banque mondiale, s’adresser à : \n\nChief Procurement Officer \nDépartement des normes, passation des marchés, et gestion financière (OPSPF) \nThe World Bank \n1818 H Street, NW \nWashington, D.C. 20433 U.S.A. \nhttp://www.worldbank.org \ne-mail: Elaurentiis@worldbank.org",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "Demande de Propositions \nServices de Consultants \n\nPassation de Contrat pour: \n[Insérer l’identification des services de Consultants] \n\nDP No [à compléter] \nIntitulé des services de consultants [à compléter] \nClient : [insérer le nom de l’Agence d’Exécution] \nPays : [à compléter] \nNom du projet : [à compléter] \nDate d’envoi : [Date de l’envoi de la DP aux consultants de la liste restreinte]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "\nTABLE DES MATIÈRES \n\nInvitation à soumettre une proposition \nANNEXE 1 : Termes de Référence .................................................................... \nANNEXE 2 : Formulaire de Soumission de Proposition ................................. \nANNEXE 3: Conditions du Contrat et Formulaires de Contrat \n...................21",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "Invitation à soumettre une proposition \n\nInvitation à soumettre une proposition \n\nRef No : --------------------------------------- \nDate : ----------------------------------------- \nMadame/Monsieur, \nLe [Insérer : Nom de l’Emprunteur] (ci-après dénommé l’ « Emprunteur ») [le cas échéant : \na reçu ou a sollicité un financement de la Banque Internationale pour la Reconstruction et le \nDéveloppement (BIRD) ou l’Association Internationale de Développement (AID)] (la \n« Banque ») et a l’intention d’utiliser une partie de ces fonds pour les paiements au titre du \nContrat pour [insérer : Nom du Projet]. \nLe [insérer : Nom du Client] sollicite votre proposition en vue de la fourniture des services de \nconsultants ci-après (désignés par « les Services ») : [insérer : l’intitulé de la mission]. Pour \nde plus amples renseignements sur les services en question, veuillez consulter les Termes de \nRéférence en Annexe 1. \nValidité de la Proposition \nLa validité de votre Proposition ne devra pas être pour moins de [insérer le nombre de jours] \nà compter de la date de la soumission de la Proposition. \nProposition \nLa Proposition Technique et Financière devra être préparée en utilisant les formulaires fournis \nen Annexe 2. \n[Si le Client a obtenu une exonération des taxes applicables au Contrat, insérer « Le Client a \nobtenu une exonération du paiement par le Consultant de ---- [insérer la description des \ntaxes par exemple la TVA, ou les impôts indirectes, etc.] dans le pays du Client en vertu de \n[insérer la source officielle émettrice de l’exonération]. \nS’il n’y a pas d’exonération dans le pays du Client, insérer ce qui suit : \n« Les informations sur les obligations du Consultant en matière de taxes peuvent être \nobtenues [insérer la source officielle appropriée]. \nLa Proposition Financière ne sera pas ajustée pour l’inflation internationale et locale durant \nl’exécution du Contrat. \nVous pouvez proposer un prix dans une monnaie librement convertible de votre choix en plus \nde la monnaie du pays du Client (pour les coûts locaux le cas échéant).",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "Invitation à soumettre une proposition \n\nClarifications \nToute demande de clarifications relative à cette invitation peut être adressée par écrit à \n[insérer : nom et adresse courriel du représentant du Client] avant [insérer la date et heure]. \nSoumission des Propositions \na. Vous estes invité à soumettre votre Proposition dans [nombre de jours ; qui peut être le \nmême jour, si, compte tenu de l’urgence, les négociations pour conclure un Contrat ont \ncommencé] en utilisant les formulaires joints à l’Annexe 2 et [insérer la méthode la plus \nrapide applicable comme par exemple à travers un système e-procurement]. \n\nb. L’adresse pour la soumission de la Proposition est : \n Attention : [insérer le nom complet de la personne, si applicable] \n Adresse courriel ; ou lien du système e-procurement. \nEvaluation de la Proposition Technique \nLa proposition technique sera évaluée en évaluant l’adéquation des éléments suivants : \n• la qualité de la méthodologie proposée et le plan de travail pour répondre au mandat; et \nLes qualifications et les compétences des experts clés pour le Mandat [incluent les postes clés à évaluer \ntels que le chef d’équipe] \n• [ajouter d’autres critères pertinents, le cas échéant] \nÉvaluation de la proposition financière \nLa proposition financière doit être évaluée pour examiner que le consultant a évalué \nadéquatement la proposition technique. \nNégociations contractuelles et attribution de contrats \nL’attribution du Contrat sera assujettie à la conclusion satisfaisante des négociations. [tenant \ncompte des circonstances, toute négociation pourra être virtuelle] \nLe Client publiera un avis d’attribution du Contrat sur son site Web en libre accès, s’il est \ndisponible, ou dans un journal de circulation nationale ou de l’UNDB en ligne, dans les quinze \n(15) jours suivant l’attribution du Contrat ou dès que possible par la suite. Les renseignements \ncomprendront le nom du consultant retenu, le prix du Contrat, la durée du Contrat et le résumé \nde sa portée. \nDébut des services : \nOn s’attend à ce que les Services commencent le :_______ [insérer jour, mois et année] \nà :_______ [insérer le lieu le cas échéant] . \nConflit d’intérêts \nLe consultant est tenu de fournir des conseils professionnels, objectifs et impartiaux, en tout \ntemps en soutenant les intérêts primordiaux du Client, en évitant strictement les conflits avec",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "Invitation à soumettre une proposition \n\nd’autres mandats ou ses propres intérêts corporatifs, et en agissant sans aucune considération \npour les travaux futurs. \nLe consultant a l’obligation de divulguer au Client toute situation de conflit réel ou potentiel \nqui a une incidence sur sa capacité de servir le meilleur intérêt de son Client. Le défaut de \ndivulguer de telles situations peut entraîner la disqualification du Consultant ou la résiliation \nde son Contrat et/ou des sanctions par la Banque. \nFraud et corruption \nLa Banque exige le respect des lignes directrices de la Banque en matière de lutte contre la \ncorruption et de ses politiques et procédures de sanctions en vigueur, telles qu’elles sont \nénoncées dans le Cadre de sanctions du WBG, comme le prévoit l’Annexe 1 aux Conditions \ndu Contrat. \nDans le cadre de cette politique, le Consultant doit autoriser et amener ses agents (lorsqu’ils \nsont déclarés ou non), les sous-traitants, les fournisseurs de services, les fournisseurs et le \npersonnel, à permettre à la Banque d’inspecter tous les comptes, dossiers et autres documents \nrelatifs à tout processus de liste restreinte, à toute soumission de propositions et à la \nperformance du Contrat (en cas d’attribution) et à les faire vérifier par les auditeurs désignés \npar la Banque. \nAu nom du Client : \nSignature: \nNom: \nTitre/position: \n\nPièces jointes: \nAnnexe 1 : Mandat \nAnnexe 2 : Formulaire de soumission de propositions et pièces jointes \nAnnexe 3 : Formulaires du Contrat",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "ANNEXE 1 : Termes de Référence \n\nANNEXE 1 : Termes de Référence \n\n1. Contexte \n\n2. Objectif (s) du Mandat \n\n3. Portée des services, des tâches (composants) et des livrables attendus \n3.1 ______________________ \n3.2_______________________ \n3.3 [préciser toutes les exigences environnementales et sociales applicables à inclure \ndans la portée des services] \n4. Les exigences en matière de composition et de qualification des équipes pour les experts clés \n[spécifier; parmi les experts clés, comprennent, selon les besoins, Environnementaux et/ou \nSociaux (p. ex. sur l’Hygiène, la Sécurité, l’Exploitation et les Abus Sexuels ).] \n\n5. Exigences de déclaration et calendrier pour les livrables \n[Au minimum, énumérer ce qui suit: \na) format, fréquence et contenu des rapports; \nb) nombre de copies et exigences en matière de soumission électronique ; \nc) dates de soumission; \nd) personnes (indiquer les noms, les titres, l’adresse de soumission) pour les recevoir; etc. \n[Inclure les exigences périodiques et immédiates en matière de rapports sur les aspects \nenvironnementaux et sociaux, selon la nature de l’affectation et les risques \nenvironnementaux et sociaux évalués] \n6. Contribution du Client et Personnel de Contrepartie \na) Services, installations et biens qui seront mis à la disposition du Consultant par le Client; \nb) Le personnel de contrepartie professionnel et de soutien qui sera affecté par le Client à \nl’équipe du Consultant : ----------------------------------[liste le cas échéant]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nANNEXE 2 : Formulaire de Soumission de Proposition \n\n[Lieu, Date] \nÀ : [Nom et adresse du Client] \nMadame/Monsieur, \nNous, soussignés, avons l’honneur de vous proposer nos services pour [Insérer le titre \ndes services de consultants] conformément à votre Invitation de propositions en date du \n[Insérer date] et à notre Proposition. Nous vous soumettons par la présente notre Proposition, \nqui comprend cette Proposition technique et une Proposition financière. \n[Si le Consultant est un groupement, insérer ce qui suit : Nous soumettons notre \nProposition en groupement comme suit : [Insérer la liste indiquant le nom complet et l’adresse \nde chaque partenaire, et identifier le chef de file]. Nous joignons copie [insérer : « de la lettre \nd’intention de former un groupement » ou, si un groupement a déjà été formé, « de l’accord \nde groupement »] signé par chacun des partenaires du groupement, y compris les détails de la \nstructure probable et la confirmation de la responsabilité conjointe et solidaire des partenaires \nde ce groupement. \nSi la Proposition du Consultant contient des sous-traitants, insérer ce qui suit : Nous \nsoumettons notre Proposition comprenant les sous-traitants suivants : [Insérer la liste \nindiquant le nom complet et l’adresse de chacun des sous-traitants.] \nNous déclarons que : \n(a) Tous les renseignements et déclarations figurant dans la Proposition sont \nvéridiques et nous acceptons que toute erreur d’interprétation ou fausse \ndéclaration contenue dans ladite Proposition soit susceptible de conduire à notre \ndisqualification par le Client et/ou une sanction par la Banque. \n(b) Notre Proposition demeurera valide et nous liera jusqu’`[insérer le jour, mois et \nannée]. \n(c) Nous ne nous trouvons pas en situation de conflit d’intérêt. \n(d) Nous confirmons et reconnaissons notre obligation de satisfaire à la pratique de \nla Banque concernant la Fraude et Corruption.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\n(e) ni notre entreprise, ni nos sous-traitants, fournisseurs ou prestataires de services \npour toute partie du Contrat, ne faisons l’objet et ne sommes pas sous le contrôle \nd’une entité ou d’une personne faisant l’objet de suspension temporaire ou \nd’exclusion prononcée par une entreprise du Groupe de la Banque mondiale ou \nd’exclusion imposée en vertu de l’Accord Mutuel d’Exclusion entre la Banque \nmondiale et les autres banques de développement. En outre nous ne sommes pas \ninéligibles au titre de la législation, ou d’une autre réglementation officielle du \npays de l’Acheteur, ou en application d’une décision prise par le Conseil de \nsécurité des Nations Unies ; \n(f) \nNous nous engageons à négocier un Contrat sur la base des personnels-clés \nproposés. \n(g) Notre Proposition a pour nous force exécutoire, sous réserve de modifications \nrésultant des négociations du Contrat. \nLes commissions et les pourboires versés ou à verser par nous à un agent ou à tout tiers relatif \nà la préparation ou à la soumission de cette Proposition et à l’exécution du Contrat, payées si \nnous sommes attributaires du Contrat, sont énumérées ci-dessous: \n\nNom et adresse des Agents \n\nMontant et Monnaie \nObjectif de la Commission \n\n« Si aucun paiement n’est effectué ou promis, ajouter la déclaration suivante : « Aucune \ncommission ou pourboire n’a été ou ne doit être versé par nous à des agents ou à un tiers relatif \nà cette proposition et à l’exécution du Contrat. » \n\nSi notre Proposition est acceptée et le Contrat signé, nous nous engageons à commencer les \nServices au titre du Mandat au plus tard à la date de commencement indiquée dans l’Invitation \nà fournir une Proposition. \nNous reconnaissons que le Client n’est tenu d’accepter une quelconque des Propositions qu’il \naura reçues. \nVeuillez agréer, Mesdames/Messieurs, l’assurance de notre considération distinguée. \n\nSignature du représentant habilité du Consultant : ________________________________ \nNom complet du signataire : _________________________________________________ \nTitre du signataire : ________________________________________________________ \nNom du Consultant (nom de l’entreprise ou du groupement) : _______________________ \nEn capacité de : ___________________________________________________________ \nAdresse : _________________________________________________________________",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nInformation pour le contact (téléphone et courriel) : _______________________________ \n[Pour un groupement, tous les partenaires doivent signer ou seulement le chef de file, auquel \ncas le pouvoir habilitant le signataire à signer au nom de tous les partenaires doit être joint] \nPièces Jointes : \n\n1. Description de l’Approche, Méthodologie et Plan de Travail pour accomplir le \nMandat \n2. Calendrier de travail et plan des livrables \n3. Composition de l’équipe, fonction et contributions des experts clé \n4. CV",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nDescription de l’Approche, Méthodologie et Plan de Travail pour \naccomplir le Mandat \n\n[Structure suggérée de votre Proposition technique] \n\na. Approche technique, Méthodologie, et Organisation de l’équipe du Consultant. S’il vous \nplaît, expliquer votre compréhension des objectifs du mandat tel que décrit dans les Termes \nde Référence (TDR), l’approche technique, et la méthodologie que vous adopteriez pour la \nmise en œuvre des tâches pour livrer les résultats attendus ; le degré de détail de ces \nrésultats ; et décrire la structure et la composition de votre équipe. Vous estes invité à ne \npas répéter ou copier les TDR. \n\nb. Plan de travail et Personnel. Veuillez décrire le plan de mise en œuvre des principales \nactivités/tâches du Mandat, de leur contenu et de leur durée, des phases et \ninterdépendances, des jalons (y compris les approbations provisoires par le Client) et des \ndates de livraison provisoires des rapports. Le plan de travail proposé devrait être conforme \nà l’approche technique et à la méthodologie, en montrant la compréhension des TDR et la \ncapacité de les traduire en un plan de travail et un calendrier de travail réalisables montrant \nles tâches assignées pour chaque expert. Une liste des documents finaux (y compris les \nrapports) à livrer en tant que produit final devrait être incluse ici. Le plan de travail devrait \nêtre conforme au Formulaire de Calendrier de Travail. \n\nc. Commentaires (sur les TDR et sur le personnel et les installations de contrepartie) \n Vos suggestions doivent être concises et au point, et incorporées dans votre Proposition. \nVeuillez également inclure des commentaires, le cas échéant, sur le personnel et les \ninstallations de contrepartie qui seront fournis par le Client. Par exemple, le soutien \nadministratif, les bureaux, les transports locaux, l’équipement, les données, les rapports sur \nle contexte, etc.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nPROGRAMME D’ACTIVITE ET CALENDRIER DES LIVRABLES \n\nLivrables 1 (L-..) \nMois \nTOTAL \nL-1 [par ex. Livrable #1 : Rapport A \n\n1) collecte de données \n\n2) rédaction du rapport \n\n3) rapport préliminaire \n\n4) finalisation suite aux commentaires \n\n5) fourniture du rapport final au \nClient] \n\nL-2 [par ex., Livrable #2 :...............] \n\nFournir la liste des livrables en indiquant le détail des activités y conduisant, ainsi que les autres actions, tels que les approbations à obtenir du Client. Pour \nles missions comportant des étapes successives, indiquer les activités, la fourniture de rapports et les actions requises pour chacune des étapes, séparément. \nLa durée des activités sera indiquée sous la forme d’un diagramme à barres. \nInsérer une légende, si nécessaire à la compréhension du diagramme.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nCOMPOSITION DE L’EQUIPE, ACTIVITES INDIVIDUELLES ET CONTRIBUTION DU PERSONNEL CLE \nNom \nContribution du personnel (en personne/mois) pour chacun des livrables (dont la \nliste figure en TECH-5) \nTemps de contribution total \n(en mois) \nPosition \n\nL-1 \n\nL-2 \n\nL-3 \n\nL-... \n\nSiège \nTerrain \nTotal \nPersonnel clé \n\nPC-1 [par ex. Mr. Abbbb] \n[Chef de \nmission] \n[Siège] \n[2 mois] \n [1.0] \n [1.0] \n\n[Terrain] [0.5 m] \n [2.5] \n [0] \n\nPC-2 \n\nPC-3 \n\n Sous-total \n\nAutres personnels \n\nAP-1 \n\n[Siège] \n\n[Terrain] \n\nAP-2 \n\n Sous-total \n\n Total \n\n1 Pour le personnel clé, la contribution doit être indiquée pour chacun des postes tels qu’identifiés dans les données particulières IC21.1. \n2 Le décompte en mois est effectué à compter du commencement de la mission ou de la mobilisation. Un (1) mois équivaut à vingt-deux (22) jours travaillés \n(facturables). Un jour travaillé (facturable) ne pourra pas être inférieur à huit (8) heures travaillées (facturables). \n3 « Siège » se réfère au travail effectué au bureau dans le pays de résidence de l’expert. « Terrain » se réfère au travail effectué dans le pays du Client ou un \nautre pays différent du pays de résidence de l’expert. \n Contribution à temps complet \n Contribution à temps partiel",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nCURRICULUM VITAE (CV) \n\nTitre du Poste et No. \n[par ex. PC 1 - Chef d’équipe] \nNom de l’expert : \n[Insérer le nom complet] \nDate de naissance : \n[jour/mois/année] \nNationalité/Pays de résidence \n\nEtudes : [Résumer les études universitaires et autres études spécialisées suivies, en indiquant le nom \nde l’école ou université, les années d’étude et les diplômes obtenus] \nExpérience professionnelle pertinente à la mission : [Dresser la liste des emplois exercés depuis \nla fin des études, dans un ordre chronologique inverse, en commençant par le poste actuel ; pour \nchacun, indiquer les dates, le nom de l’employeur, le titre professionnel de l’employé et le lieu de \ntravail ; pour les emplois des dix dernières années, préciser en outre le type de travail effectué et \nfournir, le cas échéant, les noms des clients à titre de références. Les emplois tenus qui sont sans \nrapport avec la mission peuvent être omis.] \n\nPériode \nNom de l’employeur, titre \nprofessionnel/poste tenu. \nRenseignements sur contact \npour références \nPays \nSommaire des activités \nréalisées, en rapport avec \nla présente mission \n[par ex. Mai \n2020-présent] \n[par ex. Ministère de ……, \nconseiller/consultant pour… \n\nPour obtenir références : \nTél…………/courriel…… ; \nM. Bbbbbb, Directeur] \n\nAffiliation à des associations professionnelles et publications réalisées : ________________ \nLangues pratiquées (indiquer uniquement les langues dans lesquelles vous pouvez \ntravailler) : \nCompétences/qualifications pour la mission : \nTâches spécifiques incombant à l’expert \nparmi les tâches à réaliser par l’équipe \nd’experts du Consultant : \nRéférence à des travaux ou missions \nantérieures illustrant la capacité de \nl’expert à réaliser les tâches qui lui seront \nattribuées",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\n Renseignements pour contacter l’expert : \n(courriel \n__________________________________ , téléphone _________________________ ) \n\nCertification : \n\nJe soussigné, certifie que le présent CV me décrit de manière correcte, ainsi que mes qualifications \net mon expérience professionnelle ; je m’engage à être disponible pour réaliser la mission lorsque \ncela sera nécessaire, au cas où le contrat serait attribué. Toute fausse déclaration ou renseignement \nfourni incorrectement dans le présent CV pourra justifier ma disqualification ou mon renvoi par le \nClient, et/ou des sanctions par la Banque. \n[jour/mois/année] \nNom de l’expert \nSignature \nDate \n\n[jour/mois/année] \nNom du représentant autorisé du Consultant \nSignature \nDate \n(la même personne qui est signataire \nde la Proposition)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nRESUME DES PRIX \n\nItem \nPrix \n\n[Supprimer toute \ncolonne non utilisée] \n\n[Insérer Monnaie \nétrangère si utilisée] \n[Insérer Monnaie \nnationale, \nsi utilisée \nPrix de la proposition financière incluant \n\n(1) Rémunération \n\n(2) Autres coûts [Remboursables] \n\nPrix total de la proposition financière : \n[devrait refléter le montant dans le \nFormulaire FIN-1] \n\nImpôts indirects dans le pays du Client estimés – à examiner et finaliser lors de \nnégociation du Contrat (en cas d’attribution) \n(i) \n[insérer type de taxe, par ex. \nTVA ou taxe de transaction] \n\n(ii) \n[par ex. Impôt sur le revenu des \nexperts non -résidents] \n\n(iii) \n[insérer type de taxe] \n\nTotal estimé des impôts indirects dans le \npays du Client :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nSOUS-DETAIL DE LA REMUNERATION \nLorsqu’il est utilisé pour un contrat à rémunération forfaitaire, ce formulaire sera utilisé pour indiquer la base de calcul du prix du \ncontrat, pour le calcul des impôts et taxes lors de la négociation du contrat et, le cas échéant, pour établir le prix à payer au Consultant \npour des prestations supplémentaires à la demande du Client. Ce formulaire ne sera pas utilisé pour effectuer les paiements pour le \ncontrat à rémunération forfaitaire. \nA. Rémunération \n\nNo. \nNom \nPoste \n(cf. TECH-6) \nRémunération \nExpert-mois \nContribution \ntotale en \nExpert/Mois \n(cf. TECH-6) \n[Monnaie # 1- \ncf. FIN-2] \n[Monnaie # 2- \ncf. FIN-2] \n[Monnaie# 3- \ncf. FIN-2] \n[Monnaie \nnationale cf. \nFIN-2] \n\nPersonnel clé \n\nPC-1 \n\n[Siège] \n\n[Terrain] \n\nPC-2 \n\nAutres personnels \n\nAP-1 \n\n[Siège] \n\nAP-2 \n[Terrain] \n\nCoûts totaux",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 20,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nAnnexe A - Négociations financières -Décomposition des taux de \nrémunération \n1. Examen des taux de rémunération \n1.1 La rémunération du personnel comprend les salaires, les charges sociales, les frais \ngénéraux, la marge bénéficiaire, et toute prime ou indemnité versée pour affectation hors \nsiège ou bureau à domicile. Un formulaire indiquant la ventilation des éléments de la \nrémunération est joint. \n1.2 Dans le cas où la DP demande la remise d’une proposition technique seulement, le \nformulaire est utilisé par le Consultant pour préparer les négociations du contrat. Dans le \ncas où la DP demande aussi la remise de la proposition financière, le formulaire doit être \nrempli et joint au Formulaire FIN-3. Les formulaires convenus lors des négociations, \nindiquant la ventilation convenue, font partie du contrat négocié et doivent être inclus dans \nles Annexes D ou C. \n1.3 Lors des négociations, le Consultant doit être disposé à divulguer les états financiers vérifiés \ndes trois derniers exercices, à justifier ses taux, et à accepter que les taux qu’il propose ainsi \nque d'autres aspects financiers fassent l’objet d’un examen approfondi. Le Client, \ndépositaire de fonds publics, doit les dépenser avec prudence. \n1.4 Le détail des taux est examiné ci-après. \n(i) \nle salaire est le salaire brut régulier versé à un employé au siège du Consultant. Il \nn’inclut aucune prime d’affectation hors siège ou autre (sauf si celles-ci sont \ncomprises en vertu de la législation ou d’une réglementation officielle). \n(ii) \nLes primes sont en principe réglées sur les bénéfices réalisés. Le Client ne \nsouhaitant pas effectuer de double paiement, les primes accordées au personnel ne \nfont pas partie du « salaire » et doivent être indiquées séparément. Si la \ncomptabilité du Consultant est telle que le pourcentage de ses charges sociales et \nde ses frais généraux est basé sur le total de ses recettes, primes comprises, ces \npourcentages doivent être ajustés à la baisse de manière proportionnelle. Si la \nlégislation nationale stipule le paiement d’un treizième mois, il n’y a pas lieu \nd’ajuster à la baisse l’élément bénéfice. Toute éventuelle discussion portant sur les \nprimes devra s’appuyer sur les documents comptables audités, qui seront \nconsidérés comme confidentiels. \n(iii) Les charges sociales sont les charges que représentent pour le Consultant les \nprestations non monétaires qu’il accorde à ses employés et comprennent, inter \nalia : les cotisations de retraite, d’assurance maladie et d’assurance vie, ainsi que \ncongés annuels et congés de maladie à la charge du Consultant. À cet égard, le coût \ndes congés pour fête légale ne fait pas partie des charges sociales acceptables, pas \nplus que celui des congés pris pendant une mission si aucun personnel de \nremplacement n’est fourni. \n(iv) Coût des congés. Les règles de calcul du coût du nombre total de jours de congés \nannuels en pourcentage du salaire de base sont normalement les suivantes :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 21,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nCoût des congés en pourcentage du salaire= \n\n[365\n\ncongé\n\njours\n\nw étant les week-ends, fl les jours fériés légaux, a les congés annuels et m les \ncongés de maladie \nIl importe de souligner que les congés peuvent être considérés comme une charge \nsociale uniquement s’ils ne sont pas facturés au Client. \n(v) \nLes frais généraux sont les charges d’exploitation du Consultant qui ne sont pas \ndirectement liées à l’accomplissement de la mission et ne sont pas remboursées \ncomme un poste de coût distinct au titre du Contrat. Il s’agit habituellement des \ndépenses du siège (temps de travail non facturable, temps de travail des cadres qui \nadministrent le projet, loyer, personnel d’appui, frais de recherche, formation du \npersonnel, frais commerciaux, etc.), du coût du personnel qui n’est pas affecté \nactuellement à des activités génératrices de revenu, des impôts sur l’entreprise et \ndes charges de promotion de l’entreprise. Durant les négociations, les états \nfinanciers vérifiés, certifiés par un auditeur indépendant et justifiant les frais \ngénéraux des trois derniers exercices, doivent être disponibles aux fins d’examen, \nainsi que des listes détaillées des éléments constitutifs de ces frais généraux et du \npourcentage du salaire de base que représente chacun d’entre eux. Le Client \nn’accepte pas de payer une marge supplémentaire pour charges sociales, frais \ngénéraux, et autres frais afférents au personnel qui n’est pas employé à titre \npermanent par le Consultant. Dans ce cas, le Consultant peut prétendre seulement \nau paiement des frais administratifs et commissions sur les sommes qu’il facture \nmensuellement pour le personnel sous-traitant. \n(vi) La marge bénéficiaire est normalement calculée sur la somme des salaires, charges \nsociales et frais généraux. Si d’éventuelles primes périodiques sont indiquées, il y \naura en principe une réduction correspondante de l’élément bénéfice. Les frais de \ndéplacement et autres frais remboursables ne peuvent être inclus dans la base de \ncalcul du bénéfice. \n(vii) Indemnité, prime d’affectation hors siège ou indemnités de subsistance : Certains \nconsultants versent des indemnités d’expatriation à leur personnel affecté hors \nsiège ou bureau-domicile. Ces indemnités sont calculées en pourcentage du salaire \net ne peuvent donner lieu à des frais généraux ou bénéfice. Si la législation \napplicable les frappe de charges sociales, le montant correspondant figure sous la \nrubrique charges sociales, le montant net de l’indemnité étant indiqué séparément. \nLes taux communément appliqués par le PNUD dans le pays considéré peuvent \nservir de référence pour l’établissement des indemnités de subsistance.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 22,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nFormulaire Type \nConsultant : \nPays : \nMission : \nDate : \nDéclaration relative aux Coûts et Charges du Consultant \nNous confirmons par la présente que : \n(a) \nles frais de base indiqués dans le tableau ci-joint proviennent des bulletins de paie de \nl'entreprise et reflètent les taux actuels des experts énumérés. Ces taux n'ont pas subi \nd’augmentation autre que la majoration annuelle normale selon la politique appliquée \npar l’entreprise à son personnel ; \n(b) \nles copies conformes des derniers bulletins de paie des experts listés sont joints; \n(c) \nles frais de mission en dehors du siège indiqués ci-dessous sont ceux que l’entreprise a \naccepté de payer pour cette mission aux experts mentionnés ; \n(d) \nles pondérations énumérées dans le tableau ci-joint pour les charges sociales et les frais \ngénéraux sont basées sur le coût moyen des trois dernières années tels que représentés \npar les états financiers de l'entreprise, et \n(e) \nces pondérations relatives aux charges sociales et aux frais généraux ne comprennent \npas les primes ou tout autre type de rémunération. \n\n[Nom du Consultant] \n\n(Signature du Représentant Habilité) \nDate \n\nNom : \n\nTitre :",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 23,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nDéclaration des coûts et des charges du Consultant \n(Formulaire Type I) \n(Libellé en [indiquer la monnaie*]) \n\nPersonnel \nNom \nPoste \nSalaire de base \npar mois/jour/ \nheure ouvrable \nCharges \nSociales 1 \nFrais \ngénéraux 1 \nSous-total \nMarge \nbénéficiaire \n(profit) 2 \nIndemnités \nde mission en \ndehors du \nbureau 1 \nTaux fixe \nproposé par \nmois/jour/heure \nouvrable \nTaux fixe proposé \npar mois/jour/ \nheure ouvrable 1 \nBureau \n\nPays du Client \n\n* Si plus d'une monnaie est utilisée, utilisez-le(s) tableau(x) supplémentaire (s) pour chaque devise \n1. Exprimé en pourcentage de (1) \n2. Exprimé en pourcentage de (4)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 24,
+      "text": "ANNEXE 2 : Formulaire des Soumission de Proposition \n\nDECOMPOSITION DES AUTRES DEPENSES [REMBOURSABLES] \nLorsqu’il est utilisé pour un contrat à rémunération forfaitaire, les renseignements fournis seront \nutilisés pour indiquer la base de calcul du prix du contrat, le calcul des impôts et taxes lors de la \nnégociation du contrat et, le cas échéant, pour établir le prix à payer au Consultant pour des \nprestations supplémentaires à la demande du Client. Ce formulaire ne sera pas utilisé pour effectuer \nles paiements pour le contrat à rémunération forfaitaire. \nType de dépenses \nRemboursable \nUnité \nCoût \nunitaire \nQuantité \n[Monnaie \nétrangère] \n[Monnaie \nnationale si \nutilisée] \n\n[ex Per diem **] \n[Jour] \n\n[ex voyages internationaux] \n[Billet] \n\n[ex transport de/vers \naéroport] \n[Voyage] \n\n[ex Coût de communication \nentre [Insérer lieu] et [Insérer \nlieu]] \n\n[ex reprographie de rapports] \n\n[ex location de bureaux] \n\n\n[formation du personnel du \nClient – si prévu dans les TdR] \n\nCoût total \n\nLégende : Le « per diem » est payé pour chaque nuit que le personnel doit passer en dehors de \nson lieu de résidence habituel pour les besoins du Contrat. Le Client peut imposer un montant \nmaximal.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 25,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nANNEXE 3: Conditions du Contrat et Formulaires de \nContrat",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 26,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nCONDITIONS DU CONTRAT ET FORMULAIRES DU MARCHE \n\nTable des Matières \n\nModèle de Contrat .....................................................................................25 \nII. Conditions du Contrat \n...............................................................................28 \nDispositions générales \nDéfinitions............................................................................................. \nInformations Spécifiques sur le Contrat ............................................... \nAutorité du Chef de File ....................................................................... \nReprésentants autorisés \nNorme de Performance ......................................................................... \nConfidentialité....................................................................................... \nFraude et Corruption ............................................................................. \nModifications ou variantes \n10. \nResponsabilité du Consultant \n11. \nAssurance à la charge du Consultant .................................................... \n12. \nDroit de propriété du Client eu égard aux rapports et Documents ....... \n13. \nEquipements, Véhicules et Matériaux .................................................. \n14. \nTravail Forcé \n15. \nTravail des Enfants ............................................................................... \n16. \nNon-discrimination et Egalité des Chances .......................................... \n17. \nObligations en matière d’Hygiène et de Sécurité ................................ \n18. \nForce Majeure ....................................................................................... \n19. \nSuspension ............................................................................................ \n20. \nRésiliation ............................................................................................. \nB. EXPERTS DU CONSULTANT ET SOUS_TRAITANTS \n22. \nRemplacement de Personnel-clé ........................................................... \n23. \nRetrait de personnel ou de sous-traitant et Approbation pour des \npersonnels-clé additionnels ",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 27,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nC. OBLIGATIONS DU CLIENT .............................................................................. \n24. \nAssistance et Exonérations ................................................................... \n25. \nAccès au site du Projet \n26. \nModification du Droit applicable concernant les impôts et taxes \n27. \nServices, Installations et Propriétés du Client....................................... \n28. \nPersonnel de Contrepartie ..................................................................... \nD. EQUITE ET BONNE FOI ................................................................................... \n29. \nBonne foi \nE. REGLEMENT DES DIFFERENDS..................................................................... \n30. \nRèglement amiable................................................................................ \n31. \nRèglement des différends \nANNEXE A – TERMES DE REFERENCE \nANNEXE B – EXPERTS CLES ................................................................................ \nANNEXE C – SOUS-DETAIL DU MONTANT DU CONTRAT .......................... \nANNEXE C – ESTIMATION DU MONTANT DE LA REMUNERATION ....... \nANNEXE C – ESTIMATION DES DEPENSES REMBOURSABLES ................ \nANNEXE D - FORMULAIRE DE GARANTIE DE REMBOURSEMENT DE \nL’AVANCE ................................................................................................................. ",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 28,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nCONTRAT DE CONSULTANTS POUR PRESTATIONS DE SERVICES \n\nNom du Projet __________________________________ \n[Prêt/Crédit/Don] No.______________________________ \nIntitulé de la Mission : ____________________________ \nContrat No. _____________________________________ \nEntre \n[Nom du Client] \n[Nom du Consultant] \n\nDate : __________________________________",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 29,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nModèle de Contrat \nINSERER LE TYPE DE CONTRAT SOIT « REMUNERATION FORFAITAIRE »OU « AU \nTEMPS PASSE \n(Le texte proposé entre crochets [ ] est optionnel ; toutes ces notes doivent être supprimées dans le \ntexte final) \nLe présent CONTRAT (intitulé ci-après le « Contrat ») est passé le [jour] jour du [mois] de \n[année], entre, d’une part, [nom du Client] (ci-après appelé le « Client ») et, d’autre part, [nom \ndes Consultants] (ci-après appelé le « Consultant »). \n[Si le Consultant est constitué de plusieurs entités, le texte ci-dessus doit être modifié en partie \ncomme suit : « … (ci-après appelé le « Client ») et, d’autre part, un groupement constitué des \nsociétés suivantes, dont chacune d’entre elles sera conjointement et solidairement responsable à \nl’égard du Client pour l’exécution de toutes les obligations contractuelles, à savoir : [nom du \nmembre du groupement] et [nom du membre du membre du groupement] (ci-après appelés le \n« Consultant »). »] \nATTENDU QUE \n(a) \nle Client a demandé aux Consultants de fournir certaines prestations de services « telles \nque définies dans le présent Contrat (ci-après intitulées les « Services ») ; \n(b) \nle Consultant, ayant démontré au Client qu’il a l’expertise professionnelle, le Personnel \net les ressources techniques requises, a convenu d’exécuter les Services conformément \naux termes et conditions arrêtés au présent Contrat ; \n(c) \nle Client a reçu [ou a sollicité] un [prêt/crédit/don] de [insérer comme approprié « la \nBanque internationale pour la Reconstruction et le Développement (BIRD) ou \nl’Association internationale de Développement (AID) en vue de contribuer au \nfinancement du coût du Projet et des Prestations et se propose d’utiliser une partie de \nce [prêt/crédit/don] pour régler les paiements autorisés dans le cadre du présent \nContrat, étant entendu : (i) que les paiements effectués par la Banque ne seront \neffectués qu’à la demande du Client et sur approbation de la Banque, (ii) que ces \npaiements seront soumis à tous égards aux termes et conditions de l’Accord de \n[prêt/crédit/don] ; ledit accord de financement interdit tout retrait du compte de prêt \ndestiné au paiement de toute personne physique ou morale, ou de toute importation de \nfournitures lorsque, ledit paiement, ou ladite importation, tombe sous le coup d’une \ninterdiction prononcée par le Conseil de Sécurité de l’Organisation des Nations Unies, \nau titre du Chapitre VII de la Charte des Nations Unies, et (iii) qu’aucune Partie autre \nque le Client ne peut se prévaloir des dispositions de l’Accord de [prêt/crédit/don], ni \nprétend détenir une créance sur les fonds provenant du [prêt/crédit/don].",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 30,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nEN CONSÉQUENCE, les Parties ont convenu ce qui suit : \n\nLes documents suivants ci-joints sont considérés partie intégrante du présent Contrat : \n(a) \nles Conditions du Contrat (y compris l’Annexe 1 – Fraude et Corruption) \n (b) les Annexes \nAnnexe A : Termes de Référence \nAnnexe B : Personnel clé \nAnnexe C : [Pour les contrats `rémunération forfaitaire, insérer : « Le sous-détail \ndes prix du contrat ; Pour les contrats à rémunératopn basée sur le Temps passé, \ninsérer « Co6ut estimé de la rémunération ; et le Coût estimé des Dépenses \nRemboursables] \nAnnexe D : Formulaires de garantie bancaire pour le remboursement de l’avance \n\nEn cas de différence entre les documents ci-avant, l’ordre de priorité ci-après prévaudra pour \nleur interprétation : les Conditions, y compris l’Annexe 1, l’Annexe A, l’Annexe B, l’Annexe \nC et l’Annexe D. Toute référence audit Contrat s’entendra comme incluant, lorsque le \ncontexte le permettra, la référence aux Annexes. \nLes droits et obligations réciproques du Client et du Consultant sont ceux figurant au \nContrat ; en particulier : \n(a) \nle Consultant fournira les Services conformément aux conditions du Contrat ; et \n(b) \nle Client effectuera les paiements au Consultant conformément aux dispositions du \nContrat. \nEN FOI DE QUOI, les Parties au Contrat ont fait signer le Contrat en leurs noms respectif le jour \net l’an ci-dessus : \n[Pour faciliter la passation du marché d’urgence, si acceptable par le Client et le Consultant, la \nsignature électronique de l’accord de contrat par l’utilisation de « DocuSign » est \nrecommandée.] \nPour [le Client] et en son nom \n\n[Représentant autorisé – nom, titre et signature] \nPour [le Consultant] et en son nom \n\n[Représentant autorisé – nom, titre et signature]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 31,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n[Pour le cas d’un Groupement, soittous les membres du Groupement doit apparaître comme \nsignataire ou seul le Chef de file signera, auquel cas le pouvoir l’habilitant à signer au nom de \ntous les partenaires doit être joint.] \n\nPour et au nom de chacun des Partenaires du Consultant [insérer le Nom du Groupement] \n[Nom du Chef de file] \n\n[Représentant autorisé au nom des partenaires du Groupement] \n[Ajouter des emplacements de signature pour chacun des partenaires, si tous sont signataires]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 32,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nII. Conditions du Contrat \nA. DISPOSITIONS GENERALES \n1. Définitions \n1.1. A moins que le contexte ne le requière différemment, chaque \nfois qu’ils sont utilisés dans le Contrat, les termes ci-après ont \nla signification indiquée : \n(a) « Droit applicable » désigne les lois et autres textes ayant \nforce de loi indiqué dans la Clause 2.1 des CC, au fur et à \nmesure de leur publication et de leur mise en vigueur. \n(b) La « Banque » désigne la Banque Internationale pour la \nReconstruction et le Développement (BIRD) ou \nl’Association Internationale de Développement (AID). \n(c) « L’Emprunteur » désigne le gouvernement, l’agence \ngouvernementale ou toute autre entité ayant signé l’accord \nde financement avec la Banque. \n(d) « CC » signifie les Conditions du Contrat. \n(e) Le « Client » désigne l’agence d’exécution avec laquelle \nle Consultant sélectionné signe le Contrat de prestations \nde services. \n(f) « Le Personnel du Client » désigne le personnel, la main \nd’œuvre et autres employés (le cas échéant) du Client \nengagé à remplir les obligations du Consultant dans le \ncadre du Contrat ; et tout autre personnel identifié comme \nétant le Personnel du Client, suivant notification du Client \nau Consultant. \n(g) Le « Consultant » désigne la personne morale ou l’entité \nlégale qui peut fournir ou qui fournit les prestations au \nClient en vertu du contrat signé. \n(h) Le « Contrat » désigne l’accord signé par le Client et le \nConsultant et tous les documents annexés énumérés au \nparagraphe 1 du Formulaire de Contrat. \n(i) « Jour » désigne une journée calendaire, sauf si stipulé \nautrement. \n(j) « Date d’entrée en vigueur » désigne la date à laquelle le \nContrat entrera en vigueur, conformément à la Clause 2.1 \ndu CC. \n(k) « Experts » désigne collectivement le personnel-clé ou \ntout autre personnel du Consultant, des sous-traitants ou \ndes partenaires de groupement assignés par le Consultant \npour la réalisation des services ou une partie de ceux-ci \ndans le cadre du contrat.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 33,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n(l) « Monnaie étrangère » : toute monnaie autre que celle du \npays du Client. \n(m) « Gouvernement » : le Gouvernement du pays du Client. \n(n) « Groupement » désigne une association de deux \nConsultants ou plus disposant, ou non, d’une personnalité \njuridique distincte de celle des partenaires le constituant, \ndans lequel un des partenaires dispose de l’autorité afin de \nmener les affaires au nom et pour le compte de tous les \npartenaires du groupement, et dont les partenaires sont \nconjointement \nsolidairement \nresponsables \nl’exécution du Contrat vis-à-vis du Client. \n(o) « Personnel-clé » désigne un expert fourni par le \nConsultant, dont les qualifications professionnelles, le \nsavoir-faire, les connaissances et l’expérience sont \nessentielles à la réalisation des Services dans le cadre du \nContrat, et dont le CV a été pris en compte pour \nl’évaluation technique de la Proposition du Consultant. \n(p) « Monnaie nationale » : la monnaie du pays du Client. \n(q) « Autre personnel » désigne un personnel fourni par le \nConsultant ou un sous-traitant, affecté à la réalisation des \nServices ou d’une partie des Services dans le cadre du \nContrat. \n(r) « Partie » : le Client ou le Consultant, selon le cas ; et, \n« Parties » : le Client et le Consultant. \n(s) « Services » : désigne les prestations devant être \neffectuées par le Consultant dans le cadre du Contrat, \ndécrits à l’Annexe A jointe. \n(t) « Sous-Traitant » : désigne toute personne physique ou \nmorale avec laquelle le Consultant passe un accord en vue \nde sous-traiter une partie des prestations, le Consultant \ndemeurant responsable vis-à-vis du Client tout au long de \nl’exécution du Contrat. \n(u) « Tiers » désigne toute personne ou entité autre que le \nGouvernement, le Client, le Consultant ou ses Sous-Traitants. \n2. Informations \nSpécifiques sur le \nContrat \n2.1. Général \n[Insérer l’une des deux options suivantes pour le point (a)] \n[ ] Option 1 – Contrat forfaitaire] \na) Prix du contrat [Modifier le cas échéant]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 34,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nLe prix du contrat est le suivant :----------------- [insérer le \nmontant et la monnaie/ies le cas échéant] [indiquer « \ninclusif» ou «exclusif»] des impôts indirects locaux. \nToute taxe locale indirecte payante à l’égard de ce contrat, \npour les Services fournis par le Consultant doit [insérer le \ncas échéant: \"être payé\" ou \"remboursé\" par le Client \n[insérer le cas échéant: \" pour \" ouau \" ] Consultant. \nLe montant de ces taxes est ------------- [insérer le montant \ntel qu’il a été finalisé lors des négociations du Contrat sur \nbase des estimations fournies par le Consultant] \nCalendrier des paiements [Modifier le cas échéant] \nLe calendrier des paiements est spécifié ci-dessous : \n• Une avance de démarrage de [insérer le % du prix du \ncontrat] dans [insérer le nombre de jours] après \nréception d’une garantie bancaire pour avance de \ndémarrage par le Client. L’avance de démarrage sera \nannulée par le Client en parts égales par rapport aux \nversements \nforfaitaires \n[Pour \nles \nopérations \nd’urgence COVID, l’avance de démarrage jusqu’à \n10% peut être effectués sans garantie bancaire \néquivalente]. \n• [insérer le montant et la monnaie] dans [insérer le \nnombre de jours] suivant la réception du projet de \nrapport par le Client, acceptable pour le Client; \n• [insérer le montant et la monnaie] dans [insérer le \nnombre de jours] suivant la réception du rapport final \npar le Client, acceptable pour le Client. \n[Option 2- Contrats basés sur le Temps Passé] \n(a) Montant du plafond [Modifier le cas échéant] \nPour les services rendus conformément à l’annexe A, le \nClient doit verser au Consultant un montant qui ne doit \npas dépasser un plafond de [insérer le montant et la \nmonnaie/aies]. [indiquer: «inclusif» ou «exclusif»] des \nimpôts indirects locaux. \nToute taxe locale indirecte imposable à l’égard de ce \nContrat pour les services fournis par le Consultant doit \n[insérer le cas échéant: \"être payé\" ou \"remboursé\" par le \nclient [insérer le cas échéant: \" pour \" ou \" \"] le \nConsultant. \nLe montant de ces taxes est ------------- [insérer le \nmontant tel qu’il a été finalisé lors des négociations du",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 35,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nContrat sur la base des estimations fournies par le \nConsultant] \nPaiements [modifier le cas échéant] \n• Une avance de démarrage de [insérer le % du prix \ndu contrat] dans [insérer le nombre de jours] après \nréception d’une garantie bancaire pour avance de \ndémarrage par le Client. L’avance de démarrage sera \nannulée par le Client en parts égales par rapport aux \nversements \nforfaitaires \n[Pour \nles \nopérations \nd’urgence COVID, l’avance de démarrage jusqu’à \n10% peut être effectués sans garantie bancaire \néquivalente]. \n▪ Rémunération: Le client paiera le Consultant pour les \nservices rendus au/x taux [Sélectionnez l’option \nappropriée: \" par personne-mois \" ou « par jour » ou \n« par heure » effectivement passé par chaque expert \naprès la date du début ou d’autres dates comme les \nparties peuvent en avoir convenu, conformément aux \ntaux convenus et spécifiés à l’annexe C, dans [insérer \nle nombre de jours] après réception de factures \nsoutenues de manière satisfaisante. \n\n▪ Remboursements: Le Client paie le Consultant pour \nles dépenses remboursables, dans un délai de [insérer \nle nombre de jours] après réception de factures \ndétaillés prises en charge de manière satisfaisante, \nqui doivent consister et être limitées à : \ni) les dépenses normales et coutumières pour les frais \nofficiels \nvoyage, \nd’hébergement, \nd’impression et de téléphone; les déplacements \nofficiels seront remboursés au coût d’un voyage \ninférieur à celui de la première classe et devront \nêtre autorisés par le client; et \n(ii) d’autres dépenses approuvées à l’avance par le \nClient. \n(b) Retards de Paiements: Si le Client retarde les paiements \nau-delà de quinze (15) jours après la période spécifiée \ndans ces CC 2.1 (a), des intérêts seront versés au \nConsultant sur le montant des paiements faisant l’objet \nde retards au taux annuel de [insérer le taux]. \n(c) Les prix contractuels convenus ne seront pas ajustés en \nfonction de l’inflation étrangère et/ou locale pendant \nl’exécution du contrat.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 36,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n(d) Tous les paiements en vertu de ce contrat sont effectués \nsur les comptes du consultant. \nLes comptes sont les : \npour les devises étrangères : [insérer le compte]. \npour la monnaie locale : [insérer le compte]. \n(e) Loi applicable: [Indiquer : « pays du client », à moins \nqu’une autre loi ne s’applique] \n(f) La langue du contrat est la suivante : [insérer le nom de \nla langue]. \n(g) Date d’entrée en vigueur du contrat : [Insérer la date ou \nl’événement, p. ex. signature du contrat par les deux \nparties] \n(h) Confirmation par le Consultant de la disponibilité des \nexperts clés et du début des services : [insérer le nombre \nde jours après la date d’Entrée en Vigueur] \n(i) Expiration du contrat : [Insérer la période de temps par \nexemple six mois] \n(j) Les obligations de fourniture de rapports du Consultant \ndoivent être précisées à l’Annexe A. \n2.2. Tout avis donné par une Partie à l’autre en vertu du Contrat \ndoit être adressé par écrit à l’adresse ci-après en utilisant la \nméthode la plus rapide disponible, comme le courrier \nélectronique avec preuve de réception. \nAdresse pour avis au Client: \n[Attention] \n[titre/position] \n[département/unité de travail] \n[adresse] \n[Adresse postale électronique] \nAdresse des avis au Consultant: \n[insérer le nom de l’agent autorisé à recevoir des avis] \n[titre/position] \n[département/unité de travail] \n[adresse] \n[Adresse postale électronique]. \nLes informations spécifiques au Contrat pour les clauses de \nconditions de contrat (CC) sont énumérées ci-dessous:",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 37,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n2.3. CC 3 : Le Chef de File du Groupement est le suivante : \n[insérer le nom du Chef de File dans le cas d’un Groupement; \nautrement déclarer : « Non applicable »] \n2.4. CC 4 : Les représentants autorisés sont : \nPour le Client : [insérer le nom, le titre] \nPour le Consultant : [insérer le nom, le titre] \n2.5. CC 10 : [Indiquer : « Pas de dispositions supplémentaires » \nou insérer ce qui suit : \n(a) sauf en cas de négligence grave ou d’inconduite délibérée \nde la part du Consultant ou de la part de toute personne ou \nd’une entreprise agissant au nom du Consultant dans \nl’exécution des Services, le Consultant, en ce qui concerne \nles dommages causés par le Consultant aux biens du \nClient, ne doit pas être tenu responsable envers le Client : \n(i) pour toute perte ou dommage indirect ou conséquent; \n(ii) pour toute perte ou dommage direct qui dépasse \n[insérer un multiplicateur, par exemple : un, deux, \ntrois] fois la valeur totale du Contrat; \n(b) Cette limitation de la responsabilité ne doit pas : \n(i) affecter la responsabilité du Consultant, le cas \néchéant, pour les dommages causés à des tiers par le \nConsultant ou toute personne ou entreprise agissant au \nnom du Consultant dans l’exécution des Services; \n(ii) être interprété comme fournissant au Consultant toute \nlimitation ou exclusion de toute responsabilité qui est \ninterdite par la loi applicable dans le pays du Client.\"] \n2.6. CC 11: [Supprimer ce qui n’est pas applicable sauf (a)] \n(a) Assurance responsabilité professionnelle, avec une \ncouverture minimale de ---------------- [insérer le montant \net la monnaie qui ne devrait pas être inférieure au \nmontant plafond total du Contrat) ]; \n(b) Assurance véhicule avec responsabilité à l’égard des tiers \npour les véhicules automobiles utilisés dans le pays du \nClient par le Consultant ou ses experts ou sous-traitants, \navec une couverture minimale de ------ [insérer le \nmontant et la monnaie ou indiquer \"conformément à la loi \napplicable dans le pays du Client\"]; \n(c) L’assurance responsabilité civile à l’égard des tiers, avec \nune couverture minimale de ------- [insérer le montant et \nla monnaie ou indiquer \"conformément à la loi applicable \ndans le pays du Client\"];",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 38,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n(d) La responsabilité de l’employeur et l’assurance \nindemnisation des travailleurs à l’égard des experts et des \nsous-consultants \nconformément \naux \ndispositions \npertinentes de la loi applicable dans le pays du client, \nainsi qu’à l’égard de ces experts, toute telle assurance vie, \nsanté, accident, voyage ou autre, le cas échéant; \n(e) L’assurance contre la perte ou les dommages à : (i) \nl’équipement acheté en totalité ou en partie avec les fonds \nfournis en vertu du présent Contrat, (ii) les biens du \nConsultant utilisés dans l’exécution des Services, et (iii) \ntous les documents préparés par le consultant dans \nl’exécution des Services.] \n2.7. CC 12.2: [S’il n’y a aucune restriction à l’utilisation future de \nces documents par l’une ou l’autre des parties, cette Clause \nCC 2.7 devrait être supprimé. Si les Parties souhaitent \nrestreindre cette utilisation, l’une ou l’autre des options \nsuivantes, ou toute autre option convenue par les Parties, \npourrait être utilisée : \n[Le consultant ne doit pas utiliser ces --- [insérer ce qui \ns’applique...... documents et logiciels ......] à des fins non liées \nau présent Contrat sans l’approbation écrite préalable du \nClient.] \n[OU] \n[Le Client ne doit pas utiliser ces ------------ [insérer ce qui \ns’applique... documents et logiciels......] à des fins non liées \nau présent contrat sans l’approbation écrite préalable du \nConsultant.] \n[OU] \n[Aucune des parties ne doit utiliser ces ------ [insérer ce qui \ns’applique... documents et logiciels......] à des fins non liées au \nprésent Contrat sans l’approbation écrite préalable de l’autre \nPartie.] \n2.8. CC 24.1: [Listez ici toute aide à fournir par le Client, comme \nl’obtention de permis de travail, visas, autorisation par les \ndouanes, obtention de toute exemption de toute obligation de \ns’inscrire dans le pays, etc.] . \n2.9. CC 31 (a): Autorité de désignation d’un Arbitre unique \n[insérer le nom d’un organisme professionnel compétent].",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 39,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n3. Autorité du Chef de \nFile \n3.1. Au cas où le Consultant est un Groupement, les membres \ndésignent un Chef de File tel que spécifié dans la Clause CC \n2.3 pour agir en leur noms dans l’exercice des droits du \nConsultant et les obligations à l’égard du Client dans le cadre \ndu Contrat, y compris et sans limitation de recevoir des \ninstructions et des paiements du Client. \n4. Représentants \nautorisés \n4.1. La prise de toute action exigée ou autorisée, et l’exécution par \nle Client ou le Consultant de tout document exigé ou autorisé \ndans le cadre du Contrat peut être pris ou exécuté par les \nreprésentants autorisés spécifiés dans la Clause CC 2.4. \n5. Norme de \nPerformance \n\n5.1. Le consultant doit effectuer les Services et effectuer les \nServices avec toute la diligence raisonnable, l’efficacité et \nl’économie, \nconformément \naux \nnormes \npratiques \nprofessionnelles généralement acceptées, et observer les \npratiques de gestion saines et utiliser une technologie \nappropriée et un équipement, des machines, des matériaux et \ndes méthodes sûrs et efficaces. \n5.2. Le Consultant a une obligation et doit s’assurer que ses experts \net sous-traitants ont l’obligation de divulguer toute situation de \nconflit réel ou potentiel qui a une incidence sur leur capacité \nde servir le meilleur intérêt de son Client, ou qui peut \nraisonnablement être perçue comme ayant cet effet. Le défaut \nde divulguer ces situations peut entraîner la disqualification du \nConsultant ou la résiliation de son Contrat. \n6. Confidentialité \n6.1. Sauf avec le consentement écrit préalable du Client, le \nConsultant et les experts ne doivent à aucun moment \ncommuniquer avec une personne ou une entité des \nrenseignements confidentiels acquis au cours des Services. Le \nConsultant et les experts ne doivent également à aucun \nmoment rendent publics les recommandations formulées au \ncours ou à la suite des Services. \n7. Fraude et \nCorruption \n7.1. La Banque exige le respect de ses Directives Anti-Corruption \net de ses règles et procédures de sanctions applicables, établies \npar le Cadre des Sanctions du Groupe de la Banque mondiale, \ntelles que décrites dans l’Annexe 1 des Conditions du Contrat. \na. Commissions et \nrétributions \n7.2. Le Client exige que le Consultant l’informe des commissions \net rétributions éventuellement payées ou devant être payées à \ndes agents en rapport avec la Proposition et l’exécution du \nContrat. Le Consultant doit au minimum indiquer le nom et \nl’adresse de l’agent ou tout autre bénéficiaire, le montant et la \nmonnaie de paiement et le motif dudit paiement. Si le \nConsultant \nmanque \nl’obligation \nfournir \nles \nrenseignements ainsi exigés sur les commissions et",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 40,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nrétributions, le Client a le droit de résilier le Contrat et la \nBanque a le droit d’appliquer les sanctions prévues. \n8. Comptabilité, \nInspection et Audit \n8.1. Le Consultant doit tenir et faire tous les efforts raisonnables \npour amener ses sous-traitants à tenir des comptes et des \ndossiers exacts et systématiques à l’égard des Services et, sous \nla forme et les détails, afin d’identifier clairement les \nchangements pertinents de calendrier et coûts. \n8.2. Conformément au paragraphe 2.2 e. de la pièce de jointe 1 aux \nCC, le Consultant doit autoriser et doit amener ses agents \n(lorsqu’ils sont déclarés ou non), les sous-traitants, les \nfournisseurs de services, les fournisseurs et le personnel, à \npermettre, à la Banque et/ou aux personnes nommées par la \nBanque d’inspecter le site et/ou les comptes, dossiers et autres \ndocuments relatifs au processus de passation de marchés, à la \nsélection et/ou à l’exécution du contrat, et à faire vérifier ces \ncomptes, documents et autres documents par les auditeurs \nnommés par la Banque. L’attention du Consultant et de ses \nsous-traitants est attirée sur le CC 7.1 (Fraude et Corruption) \nqui prévoit, entre autres, que les actes visant à entraver \nsensiblement l’exercice des droits d’inspection et de \nvérification de la Banque constituent une pratique interdite \nassujettie à la résiliation de Contrat (ainsi qu’à une \ndétermination de l’inéligibilité en vertu des procédures de \nsanctions en vigueur de la Banque). \n9. Modifications ou \nvariantes \n9.1. Toute modification ou variante des termes et conditions du \nContrat, y compris toute modification ou variante de la portée \ndes Services, ne peut être apportée que par entente écrite entre \nles Parties. Toutefois, chaque Partie doit prendre en \nconsidération toutes propositions de modification ou de \nvariante faite par l’autre Partie. \n9.2. Pour les contrats forfaitaires, toute modification du prix du \nContrat ne peut être apportée que si les Parties ont convenu de \nl’’detendue de la révision des Services en vertu de Clause CC \n9.1 et ont modifié par écrit les Termes de Référence en Annexe \nA. Pour les contrats basés sur le temps passé, pour tout \npaiement supérieur aux plafonds spécifiés dans la Clause CC \n2.1, une modification du contrat est signée par les Parties se \nréférant à la disposition de ce Contrat qui évoque une telle \nmodification. \n10. Responsabilité du \nConsultant \n10.1. Sous réserve de dispositions additionnelles, le cas échéant, \nénoncées ci-dessous, la responsabilité du Consultant en vertu \ndu présent Contrat est prévue par la loi applicable, sous réserve \ndes dispositions additionnelles spécifiées dans la Clause CC \n2.5.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 41,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n11. Assurance à la \ncharge du \nConsultant \n11.1. Le Consultant : (i) doit prendre et maintenir, et doit faire en \nsorte que tout sous-traitants prennent et maintiennent, à ses \nfrais (ou aux frais des sous-traitants, selon le cas), mais sur \naux termes et conditions approuvées par le Client, une \nassurance contre les risques, et pour la couverture spécifiée à \nla Clause CC 2.6, et (ii) à la demande du Client, doit fournir \ndes éléments de preuve au Client montrant que cette assurance \na été prise et maintenue et que les primes actuelles ont donc été \npayées. Le Consultant doit s’assurer qu’une telle assurance est \nen place avant de commencer les Services. \n12. Droit de propriété \ndu Client eu égard \naux rapports et \nDocuments \n12.1. Tous les rapports et les données et informations pertinentes \ntelles que les cartes, diagrammes, plans, bases de données, \nautres documents et logiciels, les dossiers à l’appui ou le \nmatériel compilés ou préparés par le Consultant pour le client \nau cours de l’exécution des Services doivent être confidentiels \net devenir et rester la propriété absolue du Client. Le \nConsultant doit, au plus tard lors de la résiliation ou de \nl’expiration du présent Contrat, livrer tous ces documents au \nClient, ainsi qu’un inventaire détaillé de ceux-ci. Le \nConsultant peut conserver une copie de ces documents, \ndonnées et/ou logiciels, mais ne doit pas utiliser la même chose \nà des fins sans rapport avec le présent Contrat sans \nl’approbation écrite préalable du Client. \n12.2. Si des ententes de licence sont nécessaires ou appropriées entre \nle Consultant et des tiers aux fins de l’élaboration des plans, \ndessins, spécifications, conceptions, bases de données, autres \ndocuments et logiciels, le Consultant doit obtenir l’approbation \nécrite préalable du Client à ces ententes, et le Client a le droit, \nà sa discrétion, d’exiger la récupération des dépenses liées à \nl’élaboration du programme concerné. D’autres restrictions \nconcernant l’utilisation future de ces documents et logiciels, le \ncas échéant, sont spécifiées dans la Clause CC 2.7. \n13. Equipements, \nVéhicules et \nMatériaux \n13.1. Les équipements, les véhicules et les matériaux mis à la \ndisposition du Consultant par le Client, ou achetés par le \nConsultant en totalité ou en partie avec les fonds fournis par le \nClient, doivent être la propriété du Client et doivent être \nmarqués en conséquence. Bien qu’il soit en possession de tels \néquipements, véhicules et matériaux, le Consultant, sauf \nindication contraire par écrit du Client, doit les assurer aux \nfrais du Client pour un montant égal à sa pleine valeur de \nremplacement. \n14. Travail Forcé \n14.1. Le Consultant, y compris ses sous-traitants, ne doit pas \nemployer ou utiliser le travail forcé, ou des personnes ayant \nfait l’objet d’un trafic, conformément aux Clauses 14.2 et 14.3 \ndes CC.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 42,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n14.2. Le travail forcé consiste en tout travail ou service, non effectué \nvolontairement, qui est exigé d’une personne sous la menace \nde la force ou de la menace, et comprend tout type de travail \ninvolontaire ou obligatoire, tels que le travail asservi, le travail \nforcé ou des arrangements similaires de contrat de travail. \n14.3. La traite des personnes est définie comme le recrutement, le \ntransport, le transfert, l’hébergement ou l’accueil de personnes \npar le moyen de la menace ou du recours à la force ou à \nd’autres formes de coercition, d’enlèvement, de fraude, de \ntromperie, d’abus de pouvoir ou de position de vulnérabilité, \nou de donner ou recevoir des paiements ou des avantages pour \nobtenir le consentement d’une personne ayant le contrôle sur \nune autre personne, aux fins de l’exploitation. \n15. Travail des Enfants \n15.1. Le Consultant, y compris ses sous-traitants, ne doit pas \nemployer ou engager un enfant de moins de 14 ans sous réserve \nque la loi nationale précise un âge plus élevé (l’âge minimum). \n15.2. Le Consultant, y compris ses sous-traitants, ne doit pas \nemployer ou engager un enfant entre l’âge minimum et l’âge \nde 18 ans d’une manière qui est susceptible d’être dangereuse, \nou d’interférer avec l’éducation de l’enfant, ou d’être nocif \npour la santé de l’enfant ou son développement physique, \nmental, spirituel, moral ou social. \nLe travail considéré comme dangereux pour les enfants est un \ntravail qui, de par sa nature ou les circonstances dans \nlesquelles il est effectué, est susceptible de mettre en péril la \nsanté, la sécurité ou la moralité des enfants. Ces activités de \ntravail interdites aux enfants comprennent le travail suivant: \n(a) l’exposition à des abus physiques, psychologiques ou \nsexuels; \n(b) le travail sous terre, sous l’eau, en hauteur ou dans des \nespaces confinés; \n(c) le travail avec des machines, des matériels ou des outils \ndangereux, ou impliquant la manipulation ou le transport \nde charges lourdes; \n(d) le travail dans des environnements malsains exposant les \nenfants à des substances, des agents ou des processus \ndangereux, ou à des températures, du bruit ou des \nvibrations préjudiciables à la santé; ou \n(e) le travail dans des conditions difficiles telles que le travail \npendant de longues heures, pendant la nuit ou en \nconfinement dans les locaux de l’employeur. \n16. Non-discrimination \net Egalité des \nChances \n16.1. \nLe Consultant ne doit pas prendre de décisions relatives à \nl’emploi ou au traitement d’experts sur la base de \ncaractéristiques personnelles sans rapport avec les exigences \ninhérentes à l’emploi. Le Consultant doit baser l’emploi",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 43,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nd’experts sur le principe de l’égalité des chances et du \ntraitement équitable, et ne doit pas faire de discrimination en \nce qui concerne les aspects de la relation d’emploi. \n17. Obligations en \nmatière d’Hygiène \net de Sécurité \n17.1. 29.1 Le Consultant, y compris ses Sous-Traitants, doit \nsatisfaire toutes les règles en matière d’hygiène et de sécurité, \nles lois, directives, et tout autre exigence contenue en Annexe \n18. Force Majeure \n\na. Définition \n18.1. Aux fins du Contrat, le terme “ force majeure » signifie tout \névénement hors du contrôle d’une Partie, qui n’est pas \nprévisible, qui est inévitable et qui rend impossible l’exécution \npar une Partie de ses obligations, ou qui rend cette exécution si \ndifficile qu’elle peut être considérée comme étant impossible \ndans de telles circonstances ; les cas de force majeure \ncomprennent, mais ne sont pas limités à : guerres, émeutes, \ntroubles civils, tremblements de terre, incendies, explosions, \ntempêtes, inondations ou autres catastrophes naturelles, \ngrèves, ou autres actions revendicatives, confiscations, ou fait \ndu prince. \n\n18.2. Ne constituent pas des cas de force majeure : (i) les \névénements résultant d’une négligence ou d’une action \ndélibérée d’une des Parties ou d’un de ses Sous-Traitants, \nagents ou employés, (ii) les événements qu’une Partie agissant \navec diligence aurait été susceptible de prendre en \nconsidération au moment de la conclusion du Contrat et \nd’éviter ou de surmonter dans l’exécution de ses obligations \ncontractuelles. \n\n18.3. L'insuffisance de fonds et le défaut de paiement ne constituent \npas des cas de force majeure. \nb. Non-rupture de \nContrat \n18.4. Le manquement de l’une des Parties à l’une quelconque de ses \nobligations contractuelles ne constitue pas une rupture de \nContrat, ou un manquement à ses obligations contractuelles, si \nun tel manquement résulte d’un cas de force majeure, dans la \nmesure où la Partie placée dans une telle situation a pris toutes \nprécautions et mesures raisonnables, pour lui permettre de \nremplir les termes et conditions du Contrat. \nc. Dispositions à \nprendre \n18.5. Une Partie faisant face à un cas de force majeure doit continuer \nde s’acquitter, dans toute la mesure du possible, de ses \nobligations en vertu de ce Contrat et doit prendre toutes les \ndispositions raisonnables pour minimiser les conséquences de \nla force majeure.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 44,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n18.6. Une Partie affectée par un cas de force majeure doit en avertir \nl’autre Partie dans les plus brefs délais et en tout état de cause \nau plus tard quatorze (14) jours après l’apparition de \nl’événement ; apporter la preuve de l’existence et de la cause \nde cet événement ; et de la même façon notifier dans les plus \nbrefs délais à l’autre Partie le retour à des conditions normales. \n18.7. Tout délai accordé à une Partie pour l’exécution de ses \nobligations contractuelles sera prorogé d’une durée égale à la \npériode pendant laquelle cette Partie aura été mise dans \nl’incapacité d’exécuter ses obligations par suite d’un cas de \nforce majeure. \n18.8. Pendant la période où il est dans l’incapacité d’exécuter les \nServices à la suite d’un cas de force majeure, le Consultant, sur \ninstructions du Client, doit \n(a) cesser ses activités et démobiliser, auquel cas il sera \nremboursé des coûts raisonnables et nécessaires encourus \net de ceux afférents à la reprise des Services si le Client le \nlui demande, ou \n(b) continuer l’exécution des Services autant que faire se \npeut, auquel cas, le Consultant continuera d’être rémunéré \nconformément aux termes du Contrat ; il sera également \nremboursé dans une limite raisonnable pour les frais \nadditionnels nécessaires qu’il aurait encourus. \n18.9. En cas de désaccord entre les Parties quant à l’existence ou à la \ngravité d’un cas de force majeure, le différend sera tranché \nconformément aux dispositions des Clauses 30 et 31 des CC. \n19. Suspension \n19.1. Le Client a le droit de suspendre les paiements au Consultant \nen lui envoyant une lettre de notification de suspension si le \nConsultant manque de s’acquitter de ses obligations \ncontractuelles, y compris la fourniture des Services. Cette \nlettre de notification de suspension (i) précisera la nature du \nmanquement et (ii) demandera au consultant d’expliquer la \nraison du manquement et de chercher à y remédier dans une \npériode ne dépassant pas trente (30) jours après la réception \npar le Consultant de la notification de suspension. \n20. Résiliation \n20.1. Le Contrat peut être résilié par l’une quelconque des parties \ndans les conditions ci-après : \na. Par le Client \n20.1.1. Le Client a le droit de résilier le Contrat à la suite de l’un \nquelconque des événements indiqués aux paragraphes (a) à (f) \nde la présente Clause. Dans un tel cas, le Client remettra un \npréavis par notification écrite d’un minimum de trente (30) \njours au Consultant dans le cas des événements visés sous (a) \nà (d), de soixante (60) jours dans le cas des événements visés",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 45,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nsous (e) et de cinq (5) jours dans le cas des événements visés \nsous (f) : \n(a) si le Consultant ne remédie pas à un manquement à ses \nobligations \ncontractuelles, \nsuivant \nnotification \nsuspension conforme aux dispositions de la Clause 19 des \nCC ; \n(b) si le Consultant (ou, si le Consultant est constitué par \nplusieurs entités juridiques, l’un des partenaires) fait \nfaillite ou entre en règlement judiciaire, en liquidation ou \nredressement judiciaire, que ce soit volontairement ou \nnon ; \n(c) si le Consultant ne se conforme pas à la décision finale \nprise à la suite d’une procédure d’arbitrage engagée \nconformément aux dispositions de la Clause 31 des CC; \n(d) si, suite à un cas de force majeure, le Consultant est dans \nl’incapacité d’exécuter une partie substantielle des \nServices pendant une période supérieure à soixante (60) \njours ; \n(e) si le Client, de sa propre initiative et pour quelque raison que \nce soit, décide de résilier le Contrat ; \n(f) si le Consultant manque à son obligation de confirmer la \ndisponibilité du personnel-clé comme exigé à la Clause 2.1 \ndes CC. \n20.1.2. En outre, si le Client établit que le Consultant s’est livré à la \ncorruption ou à des manœuvres frauduleuses, collusoires, \ncoercitives ou obstructives lors de l’obtention ou lors de \nl’exécution du Contrat, le Client a le droit de résilier le Contrat \naprès notification écrite de quatorze (14) jours au Consultant. \nb. Par le Consultant \n20.1.3. Le Consultant a le droit de résilier le Contrat, par notification \nécrite effectuée dans un délai qui ne saurait être inférieur à \ntrente (30) jours suivant l’apparition de l’un des cas décrits \naux paragraphes (a) à (d) ci-après : \n(a) si le Client ne règle pas, dans les quarante-cinq (45) jours \nsuivant réception de la notification écrite du Consultant \nd’un retard de paiement, les sommes qui sont dues au \nConsultant, conformément aux dispositions du Contrat, et \nnon \nsujettes \ncontestation \nconformément \naux \ndispositions de la Clause 2.1 des CC; \n(b) si, à la suite d’un cas de force majeure, le Consultant se \ntrouve \ndans \nl’incapacité \nd’exécuter \nune \npartie \nsubstantielle des Services pendant une période d’au moins \nsoixante (60) jours ;",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 46,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n(c) si le Client ne se conforme pas à la décision finale prise \nsuite à une procédure d’arbitrage conduite conformément \naux dispositions de la Clause 31 des CC; ou \n(d) si le Client a manqué à ses obligations contractuelles et \nn’y a pas remédié dans un délai de quarante-cinq (45) \njours (ou tout délai additionnel que le Consultant aurait \naccepté par écrit) après réception de la notification faite \npar le Consultant de ce manquement. \nCessation des \ndroits et \nobligations \n20.1.4. Tous droits et obligations contractuelles des Parties cesseront \nà la résiliation du Contrat conformément aux dispositions de \nla Clause 20 des CC, ou à l’achèvement du Contrat \nconformément aux dispositions de la Clause 2.1 des CC, à \nl’exception (i) des droits et obligations qui pourraient \ndemeurer à la date de résiliation ou d’achèvement du Contrat, \n(ii) de l’obligation de réserve définie dans la Clause 6 des \nCC, (iii) de l’obligation qu’a le Consultant d’autoriser \nl’inspection, la copie et la vérification des comptes et \nécritures, conformément à la Clause 8 des CC et de coopérer \net assister toute inspection ou investigation, et (iv) des droits \nqu’une Partie pourrait conserver conformément aux \ndispositions du Droit applicable. \nd. Cessation des \nServices \n20.1.5. Sur résiliation du Contrat par notification de l’une des Parties \nà l’autre conformément aux dispositions des Clauses 20a ou \n20b des CC, le Consultant devra, dès l’envoi ou la réception \nde cette notification, prendre les mesures permettant de \nconclure au mieux les Services et tenter de restreindre dans \ntoute la mesure du possible les dépenses correspondantes. En \nce qui concerne les documents préparés par le Consultant, et \nles équipements et autres contributions du Client, le \nConsultant procédera comme indiqué aux Clauses 12 et 13 \ndes CC. \nPaiement à la suite \nde la résiliation \n20.1.6. \nSuite à la résiliation du Contrat, le Client réglera au \nConsultant les sommes suivantes : \n(a) le paiement des Services qui auront été effectués de \nmanière satisfaisante jusqu’à la date de résiliation ; et \n(b) dans les cas de résiliation définis dans les paragraphes (d) \nà (e) de la Clause 20.1.1, le remboursement dans une \nlimite raisonnable des dépenses résultant de la conclusion \nrapide et en bon ordre du Contrat, ainsi que des dépenses \nde rapatriement du personnel du Consultant.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 47,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nB. EXPERTS DU CONSULTANT ET SOUS_TRAITANTS \n21. Description du \npersonnel-clé, \nHoraires de \nTravail, Heures \nSupplémentaires, \netc. \n21.1. Les titres, les descriptions de postes, les qualifications \nminimales et la durée estimative d’engagement nécessaire à \nl’exécution des Services pour les membres clé du Personnelclé du Consultant sont décrits dans l’Annexe B. \n21.2. [ajouter ce qui suit dans le cas de contrat au Temps Passé, \nautrement supprimer] \nLes horaires de travail et congés des Experts sont indiqués en \nAnnexe B. Pour prendre en compte le temps de voyage vers/à \npartir du pays du Client, les Experts livrant les Services dans \nle pays du Client seront réputés avoir commencé ou fini le \ntravail pour accomplir les Services dans un nombre de jours \navant leur arrivée dans le pays, ou après leur départ, tels que \nspécifiés à l’Annexe B. \n\nLes Experts ne seront pas autorisés à être payés pour les heures \nsupplémentaires ni à être payé pour des congés de maladie ou \ndes vacances et la rémunération du Consultant sera réputé \ncouvrir ces rubriques. \nToutes vacances prises par les Experts devront être sujettes à \nune approbation du Consultant qui s’assurera que cette absence \nn’entraînera pas de retard dans les progrès et ou l’impact de la \nsupervision des Services. \n22. Remplacement de \nPersonnel-clé \n22.1. Sauf dans le cas où le Client donne son accord par écrit, aucun \nchangement ne sera apporté au Personnel-clé. \n22.2. Nonobstant ce qui précède, le remplacement de Personnel-clé \ndurant l’exécution du Contrat ne pourra être envisagé qu’après \ndemande écrite formulée par le Consultant et pour des raisons \nindépendantes de la volonté du Consultant, notamment décès ou \nincapacité pour raisons médicales. Dans un tel cas, aux fins de \nremplacement, le Consultant fournira une personne de \nqualification égale ou supérieure, au même taux de rémunération. \n23. Retrait de \npersonnel ou de \nsous-traitant et \nApprobation pour \ndes personnels-clé \nadditionnels \n23.1. Le Consultant doit avoir un code de conduite pour les Experts. \nLe Consultant doit prendre toutes les mesures nécessaires pour \ns’assurer que chaque Expert est mis au courant du code de \nconduite, y compris les comportements spécifiques qui sont \ninterdits tel qu’indiqué dans la Clause CC 23.2, et comprend les \nconséquences de ces comportements interdits. \n23.2. \n Si le Client découvre qu’un des membres du Personnel ou \nsous-traitant : \n(a) persiste dans toute inconduite ou manque de soins;",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 48,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\n(b) s’acquitte de tâches de manière incompétente ou \nnégligente; \n(c) ne se conforme à aucune disposition du Contrat; \n(d) sur la base d’éléments de preuve raisonnables, est \ndéterminé à s’être livré à la fraude et à la corruption \npendant l’exécution des Services; \n(e) s’engage dans le Harcèlement Sexuel, ce qui signifie des \navances sexuelles importunes, des demandes de faveurs \nsexuelles, et d’autres comportements verbaux ou \nphysiques de nature sexuelle avec d’autres experts, ou le \npersonnel du Client ; \n(f) s’engage dans l’Exploitation Sexuelle, ce qui signifie tout \nabus réel ou tenté de position de vulnérabilité, de pouvoir \ndifférentiel ou de confiance, à des fins sexuelles, y \ncompris, sans s’y limiter, en profitant financièrement, \nsocialement ou politiquement de l’exploitation sexuelle \nd’un autre; \n(g) s’engage dans l’Abus Sexuel, c’est-à-dire l’intrusion \nphysique réelle ou menacée de nature sexuelle, que ce soit \npar la force ou dans des conditions inégales ou \ncoercitives; ou \n(h) s’engage dans toute forme d’activité sexuelle avec des \npersonnes de moins de 18 ans, sauf en cas de mariage \npréexistant \nle Consultant doit, à la demande écrite du Client, fournir un \nremplacement. \n23.3. Si le Client estime qu’un des membres du Personnel clé, autre \npersonnel ou sous-traitant n’a pas la compétence nécessaire ou \nse révèle incapable de remplir ses fonctions, le Client a le droit \nde demander son remplacement, en spécifiant les motifs. \n23.4. Tout remplacement de personnel ou sous-traitant doit être \neffectué par un remplaçant dont les qualifications et \nl’expérience sont au moins équivalentes à celles du personnel \nremplacé, et qui doit être acceptable au Client. \n23.5. Le Consultant doit assumer tous les coûts découlant de ou \naccessoires à toute suppression et/ou remplacement de ces \nExperts. \n\n23.6. [Supprimer dans le cas d’un Contrat Forfaitaire] \n\nApprobation d’experts supplémentaires",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 49,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nSi pendant l’exécution du Contrat, d’autres Experts clés sont \ntenus d’exécuter les services, le Consultant doit soumettre au \nClient pour examen et approbation une copie de leurs \ncurriculum vitae (CV). \nLe taux de rémunération payable à ces Experts doit être basé \nsur les taux pour la position des autres Experts qui requièrent \ndes qualifications et expérience similaire. \nC. OBLIGATIONS DU CLIENT \n24. Assistance et \nExonérations \n24.1. Le Client fera son possible pour assister le Consultant selon les \nspécifications de la Clause 2.8 des CC. \n25. Accès au site du \nProjet \n25.1. Le Client garantit au Consultant l’accès libre, gratuit et sans \nentrave aux sites dont l’accès est nécessaire pour l’exécution \ndes Services. Le Client sera responsable pour tout dommage \naux sites ou aux biens, qui peuvent en résulter, et indemnisera \nle Consultant et son Personnel de la responsabilité de tels \ndommages, à moins qu’ils ne résultent d’un manquement ou \nde la négligence du Consultant, Sous-Traitants ou leur \nPersonnel. \n26. Modification du \nDroit applicable \nconcernant les \nimpôts et taxes \n26.1. Si, après la date de signature du Contrat, le Droit applicable \naux impôts et taxes dans le pays du Client est modifié, et qu’il \nen résulte une augmentation ou une diminution des coûts à la \ncharge du Consultant au titre de l’exécution des Services, la \nrémunération et les dépenses remboursables payables au \nConsultant augmenteront ou diminueront en conséquence par \naccord entre les Parties, et les ajustements correspondant \nseront appliqués en conséquence au montant du Contrat. \n27. Services, \nInstallations et \nPropriétés du \nClient \n27.1. Le Client mettra gratuitement à la disposition de Consultant et \ndu Personnel, aux fins de l’exécution des Services, les services, \ninstallations et propriétés indiqués dans les Termes de \nRéférence en Annexe A, aux dates et selon les modalités \nfigurant à ladite Annexe. \n28. Personnel de \nContrepartie \n28.1. Le Client mettra gratuitement à la disposition du Consultant \nles personnels de contrepartie cadre et d’appui, qui seront \nsélectionnés par le Client assisté du Consultant, si cela est \nmentionné à l’Annexe A. \n28.2. Le personnel de contrepartie cadre et d’appui, à l’exclusion du \npersonnel de liaison du Client, travaillera sous la direction \nexclusive du Consultant. Le Client ne pourra pas refuser de \nremplacer un membre du Personnel de contrepartie qui manque \nde d’exécuter sa t6ache d’une façon satisfaisante.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 50,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nD. EQUITE ET BONNE FOI \n29. Bonne foi \n29.1. Les Parties s’engagent à agir de bonne foi vis-à-vis de leurs \ndroits contractuels réciproques et à prendre toute mesure \npossible pour assurer la réalisation des objectifs du Contrat. \nE. REGLEMENT DES DIFFERENDS \n30. Règlement amiable \n30.1. Les Parties feront de leur mieux pour régler à l’amiable les \ndifférends qui pourraient survenir de l’exécution du Contrat, \npar consultation mutuelle. \n30.2. Dans le cas où une des Parties fait objection à une action ou \ndéfaut d’action de l’autre Partie, la première peut notifier par \nécrit à la seconde les motifs du différend, en fournissant tous \ndétails nécessaires. La Partie qui se voit ainsi notifier le \ndifférend examinera celui-ci et répondra par écrit dans les \nquatorze (14) jours à date de la réception de la notification. Si \nelle ne répond pas dans les quatorze (14) jours, ou si le \ndifférend ne peut être résolu dans les quatorze (14) jours \nsuivant la réponse, la Clause CC 31 s’appliquera. \n31. Règlement des \ndifférends \n31.1. Tout différend qui pourrait survenir entre les parties en raison \ndes dispositions contractuelles et qui ne pourrait être réglé à \nl’amiable sera soumis par l’une ou l’autre des parties à un \narbitrage. \n[(a) doit être conservé dans le cas d’un Contrat avec un Consultant \nétranger et (b) doit être retenu dans le cas d’un Contrat avec un \nConsultant qui est un national du pays du client.] \n(a) Si les Parties ne parviennent pas à s’entendre sur la \nnomination d’un arbitre unique dans les trente (30) jours \nsuivant la réception par l’autre partie de la proposition \nd’un nom pour une telle nomination de la part de la Partie \nà l’origine de la procédure, l’une ou l’autre partie peut \ndemander à l’autorité de nomination spécifiée dans la \nClause CC 2.9 de nommer un arbitre unique. \nRègles de procédure. Sauf indication contraire en \nl’espèce, les procédures d’arbitrage doivent être menées \nconformément aux règles de procédure pour l’arbitrage \nde la Commission du Droit du Commerce International \n(UNCITRAL) des Nations Unies en vigueur à la date du \nprésent Contrat. \nLa décision de l’arbitre unique est définitive et exécutoire \net doit être exécutoire dans toute cour de compétence, et",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 51,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nles Parties renoncent par la présente à toute objection ou \nrevendication d’immunité à l’égard de cette exécution. \n(b) Dans le cas d’un différend entre le Client et un Consultant \nqui est ressortissant du pays du Client, le différend doit \nêtre renvoyé à l’arbitrage ou à l’arbitrage conformément \naux lois du pays du Client.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 52,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nII. \nConditions du Contrat \nAnnexe 1 \nFraude et corruption \n(Le texte de cette annexe ne doit pas être modifié) \n1. Objet \n1.1 Les Directives Anti-Corruption de la Banque et la présente section sont applicables à la \npassation des marchés dans le cadre des Opérations de Financement de Projets \nd’Investissement par la Banque. \n2. Exigences \n2.1 La Banque exige, dans le cadre de la procédure de passation des marchés qu’elle finance, de \ndemander aux Emprunteurs (y compris les bénéficiaires de ses financements) ainsi qu’aux \nsoumissionnaires (candidats/proposants), fournisseurs, prestataires de services, entrepreneurs \net leurs agents (déclarés ou non), personnel, sous-traitants et fournisseurs d’observer, lors de \nla passation et de l’exécution de ces marchés, les règles d’éthique professionnelle les plus \nstrictes et de s’abstenir des pratiques de fraude et corruption. \n2.2 En vertu de ce principe, la Banque \na. aux fins d’application de la présente disposition, définit comme suit les expressions \nsuivantes : \nest coupable de « corruption » quiconque offre, donne, sollicite ou accepte, \ndirectement ou indirectement, un quelconque avantage en vue d’influer indûment \nsur l’action d’une autre personne ou entité ; \nii. \nse livre à des « manœuvres frauduleuses » quiconque agit, ou dénature des faits, \ndélibérément ou par négligence grave, ou tente d’induire en erreur une personne ou \nune entité afin d’en retirer un avantage financier ou de toute autre nature, ou se \ndérober à une obligation ; \niii. \nse livrent à des « manœuvres collusoires » les personnes ou entités qui s’entendent \nafin d’atteindre un objectif illicite, notamment en influant indûment sur l’action \nd’autres personnes ou entités ; \niv. \nse livre à des « manœuvres coercitives » quiconque nuit ou porte préjudice, ou menace \nde nuire ou de porter préjudice, directement ou indirectement, à une personne ou à ses \nbiens en vue d’en influer indûment les actions de cette personne ou entité ; et \net se livre à des « manœuvres obstructives » \n(a) \nquiconque détruit, falsifie, altère ou dissimule délibérément les preuves sur \nlesquelles se base une enquête de la Banque en matière de corruption ou",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 53,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nde manœuvres frauduleuses, coercitives ou collusives, ou fait de fausses \ndéclarations à ses enquêteurs destinées à entraver son enquête ; ou bien \nmenace, harcèle ou intimide quelqu’un aux fins de l’empêcher de faire part \nd’informations relatives à cette enquête, ou bien de poursuivre l’enquête ; \n(b) \ncelui qui entrave délibérément l’exercice par la Banque de son droit \nd’examen tel que stipulé au paragraphe (e) ci-dessous ; et \nb. rejettera la proposition d’attribution du marché si elle établit que le soumissionnaire \nauquel il est recommandé d’attribuer le marché est coupable de corruption, directement \nou par l’intermédiaire d’un agent, ou s’est livré à des manœuvres frauduleuses, \ncollusoires, coercitives ou obstructives en vue de l’obtention de ce marché; \nc. outre les mesures coercitives définies dans l’Accord de Financement, pourra décider d’autres \nactions appropriées, y compris déclarer la passation du marché non-conforme si elle \ndétermine, à un moment quelconque, que les représentants de l’Emprunteur ou d’un \nbénéficiaire du financement s’est livré à la corruption ou à des manœuvres frauduleuses, \ncollusoires, coercitives ou obstructives pendant la procédure de passation du marché ou \nl’exécution du marché sans que l’Emprunteur ait pris, en temps voulu et à la satisfaction de la \nBanque, les mesures nécessaires pour remédier à cette situation , y compris en manquant à \nson devoir d’informer la Banque lorsqu’il a eu connaissance desdites pratiques ; \nd. sanctionnera une entreprise ou un individu, dans le cadre des Directives Anti-Corruption \nde la Banque et conformément aux règles et procédures de sanctions applicables du \nGroupe de la Banque, y compris en déclarant publiquement l’exclusion de l’entreprise ou \nde l’individu pour une période indéfinie ou déterminée (i) de l’attribution d’un marché \nfinancé par la Banque ou de pouvoir en bénéficier financièrement ou de toute autre \nmanière1 (ii) de la participation2 comme sous-traitant, consultant, fabricant ou fournisseur \nde biens ou prestataire de services désigné d’une entreprise par ailleurs éligible à \nl’attribution d’un marché financé par la Banque ; et (iii) du bénéfice du versement de fonds \némanant d’un prêt de la Banque ou de participer d’une autre manière à la préparation ou \nà la mise en œuvre d’un projet financé par la Banque. \ne. exigera que les dossiers d’appel d’offres et les marchés financés par la Banque contiennent \nune disposition requérant des soumissionnaires (candidats/proposants), consultants, \nfournisseurs et entrepreneurs, sous-traitants, prestataires de services, fournisseurs, agents, \n\nPour écarter tout doute, les effets d’une telle sanction sur la partie concernée concernent, de manière non exhaustive, (i) le \ndépôt de candidature à la pré-qualification, l’expression d’intérêt pour une mission de consultant, et la participation à un \nappel d’offres directement ou comme sous-traitant, consultant, fabricant ou fournisseur, ou prestataire dans le cadre d’un tel \ncontrat, et (ii) la conclusion d’un avenant ou un additif comportant une modification significative à un contrat existant. \nUn sous-traitant, consultant, fabricant ou fournisseur de biens ou services (différents intitulés sont utilisés en fonction de la \nformulation du dossier d’appel d’offres) désigné est une entreprise ou un individu qui (i) fait partie de la demande de pré \nqualification ou de l’offre du soumissionnaire compte tenu de l’expérience spécifique et essentielle et du savoir-faire qu’il \napporte afin de satisfaire aux conditions de qualification pour une offre déterminée ; ou (ii) a été désigné par l’Emprunteur.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 54,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\net leur personnel qu’ils autorisent la Banque à inspecter3 les documents et pièces \ncomptables et autres documents relatifs à la passation du marché , la sélection et à \nl’exécution du marché et à les soumettre pour vérification à des auditeurs désignés par la \nBanque. \n\nLes inspections menées dans ce cadre sont des vérifications sur pièces du fait de leur nature. Ils comprennent des activités de \nrecherche documentaire et factuelle entreprises par la Banque, ou des personnes désignées par elle, afin de vérifier des aspects \nspécifiques relevant d’une enquête ou d’un audit, tel que l’évaluation de la véracité d’une accusation éventuelle de Fraude et \nCorruption, par le moyen de dispositif approprié. De telles activités peuvent inclure, sans limitation, d’avoir accès à des \ndocuments financiers d’une entreprise ou d’une personne et les examiner, faire des copies de ces documents selon les besoins, \nd’avoir accès à tous autres documents, données et renseignements (sous forme de documents imprimés ou en format \nélectronique) jugés pertinents aux fins de l’enquête ou de l’audit et les examiner, faire des copies de ces documents selon les \nbesoins, avoir des entretiens avec le personnel et toute autre personne, mener des inspections physiques et des visites de site, \net obtenir la vérification de renseignements par une tierce partie.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 55,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nANNEXE A – TERMES DE REFERENCE \n\n[Cette annexe comprend les Termes de Référence définitive (TDR) élaborés par le Client et le \nConsultant au cours des négociations; les dates d’achèvement de diverses tâches; l’emplacement \nde l’exécution pour différentes tâches; les les exigences détaillées pour les rapports ; et la liste \ndes livrables contre lesquels les paiements au Consultant seront effectués (pour les contrats \nforfaitaires); les intrants du Client, y compris le personnel de contrepartie affecté par le Client \npour travailler avec l’équipe du Consultant; les tâches ou actions spécifiques qui nécessitent \nl’approbation préalable du Client. \n\nANNEXE B – EXPERTS CLES \n\n[Insérer un tableau basé sur la proposition technique du Consultant et finalisé lors des \nnégociations du Contrat. Joindre les CV (mis à jour et signés par les Experts clés respectifs) \ndémontrant les qualifications des experts clés.] \n [Pour les Contrats au Temps Passé - Spécifier les heures de travail pour les Experts clés : \nÉnumérer ici les heures de travail pour les experts clés ; temps de voyage à/à partir du pays du \nClient; droit, le cas échéant, aux congés payés ; jours fériés dans le pays du Client qui peuvent \naffecter le travail du Consultant; etc. En particulier: un mois équivaut à vingt-deux (22) jours de \ntravail (facturables). Une journée de travail (facturable) ne doit pas être inférieure à huit (8) \nheures de travail (facturable.]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 56,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nRetenir soit l’Option 1 (pour les contrats forfaitaires) ou l’Option 2 (pour les contrats au \nTemps Passé) \n\n[Option 1 – Contrats forfaitaires \n\nANNEXE C – SOUS-DETAIL DU MONTANT DU CONTRAT \n\n[Insérer le tableau avec les prix unitaires pour arriver au sous-détail du montant forfaitaire. \n\nLe tableau sera basé sur pa Proposition du Consultant et refléter tous changements convenus \navec le Client durant les négociations du Contrat, le cas échéant.] \n\n[Option 2 – Contrats au Temps Passé \n\nANNEXE C – ESTIMATION DU MONTANT DE LA REMUNERATION \n\nTaux mensuels pour les Experts : \n\n[Insérer le tableau avec les taux de rémunération. Le tableau sera basé sur la Proposition du \nConsultant et reflétera tous changements convenus au cours des négociations, le cas échéant.] \n\nLes taux de rémunération convenus sont indiqués dans le formulaire modèle I ci-joint. Ce \nformulaire doit être préparé sur la base de \"Les Présentations du Consultant concernant les Coûts \net les Frais\" soumises par le Consultant au Client avant les négociations du Contrat. \n\nSi le client constate que ces Présentation (soit par le biais d’inspections ou de vérifications en vertu \nde la clause CC 8.2 ou par d’autres moyens) sont matériellement incomplètes ou inexactes, le \nClient a le droit d’introduire des modifications appropriées dans les taux de rémunération affectés \npar ces Présentations matériellement incomplètes ou inexactes. Toute modification de ce type est \nsoumise à un effet rétroactif et, au cas où la rémunération a déjà été versée par le Client avant une \ntelle modification, i) le Client a le droit de compenser tout paiement excédentaire par rapport au \nprochain paiement mensuel aux Consultants, ou (ii) s’il n’y a pas d’autres paiements à effectuer \npar le Client aux Consultants, les Consultants doivent rembourser au Client tout paiement \nexcédentaire dans les trente (30) jours suivant la réception d’une réclamation écrite du Client. \nToute réclamation de ce type par le Client pour remboursement doit être faite dans les douze (12) \nmois civils après réception par le Client d’un rapport final et d’une déclaration finale approuvée \npar le Client",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 57,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nFORMULAIRE I \nSOUS-DETAIL DES TAUX FIXES DU CONTRAT DU CONSULTANT \n\nNous confirmons par la présente que nous avons accepté de payer aux Experts énumérés, qui seront impliqués dans l’exécution des \nServices, les honoraires de base et les allocations d’éloignement du siège social (le cas échéant) indiqués ci-dessous: \n (Exprimé en [insérer le nom de la monnaie]]* \nExperts \nNom \nPoste \n\nRémunération \nExpert-mois \nCharges \nSociales4 \nFrais \nGénéraux5 Sous Total \nProfit6 \nAllocations \nd’Eloignement du \nSiège \nTaux Fixe convenu par \nMois/Jour/Heure de \nTravail \nSiège \n\nTravail dans \nle pays du \nClient \n\n\nSignature \n\nDate \nNom et Titre : ____________________________ \n4 Exprimées en pourcentage de 1 \n5 Exprimés en pourcentage de 1 \n6 Exprimé en pourcentage de 4 \n*Si plus d’une monnaie, ajouter un tableau",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 58,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nANNEXE C – ESTIMATION DES DEPENSES REMBOURSABLES \n(S’APPLIQUE SEULEMENT POUR LES CONTRATS AU TEMPS PASSE ; SUPPRIMER POUR LES \nCONTRATS FORFAITAIRES) \n\n1. [Insérer le tableau avec les taux de dépenses remboursables. Le tableau est fondé sur la \nProposition du Consultant et reflète les changements convenus lors des négociations du \nContrat, le cas échéant. \n\n2. Toutes les dépenses remboursables doivent être remboursées au coût réel, sauf \nindication contraire dans cette annexe, et en aucun cas le remboursement ne sera effectué \nau-delà du montant du Contrat. ]",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 59,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nANNEXE D - FORMULAIRE DE GARANTIE DE REMBOURSEMENT DE L’AVANCE \n[CC 2.1] \n[Lettre à en-tête du Garant ou Code d’identification SWIFT] \nGarantie bancaire d’Avance de Démarrage \nGarant : ___________________________________________ [nom de la banque et adresse de \nla banque d’émission] \nBénéficiaire : \n_______________________________________ [nom et adresse du Client] \nDate : _____________________________________________ [insérer la date] \nGarantie de restitution d’avance no. : __________________ [insérer référence] \nNous avons été informés que _______________________ [nom \nConsultant \ngroupement identique au nom du signataire du Contrat] (ci-après dénommé « le Consultant ») a \nconclu avec le Bénéficiaire le Contrat no. _____________ [numéro du contrat] en date du \n[insérer la date pour l’exécution ____________________ [nom du Contrat et description des \nServices] (ci-après dénommé « le Contrat »). \nDe plus, nous comprenons qu’en vertu des conditions du Contrat, une avance au montant de \n__________________ [insérer la somme en lettres] _________________ [insérer la somme \nen chiffres] est versée contre une garantie de restitution d’avance. \nA la demande du Consultant, nous nous engageons par la présente, sans réserve et irrévocablement, \nà vous payer à première demande, toutes sommes d’argent que vous pourriez réclamer dans la \nlimite de _____________________________ [insérer la somme en lettres] _______________ \n[insérer la somme en chiffres].1 Votre demande en paiement doit comprendre, que ce soit dans la \ndemande elle-même ou dans un document séparé signé accompagnant ou identifiant la demande, \nla déclaration que le Consultant : \n(a) \nn’a pas remboursé l’avance dans les conditions spécifiées au Contrat, spécifiant le \nmontant non remboursé par le Consultant ; ou bien \n(b) \na utilisé l’avance à d’autres fins que les prestations faisant l’objet du Contrat. \nToute demande de paiement au titre de la présente garantie est conditionnelle à la réception par le \nConsultant de l’avance mentionnée plus haut dans son compte portant le numéro \n__________________ [insérer le numéro de compte] à ________________ [nom et adresse de \nla banque]. \n\nLe Garant doit insérer le montant représentant le montant de l’avance soit dans la (ou les) monnaie (s) \nmentionnée(s) au Contrat pour le paiement de l’avance, soit dans toute autre monnaie librement convertible \nacceptable par le Client.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 60,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nLe montant plafond de la présente garantie sera progressivement réduit par déduction des montants \nremboursés par le Consultant comme indiqué sur les décomptes certifiés ou des factures marquées \nde la mention « acquittée » par le Client qui nous seront présentés. La présente garantie expire au \nplus tard à la première des dates suivantes : sur réception des décomptes certifiés par le Client ou \nde facture acquittée indiquant que le Consultant a remboursé la totalité de l’avance mentionnée \nplus haut, ou le _____________________________ [jour] jour de ________ [année].2 Toute \ndemande de paiement doit être reçue à cette date au plus tard. \nLa présente garantie est régie par les Règles uniformes de la CCI relatives aux garanties sur \ndemande, (RUGD) Révision 2010, Publication CCI N° 758. \n[Signature] \n[Note : Le texte en italiques doit être retiré du document final ; il est fourni à titre indicatif en vue \nde faciliter la préparation] \n\nInsérer la date prévue pour l’achèvement du contrat. Le Client doit prendre en compte le fait que, dans le cas de \nprorogation de la durée du Contrat, il devra demander au Garant de prolonger la durée de la présente garantie. \nUne telle demande doit être faite par écrit avant la date d’expiration mentionnée dans la garantie. Lorsqu’il \npréparera la garantie, le Client peut considérer ajouter ce qui suit à la fin de l’avant-dernier paragraphe : « Sur \ndemande écrite du Client formulée avant l’expiration de la présente garantie, le Garant prolongera la durée de \ncette garantie pour une période ne dépassant pas [six mois] [un an]. Une telle extension ne sera accordée qu’une \nfois. »",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 61,
+      "text": "ANNEXE 3 : Conditions du Contrat et Formulaires de Contrat \n\nExemple de Lettre d’Invitation à Négocier \n\n[Utiliser le papier à en-tête du Client] \n\n[Date] \n\nÀ : [nom et adresse du Consultant] \n\nObjet : Invitation pour les négociations du contrat No. . . . . . . . . .. \n\nEn référence à l’invitation à fournir une proposition par nous, [insérer le numéro de référence et la date], \nvotre proposition [insérer le numéro de référence et la date] a été acceptée pour les négociations du \nContrat. \n\nNous vous invitons à négocier un Contrat [Insérer les détails logistiques, les dates et temps pour \nles négociations (qui devraient être virtuelles à la lumière des circonstances COVID-19)] \n\nSignature autorisée : \nNom et Titre du Signataire:",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 2,
+    "letter_newline": 0,
+    "double_space": 2,
+    "total": 4
+  },
+  "title": "commerciale, y compris, sans que cette liste soit limitative, la revente, l’exigence de paiement pour"
+}

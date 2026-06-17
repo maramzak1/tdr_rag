@@ -1,0 +1,18 @@
+{
+  "filename": "TR-2012-006_TDR_WP73.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\TR-2012-006_TDR_WP73.pdf",
+  "num_pages": 0,
+  "language": "unknown",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.99,
+    "score": -99.0,
+    "reason": "Fichier PDF corrompu ou invalide"
+  },
+  "pages": [],
+  "corrections_applied": {},
+  "title": "",
+  "error": "PDF illisible: Failed to open file 'C:\\\\Users\\\\maram\\\\Desktop\\\\tdr-rag\\\\data\\\\raw\\\\TR-2012-006_TDR_WP73.pdf'."
+}

@@ -1,0 +1,1223 @@
+{
+  "filename": "20220113_Network of FAIR-Enabling TDRS_slides.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\20220113_Network of FAIR-Enabling TDRS_slides.pdf",
+  "num_pages": 109,
+  "language": "en",
+  "ocr_used": true,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: slides?|presentation|seminar|webinar",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Towards a network of \nEuropean FAIR-enabling \nTrustworthy Digital Repositories \nCo-organised by FAIRsFAIR, SSHOC and EOSC-Nordic projects\nOnline workshop - 13 January 2022",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Trigger\nFAIRsFAIR, EOSC-Nordic and SSHOC \nrepository support initiatives seeking to \nsustain the efforts.\nToday’s objective\nExplore ideas and needs of such a network.\nProposed outcome\nIdentify steps to progress towards a European \nTDR network.\nhttps://www.fairsfair.eu/events/fairsfair-event/workshop-network-fair-ena bling-trustworthy-digital-repositories-tdrs",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "Programme \nIntroduction\n11:00 - 11:10 Welcome and introduction of the initiative (Ingrid Dillo, DANS)\n11:10 - 11:15 Horizon Europe, INFRAEOSC and a TDR network (Christian Cuciniello, European Commission)\n11:15 - 11:20 EOSC Task Force Long Term Data Preservation (Hervé L’Hours, UKDA)\nOverview of repository support approaches\n11:20 - 11:25 FAIRsFAIR (Linas Cepinskas, DANS)\n11:25 - 11:30 SSHOC (Henri Ala-Lahti, Finnish Social Science Data Archive)\n11:30 - 11:35 EOSC-Nordic (Tuomas J. Alaterä, Finnish Social Science Data Archive)\n11:35 - 11:40 Q&A \nTowards a network of European FAIR-enabling TDRs\n11:40-11:45 Towards a TDR network (Ilona von Stein, DANS) \n11:45-12:25 Discussion\n12:25-12:30 Wrap-up\n*All times indicated above are in CET.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "Registration \nPlease add your name, affiliation and email address to the minutes: \nhttps://bit.ly/TDRnetwork \nZoom call\nPlease mute your microphone if you are not speaking.\nPlease feel free to ask questions via microphone or chat. \nRecording\nThis workshop will be recorded. \nRecording and slides will be made available on FAIRsFAIR website.\nIcon by Freepik on Flaticon.com",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "European network of FAIR-enabling TDRs\nTRUST and FAIR \ncertifications\n~70 \nTDRs\nEuropean FAIR-enabling \nTDR Network\n●Cross-disciplinary/border \ncoordination\n●Trustworthy (LTP) + FAIR \nenabling",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "“y FAIRSFA\nQS) FAIRSFAIR wie\nSat Ae ws te aor es ee ae (re pee ui co a ory ee 4 sae i oe i Bee ee | .\noA = Fee \"Eig te al Geographical spread\nLR oa e Gee European CTS repositories\na & 4 a > “ > = |\nii cen toabe mT Sn git pees) Are ee cmaee rl\ni a Sale UT, cals Rabe\nwe - ¥ ad ang or ites seen aan agen =\nPe ad soe speugchand ae ; er Ee Re eee er ;\nWeterisiees if wise tn be Sonica? Mg ae Noe) een «US\nPome: oo) iss ‘: ath LS mae Ree 28s. OW, ide econ\nRe Seti S a Biya\nPe) Se re\n¥ Vito ssteiz Say = We \" = >. 33\nee Sn OT I LS 2 con oins”\nBaa. Ne. Ee Seamer ie ge As\n, vi tspana SS detec oy ga A aie egal se . <p is ay eS \\ ry 4 ee |\nCf oF an ee x oe oe pecan\n=A ey == Roe pages Kiana\ni ‘ss BPEAY Ne) sal a SALA ME ay 72 @ =e _*\n6 a a nt I eo a _ i",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 3,
+        "double_space": 0,
+        "total": 3
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "European network of FAIR-enabling TDRs\nRegional/National \nNetworks e.g.\nTRUST and FAIR \ncertifications\nDisciplinary \nInfrastructures e.g. \n~70 \nTDRs\nEuropean FAIR-enabling \nTDR Network\n●Cross-disciplinary/border \ncoordination\n●Trustworthy (LTP) + FAIR \nenabling",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "European network of FAIR-enabling TDRs\nEuropean FAIR-enabling \nTDR Network\n●Cross-disciplinary/border \ncoordination\n●Trustworthy (LTP) + FAIR \nenabling\nRegional/National \nNetworks e.g.\nTRUST and FAIR \ncertifications\nDisciplinary \nInfrastructures e.g. \n~70 \nTDRs\nTechnology providers e.g.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "Potential value of the network\nFor the EOSC:\nEnhance repository compliance with EOSC RoP \nHelp implement FAIR and TRUST assessments\nFor researchers:\n• Facilitate researchers’ access to Long Term Preservation\nFor repositories:\n• Promote adoption of FAIR and TRUST practices\n• Strengthen the voice of TDRs in Europe",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "Potential value of the network\nFor all stakeholders involved:\nKeep data FAIR over time",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "HE Work Programme 2023-24: \ndraft priorities of the EOSC-A\nSRIA of the EOSC 2021:\nEOSC will ensure long-term preservation and \nlong-term availability of these research data and \ntools.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "EOSC TF Long Term Data Preservation\nRecommendations on the creation of a European network of \ntrustworthy digital repositories following FAIR-enabling principles with \ndisciplinary and geographical spread.\nRecommendations for EOSC data services to connect to this network \nand a roadmap to further mature the LTP aspects of these repository \nservices.\nhttps://www.eosc.eu/advisory-groups/\nlong-term-data-preservation",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "A ‘ ee ria A JS w . oo “ea\n‘ f el J ~ “x” \" : * = As\nb “a ‘. am BA or we\n‘J . Fe * “hi” >a 2\n‘ , — - ws\n: 5 << <a ‘. 7 Ne ¥ teed .\nening! - |\nank you forlistening! ~ E\na ? \"a é —_—> : ~\ni}. ' : : oo ; 3 J 7 ‘y\n4 ¥ , ‘ y 4 °H/ ® \\ “ *\n‘, - S \\s ~ © eG a\n[< a. ” S ~ ~ re © .\n* ~ PS ‘ : \\ 3 ®: ; - x - a r a",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "European Commission - Christian \nCuciniello, EC\nTrusted repositories and the concept of network of \nTDR in Horizon Europe ",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "Priorities for Open Science\nImprove the practice of research and Develop proper enablers\ninnovation * Rewards and incentives to adopt\n* Openly accessible scholarly Open Science practices, with\npublications responsible use of metrics\n¢ Early sharing of research outputs; * Appropriate skills and education,\nopen methods and resources including for research integrity\n° All digital outputs FAIR, RDM ¢ Open Research Infrastructures\n, including the European Open\n¢ Reproducible results Science Cloud (EOSC)\n. Let ¢ Legal & regulatory environment\nSocietal engagement & responsibility for data and copyright\nTse “2 i i TERE = i spi = :",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "How the EC supports the operationalisation of Open \nScience\nWith projects under WIDERA WP:\nopen access publishing; reforms of research assessment reproducibility of \nresearch results; citizen science\nWith projects under INFRA WP:\nEOSC implementation à Horizon Europe co-programmed partnership\nEOSC federation layer; EOSC core and advanced services; FAIR data \nservices and support to adoption and implementation; governance; skills \nand training; etc. data trusted, virtual, federated environment\nWith HE programme provisions on OS\nWith programme services à to “walk the talk” and “lead by example”",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "Requirements in Horizon Europe\n1. Open access to scientific publications \nBeneficiaries must ensure OA to peer-reviewed scientific publications relating to their \nresults. In particular, they must ensure:\ndeposition in a trusted repository + immediate open access via the repository \nunder CC BY orequivalent (CC BY-NC/CC BY-ND are allowed for long-text formats)\ninformation via the repository about any research output/tools/instruments \nneeded to validate the conclusions of the scientific publication\nMetadata must be open under CC 0 or equivalent, in line with the FAIR principles and \nprovide information about the licensing terms and persistent identifiers, amongst others.\nBeneficiaries (or authors) must retain sufficient intellectual property rights to comply with \nthe OA requirements\nPublication fees are reimbursable only if publishing venue is full open access.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "Requirements in Horizon Europe\n2. Research data management\nBeneficiaries must manage the digital research data in line with the FAIR principles and: \nestablish + regularly update a data management plan (‘DMP’) for generated (and/or \ncollected) data;\ndeposit the data in a trusted repository (federated in the EOSC if required in the call \nconditions) + ensure OA under CC BY, CC 0 or equivalent, following the principle ‘as \nopen as possible as closed as necessary’\nprovide information via the repository about any research output/tools/instruments \nneeded to re-use or validate the data\nMetadata must be open under CC 0 or equivalent (to the extent legitimate interests or constraints are \nsafeguarded), in line with the FAIR principles and provide information about the licensing terms and \npersistent identifiers, amongst others. ",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "Requirements in Horizon Europe\nDefinition of trusted repository\nWhat is required to be TRUSTED\ndisplay specific characteristics of organisational, technical and procedural quality (e.g. secure \nintegrity and authenticity facilitating their use and re-use short- and long-term\noffer explicit information online about their policies, services (e.g. acquisition, access, security \nof content, long-term sustainability of service including funding etc.).\nprovide ideally open access to content free at the point of use\nrespect applicable legal and ethical limitations\nassign persistent unique identifiers to contents (e.g. DOIs, handles, etc.)\nensure metadata sufficiently detailed and of sufficiently high quality following the standards \nof the respective community\nfacilitate mid- and long-term preservation of the deposited material\nhave mechanisms or provisions for expert curation and quality assurance for the accuracy and \nintegrity of datasets and metadata\nmeet generally accepted criteria for security",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 20,
+      "text": "HE - RI - INFRAEOSC tentative list of objectives 2023-2024\nFurther consolidation & development of the EOSC Core, as well as, extension of the \nresource offering via EOSC Exchange\nCompetence centers, supporting research communities\nExpansion of EOSC’s access to resources provided by public authorities\nCross-articulation with sectoral data spaces & other relevant EU cloud & data infrastructures\nFederated network of trusted repositories for data & other research digital objects\nDevelopment of community-based approaches for ensuring and improving the quality of \nscientific software and code\nQuality of data and long-term access and preservation within EOSC\nFAIR and open data sharing in support of the mission: Adaptation to Climate Change;\nPlanning, tracking and assessing scientific knowledge production (e.g., science knowledge \ngraphs, data management plans, extension of metrics);\nSupport to the coordination and consolidation of the EOSC Partnership;\nBuild on the science cluster approach to ensure the uptake of EOSC by all RIs and research \ncommunities.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 21,
+      "text": "Next planned service\nMultidisciplinary cloud based repository\nfor research data and other research digital objects\nHorizontal Expenditure for HE 2021-2022\nprovide a centrally-managed, cloud-based repository platform to offer services at \nno cost to beneficiaries during and after the end of their grants\naccept research data and other outputs from all scientific disciplines (easily \nadaptable to new provisions and practices)\nimplement a reach research data management cycle, including a framework for \ndata curation\nensure the implementation of the FAIR principles in line with the specificity of the \ndifferent communities\nbe included among the service providers of the EOSC federation and in the \nnetwork of trusted repositories\n→ From the new ERA perspective, an EU repository for research data could play a catalytic role towards a wider, \ninterconnected network of general-purpose research repositories operated by research funders at European and national levels",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 22,
+      "text": "A ‘ ee ria A JS w . oo “ea\n‘ f el J ~ “x” \" : * = As\nb “a ‘. am BA or we\n‘J . Fe * “hi” >a 2\n‘ , — - ws\n: 5 << <a ‘. 7 Ne ¥ teed .\nening! - |\nank you forlistening! ~ E\na ? \"a é —_—> : ~\ni}. ' : : oo ; 3 J 7 ‘y\n4 ¥ , ‘ y 4 °H/ ® \\ “ *\n‘, - S \\s ~ © eG a\n[< a. ” S ~ ~ re © .\n* ~ PS ‘ : \\ 3 ®: ; - x - a r a",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 23,
+      "text": "EOSC LTDP TF Overview\nEOSC Long Term Digital Preservation Task Force Overview\nHervé L’Hours/Roxanne Wyns (LTDP TF Co-Chairs)\nWorkshop: European network of Trustworthy Digital Repositories (TDRs)\n2022-01-13",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 24,
+      "text": "EOSC Advisory Groups / Task Forces\nCommunity Consultation on Topics has lead to:\n●5 Advisory Groups containing 13 Task Forces \n●Inform Association/others to help steer the \nimplementation of EOSC\n●Identify strategic gaps and areas for investment as input to \nSRIA\n●Liaise with EOSC projects and offer feedback and advice",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 25,
+      "text": "Task Force topics\nImplementation of EOSC\nRules of Participation compliance monitoring\nPID policy and implementation\nResearcher engagement and adoption\nTechnical challenges on EOSC\nTechnical interoperability of data and services\nInfrastructure for quality research software\nAAI Architecture\nMetadata and data quality\nSemantic interoperability\nFAIR metrics and data quality\nResearch careers and curricula\nData stewardship curricula and career paths\nResearch careers, recognition and credit\nUpskilling countries to engage in EOSC\nSustaining EOSC\nDefining funding models for EOSC\nLong-term data preservation",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 26,
+      "text": "Liaisons for questions / approvals\n• Implementation of EOSC – Suzanne Dumouchel\n• Technical challenges on EOSC – Ignacio Blanquer\n• Metadata and data quality – Sarah Jones\n• Research careers & curricula – Wilhelm Widmark\n• Sustaining EOSC – Bob Jones",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 27,
+      "text": "Horizon Europe Work Programme: TF \nInput\n• Quality of Research Repositories\n\nTask Forces: Infrastructure for Quality Software, Long-Term Data Preservation\n• Long-term access to and preservation of data\n\nTask Forces: AAI Architecture, PID Policy and Implementation; Long-Term Data \nPreservation\n• Other Topics\n\nQuality of Software\n\nLinking to sensitive data from public authorities\n\nAI and access to un-structured and non-standard data\n\nMultilingualism in EOSC\n\nScience Clusters and the long-tail \n\nQuality of Research Data",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 28,
+      "text": "Schedule for inputs to the Work Programme\n12 May 2021 IS RI WP\nHE Adoption 2023-20\nRI configuration of the HE Programme Committee 24\neee adoption\nRI Group of EC Directors\nBee a I ree De ae ee on Sei aoc\nGti wit Wi 8 4.5968 FEF\nStrategic orientations RI draft WP discussions and finalisation\nMid-September: topical December: detailed input Q1 2022: validated input\npriorities 2023-2024 by the by the EOSC-P for by the EOSC-P for\nEOSC-P INFRAEOSC call topic INFRAEOSC call topic\ndefinition revision\nEarly October: January: Early June:\n‘draft orientations’ for ‘first draft’ ‘Pre-ISC draft’\nWP2023-2024 WP2023-2024 WP2023-2024\nURUPEAN OPEN",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 29,
+      "text": "Horizon Europe Work Programme: Next steps\n• LTDP EC meetings initiated\n• LTDP TF inputs to WP 23/24 provided\n• EOSC-Association summarised and shared with \nthe Commission\n• Consultation on inputs to the Work Programme in \nQ1 2022\n• Inputs to update SRIA, specifically Multi-annual \nroadmap in Spring 2022",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 30,
+      "text": "Initial activities to establish LTDP TF\n• Arrange initial meeting\n• Start process to identify chairs\n• Approve the charter with full membership \n• Define a comprehensive workplan for the first year",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 31,
+      "text": "LTDP TF Sub-groups\nCreation of shared understanding and vision\nMapping the financial aspects oflong-term data preservation\nMapping and promotion of the roles , responsibilities and accountability\nRecommendations on the creation of a European network of trustworthy \ndigital repositories and for EOSC data services\nPlus shared activities",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 1,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 32,
+      "text": "Creation of a shared understanding and vision\n• Starting from what we mean by digital preservation in the \ncontext of EOSC and a mapping of the existing landscape\n• Resulting in a suggestion for a strategy, where horizontal EOSC \npreservation policy enables the connection and collaboration on \nnational, community and local level\n• This TF will provide recommendations for the EOSC board on the \nvision and sustainable implementation of long-term data \npreservation policies and practices, as well as suggestions to later \nstrategy execution",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 33,
+      "text": "Mapping of the financial aspects of LTDP\n• Mapping the financial aspects of long term data \npreservation\n• The cost of digital preservation, financial \nresponsibilities of the different stakeholders, as \nwell as possible business models for repositories",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 34,
+      "text": "Mapping and promotion of the roles, responsibilities \nand accountability\n• Mapping and promotion of the roles, responsibilities \nand accountability of the actors within the EOSC \necosystem with respect to long-term data preservation \nand responsibility levels defined in the SRIA\n• Complementing this by identifying the stakeholders in \nthe different stages of the research data life cycle and \ntheir respective roles and responsibilities, including \nrecommendations for awareness raising and training, \nespecially on comprehensive and accountable DMPs",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 35,
+      "text": "Recommendations trustworthy digital repositories\n• Recommendations on the creation of a European \nnetwork of trustworthy digital repositories \nfollowing FAIR-enabling principles with disciplinary \nand geographical spread\n• Recommendations for EOSC data services to \nconnect to this network and a roadmap to further \nmature the LTP aspects of these repository \nservices",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 36,
+      "text": "Engage\n• Projects\n• Wider community consultation\n• Identify other initiatives and align",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 37,
+      "text": "Validating / endorsing outputs\n• Consensus within Task Force - discussion across \nsub-groups\n• Consultation with projects and wider community\n• Solicit inputs from EOSC Association Membership\n• Consultation across Task Forces via Chairs forum\n• Proposal to Board via liaison",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 38,
+      "text": "eee... |\nROADMAP FOR EOSC LTP TF\n4Q2021 1Q2022 202022 3Q2022 402022 102023 202023\n-definition of main C Pee 4 ree “i ae A Pao ‘ Se :\n‘ommunicating with | Communicating with | Communicating with | Communicating with | Communicating with | Shared\nconceprs Ree relevant TFs and relevant TFs and relevant TFs and audience relevant TFs and understanding and\n~ compilation of | initiatives initiatives initiatives initiatives vision\nrelated work\n- Landscape of repositories (from\nexisting information|\nCreation of shared Compiling existing Drafting first version Second version of Strategy, policy and Final strategy, policy,\nunderstanding and EU level, national of FOSC EQSC LTP strategy and policy, roadmap to roadmap\nvision and sectoral LTP network strategy including a roadmap | comments\npolicies and legal and policy (including to mature\nconstraints appraisal, curation, repositories in the retention periods network\netc.)\nMapping the Liaison with financial | Compilation of First compilation of Suggestions for Recommendations Second compilation | Incorporating\nfinancial aspects of_ | sustainability TF existing work on costs and financial EOSC LIDP_husiness | to comments of costs and financial | financial aspects to long-term data financial aspects responsibilities | models responsibilities | vision, strategy,\npreservation EOSC context EOSC context policy roadmap\nMapping and Liaison with relevant | Identifying the Identifying the Cross-walk on DMPs | Recommendations Recommendations Incorporating\npromotion of the TFs and stakeholders | actors within the stakeholders in the and digital for awareness to comments recommendations _\nroles, EOSC ecosystem different stages of preservation plans raising and training, to vision, strategy,\nresponsibilities and with respect to long- | the research data especially on policy roadmap\naccountability term data life cycle and their comprehensive and preservation and respective roles and accountable DMPs\nresponsibility levels | responsibilities\nRecommendations | Liaison with relevant | - drafting use 7 Praline init |[> Heese. of - Recommendatio | Recommendations Incorporating\nonthe creation ofa | stakeholders cases EOSC ae Ulises cecommendatio nson to comments recommendations\nEuropean network LTDP network (a functionalities ns on the connecting this ta vision, strategy,\nof trustworthy la DICE) oa on cis network to data policy roadmap\ndigital repositories - assessing FAIR- Pe gee services within\nand for EOSC data enabling Deneck ot the Esc services repository FAIR-enabling ecosystem anda\nz u trustworthy\nmaturity/certific digital roadmap to ation Ne, mature these\nfeo os ce repositories.\n«* x\nry &» , EUROPEAN OPEN\n» T=, SCIENCE CLOUD\nKy *",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 6,
+        "double_space": 0,
+        "total": 6
+      }
+    },
+    {
+      "page_num": 39,
+      "text": "Thank You\nRecommendations trustworthy digital repositories\n• Recommendations on the creation of a European network of \ntrustworthy digital repositories following FAIR-enabling \nprinciples with disciplinary and geographical spread\n• Recommendations for EOSC data services to connect to this \nnetwork and a roadmap to further mature the LTP aspects of \nthese repository services",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 40,
+      "text": "69 FAIRSFAIR\nOverview of repository support approaches",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 41,
+      "text": "Towards making your repository more \ntrustworthy and FAIR-enabling \nLinas Čepinskas, Policy Officer, DANS (The Netherlands)\n13 January 2022",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 42,
+      "text": "FAIRsFAIR - Fostering FAIR data practices in Europe\n●Goal: Practical solutions for the \nuse of FAIR principles \nthroughout the research data \nlife cycle \n●Budget: €10 million\n●Duration: 2019-2022\n●22 partners from 8 EU member \nstates\n●Project coordinator: DANS\nImage source: https://www.fairsfair.eu",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 43,
+      "text": "A journey towards becoming trustworthy and FAIR-enabling\nCoreTrustSeal repository certification \nprogramme\nImage source: https://unsplash.com/photos/BW0vK-FA3eg\nResearch data repositories \nTrustworthy repository \npractices and lessons learnt \nSupport with CoreTrustSeal \ncertification",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 44,
+      "text": "Repository support: services\n5 support \nworkshops\nPractical \ntools\n1:1 support \nand advice\nImage sources: https://www.fairsfair.eu/news/journey-coretrustseal-certification-begins-ten-repositories & https://icon-library.net/icon/icon-help-23.html \nTest \nreviews",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 45,
+      "text": "Our support team ,\nData Archiving and Networked Services ; ; ds j , 5 EN\nBANS - €3°..\nARCHIVE INES OM\nPANGAEA. hott Se\n: “_. os ess - eT =",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 46,
+      "text": "art\n6%) FAIRSFAIR\n= eS osteriag Fair Gate Practices im Europe\nWho we work with\n6) Apollo cs , ro. oe ™\nata ervice e i a= 4 1 al i ~ \\\n@G©#=: Ossi mevesank _ 2 a\nDaSCH pA . y Pa on eco ne i] r ¥ b a .\nIcos| af TARKI aay: | } So\n— acountry with a selected repository",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 47,
+      "text": "Growing together \nGlobal repository support initiatives, e.g.\n‘Enabling FAIR Data CoreTrustSeal cohort’\nARDC, Australia\nNDRIO-Portage Network, Canada \nImage source: flaticon.com\nTrust \nand \nFAIR\nShare \nexperiences \nand lessons \nlearned\nExplore\ncollaboration",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 48,
+      "text": "Key takeaways \nGreat diversity in terms of geography, domains and maturity of participating \nrepositories. \n9 out of 10 repositories have submitted their applications to CoreTrustSeal \nand the other repository is on its way to do so.\n1-on-1 support and a hybrid approach are appreciated the most. \nTaking into account the starting point of each repository is key.\nInitiatives should take note of which CoreTrustSeal aspects are found most \ndifficult and dedicate more support to those areas. \nThe support is most useful when it mimics the actual certification process as \nclosely as possible.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 49,
+      "text": "\nRecommendations for developing a support programme \nSource: Maaike Verburg, Ilona von Stein, Linas Cepinskas, Hervé L'Hours, Patricia Herterich, Joy Davidson, Kevin Ashley, Olivier Rouchon, Andrea Greco, Serenella Muradore Gallas, & Sara Pittonet Gaiarin. (2021). \nD4.3 Report on the certification support and guidance for repositories and reviewers. Zenodo. https://doi.org/10.5281/zenodo.5137552 \nBroad engagement within applicant organisations can minimise the effort of preparing self-assessments while \nmaximising internal communication and knowledge exchange. \nIn setting up a support team, include members with a variety of backgrounds and disciplinary experience to \nprovide high-quality support.\nAfter the introductory information stage, consider dividing support work across the supported repositories \nbased on their experience of CoreTrustSeal, their maturity as an organisation and the outcomes they have \nidentified as key goals of the process. \nDesign the support programme with different support routes and engagement types. Identify and divide \ncontent into specific areas of focus. This enables targeted learning and the revision and re-use of support content \nso that it is optimised for different approaches.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 50,
+      "text": "Further information \nPractical tools\nHervé L'Hours, & Linas Cepinskas. (2021). Policy and Evidence Planning for Data Services: Business Information Management. \nZenodo. https://doi.org/10.5281/zenodo.5779791 \nHerterich, Patricia. (2020, April 6). FAIRsFAIR support towards achieving CoreTrustSeal certification - roadmapping exercise. \nZenodo. http://doi.org/10.5281/zenodo.3741693\nFAIR-Aware tool to assess knowledge of FAIR (en français aussi)\nF-UJI tool to assess FAIRness of datasets\nFAIR Data Forum. A gateway to FAIR data practices\nCertification support programme \nIlona von Stein, Olivier Rouchon, Maaike Verburg, Serenella Muradore Gallas, Sara Pittonet Gaiarin, & Andrea Greco. (2021). \nMaking your repository more trustworthy and FAIR-enabling a support programme. Zenodo. \nhttps://doi.org/10.5281/zenodo.5106165 \nHervé L'Hours, Ilona von Stein, Jerry deVries, Linas Cepinskas, Joy Davidson, Patricia Herterich, Robert Huber, & Benjamin Jacob \nMathers. (2021). M4.3 CoreTrustSeal+FAIRenabling, Capability and Maturity (1.0). Zenodo. \nhttps://doi.org/10.5281/zenodo.5346822 \nMaaike Verburg, Ilona von Stein, Linas Cepinskas, Hervé L'Hours, Patricia Herterich, Joy Davidson, Kevin Ashley, Olivier Rouchon, \nAndrea Greco, Serenella Muradore Gallas, & Sara Pittonet Gaiarin. (2021). D4.3 Report on the certification support and \nguidance for repositories and reviewers. Zenodo. https://doi.org/10.5281/zenodo.5137552\nFAIRsFAIR support programme for repositories https://www.fairsfair.eu/application-results-open-call-data-repositories \nFrans Huigen and Ilona von Stein (8 October 2020). How is FAIRsFAIR supporting the repositories selected for CoreTrustSeal \nCertification?https://www.fairsfair.eu/articles-publications/how-fairsfair-supporting-repositories-selected-coretrustseal-certific\nation",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 51,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nPromoting trust through \nrepository support\nA brief look at SSHOC Certification \nsupport\nHenri Ala-Lahti, Information Specialist, \nFinnish Social Science Data Archive\nTowards a network of\nEuropean FAIR-enabling\nTrustworthy Digital Repositories\n13 January 2022\nOnline workshop",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 52,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nDuration: 40 months \n(January 2019 – 30 April 2022)\nPartners: 45 \n(20 beneficiaries + 25 LTPs)\nSSH ESFRI Landmarks and Projects \n& international SSH data infrastructures\nProject budget: \n€ 14,455,594.08\nType of action & funding:\nResearch and Innovation action\n(INFRAEOSC-04-2018) \nProject website: \nwww.SSHopencloud.eu\nObjectives:\n• creating the social sciences and humanities (SSH) part of European Open Science Cloud (EOSC) \n• maximising re-use through Open Science and FAIR principles (standards, common catalogue, access control, semantic techniques, training)\n• interconnecting existing and new infrastructures (clustered cloud infrastructure)\n• establishing appropriate governance model for SSH-EOSC\nProject:",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 53,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nSSHOC Task 8.2 Trust & Quality Assurance\nPurpose: Bolstering and improving trust in and quality of the SSHOC repositories by \nsupporting them and by exploring the trust landscape and providing feedback to \ncertification bodies.\nTeam:\n• CESSDA/FSD \n• CESSDA/SND\n• CESSDA/UKDS\n• KNAW/DANS\n• CLARIN ERIC\n• CNR/E-RIHS\n• DARIAH/PNSC",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 54,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nSupported repositories\nCLARIN-LV\nCorpus OVI dell'italiano antico\nCroatian Social Science Data Archive \n(CROSSDA)\nDAIS - Digital Archive of the Serbian Academy of \nSciences and Arts\nDARIAH-DE Repository\nDigital Library of University of Maribor\nDigital Repository of Scientific Institutes\nHistoric Graves\nLithuanian Data Archive for Social Sciences and \nHumanities (LiDA)\nmdw Repository\nNAKALA\nSB/CLARIN Repository (Språkbanken Text \nCLARIN Repository)\nSciences Po, Center for Socio-Political Data \n(CDSP)\nSlovak Archive of Social Data (SASD)",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 55,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nSupport activities\n• Online webinars and workshops on certification\n• Regular one-on-one meetings with repository representatives and \nreviewers assigned to them from T8.2\n• Comments and feedback on self-assessments\n• Webpage for repositories seeking certification",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 56,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nKey takeaways\n• Result: facilitation of the certification process, increased \nunderstanding of what is required for certification\n• Result: improved repository practices and documentation through \nself-assessments\n• Result: feedback from repositories to improve certification\n• Varying repository types, practices and levels of maturity\n• Notable differences in resources available\n• Need for increased cooperation and peer-to-peer networks not only \nin terms of certification but also other aspects of repository practices",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 57,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nFurther information\nMari Kleemola, Tuomas J. Alaterä, Niko Koski, Henri Ala-Lahti, Birger Jerlehag, Hervé \nL'Hours, Franciska De Jong, Dieter Van Uytvanck, Tomasz Parkoła, Emiliano \nDegl'Innocenti, Roberta Giacomi, Maurizio Sanesi & René Van Horik. (2020). SSHOC D8.2 \nCertification plan for SSHOC repositories (v1.0). Zenodo. \nhttps://doi.org/10.5281/zenodo.4558303 \nSSHOC Trusted Repositories: https://sshopencloud.eu/sshoc-trusted-repositories \nMari Kleemola et al. (forthcoming) SSHOC D8.3 Trustworthy Digital Repository status \nupdate and certification solutions for SSHOC repositories",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 58,
+      "text": "This project is funded from the EU Horizon 2020 Research and Innovation Programme (2014-2020) under Grant Agreement No. 823782\nThank you for your attention!\nhttps://www.sshopencloud.eu info@sshopencloud.eu\n@SSHOpenCloud\n/in/sshopencloud\nJoin our community",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 59,
+      "text": "EOSC-Nordic project has received funding from the European Union’s Horizon \n2020 research and innovation programme under grant agreement No 857652\nSupporting the adoption of FAIR \ndata standards and certification:\nCase EOSC-Nordic\nTuomas J. Alaterä, FSD / Tampere University\nT owards a network of European FAIR-enabling Trustworthy \nDigital Repositories\nJanuary 13, 2022",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 60,
+      "text": "EOSC-Nordic 9/2019 - 8/2022\n• Regional EOSC \nimplementation \nproject\n• Collaboration \nwith FsF\n• Nordic-Baltic \ntestbed\n• Cross-disciplinary\n• 6 work-packages, \n24 partners from \n10 countries\n• WP4 on FAIR Data \nand certification \nsupport",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 61,
+      "text": "EOSC-Nordic WP4 Goal\nFAIR digital objects in Trustworthy digital repositories\nAutomated FAIR evaluation, \nFAIRicifation support, \nidentifying incentives for \nFAIR uptake\nCoreTrustSeal support and \nrepository specific \nguidance for certification,\nFAIR certification feedback",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 62,
+      "text": "Support timeline\n• Initially identified 98 evaluation / support candidates\n• Automated FAIR evaluation of the most continues \n• Based on invitation and interest, 13 repositories selected as support recipients\nIdentification of \nrepositories\n•FAIR Evaluation\n•Identification of \nsupport needs\n•FAIR evaluation\n•Tailored support \nand webinars\nEvaluation and \nsupport wrap-up\nBolin Centre Database, Sweden\nDataDOI, Estonia\nDTU, Denmark\nFinnish Biodiversity Information Facility (FinBIF)\nIcelandic Social Science Data Service (DATICE)\nLithuanian Data Archive for Social Sciences and \nHumanities (LiDA)\nMusic Archive Finland\nNIRD Research Data Archive, Norway\nQSAR DataBase, Estonia\nSU, Sweden\nAIDA Data Hub, Sweden\nMetabolic Atlas, Sweden\nUSN, Norway",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 63,
+      "text": "Support activities provided\n• Conversational webinars on CTS & “FAIRification Steps” \nwebinar series\n• Goal setting for each repository (certification, self-assessment, \nFAIRification, or both)\n• Regular/themed support meetings of dedicated WP4 experts \nand repository representatives\n• Feedback on self-assessments (google docs, email)\n• Knowledge hub for participants",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 64,
+      "text": "Key takeaways (with 8 months to go)\n• Supporting both FAIRification and certification not always simple \nand mutually productive\n• Technology dependence, knowledge base, requirement\n• Interest often exceeds resources available \n• Need for support within the infrastructures / countries\n• Notable progress in documentation, cooperation and understanding \nof certification concepts via self-assessments and support calls\n• CTS and FAIR applicable to various disciplines - easier to see and \nimplement when networking with various actors\n• What is a “repository” still a bit of a mystery!",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 65,
+      "text": "Further information\n• Tuomas J. Alaterä: Takeaways from the EOSC-Nordic WP4 Workshop \n“From Self-Assessment to Certification with FAIR Results” (2021). \nhttps://www.eosc-nordic.eu/takeaways-from-the-eosc-nordic-wp4-workshop-from-self-assessment-to-certification-with-fair-results/\n• Andreas Ortmann Jaunsen, Mari Kleemola, Tuomas J. Alaterä, Heikki \nLehvaslaiho, Adil Hasan, Josefine Nordling, & Pauli Assinen. (2020). \nD4.1 An assessment of FAIR-uptake among regional digital \nrepositories (1.0). Zenodo. https://doi.org/10.5281/zenodo.4045402\nwww.eosc-nordic.eu | twitter.com/EOSC_Nordic | YouTube",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 66,
+      "text": "66 a an",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 67,
+      "text": "Towards a network of European FAIR-enabling TDRs\nPhoto by Eileen Pan on Unsplash",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 68,
+      "text": "Scope Today\ninitial network of existing and aspiring \nTrustworthy Digital Repositories (TDRs)\nincrease the number of FAIR-enabling \nTDRs\ninitial focus on Europe and EOSC\nScope Later \nwider network of existing and aspiring \ntrustworthy data services \nincrease the number of FAIR-enabling \ntrustworthy data services\nfocus reach beyond Europe on other \nfederated research (meta)data \ninfrastructures\nFAIRsFAIR D4.4 Coordination Plan for a sustainable network of \nFAIR-enabling Trustworthy Digital Repositories \nhttps://doi.org/10.5281/zenodo.5726691",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 69,
+      "text": "Discussions\nMenti.com\nPlease enter code 3208 0926\nseed 2 somes ~=oe girs a",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 70,
+      "text": "® cd Ld] gS “\nWhich of these options best describes your sine SO background?\nFAIRSFAIR team FAIRSFAIR s d repository SSHOC team SSHOC supported repository\nSe @\nse % “3 2 12\nEOSC-Nordic team EOSC-Nordic supported repository European Commission European C Repositories\n1 Z O Z\nCore TrustSeal Board EOSC Task Force Long Term Data EOSC Executive Board Nestor Working Group\nPreservation",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 71,
+      "text": "In your perspective, which other stakeholders should © «9\nbe involved? 7",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 72,
+      "text": "In your perspective, which other stakeholders should © «9\nbe involved? 7",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 73,
+      "text": "In your perspective, which other stakeholders should © «9\nbe involved? 7",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 74,
+      "text": "In your perspective, which other stakeholders should © «9\nbe involved? i",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 75,
+      "text": "In your perspective, which other stakeholders should =.\nbe involved?\nNational Researchdata infrastructure\n(NFDI)\nother cross-disciplinary Cluster Projects, if\nTDR network ist multidisciplinary with",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 76,
+      "text": "In your perspective, which other stakeholders should — ©\nbe involved?\ndigital preservation experts, e.g. OPF, dpc, All domain repository maintainers and nestor instance managers, such as CLARIN.\nSenior researchers with data reuse\nvos thoves i ri ae vahye 7\nhow they perceive the repo quality and support",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 2,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 77,
+      "text": "In your perspective, which other stakeholders should =.\nbe involved?\noak ween eee—”* we\nDPC)\n(relevant) ICT standardisation",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 78,
+      "text": "In your perspective, which other stakeholders should — ©\nbe involved?\nInitiatives (e.g. NFDI in Germany)",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 79,
+      "text": "In your perspective, which other stakeholders should — ©\nbe involved?\nare being created in other countries,\ntypically one per country.\nDiISSCo members (Distributed System of\nScientific Collections) - European RI under\ndevelopment (https://www.dissco.eu/)",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 80,
+      "text": "VVould you want a European TDR network to come ie SY into existence?\n\n\nYes No Not sure\n(yet)",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 81,
+      "text": "6 ® e CS -s\nIn your opinion, what should be the possible goals of ==.\nsuch a network?\nStandards Developing best practices A voice for Trusted Data Repositories at higher\nPolicy Levels\nCommunication Share best practices and tips\nPeer-to-Peer support",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 82,
+      "text": "6 ® e CS -s\nIn your opinion, what should be the possible goals of ==.\nsuch a network?\nSupport repositories in enabling FAIR data Mutual Support Advocacy\nsharing/publishing/archiving",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 83,
+      "text": "6 ® e CS -s\nIn your opinion, what should be the possible goals of ==.\nsuch a network?\nMaking the case for long-term sustainable Coordination, standardization Common voice\nfunding for Trusted Data Repositories\nBest practice Share knowledge/experience\nImprove Open Science",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 84,
+      "text": "6 ® e CS -s\nIn your opinion, what should be the possible goals of ==.\nsuch a network?\nStandards Peer to peer support Exchange of experiences. knowledge and common challenges\nKnowledge sharing Succession / Fall-back plans\nCommon practices and standards\nBest pracices Enhanced findability of resources\nmutual support and information exchange",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 85,
+      "text": "6 ® ® ss\nMy,\nIn your opinion, what should be the possible goalsof <9\nEOSC\nsuch a network?\nActing as a voice for all relevant repositories - Support, Sharing of expertise, evolution of best Peer-to-peer support and enforcing best\ninstitutional, disciplinary, etc practice practices.\nAdvocacy for Long Term Preservation Goal is to link the distributed / federated Facilitate data interchangePromote standards\nrepositories into one environment. and common approachesDevelop methods\nDefinition of interfaces to allow the use of data\nacross institutions. Harvesting posibilites on metadata level Contribute to standard development\ne fs",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 86,
+      "text": "6 ® ® ss\nMy,\nIn your opinion, what should be the possible goalsof <9\nEOSC\nsuch a network?\nDevelopment of common tools to support the Developing best practice guidelines Best practices\ncuration of data & metadata\nSharing experiences share our practices and learn from others\nShare knowledge, best practices, support\nTo advocate for TDRs at the EU levelTo jointly Best practice\nCollaborating for funding apply for funding as a network To promote TDRsTo\nprovide peer-to-peer support\ne fs",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 87,
+      "text": "6 ® ® ss\nMy,\nIn your opinion, what should be the possible goalsof <9\nEOSC\nsuch a network?\nConnection point for Global Collaboration and Avoid overlap and harness synergies Promote preservation specialist training.\nKnowledge Sharing\nEssential to have a federated core of data on Awareness of the differences between storage,\nStronger push towards platform developers to which to build eosc retention, curation and preservation across the note requirements of certification and FAIR lifecycle and data services\nHarmonisation of FAIR practices\nShould not be about providing “back up’ across Not a technical infrastructure\nrepositories -- too many IP/legal issues",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 88,
+      "text": "6 ® ® ss\nMy,\nIn your opinion, what should be the possible goalsof <9\nio such a network?\nExchange of information, best practices. Very Raising digital preservation awareness Establishing recommendations, best practices,\ncareful about metadata aggregation & central standards. Maybe important to promote technical\nsearch - but a possible goal, too. solutions to be interoperable, like Linked Data.\nShared best practices, consistency/standardised\ntechnologies, metadata standards, etc.\nAre we talking a technical network? Best practises + How to guarantee sustainability\nof repository.\nStarting point for new repositories\nDistributed repositories that provide their\nmetadata/data in a standardised way using user How to assure data quality\nlicenses like CC-BY",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 89,
+      "text": "6 ® ® ss\n(e)\nIn your opinion, what should be the possible goalsof <9\nEOSC\nsuch a network?\nAdvocacy Connect regional and disciplinary initiatives that Stronger voice at European tables\nare already providing support for their\ncommunities - cultivate new networks where there\nis aneed\ncross disciplinary exchange Support",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 90,
+      "text": "6 ® e S -s\nIn your opinion, what should be the possible goals of ==.\nsuch a network?\nFunding Preservation For Researchers - Standardised, multilingual and interconnected discovery layers\nPromotion of Open Science to researchers Advocacy of economic impact (and RO)) for data\nsharing Promoting the value of Trusted Data Repositories\nto the wider research community\nAllignment of community standards\nAll of the previously mentioned",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 91,
+      "text": "What are the biggest challenges to progress towards a Soe S network of Trustworthy Digital Repositories? ~",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 92,
+      "text": "What are the biggest challenges to progress towards a Soe S network of Trustworthy Digital Repositories? ~",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 93,
+      "text": "* ss\nVWhat are the biggest challenges to progress towards a ee SY\nEOSC\nL \\ Li L #2? noenc\nnetwork of Trustworthy Digital Repositories?\nmaintenance of trustworthiness (which costs time, money Different standards lack of resources\nand diligence)\nGeographical scope - since some of the purposes are different needs in different communities/disciplines\nFunding global needs not just European ones",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 94,
+      "text": "* sa\nVWhat are the biggest challenges to progress towards a ee SY\nEOSC\nL \\ Li L #2? noenc\nnetwork of Trustworthy Digital Repositories?\nResearch funders not aligned Lack of funding of individuals from the repositories who Coordination\nwould be working actively on setting it up\nVarying resources, maturity levels and interest. Involvement Clarity of purpose\nof all parties that would benefit from it. Time for active participation\nThere are too many repositories types\nUnderstanding of different domains and disciplines Common vision and goals",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 95,
+      "text": "* sa\nVWhat are the biggest challenges to progress towards a ee SY\nEOSC\nL \\ Li L #2? noenc\nnetwork of Trustworthy Digital Repositories?\nDefine clear value, goals, infrastructure, funding and a plan clear goals Tendency to only network within a discipline\nto implement it.\nFinding the vision/mission Agreement on overall aims - is this intended to be a highClear articulation of the benefits for repository level advocacy network or a more technical support\nstakeholders. network?",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 1,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 96,
+      "text": "What the bi t chall t t qd go at are the biggest challenges to progress towards a £. &\nnetwork of Trustworthy Digital Repositories:\nWhat about repositories without long-term preservation Lack of a common understanding on what trustworthy Engaging community of repositories, showing the added\nmission? They would need to be part of the network means value\nTime available to do the work, and if not funded be allowed need specifics rather than generics? Funding at concrete, participating repositories.\nto use inhouse funds.\nA clear way to harvest institutional gains from a sheared Different technical, organizational and best practices\nOrganising takes serious time vision approaches in different disciplines, which arise naturally\nfrom the character and structure of the domain-specific\ndata.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 97,
+      "text": "VWhat are the biggest challenges to progress towards a LS)\nnetwork of Trustworthy Digital Repositories? -",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 98,
+      "text": "What other repository community efforts are you SS familiar with?",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 99,
+      "text": "What other repository community efforts are you SS familiar with?",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 100,
+      "text": "What other repository community efforts are you SS familiar with?",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 101,
+      "text": "What other repository community efforts are you £2\nfamiliar with?\nsource tools\nOPF\nCore PID providers",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 102,
+      "text": "What other repository community efforts are you SS familiar with?",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 103,
+      "text": "6 (e) =5\nSSHOC rairnsrain\nWhat other repository community efforts are you <)\nEOSC\n## ? noe famili ith?\nQMInlar WIth:\nDPC RDA CLARIN ERIC overall approach (certification, two step, plus\nbest practices for all of language resources community).\nAlso, national EOSC initiative trying to schedule the best\nroadmap for common repository network in the Czech\nRepublic.",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 104,
+      "text": "at mig e the next logical step to take: irae\nEOSC\n## ? noe\nWho would coordinate after FAIRSFAIR? Propose aims and goals\nShout from the rooftops Set out options, present, discuss and seek consensus\nInvestigate funding opportinities Approach developing the shared vision",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 105,
+      "text": "at mig e the next logical step to take: irae\nEOSC\n## ? noe\nWork on the purpose of the network mailing list or discussion forum\nEstablish working group Present team at RDA Clarify if this is intended to provide high-level advocacy or low level support\nEstablish a coordination team Project management approach\nset the goal/common vision",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 106,
+      "text": "at mig e the next logical step to take: ioe SS,\nEOSC\n## ? noe\nPerhaps start small with some initial hubs in the network, Help repositories to improve, even without certification. A Identify funding source\nfrom the coalition of the willing (and able). sort of light certification, maybe using some automated\ntools (here FAIR can help)\nLook at existing (technical) interfaces and APIs for existing\nGet someone to provide seed corn funding solutions\nEstablish what not to do because others are already doing\nConnect to similar efforts in other parts of the world Establish a discussion forum to identify Terms of Reference\nfor such a network.\nCirculate the list to potential participants to express their\ninterest to take active participation in the network",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 107,
+      "text": "at mig e the next logical step to take: roe SY\nEOSC\n## ? noe\nA shared vision of a smaller group that can then be opened Papers/Workshops at iDCC and iPRES Propose a European project and find funding, in order to for wider discussion organize the efforts.\nKeep participants of this session in the loop\nForm an RDA group There seems to be interest in the network. Charting the willingness and ability to commit could be next as well as considering the main core and purpose of the network\nPerhaps try to influence the HE WP 2023-24 infra calls to include a call for a repo networking activity...",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 4,
+        "double_space": 0,
+        "total": 4
+      }
+    },
+    {
+      "page_num": 108,
+      "text": "Wrap-up",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 109,
+      "text": "Thank you!\nFor further questions: ingrid.dillo@dans.knaw.nl",
+      "ocr": true,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 2,
+    "letter_newline": 36,
+    "double_space": 2,
+    "total": 40
+  },
+  "title": "https://www.fairsfair.eu/events/fairsfair-event/workshop-network-fair-ena bling-trustworthy-digital-repositories-tdrs"
+}

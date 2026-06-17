@@ -1,0 +1,105 @@
+export const MOCK_RESULTS = {
+  query: "expert évaluation agriculture Maroc",
+  expanded_queries: ["agricultural evaluation Morocco", "évaluation programme développement rural"],
+  total_results: 3,
+  processing_time_ms: 1240,
+  answer:
+    "Les TdR trouvés concernent principalement des missions d'évaluation de programmes agricoles au Maroc et en Afrique subsaharienne. Les profils requis incluent des experts seniors en développement rural avec au moins 10 ans d'expérience, maîtrisant le français et l'arabe, avec une expérience spécifique auprès de bailleurs comme l'UE, l'AFD ou la Banque Mondiale.",
+  agent_trace: [
+    { step: 1, action: "classify_intent", duration_ms: 180 },
+    { step: 2, action: "query_expansion", duration_ms: 420 },
+    { step: 3, action: "retrieval", output: "24 chunks récupérés", duration_ms: 85 },
+    { step: 4, action: "reranking", output: "10 chunks après reranking", duration_ms: 62 },
+    { step: 5, action: "document_aggregation", output: "3 TdR trouvés", duration_ms: 12 },
+    { step: 6, action: "answer_generation", duration_ms: 481 },
+  ],
+  results: [
+    {
+      doc_id: "TdR_Evaluation_Agriculture_Maroc_2022",
+      title: "Évaluation finale du Programme d'Appui à l'Agriculture Durable",
+      score: 0.924,
+      rank: 1,
+      metadata: {
+        domaine: "Agriculture",
+        type_mission: "Évaluation",
+        pays: ["Maroc"],
+        bailleur: "Union Européenne",
+        duree_mission: "45 jours",
+        date_debut: "2022-03",
+        competences_cles: ["Évaluation de programmes", "Développement rural", "Irrigation", "Analyse participative"],
+        objectif_general: "Évaluer l'impact du programme quinquennal d'appui à l'agriculture durable dans les régions de Souss-Massa et Drâa-Tafilalet.",
+      },
+      expert_profiles: [
+        {
+          titre: "Expert Chef de Mission",
+          domaines_expertise: ["Développement agricole", "Évaluation"],
+          experience_annees: 12,
+          langues: ["fr", "ar"],
+          qualifications: ["Diplôme Agro ou équivalent Bac+5"],
+        },
+        {
+          titre: "Expert Socio-économiste",
+          domaines_expertise: ["Économie rurale", "Genre"],
+          experience_annees: 8,
+          langues: ["fr"],
+        },
+      ],
+      key_competences: ["Évaluation de programmes", "Agriculture durable", "Gestion eau", "Enquêtes terrain"],
+      relevant_chunks: [
+        { score: 0.94, chunk: { text: "Le consultant principal devra justifier d'au moins 12 ans d'expérience dans l'évaluation de programmes de développement agricole en Afrique du Nord." } },
+        { score: 0.89, chunk: { text: "La mission visera à évaluer la pertinence, l'efficacité, l'efficience et la durabilité des interventions du programme." } },
+      ],
+    },
+    {
+      doc_id: "TdR_AT_Securite_Alimentaire_Sahel",
+      title: "Assistance Technique en Sécurité Alimentaire — Sahel",
+      score: 0.811,
+      rank: 2,
+      metadata: {
+        domaine: "Agriculture",
+        type_mission: "Assistance technique",
+        pays: ["Mali", "Burkina Faso", "Niger"],
+        bailleur: "AFD",
+        duree_mission: "24 mois",
+        competences_cles: ["Sécurité alimentaire", "Nutrition", "Chaînes de valeur"],
+        objectif_general: "Renforcer les systèmes d'information sur la sécurité alimentaire dans les pays du G5 Sahel.",
+      },
+      expert_profiles: [
+        {
+          titre: "Expert Senior Sécurité Alimentaire",
+          experience_annees: 10,
+          langues: ["fr", "en"],
+          domaines_expertise: ["Nutrition", "Systèmes alimentaires"],
+        },
+      ],
+      key_competences: ["Sécurité alimentaire", "Sahel", "SIG", "Monitoring"],
+      relevant_chunks: [
+        { score: 0.83, chunk: { text: "L'expert principal devra avoir une expérience avérée dans les systèmes d'alerte précoce et la gestion de l'information nutritionnelle." } },
+      ],
+    },
+    {
+      doc_id: "TdR_Etude_Filieres_Agricoles_Tunisie",
+      title: "Étude des filières agricoles à haute valeur ajoutée — Tunisie",
+      score: 0.743,
+      rank: 3,
+      metadata: {
+        domaine: "Agriculture",
+        type_mission: "Étude",
+        pays: ["Tunisie"],
+        bailleur: "Banque Mondiale",
+        duree_mission: "60 jours",
+        competences_cles: ["Analyse de filières", "Marchés agricoles", "Exportation"],
+        objectif_general: "Identifier et analyser les filières agricoles à fort potentiel d'exportation en Tunisie.",
+      },
+      expert_profiles: [
+        { titre: "Économiste Agricole", experience_annees: 7, langues: ["fr", "ar", "en"], domaines_expertise: ["Économie agricole", "Commerce"] },
+      ],
+      key_competences: ["Filières agricoles", "Exportation", "Agrumes", "Dattes"],
+      relevant_chunks: [],
+    },
+  ],
+  similar_missions: [
+    { doc_id: "TdR_Eval_Elevage_Mauritanie", title: "Évaluation Programme Élevage Mauritanie", similarity_score: 0.78, domaine: "Agriculture", pays: ["Mauritanie"], bailleur: "UE" },
+    { doc_id: "TdR_Appui_Cooperatives_Maroc", title: "Appui aux Coopératives Agricoles — Maroc", similarity_score: 0.71, domaine: "Agriculture", pays: ["Maroc"], bailleur: "AFD" },
+  ],
+};

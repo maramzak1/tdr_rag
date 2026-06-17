@@ -1,0 +1,68 @@
+{
+  "filename": "2021-12-29_4.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\2021-12-29_4.pdf",
+  "num_pages": 4,
+  "language": "fr",
+  "ocr_used": false,
+  "is_tdr": true,
+  "tdr_classification": {
+    "is_tdr": true,
+    "confidence": 0.955,
+    "score": 10.5,
+    "reason": "Signaux TdR très forts",
+    "_method": "rules_v3"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "Consulting, Finanzverwaltung (Gesundheitsministerium)\n29.12.2021\nEMA-Referenznummer: 2021-12-29_4\nInteressenbekundung\nLand:\nTunesien\nAbgabetermin:\n21.01.2022\nFinanzierung:\nWeltbankgruppe (IBRD)\nReferenznummer:\nP173945; WB-P896796-12/21\nBetreff:\nTunisia COVID-19 Response project; Consultant en Gestion Financiere\nVorgesehen:\n• Unterstützung des Gesundheitsministeriums bei der Finanzverwaltung, Buchhaltung und \nVertragsabwick­ lung im Rahmen des o.g. Projekts zur Bekämpfung der Corona-Pandemie; \nAufgaben: u.a. Durchführung der Jahresabschlüsse; Prüfung und Validierung der \nZuschussfähigkeit der Ausgaben, Vorbereitung der Unterla­ gen für die externe \nRechnungsprüfung, Berichterstattung, Aufstellung des Haushaltsplans, Implementie­ rung \neines Systems für Monitoring und Evaluierung, Buchhaltung\nWeitere Details entnehmen Sie bitte dem nachfolgenden Originaltext:\nSELECTION DE CONSULTANTS PAR LES EMPRUNTEURS DE LA BANQUE\nSOLLICITATION DE MANIFESTATIONS D’INTERET\n[TUNISIE]\nPROJET DE PROJET DE RIPOSTE AU COVID-19 EN TUNISIE\nSERVICE DE CONSULTANTS\nPrêt Bird - TN 9223\nNuméro identifiant du projet : P-175785\nIntitulé de la mission : Consultant Spécialiste en Gestion Financière (SGF)\nManifestations d’intérêt\nLe Gouvernement Tunisien a reçu un financement de la Banque mondiale pour le coût du « Projet de \nRiposte au CO­ VID­19 » et a l’intention d’utiliser une partie du montant de ce prêt pour effectuer les \npaiements au titre du contrat suivant :\nConsultant Spécialiste en Gestion Financière (SGF)\nLe projet sera exécuté par le ministère de la santé, représenté par l’Unité de Gestion par Objectif \n(UGPO) pour la su­ pervision, suivi et équipement des projets de Santé financés par des dons et des \nprêts extérieurs.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "Les services de consultant (« les Services ») comprennent l’appui au ministère de la santé pour la gestion \nfinancière et le suivi de l’aspect comptabilité de l’exécution des contrats, notamment:\n•Assister le Directeur Général de l’UGPO dans ses tâches relatives à la gestion du Projet;\n•Préparation des états financiers annuels du projet ;\n•Vérifier et valider l’éligibilité des dépenses ;\n•Assurer la supervision de la mise en œuvre des activités du projet à exécuter par les autres directions concernées en \ncollaboration avec le SPM ;\n•Préparation du plan de travail annuel budgétisé (PTBA), en collaboration avec le chargé des aspects fiduciaires et le re­ \nsponsable en charge de la passation des marchés ;\n•Elaboration des documents et rapports exigés par la banque (RFINA, EFP) selon les échéances et la périodicité \ndeman­ dées ;\n•Contribuer à la préparation et au bon déroulement des missions d'audit externe et d’audit interne du projet et assurer la \ncoordination ;\n•Participer à la préparation des rapports d'avancement des activités du Projet ;\n•Assurer la préparation des budgets annuels relatifs au projet ;\n•Assurer la gestion des fonds du projet, le suivi des engagements et la préparation des demandes de paiements à l’attention \nde la BCT, le suivi des demandes de retrait et de décaissement sur le prêt ;\n•Le suivi financier des marchés de biens et services ;\n•Le suivi des dépenses par marché ;\n•Tenue de la comptabilité selon les procédures réglementaires en vigueur et les directives de la BIRD\n•L’apurement de toute opération financière du projet ;\n•La mise en œuvre d’un système de suivi­évaluation du projet et son actualisation ;\n•Le classement chronologique de toutes les pièces comptables et financières ;\n•Participe à la conduite des travaux d’inventaire physique des immobilisations acquises dans le cadre du projet si néces­ \nsaire.\nLes Termes de Référence (TDR) détaillés pour la mission peuvent être obtenus à l'adresse Rue Djebel \nLakhdhar-Bab Saadoun 1006 Tunis ­ Ministère de la Santé au 2éme étage au Secrétariat du directeur général de \nl’UGPO.\nL’Unité de Gestion Par Objectifs (UGPO) du ministère de la Santé invite les consultants admissibles (« \nconsultants ») à manifester leur intérêt à fournir les services décrits ci-dessus. Les consultants intéressés \ndoivent fournir les informati­ ons indiquant qu’ils ont les qualifications et l'expérience requises pour \nexécuter les Services. Les critères de présélec­ tion sont les suivants :\n­ Niveau d’études supérieures (30% de la note).\n­ Expérience professionnelle (70% de la note)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "La commission d’évaluation établira une liste des candidat(e)s ayant répondu à l’avis à manifestation d’intérêt en fonc­ \ntion de leur qualification (CV à l’appui) eu égard à la nature de la mission et invitera le (a) mieux qualifié (e) à négocier \nle contrat.\nLes personnes intéressées par cette mission doivent transmettre ou déposer au bureau d’ordre central du Ministère de la \nsanté un dossier de candidature permettant de vérifier la qualité de leur formation et de leur expérience professionnelle. \nElles sont priées de composer leurs dossiers en fonction des critères d’évaluation décrits ci­dessus afin de faciliter \nl’évaluation des candidatures. Le dossier de candidature doit comporter les documents suivants :\n1. Une lettre de motivation signée (ne dépassant pas 2 pages).\n2. Un curriculum vitae détaillé avec photo récente (ce CV doit comporter la date de début et de fin de chaque expéri­\nence professionnelle).\n3. Une copie des diplômes universitaires.\n4. Une copie des attestations ainsi que tout autre document attestant la qualification pour la mission.\nLe recrutement suit une approche de sélection compétitive. La commission d’évaluation établira une liste par ordre de \nmérite sur la base du barème de notation préétabli par ladite commission de tous les candidats ayant répondu à l’avis à \nmanifestation d’intérêt en fonction de leurs qualifications au regard de la mission.\nSeul le candidat classé premier sera invité à présenter son offre financière MENSUELLE ET FORFAITAIRE pour \nune du­ rée maximale de six mois par an renouvelable tels que mentionnée ci­haut et ce pour les fins d’entretien et de \nnégociati­ on financière. Cette offre sera présentée séance tenante par le candidat.\nL'attention des consultants intéressés est attirée sur la section III, paragraphes, 3.14, 3.16 et 3.17 du « \nRèglement de pas­ sation des marchés pour les emprunteurs sollicitant le financement de projets \nd’investissement (FPI) » de la Banque mondiale, version juillet 2016 mis à jour en Novembre 2017 et \nAout 2018 (« Règlement de passation des marchés »), énonçant la politique de la Banque mondiale en \nmatière de conflits d'intérêts. En outre, veuillez-vous référer aux infor­ mations spécifiques suivantes \nsur les conflits d'intérêts liés à cette mission :\nLes Consultants ne peuvent être engagés pour des missions qui seraient incompatibles avec leurs \nobligations présentes ou passées envers d’autres clients, ou qui risqueraient de les mettre dans \nl’impossibilité de remplir leur mandat au mieux des intérêts de l’Emprunteur. Sans préjudice du \ncaractère général de ces dispositions, les Consultants ne peu­ vent être engagés dans les circonstances \nénoncées ci-après :\n1.Aucune entreprise engagée par l’Emprunteur pour livrer des Fournitures, réaliser des Travaux ou \nfournir des Services\nAutres que des Services de Consultants pour un projet (ni aucune entreprise affiliée qui la contrôle \ndirectement ou indirectement, qu’elle contrôle elle-même ou qui est placée sous un contrôle commun) \nn’est admise à fournir des\nServices de Consultants consécutifs ou directement liés à ces Fournitures, Travaux ou Services Autres \nque des\nServices de Consultants. Cette disposition ne s’applique pas aux diverses entreprises (consultants, \nentrepreneurs ou fournisseurs) qui, collectivement, s’acquittent des obligations de l’adjudicataire d’un \nmarché clés en main ou d’un marché de conception-construction;",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "2.Aucune entreprise engagée par l’Emprunteur pour fournir des Services de Consultants pour la \npréparation ou l’exécution d’un projet (ni aucune entreprise affiliée qui la contrôle directement ou \nindirectement, qu’elle contrôle elle-même ou qui est placée sous un contrôle commun) n’est admise \nultérieurement à livrer des Fournitures, réaliser des Travaux ou fournir des Services Autres que des \nServices de Consultants consécutifs ou directement liés auxdits\nServices de Consultants. Cette disposition ne s’applique pas aux diverses entreprises (consultants, \nentrepreneurs ou fournisseurs) qui, collectivement, s’acquittent des obligations de l’adjudicataire d’un \nmarché clés en main ou d’un marché de conception-construction ;\n3.Aucun Consultant (y compris le personnel et les sous-consultants à son service) ni aucun prestataire \naffilié (qui le contrôle directement ou indirectement, qu’il contrôle lui-même ou qui est placé sous un \ncontrôle commun) ne peut être engagé pour une mission qui, par sa nature, crée un conflit d’intérêts \navec une autre de ses missions ;\n4.Les Consultants (y compris les experts, le personnel et les sous-consultants à leur service) qui ont une \nrelation professionnelle ou familiale étroite avec tout cadre de l’Emprunteur, de l’organisme \nd’exécution du projet, d’un bénéficiaire d’une fraction du financement de la Banque ou de toute autre \npartie représentant l’Emprunteur ou agissant en son nom qui participe directement ou indirectement à \ntout segment :\n1.de la préparation des Termes de référence de la mission ;\n2.du processus de sélection pour le contrat ; ou\n3.de la supervision du contrat, ne peuvent être attributaires d’un contrat, sauf si le conflit résultant de \nladite relation a été réglé d’une manière que la Banque juge satisfaisante tout au long du processus de \nsélection et de l’exécution du contrat.\nUn consultant sera sélectionné conformément à la méthode de sélection de consultant individuel énoncée \ndans le Règlement de passation des marchés de la Banque.\nDe plus amples informations peuvent être obtenues à l'adresse ci-dessous pendant les heures de bureau \nMinistère de la Santé Rue jebel lakhdhar­Bab Saadoun 1006 Tunis 2ème étage bureau de DG de l’UGPO\nLes manifestations d'intérêt doivent être envoyées par écrit à l'adresse ci-dessous (en personne, ou par \ncourrier, ou par fax ou par e-mail) avant le [le 21/01/2022].\n[Bureau de DG de l’UGPO]\n[Mustapha Abdeljalil]\n[Ministère de la Santé Rue jebel lakhdhar-Bab Saadoun 1006]\nTél : [71577131]\nFax : [71571164]\nE-mail : Mustapha.abdeljelil@rns.tn",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 0,
+    "double_space": 0,
+    "total": 0
+  },
+  "title": "Tunisia COVID-19 Response project; Consultant en Gestion Financiere"
+}

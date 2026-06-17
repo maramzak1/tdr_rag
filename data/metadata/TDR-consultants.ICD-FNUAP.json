@@ -1,0 +1,30 @@
+{
+  "document_id": "TDR-consultants.ICD-FNUAP",
+  "intitule": "Contexte général",
+  "domaine": "genre",
+  "bailleur": null,
+  "pays": [
+    "Maroc"
+  ],
+  "region": [
+    "Maghreb"
+  ],
+  "profils": [
+    "juriste"
+  ],
+  "competences": [
+    "français",
+    "statistiques"
+  ],
+  "objectif": "",
+  "livrables": [
+    "% Compétences techniques de la structure et du personnel déployé : structure organisationnelle de l'équipe, CV des"
+  ],
+  "duree": null,
+  "budget": null,
+  "date_limite": "30 juin 2023",
+  "langue_document": "fr",
+  "filename": "TDR-consultants.ICD-FNUAP.pdf",
+  "num_pages": 4,
+  "_method": "rules_v6"
+}

@@ -1,0 +1,519 @@
+{
+  "filename": "European XFEL UK Seminar 211125.pdf",
+  "path": "C:\\Users\\maram\\Desktop\\tdr-rag\\data\\raw\\European XFEL UK Seminar 211125.pdf",
+  "num_pages": 45,
+  "language": "en",
+  "ocr_used": false,
+  "is_tdr": false,
+  "tdr_classification": {
+    "is_tdr": false,
+    "confidence": 0.97,
+    "score": -15.0,
+    "reason": "Rejeté nom fichier: slides?|presentation|seminar|webinar",
+    "_method": "filename_reject"
+  },
+  "pages": [
+    {
+      "page_num": 1,
+      "text": "The European XFEL – An X-ray laser driven by the \nworld’s largest superconducting accelerator\nWinni Decking, DESY\nHead of European XFEL Operation and Development\nDeputy Project Leader European XFEL Construction Project\nOn behalf of the European XFEL Project and Operation Teams\nUK Accelerator Institutes Seminar Series\n25.11.2021",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 2,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nEuropean XFEL at a Glance\nExperimental Hall\nwith 6 experiments\nBeam Dumps\n3 Undulators\nCollimation\n3 Bunch\nCompressors\n17.5 GeV SC Accelerator\nInjector\nPhoton Beam Lines\nFlexible MHz\nElectron Beam \nDistribution3.3 km",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 3,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nProject History\n1993: Start of TESLA technology development\n2000: First lasing at 109 nm at the TESLA Test Facility (TTF), now FLASH\n16 Years \nPreparation\n7 Years \nConstruction\n5 Years \nOperation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 4,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSuperconducting Technology\nSuperconducting radiofrequency (SRF) accelerators are a \nfigurehead of DESY‘s engagement in the design, construction and \noperation of accelerators for science.\nThe used TESLA technology was developed since the early 90ies. \nFLASH is the first result of this R&D and can be seen as the prototype.\nThe successful construction and commissioning of the European XFEL \nwas the result of excellent cooperation within the DESY coordinated \nAccelerator Consortium consisting of 16 institutes.\nWith the European XFEL the fully successful technology transfer to \nindustry reached an important point. Other worldwide projects \n(LCLS-II, ESS, new SRF based FELs at e.g. SINAP, China) \nare profiting greatly from DESY efforts.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 5,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nFL1: 400 pulses\nFL2: 100 pulses\nParallel operation FLASH1 and FLASH2\n(22.7 nm / 61 nm)\nFirst lasing TTF-FEL \nFeb. 2000 (109 nm)\nFLASH2 - 1st lasing\nLasing at 4.12 nm \nSep 2010\n1st spectrum 108.3 nm spectrum 32.5 nm\nConstruction and \noperation\nTESLA Test Facility \nLinac (TTF)\nUndulator \ninstallation\nFirst lasing FLASH \nJan 2005 (32 nm)\nOperation \nTTF-FEL \nConstruction and \ncommissioning \nFLASH\nFirst lasing TTF-FEL \nFeb. 2000 (109 nm)\nUpgrade to \n1 GeV\nLasing at 4.12 nm \nSep 2010\nUser operation FLASH1\nUser operation \nFLASH2\nUpgrade to \n1.25 GeV\nFirst lasing FLASH2\nFirst parallel operation\nAug 2014\nFirst parallel \nUser operation \nApr 2016\nConstruction and \ncommissioning \nFLASH2\nFLASH: the pioneering soft x-ray SASE FEL",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 1,
+        "double_space": 0,
+        "total": 1
+      }
+    },
+    {
+      "page_num": 6,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nProject History\n1993: Start of TESLA technology development\n2000: First lasing at 109 nm at the TESLA Test Facility (TTF), now FLASH\n2001: TESLA Linear Collider TDR with XFEL appendix\n2006: European XFEL TDR\n2009: Foundation of the European XFEL GmbH\nStart of underground construction\n2010: Formation of the Accelerator Consortium:\n16 accelerator institutes under the coordination of DESY\n16 Years \nPreparation\n7 Years \nConstruction\n5 Years \nOperation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 7,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nX-Ray FELs around the world – 2009\nCredit: Reto Stöckli, NASA Earth Observatory",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 8,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nProject History\n1993: Start of TESLA technology development\n2000: First lasing at 109 nm at the TESLA Test Facility (TTF), now FLASH\n2001: TESLA Linear Collider TDR with XFEL appendix\n2006: European XFEL TDR\n2009: Foundation of the European XFEL GmbH\nStart of underground construction\n2010: Formation of the Accelerator Consortium:\n16 accelerator institutes under the coordination of DESY\n2012: End of tunnel construction, start of underground installation\n16 Years \nPreparation\n7 Years \nConstruction\n5 Years \nOperation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 9,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 10,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 11,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nX-Ray FELs around the world – 2012\nCredit: Reto Stöckli, NASA Earth Observatory",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 12,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nProject History\n1993: Start of TESLA technology development\n2000: First lasing at 109 nm at the TESLA Test Facility (TTF), now FLASH\n2001: TESLA Linear Collider TDR with XFEL appendix\n2006: European XFEL TDR\n2009: Foundation of the European XFEL GmbH\nStart of underground construction\n2010: Formation of the Accelerator Consortium:\n16 accelerator institutes under the coordination of DESY\n2012: End of tunnel construction, start of underground installation\n2016: Finish of accelerator installation, start of commissioning\n2017: First lasing SASE1, start of early user program\n2018: First lasing SASE3 & SASE2, parallel operation of all 3 FELs\n16 Years \nPreparation\n7 Years \nConstruction\n5 Years \nOperation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 13,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nX-Ray FELs around the world – 2018\nCredit: Reto Stöckli, NASA Earth Observatory",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 14,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 15,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSuperconducting Accelerators Offer Flexible Operation Parameters\nelectron beam energy\n8 / 12.5 / 14 / 17.5 GeV macro pulse repetition rate\n10 Hz\nRF pulse length (flat top)\n600 ms\n# of bunches/second\n27,000\nbunch charge\n0.02 – 1 nC electron bunch length after compression (FWHM)\n2 – 180 fs normalized slice emittance\n0.4 mm mrad @ 0.25 nC simultaneously operated SASE undulators",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 4,
+        "double_space": 0,
+        "total": 4
+      }
+    },
+    {
+      "page_num": 16,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nCommissioning \nAchievements\nJan 15, 2017: 130 MeV\nJan 19, 2017: 600 MeV\nFeb 2, 2017: 600 MeV\nFeb 22, 2017: 2.5 GeV\nFeb 25, 2017: 2.5 GeV\nJuly 12, 2018: 17.6 GeV\nNov 2, 2018: \n2699 bunches/RF pulse\nJan 13, 2017\nApril 27, 2017\nFirst Lasing SASE1\nMay 2-3, 2017\n@ 9 Å\nMay 1, 2018\nFirst Lasing SASE2\n@ 1.8 Å\nFebruary 8, 2018\nFirst Lasing \nSASE3 @ 1.3 nm\nMay - October, 2018\nFlexible Beam Distribution\nMarch 13, \nMay 2, 2018\nLasing in all 3 FELs \nin parallel\nDec 12, 2015: 130 MeV\nMar 19 ,2016: \n2700 bunches/RF pulse",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 17,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nWorlds largest superconducting linear accelerator",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 18,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nThe European XFEL Accelerator (RF station)\nKLYSTRON\nCM1 (8 cav.)\nCM2 (8 cav.)\nCM3 (8 cav.)\nCM4 (8cav.)\nOne RF station comprises*:\n1× 10 MW klystron\n32× TESLA-type 1,3-GHz cavities housed in 4 cryomodules\n32× motorized power couplers\n32× motorized tuners\n64× piezo (actuator actuator / sensor)\n36× motorized phase shifters (1/ cav + 1/ cryomodule)\n100+ LLRF channels (probe, forward, reflected)\n25 RF Stations\n25 Klystrons\n97 Cryomodules\n776 1.3 GHz cavities\n* Exception: A1 (injector) 1 CM",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 19,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nIt’s all about VOLTS\nL3 RF station\nMV/m\nCavities\n23 MV/m\nRadiation\nQuench\n10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 20,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSRF LINAC operations\nSRF linac maintains High Availability (RF)\n16.3 GeV High Voltage (higher radiation) \noperation not significantly worse\nWeekly Routine Maintenance to check / reset \n(mostly) LLRF state\nCalibration\nPhase alignment\nSystem issues etc\nBUT! HA doesn’t come for free\nDiligence!\nBig team effort ‘behind the scenes’\nLinacOps meetings (ops review)\nMaintaining HA remains operations focus\n26 Apr\n3 May\n10 May\n17 May\n24 May\n31 May\n7 Jun\n14 Jun\n21 Jun\n28 Jun\n5 Jul\n12 Jul\n19 Jul\n26 Jul\n2 Aug\n9 Aug\n16 Aug\n23 Aug\n30 Aug\n6 Sep\n13 Sep\n20 Sep\n27 Sep\n4 Oct\n11 Oct\n18 Oct\nWeek start date\nLINAC RF Availability (%)\nWeek\nUser Run what you see what’s going on behind\nthe scenes\n16.3 GeV➜\ncryo\ncryo*\npower\nglitch\n99 %",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 2,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 21,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nEuXFEL - Injector",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 22,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\n1.3GHz gun\n1.3GHz cryo module A1\n3.9GHz cryo module AH1\nDiagnostic section\nLaser heater\nFast kickers and \nscreen stations\nTransverse deflec. \nstructure\nSpectrometer\ndipole\nBeam dump",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 23,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\n3 Bunch Compression Stages\n130 MeV\nFWHM ~ 17 ps\n130 MeV\nFWHM ~ 4 ps\n700 MeV\nFWHM ~ 1 ps\n2400 MeV\nFWHM ~ 22 fs\n6-17.5 GeV\nFWHM ~ 22 fs\n3 main dumps\n300 kW each",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 24,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSuperconducting Accelerators Offer Flexible Operation Parameters\nelectron beam energy\n8 / 12.5 / 14 / 17.5 GeV macro pulse repetition rate\n10 Hz\nRF pulse length (flat top)\n600 ms\n# of bunches/second\n27,000\nbunch charge\n0.02 – 1 nC electron bunch length after compression (FWHM)\n2 – 180 fs normalized slice emittance\n0.4 mm mrad @ 0.25 nC simultaneously operated SASE undulators\nLong RF pulses \noffer high \nflexibility wrt. \ntime structure \n(already in pulsed \nmode).\nParallel operation \nof undulator lines.",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 4,
+        "double_space": 0,
+        "total": 4
+      }
+    },
+    {
+      "page_num": 25,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nBeam Distribution: Look into the Tunnel\nNorth branch: \nSASE1 and SASE3\nDump beamline\nSouth branch: \nSASE2\nCollimation section\nBoth kicker and \nseptum sections",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 26,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nTLD\nT4D\nT5D\nSASE1SASE3SASE2\nB2D\nB1D\nI1D\nG1D\nSASE2 bunches\nLinac dump: Non-lasing “dud” bunches\nSASE1 & SASE3 bunches\nSASE1 & SASE3 “Fresh Bunch Mode”\n© J.P. Lon / CC BY-SA 3.0\n(via Wikimedia Commons)\nLinac: Full bunch train\nBunch Patterns and Beam Distribution",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 27,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nUsage of electron bunches in delivery weeks\nOn average only about 15% of the available electrons are used for photon production\nHas several reasons, have to tackle where possible\nPhoton beam intensity safety limits\nDetector performance\nSample delivery\nSet-up & alignment of experiments",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 28,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSASE3 Undulator Section\nwith Climate Enclosure",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 29,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSASE3 Undulator Section\nwith Climate Enclosure\nUsage of electron bunches in delivery weeks\nSASE 1/2\nSASE3\nType\nPM Planar \nLattice\n12.2 m FODO\nPeriod Length [mm]\nFull Vacuum Gap [mm]\nK Range\n4 – 1.65\n9 – 4\nB [T]\n1.4\nEffective Length\nE loss from ISR @ max Energy\n20 MeV\n20 MeV",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 30,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nCovers photon energies from 0.25 keV to 25 keV\n0.2\nElectron\nEnergy [GeV]\nSASE3\nSoft X-rays 0.25 – ≥ 3 keV \nSASE 1& SASE 2\nHard X-rays 3.0 – ~25 keV \nPhoton Energy [keV]\n17.5 \n14.0 \n12.0 \n8.5\nThree variable gap undulators for hard and soft X-rays operated in parallel\nInitially 6 equipped experiments",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 31,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSASE 2\nSASE 1\nSASE 3\nU 1\nU 2\nSQS\nSCS\nSPB\nFXE\nMID\nHED\nFXE Femtosecond X-ray Experiments\nSQS Small Quantum Systems\nSCS Spectroscopy & Coherent Scattering\nMID Materials Imaging & Dynamics\nHED High Energy Density Science\nSPB Single Particle & Biomolecules\nMore about experiments: http://www.xfel.eu",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 32,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nUndulator Operation: Standard FEL Tuning Procedure\nAfter Shut-Downs (twice per year)\nBeam Based Alignment \nAdjust Undulator mid-plain to BBA Orbit using (K-\nMono)\nMeasure and Correct Undulator K-Offsets (K-Mono)\nMeasure and apply Wakefield compensating linear \ntaper\nEach delivery run (weekly)\nOptimize Accelerator: Emittance, Dispersion, \nCompression, Orbit, Matching, Laser Heater\nEstablish initial SASE level\nFine tune linear taper in gain regime and optimize \nquadratic taper by maximizing power\nEmpirical fine tuning (for power) at each undulator gap \nsetting, wavelength tune-ability suffers but intensity gains \nAdjust pointing",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 33,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nLosses – are not a problem\nDominated by synchrotron radiation\nParticle losses account for a few Gy/year\nPM damage (1e-4 field drop) expected at about 200 GyParticle LossesSynchrotron Radiation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 34,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nSASE performance in 2021 SASE pulse energy in mJ depending on photon energy in keV\n5 mJ -\n0 mJ -\n3.5 mJ -\n0 mJ -\n8 mJ -\n0 mJ -\nSASE1\nSASE2\nSASE3",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 35,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nPowerfull Beams: Drilling with XFEL Beam Through 50 mm of Steel in 26 \nSecondsXFEL beam\nentrance hole: 150 µm \nexit hole: 13 µm \nSEM: entrance hole: 54 µm \nFXE instrument \n9.3 keV\n1 mJ/pulse \n20 µm beam size\n1500 pulses/sec",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 36,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nHigh power test in SASE2\nSetting new records\nmore than 30 W could be \nachieved lasing with 2000 \nbunches with 8 keV photon \nenergy\nAveraged intensity\nIntensity over the bunch train",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 37,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nHigh power limits \nExpanding the allowed operation envelope\nFEL beam can drill through everything (if focused)\nActive beam stop system deployed at beam stops \nand experiments\nPower limits increased to 40 W (from 0.8 to 8 W)",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 38,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nHigh power limits \nPushing the boundaries further – Record intensities at SASE3: 17 mJ at 1 keV\nCombination of \nUnique compression\nUndulator alignment\nHigh electron energy",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 39,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nHigher Photon Energies\nIncreased Photon Energy Ranges- already incorporated into 2022-II Call\nPhoton Energy \nExpected min. \nPulse Energy\nSA1\n5-9.3 keV\n2 mJ\n>9.3-14 keV\n1 mJ\n>14 – 24 keV\n0.5 mJ\nSA2\n5.8-9.3 keV\n2 mJ\n>9.3-12 keV\n1 mJ\n>12 – 18 keV\n0.5 mJ\n>18 – 30 keV tbd\nSA3\n0.5-1.5 keV\n5 mJ\n>1.5-2.5 keV\n2 mJ\n>2.5 keV tbd",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 2,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 40,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nHard X-Ray Self Seeding\nFirst User Runs\n3 user runs in Sept. and Oct. with different \nphoton energies\nSet-up time is around 3 shifts (mostly due \nto challenging trajectory requirements), \nstable delivery after set-up \n7.5 keV\n9 keV\n12.9 keV\ne- beam energy\n11.5 GeV\n11.5 GeV\n16.5 GeV\nSASE performance\n1.5 mJ (140 \nuJ/eV)\n1 mJ (40 uJ/eV)\n2 mJ (100 uJ/eV)\nSeeding with 2nd\nchicane\n250 uJ (160 \nuJ/eV)\n300-500 uJ (800 uJ/eV)\nSeeding with two chicanes\n200 uJ (250 \nuJ/eV)\nSeeding bandwidth \n(FWHM)\n~0.6 eV\n~0.8 eV\n~0.6 eV before BBA\n(only 10 cells downstream 2nd chicane contribute)\nafter BBA\n(18 cells downstream \n2nd chicane contribute)\n2nd chicane\n1st chicane\n8 cells\n8 cells\n19 cells\n60 bunches\nMulti-bunch with high \nrepetition rate (2.2 MHz)Unpublished data",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 2,
+        "double_space": 0,
+        "total": 2
+      }
+    },
+    {
+      "page_num": 41,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nTwo colour operation \nSASE3 SASE2\nSplit undulator setup\nFreely scannable in color and delay\nWith more than 150 uJ/pulse in 7.5 - 10 keV\nSigns of dispersion-based fresh-slice\nFurther work is required \nUndulator Launch Orbit\nSplit undulator setup\nFreely scannable in color and delay\nWith more than 1mJ/pulse in 700 - 2000 eV\nDispersion-based fresh-slice for pulse length control\nRegularly delivered on user request to SCS and SQS\nUp to mJ-order pulses separated by up to ps-order delay\n0.98 0.99 1.00 1.01 1.02 1.03 1.04 1.05\n[keV]\nSpectral density\n[µJ/eV]\n0 100 200Unpublished data",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 42,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\n1 keV\nGetting Short\nSingle Spike Operation at SA3\nSingle spectral spikes at SA3\nDispersion-Based Fresh-Slice\nSingle spectral spikes\nProduction of two single spectral spikes\nSplit undulator setup\nTwo colors are not fully independent\n0.98 0.99 1.00 1.01\n[keV]\n0.98 0.99 1.00 1.01 1.02 1.03 1.04\n[keV]\nSpectral density\n[µJ/eV]\n0 20 40\nSpectral density\n[µJ/eV]\n0 100 200Unpublished data",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 43,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nProject History\n1993: Start of TESLA technology development\n2000: First lasing at 109 nm at the TESLA Test Facility (TTF), now FLASH\n2001: TESLA Linear Collider TDR with XFEL appendix\n2006: European XFEL TDR\n2009: Foundation of the European XFEL GmbH\nStart of underground construction\n2010: Formation of the Accelerator Consortium:\n16 accelerator institutes under the coordination of DESY\n2012: End of tunnel construction, start of underground installation\n2016: Finish of accelerator installation, start of commissioning\n2017: First lasing SASE1, start of early user program\n2018: First lasing SASE3 & SASE2, parallel operation of all 3 FELs\n2019: User operation with all 3 FELs and 6 experiments\n2020: World record photon energy\n2021: HXRSS and Two colour operation to users, beam power increases\n16 Years \nPreparation\n7 Years \nConstruction\n5 Years \nOperation",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 44,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nOutlook\n2022 to be a ‘standard’ operation year, but ….",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    },
+    {
+      "page_num": 45,
+      "text": "European XFEL\nW. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021\nR&D \nProgram\nXFEL Accelerator R&D\nTowards European XFELs Future\nImprove present days operation\nadd ‘small’ upgrades\nand expand operation envelope\nAutonomous accelerator \nand enhanced user ops\nPropose and Execute ‘large’ upgrade\nMore beamlines (2nd fan, SASE4/5)\nCW operation\nHigh energy photons\nVUV@EuXFEL (?)\nSuperconducting \nundulators\nAppleX @ SASE3 \nDemoFELO @ SASE1\nDechirper for diagnostics \nand short pulses\nGun5\nNew injector laser\nAttosecond capabilities\nIMP: Improvement of operational stability and efficiency\nCW: Continuous Wave (CW) operation of XFEL \nEXT: Extension of the facilities parameters and performance range\nIPCROB:\nIntelligent Process Control & Robotics\nNovel accel \ntech",
+      "ocr": false,
+      "corrections": {
+        "hyphen_eol": 0,
+        "letter_newline": 0,
+        "double_space": 0,
+        "total": 0
+      }
+    }
+  ],
+  "corrections_applied": {
+    "hyphen_eol": 0,
+    "letter_newline": 15,
+    "double_space": 0,
+    "total": 15
+  },
+  "title": "W. Decking, UK Accelerator Institutes Seminar Series, 25.11.2021"
+}

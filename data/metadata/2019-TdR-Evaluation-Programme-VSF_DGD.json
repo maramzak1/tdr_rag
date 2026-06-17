@@ -1,0 +1,53 @@
+{
+  "document_id": "2019-TdR-Evaluation-Programme-VSF_DGD",
+  "intitule": "POUR L’EVALUATION A MI PARCOURS",
+  "domaine": "élevage",
+  "bailleur": "DGD",
+  "pays": [
+    "RD Congo",
+    "Mali",
+    "Niger",
+    "Burkina Faso",
+    "Congo",
+    "Tanzanie",
+    "Ouganda",
+    "Rwanda",
+    "Burundi",
+    "Belgique",
+    "Bruxelles"
+  ],
+  "region": [
+    "Afrique de l'Ouest",
+    "Afrique Centrale",
+    "Grands Lacs",
+    "Belgique"
+  ],
+  "profils": [
+    "assistant technique",
+    "évaluateur",
+    "vétérinaire"
+  ],
+  "competences": [
+    "suivi-évaluation",
+    "gestion axée résultats",
+    "rédaction de rapports",
+    "évaluation de programme",
+    "sécurité alimentaire",
+    "santé animale",
+    "développement rural",
+    "sensibilisation",
+    "français",
+    "anglais",
+    "microsoft office",
+    "statistiques"
+  ],
+  "objectif": "",
+  "livrables": [],
+  "duree": "45 jours",
+  "budget": "13.872.901,26 €",
+  "date_limite": "11 septembre 2016",
+  "langue_document": "fr",
+  "filename": "2019-TdR-Evaluation-Programme-VSF_DGD.pdf",
+  "num_pages": 19,
+  "_method": "rules_v6"
+}
